@@ -1,5 +1,5 @@
 window.BHR_DATA = {
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "sources": [
     {
       "name": "ClinicalTrials.gov",
