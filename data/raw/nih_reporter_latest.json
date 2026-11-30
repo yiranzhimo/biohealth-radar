@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "capturedAt": "2026-11-29T11:59:02+00:00",
+  "capturedAt": "2026-11-30T13:44:40+00:00",
   "source": {
     "name": "NIH RePORTER",
     "type": "Government Funding",
@@ -842,6 +842,7 @@
         "type": "Domestic For-Profits"
       },
       "matchedTerms": [
+        "gene therapy",
         "molecular diagnostics"
       ],
       "topicHints": [
@@ -1117,12 +1118,13 @@
         "type": "Domestic For-Profits"
       },
       "matchedTerms": [
+        "cell therapy",
         "drug discovery"
       ],
       "topicHints": [
-        "Precision Diagnostics",
         "AI Drug Discovery",
-        "Organoids & Disease Models"
+        "Organoids & Disease Models",
+        "Precision Diagnostics"
       ],
       "projectSummaryExcerpt": "Project Summary Alzheimer’s disease (AD) is a devastating progressive neurodegenerative disease. Until recently, patients had no consequential treatment options to abate AD progression. We have entered a new era in AD treatment with recent FDA approvals of anti-amyloid…",
       "sourceUrl": "https://reporter.nih.gov/project-details/11407120"
@@ -1454,12 +1456,13 @@
         "type": "Domestic For-Profits"
       },
       "matchedTerms": [
-        "drug discovery"
+        "drug discovery",
+        "gene therapy"
       ],
       "topicHints": [
-        "RNA Therapeutics",
+        "AI Drug Discovery",
         "Precision Diagnostics",
-        "AI Drug Discovery"
+        "RNA Therapeutics"
       ],
       "projectSummaryExcerpt": "Abstract Alzheimer’s Disease (AD) is the most common form of late-onset dementia, affecting 7 million Americans, with prevalence expected to double by 2050. AD is associated with accumulation of misfolded protein aggregates including β-amyloid and tau, with apolipoprotein E and…",
       "sourceUrl": "https://reporter.nih.gov/project-details/11315143"
@@ -1595,8 +1598,7 @@
         "type": "Domestic For-Profits"
       },
       "matchedTerms": [
-        "biotechnology",
-        "gene therapy"
+        "biotechnology"
       ],
       "topicHints": [],
       "projectSummaryExcerpt": "Abstract T-cell acute lymphoblastic leukemia (T-ALL) accounts for ~15% of newly diagnosed acute lymphoblastic leukemia (ALL) cases and have been associated with poor prognosis. Patients with T-ALL are typically treated with risk-based multiagent chemotherapy regimens with or…",
@@ -1621,8 +1623,7 @@
         "type": "Domestic For-Profits"
       },
       "matchedTerms": [
-        "biotechnology",
-        "cell therapy"
+        "biotechnology"
       ],
       "topicHints": [],
       "projectSummaryExcerpt": "CRI Biotech, Inc. is a company founded by Dr. Michael Kapiloff at Stanford University which is developing the novel etiology-independent therapy CRI-103 targeting downstream regulatory pathways common to Dilated Cardiomyopathy (DCM) regardless of etiology. DCM is a significant…",
@@ -1658,31 +1659,31 @@
       "sourceUrl": "https://reporter.nih.gov/project-details/11254697"
     },
     {
-      "applId": 11204793,
-      "projectNum": "4R44NS137868-02",
-      "projectTitle": "Validation of a novel treatment for glioblastoma using oncolytic Zika virus",
+      "applId": 11403170,
+      "projectNum": "1R43AG099485-01A1",
+      "projectTitle": "Early Detection of Alzheimer’s Disease Using a Novel ImmunoPET Conjugate",
       "fiscalYear": 2026,
-      "awardAmount": 1268244,
-      "awardNoticeDate": "2026-09-17",
-      "projectStartDate": "2024-09-20",
-      "projectEndDate": "2028-06-30",
+      "awardAmount": 499880,
+      "awardNoticeDate": "2026-09-16",
+      "projectStartDate": "2026-09-16",
+      "projectEndDate": "2027-09-15",
       "organization": {
-        "name": "UP ONCOLYTICS, INC.",
-        "city": "MILWAUKEE",
-        "state": "WI",
+        "name": "AIVOCODE, LLP",
+        "city": "Encinitas",
+        "state": "CA",
         "country": "UNITED STATES",
-        "uei": "TVNLCARQLKC8",
-        "ipf": "10073837",
+        "uei": "TLPZZJEMNND1",
+        "ipf": "10038623",
         "type": "Domestic For-Profits"
       },
       "matchedTerms": [
-        "gene therapy"
+        "molecular diagnostics"
       ],
       "topicHints": [
-        "Cell Therapy"
+        "Precision Diagnostics"
       ],
-      "projectSummaryExcerpt": "Project Summary / Abstract Glioblastoma multiforme (GBM) is a highly aggressive and malignant brain tumor with no known cure. GBM is projected to account for almost 14,500 new cases and approximately 10,000 deaths in the United States (U.S.) in 2023. The prognosis for patients…",
-      "sourceUrl": "https://reporter.nih.gov/project-details/11204793"
+      "projectSummaryExcerpt": "Project Summary Alzheimer's disease (AD) is the most common form of neurodegenerative disorder associated with aging. One of the hallmarks of this disorder is the progressive loss of neuronal cells, which ultimately becomes fatal. With the increase in elderly population in the…",
+      "sourceUrl": "https://reporter.nih.gov/project-details/11403170"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_website_resolution_queue",
-  "capturedAt": "2026-11-29T12:01:03+00:00",
+  "capturedAt": "2026-11-30T13:47:53+00:00",
   "count": 592,
   "items": [
     {
@@ -839,6 +839,24 @@
       },
       "sourceTypes": [
         "HKEX Chapter 18A biotech marker"
+      ],
+      "status": "needs_official_domain"
+    },
+    {
+      "companyId": "candidate-aivocode",
+      "name": "Aivocode, Llp",
+      "marketPageUrl": "https://reporter.nih.gov/project-details/11403170",
+      "identifiers": {
+        "nihIpf": [
+          "10038623"
+        ],
+        "uei": [
+          "TLPZZJEMNND1"
+        ]
+      },
+      "sourceTypes": [
+        "Precision Diagnostics",
+        "molecular diagnostics"
       ],
       "status": "needs_official_domain"
     },
@@ -4486,8 +4504,7 @@
         ]
       },
       "sourceTypes": [
-        "biotechnology",
-        "cell therapy"
+        "biotechnology"
       ],
       "status": "needs_official_domain"
     },
@@ -5185,7 +5202,8 @@
         "AI Drug Discovery",
         "Precision Diagnostics",
         "RNA Therapeutics",
-        "drug discovery"
+        "drug discovery",
+        "gene therapy"
       ],
       "status": "needs_official_domain"
     },
@@ -6999,6 +7017,7 @@
         "AI Drug Discovery",
         "Organoids & Disease Models",
         "Precision Diagnostics",
+        "cell therapy",
         "drug discovery"
       ],
       "status": "needs_official_domain"
@@ -7225,6 +7244,7 @@
       },
       "sourceTypes": [
         "Precision Diagnostics",
+        "gene therapy",
         "molecular diagnostics"
       ],
       "status": "needs_official_domain"
@@ -7949,8 +7969,7 @@
         ]
       },
       "sourceTypes": [
-        "biotechnology",
-        "gene therapy"
+        "biotechnology"
       ],
       "status": "needs_official_domain"
     },
@@ -8818,24 +8837,6 @@
       },
       "sourceTypes": [
         "Hang Seng Biotech Index constituent"
-      ],
-      "status": "needs_official_domain"
-    },
-    {
-      "companyId": "candidate-up-oncolytics",
-      "name": "Up Oncolytics, Inc.",
-      "marketPageUrl": "https://reporter.nih.gov/project-details/11204793",
-      "identifiers": {
-        "nihIpf": [
-          "10073837"
-        ],
-        "uei": [
-          "TVNLCARQLKC8"
-        ]
-      },
-      "sourceTypes": [
-        "Cell Therapy",
-        "gene therapy"
       ],
       "status": "needs_official_domain"
     },
