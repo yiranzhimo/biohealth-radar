@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-29T20:38:32.967928+00:00",
+  "capturedAt": "2026-11-30T08:36:03.732064+00:00",
   "source": "PubMed",
   "queries": [
     "(\"organoid\"[Title/Abstract] OR \"organoids\"[Title/Abstract] OR \"assembloid\"[Title/Abstract] OR \"organ-on-a-chip\"[Title/Abstract])",
@@ -10,16 +10,16 @@
     "(\"aging biomarker\"[Title/Abstract] OR \"longevity\"[Title/Abstract] OR \"geroscience\"[Title/Abstract])"
   ],
   "dateWindow": {
-    "start": "2025-11-29",
-    "end": "2026-11-29"
+    "start": "2025-11-30",
+    "end": "2026-11-30"
   },
   "pmids": [
+    "43107775",
+    "43107774",
     "43106922",
     "43106571",
     "43106489",
     "43106400",
-    "43105020",
-    "43104993",
     "43088082",
     "43087944",
     "43079208",
@@ -40,6 +40,41 @@
     "43105562"
   ],
   "records": [
+    {
+      "pmid": "43107775",
+      "title": "Regulatory Acceptance of New Approach Methodologies for Veterinary Drug Authorization: Current Status and Challenges.",
+      "abstract": "Stem cell-derived organoids, organ-on-a-chip (OoC) systems, and in silico toxicity prediction are new approach methodologies (NAMs) increasingly considered for veterinary drug safety assessment. Nonclinical safety testing of veterinary medicinal products has traditionally relied on in vivo studies under the International Cooperation on Harmonisation of Technical Requirements for Registration of Veterinary Medicinal Products (VICH) guidelines, covering consumer safety (GL22~GL33) and target animal safety (GL43/GL44). This review examines their scientific maturity, regulatory acceptance by the European Medicines Agency (EMA), the US Food and Drug Administration Center for Veterinary Medicine (FDA-CVM) and VICH, and institutional barriers to adoption in Korea. Technical hurdles include extracellular matrix variability, challenges in ensuring reproducibility under Good Laboratory Practice (GLP), limited development of veterinary-specific OoC systems, and interspecies differences in cytochrome P450 isoforms requiring species-specific model characterization and reference data. Regulatory challenges include the EMA requirement to demonstrate in vitro-in vivo correlation for alternatives to vaccine potency tests, FDA-CVM's exclusion from the FDA's Innovative Science and Technology Approaches for New Drugs pilot program, and the guideline-by-guideline pace of VICH revision. In Korea, additional barriers include absent provisions for NAMs data submission, limited availability of suitable GLP testing facilities, and delays in interministerial coordination. We propose a phased roadmap: provisions allowing NAMs data submission in Animal and Plant Quarantine Agency notices and pre-submission scientific advice (short term), a Veterinary Innovative Assessment Methods pilot program and regulatory sandbox (medium term), and Korean participation in VICH working groups (long term).",
+      "journal": "International journal of stem cells",
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "affiliations": [
+        "College of Veterinary Medicine, Chungbuk National University, Cheongju, Korea.",
+        "College of Veterinary Medicine, Konkuk University, Seoul, Korea."
+      ],
+      "doi": "10.15283/ijsc26085",
+      "date": "2026-11-30",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43107775/"
+    },
+    {
+      "pmid": "43107774",
+      "title": "CRISPR-Based Genome Engineering of Pluripotent Stem Cells for Modeling and Functional Gene Discovery in Neurological Disease.",
+      "abstract": "Elucidating the mechanisms of neurological disease has been limited by the inaccessibility of living human brain tissue and by cross-species differences in animal models. Patient-derived induced pluripotent stem cells (iPSCs) can be differentiated into human neural cell types that carry the donor's genetic background, but without genotype-matched controls the effect of a disease-associated variant cannot be separated from that background. Clustered regularly interspaced short palindromic repeats (CRISPR)-based genome engineering addresses this problem through isogenic disease modeling, and the same programmability enables unbiased functional gene discovery in pluripotent stem cell (PSC)-based research. This review outlines the CRISPR toolkit and surveys pooled screens in iPSC-based neural models by readout, from survival to fluorescence-activated cell sorting and high-content phenotyping. It then examines CRISPR-engineered PSC models of Alzheimer's, Parkinson's, and Huntington's disease, including organoids and the limits of isogenic comparison. Screening and editing are converging at the level of variants and haplotypes, but extending this convergence to human neural models remains constrained by the depth and scale of readouts, the scope and fidelity of perturbation, and the physiological context and throughput of the model.",
+      "journal": "International journal of stem cells",
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "affiliations": [
+        "Department of Pathology, College of Medicine, The Catholic University of Korea, Seoul, Korea.",
+        "Department of Biomedicine & Health Sciences, College of Medicine, The Catholic University of Korea, Seoul, Korea.",
+        "Department of Medical Life Sciences, College of Medicine, The Catholic University of Korea, Seoul, Korea."
+      ],
+      "doi": "10.15283/ijsc26126",
+      "date": "2026-11-30",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43107774/"
+    },
     {
       "pmid": "43106922",
       "title": "Peri-metanephric stromal IGF2 signaling promotes nephron differentiation and influences ureteral cell composition.",
@@ -131,40 +166,6 @@
       "doi": "10.1007/s12015-026-11277-4",
       "date": "2026-11-28",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43106400/"
-    },
-    {
-      "pmid": "43105020",
-      "title": "Engineering human biology In vitro: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-animal models and new approach methodologies.",
-      "abstract": "Animal models have long underpinned pre-clinical biomedical research, but ethical concerns, cost, species differences and frequent discordance between animal and clinical outcomes have driven the search for human-relevant alternatives. Non-animal models, which overlap with but are not synonymous with New Approach Methodologies (NAMs; a regulatory term whose definition is still evolving), now include 3D spheroids and organoids, organ-on-chip systems, 3D bioprinted tissues, the in ovo chorioallantoic membrane (CAM) model and AI-enabled in silico tools. Rather than describing each technology in isolation, this review compares them on cost, throughput, biological complexity, reproducibility, regulatory qualification status, manufacturing maturity and potential for adoption, and benchmarks them against animal models where concordance data exist. It treats engineering as a central topic, examining biomaterial reproducibility, automation, GMP-adjacent production and quality control as the factors that currently limit clinical and industrial translation. Only a few platforms tested against well-defined endpoints, such as the Liver-Chip for drug-induced liver injury and reconstructed human epidermis for skin irritation, have shown quantitative parity with, or superiority to, animal benchmarks; most organoid, spheroid and multi-organ systems remain limited by variability, incomplete vascularisation and a lack of prospective, blinded validation. Regulators and standards bodies in the European Union, the USA, the UK, China, India and elsewhere are increasingly enabling NAMs, yet limited validation, lack of standards and institutional inertia persist. We outline mitigation strategies, including defined matrices, automation, staged multi-laboratory validation and tiered testing in which NAMs complement animal studies, and discuss opportunities for future adoption.",
-      "journal": "In vitro models",
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "affiliations": [
-        "Centre for Nanotechnology & Advanced Biomaterials (CeNTAB), School of Chemical & Biotechnology, SASTRA Deemed University, Thanjavur, India.",
-        "Research Institute on Biomaterials, Biodegradables and Biomimetics, University of Minho, Zona Industrial da Gandra, AvePark, 4805-017 Barco, Guimarães Portugal.",
-        "Division of Surgery and Interventional Science, Royal National Orthopaedic Hospital, UCL Institute of Orthopaedics and Musculoskeletal Sciences, Brockley Hill, HA7 4LP United Kingdom."
-      ],
-      "doi": "10.1007/s44164-026-00164-4",
-      "date": "2026-11-26",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43105020/"
-    },
-    {
-      "pmid": "43104993",
-      "title": "Human blood-brain barrier models for intracerebral hemorrhage: From conventional in vitro systems to advanced microphysiological platforms.",
-      "abstract": "Intracerebral bleeding (ICH), the deadliest type of bleeding stroke, has always been a significant source of death and neurological disability all around the world. Despite extensive laboratory research, translating trial therapies into real-world practice has been limited because current animal models are often not clinically relevant. At the same time, it is widely recognized that there is a strong need for newly developed blood-brain barrier models. Recent breakthroughs in tissue engineering, stem cell theory, materials science, and microfabrication have enabled the creation of new blood-brain barrier models. These include moist and dry Transwell-based co-culture models, three-dimensional hydrogel-supported models, human pluripotent stem cell-based models, multicellular spheroids and organoids, and microfluidic blood-brain barrier devices and organoids that can operate under perfusion conditions. Each new model offers clear advantages for blood-brain barrier research, but also has serious disadvantages. This review critically analyses current in vitro human BBB models in the context of ICH pathophysiology and explains their formulations, translational applications, advantages, and disadvantages. It also describes new tools that use biomaterials, vascularisation, and dynamic perfusion to improve model fidelity. Hence, new-generation human BBB model platforms may pave the way for replacing animal models in explaining disease mechanisms, developing therapies, and improving precision medicine for ICH.",
-      "journal": "In vitro models",
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "affiliations": [
-        "School of Pharmaceutical Sciences, Chhatrapati Shahu Ji Maharaj University, Kanpur, 208024 Uttar Pradesh India."
-      ],
-      "doi": "10.1007/s44164-026-00159-1",
-      "date": "2026-11-26",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43104993/"
     },
     {
       "pmid": "43088082",
@@ -519,6 +520,68 @@
   ],
   "signals": [
     {
+      "id": "pubmed-43107775",
+      "date": "2026-11-30",
+      "title": "Regulatory Acceptance of New Approach Methodologies for Veterinary Drug Authorization: Current Status and Challenges.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43107775/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models",
+        "Clinical Evidence",
+        "Regulatory Watch"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型",
+        "临床",
+        "监管"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 International journal of stem cells，PMID 为 43107775。",
+      "report": "Stem cell-derived organoids, organ-on-a-chip (OoC) systems, and in silico toxicity prediction are new approach methodologies (NAMs) increasingly considered for veterinary drug safety assessment. Nonclinical safety testing of veterinary medicinal products has t...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43107774",
+      "date": "2026-11-30",
+      "title": "CRISPR-Based Genome Engineering of Pluripotent Stem Cells for Modeling and Functional Gene Discovery in Neurological Disease.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43107774/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models",
+        "Drug Screening"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型",
+        "药筛"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 International journal of stem cells，PMID 为 43107774。",
+      "report": "Elucidating the mechanisms of neurological disease has been limited by the inaccessibility of living human brain tissue and by cross-species differences in animal models. Patient-derived induced pluripotent stem cells (iPSCs) can be differentiated into human n...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
       "id": "pubmed-43106571",
       "date": "2026-11-28",
       "title": "Respiratory Mechanical Forces Function as an Organ-Intrinsic Mechanical Barrier Restraining Progression of Early-Stage Lung Adenocarcinoma.",
@@ -789,70 +852,6 @@
       "fact": "PubMed 记录显示该文献收录于 Current opinion in structural biology，PMID 为 43103367。",
       "report": "Deep generative models have revolutionized protein design and engineering, but generating proteins with desirable application-relevant phenotypic properties remains a challenge. Recent work is beginning to move beyond workflows in which experiments provide pos...",
       "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43105020",
-      "date": "2026-11-26",
-      "title": "Engineering human biology In vitro: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-animal models and new approach methodologies.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43105020/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models",
-        "Clinical Evidence",
-        "Regulatory Watch"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型",
-        "临床",
-        "监管"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 In vitro models，PMID 为 43105020。",
-      "report": "Animal models have long underpinned pre-clinical biomedical research, but ethical concerns, cost, species differences and frequent discordance between animal and clinical outcomes have driven the search for human-relevant alternatives. Non-animal models, which...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43104993",
-      "date": "2026-11-26",
-      "title": "Human blood-brain barrier models for intracerebral hemorrhage: From conventional in vitro systems to advanced microphysiological platforms.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43104993/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models",
-        "Diagnostics",
-        "Precision Medicine"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型",
-        "诊断",
-        "精准医疗"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 In vitro models，PMID 为 43104993。",
-      "report": "Intracerebral bleeding (ICH), the deadliest type of bleeding stroke, has always been a significant source of death and neurological disability all around the world. Despite extensive laboratory research, translating trial therapies into real-world practice has...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
