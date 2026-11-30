@@ -6310,15 +6310,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-beone-medicines-official-d5fba5fb33b7",
+      "id": "evidence-company-beone-medicines-official-38e46674e6f3",
       "signalId": null,
       "companyIds": [
         "beone-medicines"
       ],
-      "publishedAt": "2026-11-17",
-      "snapshotDate": "2026-11-17",
+      "publishedAt": "2026-11-30",
+      "snapshotDate": "2026-11-30",
       "title": "BeOne Medicines | Global Oncology Company Advancing Cancer Care",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "BeOne Medicines — Official Website",
@@ -6334,7 +6334,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash d5fba5fb33b78a04f705361625ae09f66a0187bb381107496f2f99a59d4d61cd.",
+      "fact": "The official page was captured with normalized-content hash 38e46674e6f3eb86bef716a428bbd8e812b4f65416a83683f5ad6e3c400b4a52.",
       "report": "公司官方页面表述：BeOne Medicines是一家全球肿瘤公司，通过创新疗法和变革性治疗推动癌症护理，改善全球患者的治疗效果。",
       "reportOriginal": "BeOne Medicines is a global oncology company advancing cancer care through innovative treatments and transformative therapies, improving outcomes for patients worldwide.",
       "reportCn": "BeOne Medicines是一家全球肿瘤公司，通过创新疗法和变革性治疗推动癌症护理，改善全球患者的治疗效果。",
@@ -6347,8 +6347,8 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "d5fba5fb33b78a04f705361625ae09f66a0187bb381107496f2f99a59d4d61cd",
-      "changeType": "unchanged",
+      "contentHash": "38e46674e6f3eb86bef716a428bbd8e812b4f65416a83683f5ad6e3c400b4a52",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "As a global oncology company, BeOne is advancing a broad and deep pipeline, accelerating development through rigorous science to deliver transformative medicines to more people around the world.",
@@ -26115,7 +26115,7 @@
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "6701336049be81a05aaf8214813e3337b3d203ef4d679cb6f0c0cc2f9e20e25c",
-      "changeType": "new",
+      "changeType": "unchanged",
       "lastCheckStatus": "success",
       "excerpts": [],
       "businessExcerpts": [],
@@ -50846,15 +50846,15 @@
       ]
     },
     {
-      "id": "evidence-company-legend-biotech-official-70404230079d",
+      "id": "evidence-company-legend-biotech-official-4da1a6882946",
       "signalId": null,
       "companyIds": [
         "legend-biotech"
       ],
-      "publishedAt": "2026-11-27",
-      "snapshotDate": "2026-11-27",
+      "publishedAt": "2026-11-30",
+      "snapshotDate": "2026-11-30",
       "title": "HOME - Legend Biotech",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Legend Biotech — Official Website",
@@ -50870,7 +50870,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 70404230079d157f012dd361077e4c6cea79efe697a0ed9f0239f5e9ca20fc14.",
+      "fact": "The official page was captured with normalized-content hash 4da1a68829463bf710c5d46b7c55f49e3d632b0dc0714102accea7393f02af38.",
       "report": "公司官方页面表述：Legend Biotech 是一家处于商业化阶段的全球生物技术公司，开发和生产创新疗法。公司探索并应用创新技术，为全球患者提供前沿治疗选择。",
       "reportOriginal": "Legend Biotech is a global, commercial-stage biotechnology company developing and manufacturing novel therapies. We explore and apply innovative technologies to deliver cutting-edge options for patients around the world.",
       "reportCn": "Legend Biotech 是一家处于商业化阶段的全球生物技术公司，开发和生产创新疗法。公司探索并应用创新技术，为全球患者提供前沿治疗选择。",
@@ -50883,13 +50883,13 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "70404230079d157f012dd361077e4c6cea79efe697a0ed9f0239f5e9ca20fc14",
-      "changeType": "unchanged",
+      "contentHash": "4da1a68829463bf710c5d46b7c55f49e3d632b0dc0714102accea7393f02af38",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
+        "Our news Legend Biotech Announces First Patient Dosed in Investigator-Initiated Trial of LB2505, an Investigational BCMA-Targeted In Vivo CAR-T Therapy",
         "Legend Biotech is a global, commercial-stage biotechnology company developing and manufacturing novel therapies.",
         "Legend Biotech to Showcase CARVYKTI® Leadership and Next-Generation Cell Therapy Innovation at ASH 2026",
-        "Legend Biotech Launches Inaugural ELITE Grant Program to Advance the Next Generation of CAR-T Innovation in Multiple Myeloma",
         "We are dedicated to fostering the next generation of scientific leaders in cellular therapy by accelerating innovation and research to create a future where cancers and intractable diseases are curable."
       ],
       "businessExcerpts": [
@@ -50899,8 +50899,8 @@
         "We focus on diseases that are considered intractable and incurable."
       ],
       "productExcerpts": [
+        "Our news Legend Biotech Announces First Patient Dosed in Investigator-Initiated Trial of LB2505, an Investigational BCMA-Targeted In Vivo CAR-T Therapy",
         "Legend Biotech to Showcase CARVYKTI® Leadership and Next-Generation Cell Therapy Innovation at ASH 2026",
-        "Legend Biotech Launches Inaugural ELITE Grant Program to Advance the Next Generation of CAR-T Innovation in Multiple Myeloma",
         "We are dedicated to fostering the next generation of scientific leaders in cellular therapy by accelerating innovation and research to create a future where cancers and intractable diseases are curable.",
         "FDA Clearance of IND Application for LB2501, an Investigational CD19/CD20 In Vivo CAR-T Therapy"
       ],
@@ -51124,15 +51124,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-moderna-official-3f3c16ea8aac",
+      "id": "evidence-company-moderna-official-7e5ab9d83d12",
       "signalId": null,
       "companyIds": [
         "moderna"
       ],
-      "publishedAt": "2026-11-14",
-      "snapshotDate": "2026-11-14",
+      "publishedAt": "2026-11-30",
+      "snapshotDate": "2026-11-30",
       "title": "Pioneering mRNA technology - Moderna",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Moderna — Official Website",
@@ -51148,7 +51148,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 3f3c16ea8aacec88265f29c70579b4cbf011516dfc1b735c919b6d1b9276d5aa.",
+      "fact": "The official page was captured with normalized-content hash 7e5ab9d83d127de429737593c275303ffba0e9c16ac5893d00663eb495e05b8a.",
       "report": "公司官方页面表述：了解 Moderna 如何改变医学世界。查看职业机会、产品管线和媒体资料，并进一步认识 Moderna。",
       "reportOriginal": "Learn how we’re changing the world of medicine. Discover career opportunities, our product pipeline, and browse media resources. Meet Moderna.",
       "reportCn": "了解 Moderna 如何改变医学世界。查看职业机会、产品管线和媒体资料，并进一步认识 Moderna。",
@@ -51161,8 +51161,8 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "3f3c16ea8aacec88265f29c70579b4cbf011516dfc1b735c919b6d1b9276d5aa",
-      "changeType": "unchanged",
+      "contentHash": "7e5ab9d83d127de429737593c275303ffba0e9c16ac5893d00663eb495e05b8a",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Moderna's mission is to deliver the greatest possible impact to people through mRNA medicines.",
@@ -51290,15 +51290,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-natera-official-12e15e9c8f79",
+      "id": "evidence-company-natera-official-01744b19c710",
       "signalId": null,
       "companyIds": [
         "natera"
       ],
-      "publishedAt": "2026-11-23",
-      "snapshotDate": "2026-11-23",
+      "publishedAt": "2026-11-30",
+      "snapshotDate": "2026-11-30",
       "title": "Natera: A global leader in cell-free DNA testing",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Natera — Official Website",
@@ -51314,7 +51314,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 12e15e9c8f79246b50254771cea65f5adba7f0613b6211ce911d977cf143adf8.",
+      "fact": "The official page was captured with normalized-content hash 01744b19c7105ac699ec96088fd325813e7ed621857c37c82ae898751058c398.",
       "report": "公司官方页面表述：致力于肿瘤学、女性健康和器官健康。Natera 的无细胞 DNA 检测有助于保护健康，并提供更个性化的护理决策信息。",
       "reportOriginal": "Dedicated to oncology, women’s health, and organ health. Natera’s cell-free DNA tests help protect health and inform more personalized decisions about care.",
       "reportCn": "致力于肿瘤学、女性健康和器官健康。Natera 的无细胞 DNA 检测有助于保护健康，并提供更个性化的护理决策信息。",
@@ -51327,14 +51327,14 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "12e15e9c8f79246b50254771cea65f5adba7f0613b6211ce911d977cf143adf8",
-      "changeType": "unchanged",
+      "contentHash": "01744b19c7105ac699ec96088fd325813e7ed621857c37c82ae898751058c398",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Natera’s cell-free DNA tests help protect health and inform more personalized decisions about care.",
         "Natera and KSQ Therapeutics Collaborate on Phase I/II KSQ-004EX Study, Leveraging Natera’s Signatera™ Test for Treatment Response Monitoring",
-        "Natera Announces Clinical Collaboration with Incyte on Interventional Phase II Study in Colorectal Cancer",
-        "Our Tests Oncology TESTS Signatera™ – Residual Disease Test (MRD)"
+        "Our Tests Oncology TESTS Signatera™ – Residual Disease Test (MRD)",
+        "Clinical Resources Oncology CLINICAL RESOURCES Signatera™"
       ],
       "businessExcerpts": [
         "Natera’s cell-free DNA tests help protect health and inform more personalized decisions about care."
@@ -51741,15 +51741,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-oxford-nanopore-official-c4d3382bd866",
+      "id": "evidence-company-oxford-nanopore-official-14974e8aab11",
       "signalId": null,
       "companyIds": [
         "oxford-nanopore"
       ],
-      "publishedAt": "2026-11-27",
-      "snapshotDate": "2026-11-27",
+      "publishedAt": "2026-11-30",
+      "snapshotDate": "2026-11-30",
       "title": "Welcome to Oxford Nanopore Technologies",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Oxford Nanopore Technologies — Official Website",
@@ -51765,7 +51765,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash c4d3382bd86694f3905a088e28cb2793c55df4ce72717839e4fcb57119cc7fbd.",
+      "fact": "The official page was captured with normalized-content hash 14974e8aab1181fd285faa7b4b72b28f6c9378712459d38ebd9dcb17946b1495.",
       "report": "公司官方页面表述：发现新一代分子感知技术，提供从短到超长的天然 DNA 和 RNA 测序。",
       "reportOriginal": "Discover a new generation of molecular sensing technology which offers short to ultra-long native DNA and RNA reads.",
       "reportCn": "发现新一代分子感知技术，提供从短到超长的天然 DNA 和 RNA 测序。",
@@ -51778,14 +51778,14 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "c4d3382bd86694f3905a088e28cb2793c55df4ce72717839e4fcb57119cc7fbd",
-      "changeType": "unchanged",
+      "contentHash": "14974e8aab1181fd285faa7b4b72b28f6c9378712459d38ebd9dcb17946b1495",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Oxford Nanopore Technologies products are RUO.",
+        "Oxford Nanopore and National Initiative for RNA Biology and its Applications collaborate to advance large-scale direct RNA research",
         "Search Oxford Nanopore Technologies Which site do you wish to search in?",
-        "Oxford Nanopore marks a decade of sequencing in space",
-        "© 2008 - 2026 Oxford Nanopore Technologies plc."
+        "Oxford Nanopore marks a decade of sequencing in space"
       ],
       "businessExcerpts": [
         "Appointment of Chief Business Development Officer"
@@ -52402,7 +52402,7 @@
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "74fce7e1f6522d6a9a80f571a904decb0ae625afb3ace8747e47fedb790e4a22",
       "changeType": "unchanged",
-      "lastCheckStatus": "success",
+      "lastCheckStatus": "failed",
       "excerpts": [
         "Integrating Multimodal AI with Encoded Medicinal Knowledge and Physics Simulations: A Unified Platform for Accelerated Drug Discovery from Patent Analysis to Potency Validation",
         "晶泰以 XtalPi Science 智能体为智能中枢，以领域模型打造的科学智能完成专业预测与设计，以机器人构筑物理智能基建完成实验与验证，融合打造科研领域的自主智能体；​将科研目标落实为可验证的分子与材料，攻坚药物发现及其他领域的重大难题。",

@@ -41,7 +41,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
     "withEvidenceCount": 624,
     "withProductClaimsCount": 517,
     "withFuturePlansCount": 3,
-    "failedSourceCount": 53,
+    "failedSourceCount": 54,
     "identityLinkCount": 0
   },
   "profiles": [
@@ -20284,7 +20284,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "As a global oncology company, BeOne is advancing a broad and deep pipeline, accelerating development through rigorous science to deliver transformative medicines to more people around the world.",
             "text": "As a global oncology company, BeOne is advancing a broad and deep pipeline, accelerating development through rigorous science to deliver transformative medicines to more people around the world.",
-            "evidenceId": "evidence-company-beone-medicines-official-d5fba5fb33b7",
+            "evidenceId": "evidence-company-beone-medicines-official-38e46674e6f3",
             "sourceUrl": "https://beonemedicines.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -20292,7 +20292,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "See how BeOne brings together innovative science, an accelerated pipeline, and a commitment to access to make more saves possible.",
             "text": "See how BeOne brings together innovative science, an accelerated pipeline, and a commitment to access to make more saves possible.",
-            "evidenceId": "evidence-company-beone-medicines-official-d5fba5fb33b7",
+            "evidenceId": "evidence-company-beone-medicines-official-38e46674e6f3",
             "sourceUrl": "https://beonemedicines.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -20300,7 +20300,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "BeOne Medicines is a global oncology company advancing cancer care through innovative treatments and transformative therapies, improving outcomes for patients worldwide.",
             "text": "BeOne Medicines是一家全球肿瘤公司，通过创新疗法和变革性治疗推动癌症护理，改善全球患者的治疗效果。",
-            "evidenceId": "evidence-company-beone-medicines-official-d5fba5fb33b7",
+            "evidenceId": "evidence-company-beone-medicines-official-38e46674e6f3",
             "sourceUrl": "https://beonemedicines.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -20308,7 +20308,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "BeOne Medicines is building the world’s leading oncology company – driven by scientific excellence and exceptional speed – to reach more patients than ever before.",
             "text": "BeOne Medicines is building the world’s leading oncology company – driven by scientific excellence and exceptional speed – to reach more patients than ever before.",
-            "evidenceId": "evidence-company-beone-medicines-official-d5fba5fb33b7",
+            "evidenceId": "evidence-company-beone-medicines-official-38e46674e6f3",
             "sourceUrl": "https://beonemedicines.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -20316,7 +20316,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "BeOne Medicines Announces Third Quarter 2026 Financial Results and Business Updates",
             "text": "BeOne Medicines Announces Third Quarter 2026 Financial Results and Business Updates",
-            "evidenceId": "evidence-company-beone-medicines-official-d5fba5fb33b7",
+            "evidenceId": "evidence-company-beone-medicines-official-38e46674e6f3",
             "sourceUrl": "https://beonemedicines.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -20332,7 +20332,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-beone-medicines-official-d5fba5fb33b7",
+          "evidence-company-beone-medicines-official-38e46674e6f3",
           "evidence-company-beone-medicines-pipeline-e7519c912ace",
           "evidence-sec-0001651308-000162828026070477",
           "evidence-sec-0001651308-000162828026070469",
@@ -20346,14 +20346,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "reportedPlans": [],
         "observedMoves": [
           {
-            "id": "event-evidence-company-beone-medicines-official-d5fba5fb33b7",
-            "date": "2026-11-17",
+            "id": "event-evidence-company-beone-medicines-official-38e46674e6f3",
+            "date": "2026-11-30",
             "title": "BeOne Medicines | Global Oncology Company Advancing Cancer Care",
-            "eventType": "Official Source Snapshot",
+            "eventType": "Official Source Update",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
-            "evidenceId": "evidence-company-beone-medicines-official-d5fba5fb33b7",
+            "evidenceId": "evidence-company-beone-medicines-official-38e46674e6f3",
             "sourceUrl": "https://beonemedicines.com/"
           },
           {
@@ -20413,7 +20413,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "Company": 3,
           "Filing": 5
         },
-        "lastEvidenceDate": "2026-11-17",
+        "lastEvidenceDate": "2026-11-30",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -20422,14 +20422,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
       },
       "recentEvents": [
         {
-          "id": "event-evidence-company-beone-medicines-official-d5fba5fb33b7",
-          "date": "2026-11-17",
+          "id": "event-evidence-company-beone-medicines-official-38e46674e6f3",
+          "date": "2026-11-30",
           "title": "BeOne Medicines | Global Oncology Company Advancing Cancer Care",
-          "eventType": "Official Source Snapshot",
+          "eventType": "Official Source Update",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-company-beone-medicines-official-d5fba5fb33b7",
+          "evidenceId": "evidence-company-beone-medicines-official-38e46674e6f3",
           "sourceUrl": "https://beonemedicines.com/"
         },
         {
@@ -52786,17 +52786,17 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "businessModel": [],
         "commercialProducts": [
           {
-            "textOriginal": "Legend Biotech to Showcase CARVYKTI® Leadership and Next-Generation Cell Therapy Innovation at ASH 2026",
-            "text": "Legend Biotech to Showcase CARVYKTI® Leadership and Next-Generation Cell Therapy Innovation at ASH 2026",
-            "evidenceId": "evidence-company-legend-biotech-official-70404230079d",
+            "textOriginal": "Our news Legend Biotech Announces First Patient Dosed in Investigator-Initiated Trial of LB2505, an Investigational BCMA-Targeted In Vivo CAR-T Therapy",
+            "text": "Our news Legend Biotech Announces First Patient Dosed in Investigator-Initiated Trial of LB2505, an Investigational BCMA-Targeted In Vivo CAR-T Therapy",
+            "evidenceId": "evidence-company-legend-biotech-official-4da1a6882946",
             "sourceUrl": "https://legendbiotech.com/",
             "needsReview": true,
             "claimType": "Report"
           },
           {
-            "textOriginal": "Legend Biotech Launches Inaugural ELITE Grant Program to Advance the Next Generation of CAR-T Innovation in Multiple Myeloma",
-            "text": "Legend Biotech Launches Inaugural ELITE Grant Program to Advance the Next Generation of CAR-T Innovation in Multiple Myeloma",
-            "evidenceId": "evidence-company-legend-biotech-official-70404230079d",
+            "textOriginal": "Legend Biotech to Showcase CARVYKTI® Leadership and Next-Generation Cell Therapy Innovation at ASH 2026",
+            "text": "Legend Biotech to Showcase CARVYKTI® Leadership and Next-Generation Cell Therapy Innovation at ASH 2026",
+            "evidenceId": "evidence-company-legend-biotech-official-4da1a6882946",
             "sourceUrl": "https://legendbiotech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -52804,7 +52804,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "We are dedicated to fostering the next generation of scientific leaders in cellular therapy by accelerating innovation and research to create a future where cancers and intractable diseases are curable.",
             "text": "We are dedicated to fostering the next generation of scientific leaders in cellular therapy by accelerating innovation and research to create a future where cancers and intractable diseases are curable.",
-            "evidenceId": "evidence-company-legend-biotech-official-70404230079d",
+            "evidenceId": "evidence-company-legend-biotech-official-4da1a6882946",
             "sourceUrl": "https://legendbiotech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -52812,7 +52812,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "FDA Clearance of IND Application for LB2501, an Investigational CD19/CD20 In Vivo CAR-T Therapy",
             "text": "FDA Clearance of IND Application for LB2501, an Investigational CD19/CD20 In Vivo CAR-T Therapy",
-            "evidenceId": "evidence-company-legend-biotech-official-70404230079d",
+            "evidenceId": "evidence-company-legend-biotech-official-4da1a6882946",
             "sourceUrl": "https://legendbiotech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -52820,7 +52820,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Legend Biotech is a global, commercial-stage biotechnology company developing and manufacturing novel therapies.",
             "text": "Legend Biotech is a global, commercial-stage biotechnology company developing and manufacturing novel therapies.",
-            "evidenceId": "evidence-company-legend-biotech-official-70404230079d",
+            "evidenceId": "evidence-company-legend-biotech-official-4da1a6882946",
             "sourceUrl": "https://legendbiotech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -52836,7 +52836,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-legend-biotech-official-70404230079d",
+          "evidence-company-legend-biotech-official-4da1a6882946",
           "evidence-company-legend-biotech-investor_relations-717e7166e219",
           "evidence-sec-0001801198-000180119826000026",
           "evidence-sec-0001801198-000117184326007100",
@@ -52873,14 +52873,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "observedMoves": [
           {
-            "id": "event-evidence-company-legend-biotech-official-70404230079d",
-            "date": "2026-11-27",
+            "id": "event-evidence-company-legend-biotech-official-4da1a6882946",
+            "date": "2026-11-30",
             "title": "HOME - Legend Biotech",
-            "eventType": "Official Source Snapshot",
+            "eventType": "Official Source Update",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
-            "evidenceId": "evidence-company-legend-biotech-official-70404230079d",
+            "evidenceId": "evidence-company-legend-biotech-official-4da1a6882946",
             "sourceUrl": "https://legendbiotech.com/"
           },
           {
@@ -52941,7 +52941,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "Company": 3,
           "Filing": 11
         },
-        "lastEvidenceDate": "2026-11-27",
+        "lastEvidenceDate": "2026-11-30",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -52951,14 +52951,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
       },
       "recentEvents": [
         {
-          "id": "event-evidence-company-legend-biotech-official-70404230079d",
-          "date": "2026-11-27",
+          "id": "event-evidence-company-legend-biotech-official-4da1a6882946",
+          "date": "2026-11-30",
           "title": "HOME - Legend Biotech",
-          "eventType": "Official Source Snapshot",
+          "eventType": "Official Source Update",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-company-legend-biotech-official-70404230079d",
+          "evidenceId": "evidence-company-legend-biotech-official-4da1a6882946",
           "sourceUrl": "https://legendbiotech.com/"
         },
         {
@@ -56847,7 +56847,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Our platform enables rapid design, research and testing of multiple mRNAs, within days.",
             "text": "Our platform enables rapid design, research and testing of multiple mRNAs, within days.",
-            "evidenceId": "evidence-company-moderna-official-3f3c16ea8aac",
+            "evidenceId": "evidence-company-moderna-official-7e5ab9d83d12",
             "sourceUrl": "https://www.modernatx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -56855,7 +56855,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Discover career opportunities, our product pipeline, and browse media resources.",
             "text": "Discover career opportunities, our product pipeline, and browse media resources.",
-            "evidenceId": "evidence-company-moderna-official-3f3c16ea8aac",
+            "evidenceId": "evidence-company-moderna-official-7e5ab9d83d12",
             "sourceUrl": "https://www.modernatx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -56863,7 +56863,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Moderna's mission is to deliver the greatest possible impact to people through mRNA medicines.",
             "text": "Moderna's mission is to deliver the greatest possible impact to people through mRNA medicines.",
-            "evidenceId": "evidence-company-moderna-official-3f3c16ea8aac",
+            "evidenceId": "evidence-company-moderna-official-7e5ab9d83d12",
             "sourceUrl": "https://www.modernatx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -56871,7 +56871,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "mRNA medicine contains no animal products or preservatives, making medicine accessible for as many people as possible.",
             "text": "mRNA medicine contains no animal products or preservatives, making medicine accessible for as many people as possible.",
-            "evidenceId": "evidence-company-moderna-official-3f3c16ea8aac",
+            "evidenceId": "evidence-company-moderna-official-7e5ab9d83d12",
             "sourceUrl": "https://www.modernatx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -56895,8 +56895,8 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "programCandidateIds": [],
         "evidenceIds": [
+          "evidence-company-moderna-official-7e5ab9d83d12",
           "evidence-sec-0001682852-000168285226000208",
-          "evidence-company-moderna-official-3f3c16ea8aac",
           "evidence-sec-0001682852-000168285226000205",
           "evidence-company-moderna-pipeline-a55d2060f5cb",
           "evidence-sec-0001682852-000168285226000197",
@@ -56910,6 +56910,17 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "reportedPlans": [],
         "observedMoves": [
           {
+            "id": "event-evidence-company-moderna-official-7e5ab9d83d12",
+            "date": "2026-11-30",
+            "title": "Pioneering mRNA technology - Moderna",
+            "eventType": "Official Source Update",
+            "sourceType": "Company",
+            "evidenceLevel": "Medium",
+            "needsReview": true,
+            "evidenceId": "evidence-company-moderna-official-7e5ab9d83d12",
+            "sourceUrl": "https://www.modernatx.com/"
+          },
+          {
             "id": "event-sec-0001682852-000168285226000208",
             "date": "2026-11-16",
             "title": "Moderna filed Form 8-K",
@@ -56919,17 +56930,6 @@ window.BHR_COMPANY_INTELLIGENCE = {
             "needsReview": false,
             "evidenceId": "evidence-sec-0001682852-000168285226000208",
             "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000208/mrna-20261109.htm"
-          },
-          {
-            "id": "event-evidence-company-moderna-official-3f3c16ea8aac",
-            "date": "2026-11-14",
-            "title": "Pioneering mRNA technology - Moderna",
-            "eventType": "Official Source Snapshot",
-            "sourceType": "Company",
-            "evidenceLevel": "Medium",
-            "needsReview": true,
-            "evidenceId": "evidence-company-moderna-official-3f3c16ea8aac",
-            "sourceUrl": "https://www.modernatx.com/"
           },
           {
             "id": "event-sec-0001682852-000168285226000205",
@@ -56977,7 +56977,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "Company": 3,
           "Filing": 6
         },
-        "lastEvidenceDate": "2026-11-16",
+        "lastEvidenceDate": "2026-11-30",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -56985,6 +56985,17 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ]
       },
       "recentEvents": [
+        {
+          "id": "event-evidence-company-moderna-official-7e5ab9d83d12",
+          "date": "2026-11-30",
+          "title": "Pioneering mRNA technology - Moderna",
+          "eventType": "Official Source Update",
+          "sourceType": "Company",
+          "evidenceLevel": "Medium",
+          "needsReview": true,
+          "evidenceId": "evidence-company-moderna-official-7e5ab9d83d12",
+          "sourceUrl": "https://www.modernatx.com/"
+        },
         {
           "id": "event-sec-0001682852-000168285226000208",
           "date": "2026-11-16",
@@ -56995,17 +57006,6 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "needsReview": false,
           "evidenceId": "evidence-sec-0001682852-000168285226000208",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000208/mrna-20261109.htm"
-        },
-        {
-          "id": "event-evidence-company-moderna-official-3f3c16ea8aac",
-          "date": "2026-11-14",
-          "title": "Pioneering mRNA technology - Moderna",
-          "eventType": "Official Source Snapshot",
-          "sourceType": "Company",
-          "evidenceLevel": "Medium",
-          "needsReview": true,
-          "evidenceId": "evidence-company-moderna-official-3f3c16ea8aac",
-          "sourceUrl": "https://www.modernatx.com/"
         },
         {
           "id": "event-sec-0001682852-000168285226000205",
@@ -58082,7 +58082,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Natera’s cell-free DNA tests help protect health and inform more personalized decisions about care.",
             "text": "Natera’s cell-free DNA tests help protect health and inform more personalized decisions about care.",
-            "evidenceId": "evidence-company-natera-official-12e15e9c8f79",
+            "evidenceId": "evidence-company-natera-official-01744b19c710",
             "sourceUrl": "https://www.natera.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -58090,15 +58090,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Natera and KSQ Therapeutics Collaborate on Phase I/II KSQ-004EX Study, Leveraging Natera’s Signatera™ Test for Treatment Response Monitoring",
             "text": "Natera and KSQ Therapeutics Collaborate on Phase I/II KSQ-004EX Study, Leveraging Natera’s Signatera™ Test for Treatment Response Monitoring",
-            "evidenceId": "evidence-company-natera-official-12e15e9c8f79",
-            "sourceUrl": "https://www.natera.com/",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
-            "textOriginal": "Natera Announces Clinical Collaboration with Incyte on Interventional Phase II Study in Colorectal Cancer",
-            "text": "Natera Announces Clinical Collaboration with Incyte on Interventional Phase II Study in Colorectal Cancer",
-            "evidenceId": "evidence-company-natera-official-12e15e9c8f79",
+            "evidenceId": "evidence-company-natera-official-01744b19c710",
             "sourceUrl": "https://www.natera.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -58106,7 +58098,15 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Our Tests Oncology TESTS Signatera™ – Residual Disease Test (MRD)",
             "text": "Our Tests Oncology TESTS Signatera™ – Residual Disease Test (MRD)",
-            "evidenceId": "evidence-company-natera-official-12e15e9c8f79",
+            "evidenceId": "evidence-company-natera-official-01744b19c710",
+            "sourceUrl": "https://www.natera.com/",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "Clinical Resources Oncology CLINICAL RESOURCES Signatera™",
+            "text": "Clinical Resources Oncology CLINICAL RESOURCES Signatera™",
+            "evidenceId": "evidence-company-natera-official-01744b19c710",
             "sourceUrl": "https://www.natera.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -58130,7 +58130,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-natera-official-12e15e9c8f79",
+          "evidence-company-natera-official-01744b19c710",
           "evidence-company-natera-investor_relations-e33bfd4d8a9f",
           "evidence-sec-0001604821-000162828026071145",
           "evidence-sec-0001604821-000160482126000032",
@@ -58143,14 +58143,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "reportedPlans": [],
         "observedMoves": [
           {
-            "id": "event-evidence-company-natera-official-12e15e9c8f79",
-            "date": "2026-11-23",
+            "id": "event-evidence-company-natera-official-01744b19c710",
+            "date": "2026-11-30",
             "title": "Natera: A global leader in cell-free DNA testing",
-            "eventType": "Official Source Snapshot",
+            "eventType": "Official Source Update",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
-            "evidenceId": "evidence-company-natera-official-12e15e9c8f79",
+            "evidenceId": "evidence-company-natera-official-01744b19c710",
             "sourceUrl": "https://www.natera.com/"
           },
           {
@@ -58210,7 +58210,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "Company": 3,
           "Filing": 4
         },
-        "lastEvidenceDate": "2026-11-23",
+        "lastEvidenceDate": "2026-11-30",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -58219,14 +58219,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
       },
       "recentEvents": [
         {
-          "id": "event-evidence-company-natera-official-12e15e9c8f79",
-          "date": "2026-11-23",
+          "id": "event-evidence-company-natera-official-01744b19c710",
+          "date": "2026-11-30",
           "title": "Natera: A global leader in cell-free DNA testing",
-          "eventType": "Official Source Snapshot",
+          "eventType": "Official Source Update",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-company-natera-official-12e15e9c8f79",
+          "evidenceId": "evidence-company-natera-official-01744b19c710",
           "sourceUrl": "https://www.natera.com/"
         },
         {
@@ -61187,7 +61187,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Products labelled/branded as Oxford Nanopore Diagnostics may be RUO or may be regulated as in‐vitro diagnostic devices in some jurisdictions, please check individual product labelling.",
             "text": "Products labelled/branded as Oxford Nanopore Diagnostics may be RUO or may be regulated as in‐vitro diagnostic devices in some jurisdictions, please check individual product labelling.",
-            "evidenceId": "evidence-company-oxford-nanopore-official-c4d3382bd866",
+            "evidenceId": "evidence-company-oxford-nanopore-official-14974e8aab11",
             "sourceUrl": "https://nanoporetech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -61195,7 +61195,15 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Oxford Nanopore Technologies products are RUO.",
             "text": "Oxford Nanopore Technologies products are RUO.",
-            "evidenceId": "evidence-company-oxford-nanopore-official-c4d3382bd866",
+            "evidenceId": "evidence-company-oxford-nanopore-official-14974e8aab11",
+            "sourceUrl": "https://nanoporetech.com/",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "Oxford Nanopore and National Initiative for RNA Biology and its Applications collaborate to advance large-scale direct RNA research",
+            "text": "Oxford Nanopore and National Initiative for RNA Biology and its Applications collaborate to advance large-scale direct RNA research",
+            "evidenceId": "evidence-company-oxford-nanopore-official-14974e8aab11",
             "sourceUrl": "https://nanoporetech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -61203,7 +61211,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Search Oxford Nanopore Technologies Which site do you wish to search in?",
             "text": "Search Oxford Nanopore Technologies Which site do you wish to search in?",
-            "evidenceId": "evidence-company-oxford-nanopore-official-c4d3382bd866",
+            "evidenceId": "evidence-company-oxford-nanopore-official-14974e8aab11",
             "sourceUrl": "https://nanoporetech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -61211,15 +61219,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Oxford Nanopore marks a decade of sequencing in space",
             "text": "Oxford Nanopore marks a decade of sequencing in space",
-            "evidenceId": "evidence-company-oxford-nanopore-official-c4d3382bd866",
-            "sourceUrl": "https://nanoporetech.com/",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
-            "textOriginal": "© 2008 - 2026 Oxford Nanopore Technologies plc.",
-            "text": "© 2008 - 2026 Oxford Nanopore Technologies plc.",
-            "evidenceId": "evidence-company-oxford-nanopore-official-c4d3382bd866",
+            "evidenceId": "evidence-company-oxford-nanopore-official-14974e8aab11",
             "sourceUrl": "https://nanoporetech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -61235,7 +61235,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-oxford-nanopore-official-c4d3382bd866",
+          "evidence-company-oxford-nanopore-official-14974e8aab11",
           "evidence-company-oxford-nanopore-pipeline-4b9be1e95e50"
         ]
       },
@@ -61243,14 +61243,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "reportedPlans": [],
         "observedMoves": [
           {
-            "id": "event-evidence-company-oxford-nanopore-official-c4d3382bd866",
-            "date": "2026-11-27",
+            "id": "event-evidence-company-oxford-nanopore-official-14974e8aab11",
+            "date": "2026-11-30",
             "title": "Welcome to Oxford Nanopore Technologies",
-            "eventType": "Official Source Snapshot",
+            "eventType": "Official Source Update",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
-            "evidenceId": "evidence-company-oxford-nanopore-official-c4d3382bd866",
+            "evidenceId": "evidence-company-oxford-nanopore-official-14974e8aab11",
             "sourceUrl": "https://nanoporetech.com/"
           },
           {
@@ -61276,7 +61276,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "evidenceBySourceType": {
           "Company": 2
         },
-        "lastEvidenceDate": "2026-11-27",
+        "lastEvidenceDate": "2026-11-30",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -61285,14 +61285,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
       },
       "recentEvents": [
         {
-          "id": "event-evidence-company-oxford-nanopore-official-c4d3382bd866",
-          "date": "2026-11-27",
+          "id": "event-evidence-company-oxford-nanopore-official-14974e8aab11",
+          "date": "2026-11-30",
           "title": "Welcome to Oxford Nanopore Technologies",
-          "eventType": "Official Source Snapshot",
+          "eventType": "Official Source Update",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-company-oxford-nanopore-official-c4d3382bd866",
+          "evidenceId": "evidence-company-oxford-nanopore-official-14974e8aab11",
           "sourceUrl": "https://nanoporetech.com/"
         },
         {
@@ -75775,6 +75775,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "inferences": [],
         "unknowns": [
           "尚未建立经过验证的结构化产品或管线记录。",
+          "1 个官方页面最近一次采集失败，当前快照可能已陈旧。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
@@ -75787,6 +75788,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
+          "1 个官方页面最近一次采集失败，当前快照可能已陈旧。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
