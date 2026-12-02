@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_discovery",
-  "capturedAt": "2026-12-01T21:10:14+00:00",
+  "capturedAt": "2026-12-02T02:51:35.853823+00:00",
   "summary": {
-    "mentionCount": 663,
+    "mentionCount": 664,
     "candidateCount": 594,
     "corroboratedCount": 3,
     "identifiedCount": 589,
     "needsReviewCount": 2,
-    "knownCompanyMentionCount": 15,
+    "knownCompanyMentionCount": 16,
     "mentionsBySource": {
       "CSI": 100,
-      "ClinicalTrials": 2,
+      "ClinicalTrials": 3,
       "HKEX": 77,
       "HSI": 30,
       "NIH": 60,
@@ -20,65 +20,84 @@
   },
   "mentions": [
     {
-      "id": "mention-clinicaltrials-fdb07608b5288dd5",
-      "observedName": "Innostellar Biotherapeutics Co.,Ltd",
-      "normalizedName": "innostellar biotherapeutics",
+      "id": "mention-clinicaltrials-23cac542e80ade90",
+      "observedName": "Millennium Pharmaceuticals, Inc.",
+      "normalizedName": "millennium pharmaceuticals",
       "sourceType": "ClinicalTrials",
       "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT06196840",
-      "sourceDate": "2026-03-06",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06196840",
+      "sourceRole": "collaborator",
+      "sourceRecordId": "NCT01919086",
+      "sourceDate": "2026-03-02",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT01919086",
       "knownCompanyIds": [],
       "identifiers": {},
       "biotechHints": [
         "Clinical Trials",
-        "Gene Therapy",
-        "Genetic Medicine",
+        "临床试验"
+      ],
+      "activitySignals": [
+        "phased_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "Response Adapted Therapy With Bortezomib/Dexamethasone Followed by Addition of Lenalidomide in Non Responders as Initial Treatment for Patients With Multiple Myeloma"
+    },
+    {
+      "id": "mention-clinicaltrials-63f3431ad63eda36",
+      "observedName": "Beam Therapeutics Inc.",
+      "normalizedName": "beam therapeutics",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT05456880",
+      "sourceDate": "2025-12-16",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05456880",
+      "knownCompanyIds": [
+        "beam-therapeutics"
+      ],
+      "identifiers": {},
+      "biotechHints": [
+        "Cell Therapy",
+        "Clinical Trials",
+        "Oncology",
         "Recruiting",
-        "中国",
         "临床试验",
-        "基因治疗",
-        "基因编辑"
+        "细胞治疗",
+        "肿瘤"
       ],
       "activitySignals": [
         "active_trial",
         "phased_trial",
         "trial_intervention"
       ],
-      "contextTitle": "Safety and Efficacy of LX102 Gene Therapy in Patients With Neovascular Age-related Macular Degeneration (nAMD) (VENUS)"
+      "contextTitle": "BEACON: A Study Evaluating the Safety and Efficacy of BEAM-101 in Patients With Severe Sickle Cell Disease"
     },
     {
-      "id": "mention-clinicaltrials-ff2c01d3f0db047d",
-      "observedName": "Boston Intelligent Medical Research Center, Shenzhen United Scheme Technology Co., Ltd.",
-      "normalizedName": "boston intelligent medical research center shenzhen united scheme technology",
+      "id": "mention-clinicaltrials-f4d4218e2dd8ce99",
+      "observedName": "BreakBio Corp",
+      "normalizedName": "breakbio",
       "sourceType": "ClinicalTrials",
       "sourceName": "ClinicalTrials.gov",
       "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT07855848",
-      "sourceDate": "2026-10-02",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07855848",
+      "sourceRecordId": "NCT07762703",
+      "sourceDate": "2026-08-19",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07762703",
       "knownCompanyIds": [],
       "identifiers": {},
       "biotechHints": [
-        "Biomarkers",
         "Clinical Trials",
-        "Healthcare AI",
-        "Longevity",
-        "Medical AI",
+        "Oncology",
+        "Precision Oncology",
         "Recruiting",
-        "biomarker",
-        "中国",
-        "临床决策支持",
         "临床试验",
-        "医疗 AI",
-        "衰老"
+        "乳腺癌",
+        "肿瘤"
       ],
       "activitySignals": [
         "active_trial",
+        "phased_trial",
         "trial_intervention"
       ],
-      "contextTitle": "AI-Assisted Precision Hyperbaric Oxygen Therapy Based on Dynamic BIS-EEG Feedback for Patients With Disorders of Consciousness"
+      "contextTitle": "Combination Immunotherapy Treatment for Locally Advanced Unresectable or Metastatic, PD-L1 Negative (CPS<10), gBRCA Negative, Triple Negative Breast Cancer Including BreakVax ImmunoTreatment (Designed and Manufactured Per Patient), Chemotherapy and Anti PD-1 Therapy"
     },
     {
       "id": "mention-csi-08169a02bbcfe599",
@@ -44067,47 +44086,37 @@
       ]
     },
     {
-      "id": "candidate-boston-intelligent-medical-research-center-shenzhen-united-scheme-technology",
-      "name": "Boston Intelligent Medical Research Center, Shenzhen United Scheme Technology Co., Ltd.",
+      "id": "candidate-breakbio",
+      "name": "BreakBio Corp",
       "aliases": [
-        "Boston Intelligent Medical Research Center, Shenzhen United Scheme Technology Co., Ltd."
+        "BreakBio Corp"
       ],
-      "normalizedName": "boston intelligent medical research center shenzhen united scheme technology",
+      "normalizedName": "breakbio",
       "status": "needs_review",
       "candidateType": "Biotech Company",
       "discoveryScore": 0.86,
       "autoPromotionEligible": false,
-      "firstSeenAt": "2026-10-02",
-      "lastSeenAt": "2026-10-02",
+      "firstSeenAt": "2026-08-19",
+      "lastSeenAt": "2026-08-19",
       "identifiers": {},
       "classificationHints": {
         "directions": [
-          "Biomarkers",
           "Clinical Trials",
-          "Healthcare AI",
-          "Longevity",
-          "Medical AI",
+          "Oncology",
+          "Precision Oncology",
           "Recruiting",
-          "biomarker",
-          "中国",
-          "临床决策支持",
           "临床试验",
-          "医疗 AI",
-          "衰老"
+          "乳腺癌",
+          "肿瘤"
         ],
         "themes": [
-          "Biomarkers",
           "Clinical Trials",
-          "Healthcare AI",
-          "Longevity",
-          "Medical AI",
+          "Oncology",
+          "Precision Oncology",
           "Recruiting",
-          "biomarker",
-          "中国",
-          "临床决策支持",
           "临床试验",
-          "医疗 AI",
-          "衰老"
+          "乳腺癌",
+          "肿瘤"
         ],
         "tags": []
       },
@@ -44120,77 +44129,17 @@
       "sourceCount": 1,
       "mentionCount": 1,
       "mentionIds": [
-        "mention-clinicaltrials-ff2c01d3f0db047d"
+        "mention-clinicaltrials-f4d4218e2dd8ce99"
       ],
       "sources": [
         {
           "sourceType": "ClinicalTrials",
           "sourceName": "ClinicalTrials.gov",
           "sourceRole": "lead_sponsor",
-          "sourceDate": "2026-10-02",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT07855848",
-          "externalId": "NCT07855848",
-          "contextTitle": "AI-Assisted Precision Hyperbaric Oxygen Therapy Based on Dynamic BIS-EEG Feedback for Patients With Disorders of Consciousness"
-        }
-      ]
-    },
-    {
-      "id": "candidate-innostellar-biotherapeutics",
-      "name": "Innostellar Biotherapeutics Co.,Ltd",
-      "aliases": [
-        "Innostellar Biotherapeutics Co.,Ltd"
-      ],
-      "normalizedName": "innostellar biotherapeutics",
-      "status": "needs_review",
-      "candidateType": "Biotech Company",
-      "discoveryScore": 0.86,
-      "autoPromotionEligible": false,
-      "firstSeenAt": "2026-03-06",
-      "lastSeenAt": "2026-03-06",
-      "identifiers": {},
-      "classificationHints": {
-        "directions": [
-          "Clinical Trials",
-          "Gene Therapy",
-          "Genetic Medicine",
-          "Recruiting",
-          "中国",
-          "临床试验",
-          "基因治疗",
-          "基因编辑"
-        ],
-        "themes": [
-          "Clinical Trials",
-          "Gene Therapy",
-          "Genetic Medicine",
-          "Recruiting",
-          "中国",
-          "临床试验",
-          "基因治疗",
-          "基因编辑"
-        ],
-        "tags": []
-      },
-      "discoveryReasons": [
-        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
-      ],
-      "sourceTypes": [
-        "ClinicalTrials"
-      ],
-      "sourceCount": 1,
-      "mentionCount": 1,
-      "mentionIds": [
-        "mention-clinicaltrials-fdb07608b5288dd5"
-      ],
-      "sources": [
-        {
-          "sourceType": "ClinicalTrials",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceRole": "lead_sponsor",
-          "sourceDate": "2026-03-06",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT06196840",
-          "externalId": "NCT06196840",
-          "contextTitle": "Safety and Efficacy of LX102 Gene Therapy in Patients With Neovascular Age-related Macular Degeneration (nAMD) (VENUS)"
+          "sourceDate": "2026-08-19",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07762703",
+          "externalId": "NCT07762703",
+          "contextTitle": "Combination Immunotherapy Treatment for Locally Advanced Unresectable or Metastatic, PD-L1 Negative (CPS<10), gBRCA Negative, Triple Negative Breast Cancer Including BreakVax ImmunoTreatment (Designed and Manufactured Per Patient), Chemotherapy and Anti PD-1 Therapy"
         }
       ]
     },
@@ -47507,6 +47456,54 @@
           "sourceUrl": "https://reporter.nih.gov/project-details/11408936",
           "externalId": "11408936",
           "contextTitle": "PanK Activators for the Treatment of Pantothenate Kinase-Associated Neurodegeneration"
+        }
+      ]
+    },
+    {
+      "id": "candidate-millennium-pharmaceuticals",
+      "name": "Millennium Pharmaceuticals, Inc.",
+      "aliases": [
+        "Millennium Pharmaceuticals, Inc."
+      ],
+      "normalizedName": "millennium pharmaceuticals",
+      "status": "needs_review",
+      "candidateType": "Biotech Company",
+      "discoveryScore": 0.66,
+      "autoPromotionEligible": false,
+      "firstSeenAt": "2026-03-02",
+      "lastSeenAt": "2026-03-02",
+      "identifiers": {},
+      "classificationHints": {
+        "directions": [
+          "Clinical Trials",
+          "临床试验"
+        ],
+        "themes": [
+          "Clinical Trials",
+          "临床试验"
+        ],
+        "tags": []
+      },
+      "discoveryReasons": [
+        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
+      ],
+      "sourceTypes": [
+        "ClinicalTrials"
+      ],
+      "sourceCount": 1,
+      "mentionCount": 1,
+      "mentionIds": [
+        "mention-clinicaltrials-23cac542e80ade90"
+      ],
+      "sources": [
+        {
+          "sourceType": "ClinicalTrials",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceRole": "collaborator",
+          "sourceDate": "2026-03-02",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT01919086",
+          "externalId": "NCT01919086",
+          "contextTitle": "Response Adapted Therapy With Bortezomib/Dexamethasone Followed by Addition of Lenalidomide in Non Responders as Initial Treatment for Patients With Multiple Myeloma"
         }
       ]
     }

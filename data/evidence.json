@@ -1,20 +1,20 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_evidence",
-  "asOfDate": "2026-12-01",
+  "asOfDate": "2026-12-02",
   "evidence": [
     {
-      "id": "evidence-pubmed-43112359",
-      "signalId": "pubmed-43112359",
+      "id": "evidence-pubmed-43118260",
+      "signalId": "pubmed-43118260",
       "companyIds": [],
-      "publishedAt": "2026-11-30",
-      "snapshotDate": "2026-12-01",
-      "title": "Modeling sodium transport in kidney tubuloids - A pilot computational study.",
+      "publishedAt": "2026-12-01",
+      "snapshotDate": "2026-12-02",
+      "title": "D-alanine aminotransferase (Dat) promotes Staphylococcus aureus colonization fitness on human nasal respiratory epithelium.",
       "eventType": "Research",
       "evidenceKind": "Scientific Publication",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43112359/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43118260/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": false,
@@ -26,23 +26,23 @@
         "类器官",
         "疾病模型"
       ],
-      "fact": "PubMed 记录显示该文献收录于 PLoS computational biology，PMID 为 43112359。",
-      "report": "Sodium transport is a crucial renal process regulating the body's fluid balance, blood pressure and electrolyte homeostasis. While experimental models, such as stem cell-derived kidney organoids (called \"tubuloids\" when consisting of kidney tubular epithelial...",
+      "fact": "PubMed 记录显示该文献收录于 PLoS pathogens，PMID 为 43118260。",
+      "report": "Nasal colonization by Staphylococcus aureus is an established risk factor for invasive infection, yet bacterial determinants promoting fitness on human nasal mucosa remain incompletely defined. To identify genes required for early colonization of human nasal r...",
       "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "evidence-pubmed-43112262",
-      "signalId": "pubmed-43112262",
+      "id": "evidence-pubmed-43118255",
+      "signalId": "pubmed-43118255",
       "companyIds": [],
-      "publishedAt": "2026-11-30",
-      "snapshotDate": "2026-12-01",
-      "title": "The organizer and robonizer: Modular and automated multi-organ-on-a-chip platforms.",
+      "publishedAt": "2026-12-01",
+      "snapshotDate": "2026-12-02",
+      "title": "Regulation of FGF/MAPK signaling at the primary cilium base controls the proliferation-neurogenesis balance in human cerebellar organoids.",
       "eventType": "Research",
       "evidenceKind": "Scientific Publication",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43112262/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43118255/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": false,
@@ -54,154 +54,196 @@
         "类器官",
         "疾病模型"
       ],
-      "fact": "PubMed 记录显示该文献收录于 PloS one，PMID 为 43112262。",
-      "report": "Organ-on-chip (OoC) technology has had a significant impact on the way we model human physiology in vitro. These new tools can replicate physicochemical cues, simulate organ-organ interactions, enable disease modeling, and support drug development processes. H...",
+      "fact": "PubMed 记录显示该文献收录于 PLoS biology，PMID 为 43118255。",
+      "report": "The primary cilium acts as a specialized signaling compartment that coordinates multiple developmental pathways, yet its role in regulating signaling activity during human brain development remains poorly understood. Biallelic mutations in ciliary genes cause...",
       "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "evidence-pubmed-43111877",
-      "signalId": "pubmed-43111877",
+      "id": "evidence-pubmed-43117670",
+      "signalId": "pubmed-43117670",
       "companyIds": [],
-      "publishedAt": "2026-11-30",
-      "snapshotDate": "2026-12-01",
-      "title": "Tenascin C-Derived Peptide 6 Protects Against Acute Kidney Injury in Mice​.",
-      "eventType": "Research",
-      "evidenceKind": "Scientific Publication",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43111877/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models",
-        "Drug Screening"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型",
-        "药筛"
-      ],
-      "fact": "PubMed 记录显示该文献收录于 Journal of the American Society of Nephrology : JASN，PMID 为 43111877。",
-      "report": "Acute kidney injury (AKI) is a devastating clinical syndrome with high morbidity and mortality, and no effective therapy is currently available. In this study, we aimed to investigate whether TCP6, a tenascin C-derived peptide that facilitates de novo kidney r...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "evidence-pubmed-43111719",
-      "signalId": "pubmed-43111719",
-      "companyIds": [],
-      "publishedAt": "2026-11-30",
-      "snapshotDate": "2026-12-01",
-      "title": "Retinal Progenitor Cells in Retinal Development and Regenerative Therapy: From Cell Fate Decisions to Clinical Translation.",
+      "publishedAt": "2026-12-01",
+      "snapshotDate": "2026-12-02",
+      "title": "How translational research may advance the treatment of pituitary adenomas.",
       "eventType": "Review",
       "evidenceKind": "Scientific Publication",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43111719/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43117670/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": false,
       "themes": [
         "Organoids",
         "Advanced Disease Models",
-        "Clinical Evidence",
-        "Regulatory Watch",
+        "Precision Oncology",
         "Multi-omics"
       ],
       "tags": [
         "类器官",
         "疾病模型",
-        "临床",
-        "监管",
+        "肿瘤",
         "多组学"
       ],
-      "fact": "PubMed 记录显示该文献收录于 Stem cell reviews and reports，PMID 为 43111719。",
-      "report": "Retinal degenerative diseases, including age-related macular degeneration, retinitis pigmentosa, Stargardt disease, glaucoma, and diabetic retinopathy, cause progressive and often irreversible loss of retinal pigment epithelial cells, photoreceptors, retinal g...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "evidence-pubmed-43111667",
-      "signalId": "pubmed-43111667",
-      "companyIds": [],
-      "publishedAt": "2026-11-30",
-      "snapshotDate": "2026-12-01",
-      "title": "Highlights From the 17th Annual ENBDC Workshop in Weggis: Analysis of Cancer Metabolism, Immune Microenvironment and Cell Fate in Mammary Gland Biology and Breast Cancer.",
-      "eventType": "Research",
-      "evidenceKind": "Scientific Publication",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43111667/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": false,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models",
-        "Precision Oncology",
-        "Drug Screening"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型",
-        "肿瘤",
-        "药筛"
-      ],
-      "fact": "PubMed 记录显示该文献收录于 Journal of mammary gland biology and neoplasia，PMID 为 43111667。",
-      "report": "The seventeenth annual workshop of the European Network for Breast Development and Cancer (ENBDC) on Methods in Mammary Gland Biology and Breast Cancer took place in Weggis, Switzerland, from April 15th -18th 2026. During the main workshop, 73 participants eng...",
+      "fact": "PubMed 记录显示该文献收录于 Pituitary，PMID 为 43117670。",
+      "report": "To synthesize the most clinically consequential translational advances in pituitary adenoma research and outline near-term priorities for translating these findings into clinical practice. Methods Narrative synthesis of recent translational advances in pituita...",
       "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "evidence-pubmed-43111548",
-      "signalId": "pubmed-43111548",
+      "id": "evidence-pubmed-43117451",
+      "signalId": "pubmed-43117451",
       "companyIds": [],
-      "publishedAt": "2026-11-30",
-      "snapshotDate": "2026-12-01",
-      "title": "HDAC1-mediated ABCB1_K519 deacetylation confers paclitaxel resistance in gastric cancer.",
+      "publishedAt": "2026-12-01",
+      "snapshotDate": "2026-12-02",
+      "title": "Human Brain Organoid-Based Neuroimmune-Vascular Coculture Systems for Alzheimer's Disease Modeling: Engineering Strategies and Translational Challenges.",
+      "eventType": "Review",
+      "evidenceKind": "Scientific Publication",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43117451/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型"
+      ],
+      "fact": "PubMed 记录显示该文献收录于 Stem cell reviews and reports，PMID 为 43117451。",
+      "report": "Alzheimer's disease (AD) is a prevalent neurodegenerative disorder that significantly affects patients' quality of life. Its pathogenesis remains incompletely understood, and effective therapeutic options remain limited. Brain organoids are stem cell-derived t...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "evidence-pubmed-43117108",
+      "signalId": "pubmed-43117108",
+      "companyIds": [],
+      "publishedAt": "2026-12-01",
+      "snapshotDate": "2026-12-02",
+      "title": "Screening Environmental Toxicants for Neurodevelopmental Disorders Using a hPSC-Based Mitochondrial Redox Biosensor.",
       "eventType": "Research",
       "evidenceKind": "Scientific Publication",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43111548/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43117108/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": false,
       "themes": [
         "Organoids",
         "Advanced Disease Models",
-        "AI for Biology",
-        "Drug Discovery",
-        "Clinical Evidence",
-        "Regulatory Watch",
-        "Precision Oncology",
         "Drug Screening"
       ],
       "tags": [
         "类器官",
         "疾病模型",
-        "AI 制药",
-        "蛋白设计",
-        "分子生成",
-        "临床",
-        "监管",
-        "肿瘤",
         "药筛"
       ],
-      "fact": "PubMed 记录显示该文献收录于 Journal of gastroenterology，PMID 为 43111548。",
-      "report": "Paclitaxel (PTX)-based chemotherapy is widely used for the treatment of advanced gastric cancer (GC); however, the emergence of acquired resistance substantially compromises its therapeutic efficacy. Identifying clinically actionable strategies and clarifying...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, AI-enabled Discovery, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "fact": "PubMed 记录显示该文献收录于 Environmental science & technology，PMID 为 43117108。",
+      "report": "Environmental chemical exposure during prenatal development significantly elevates the risk of neurodevelopmental disorders (NDDs), with mitochondrial oxidative stress representing a central convergent mechanism. However, existing screening platforms lack the...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "evidence-pubmed-43117187",
+      "signalId": "pubmed-43117187",
+      "companyIds": [],
+      "publishedAt": "2026-12-01",
+      "snapshotDate": "2026-12-02",
+      "title": "De novo engineering of moderate-affinity reversible albumin-binding miniproteins for peptide fusion.",
+      "eventType": "Research",
+      "evidenceKind": "Scientific Publication",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43117187/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "Biotech"
+      ],
+      "tags": [
+        "biotech"
+      ],
+      "fact": "PubMed 记录显示该文献收录于 Protein engineering, design & selection : PEDS，PMID 为 43117187。",
+      "report": "We targeted moderate-affinity, reversible albumin binding as a strategy for peptide delivery. We designed three-helix miniproteins to bind domain II of human serum albumin with a structure-guided computational workflow and evaluated the candidates by molecular...",
+      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "evidence-sec-0001717115-000119312526483808",
+      "signalId": "sec-0001717115-000119312526483808",
+      "companyIds": [
+        "tempus-ai"
+      ],
+      "publishedAt": "2026-12-01",
+      "snapshotDate": "2026-12-02",
+      "title": "Tempus AI filed Form 8-K",
+      "eventType": "Corporate Update",
+      "evidenceKind": "Corporate Filing",
+      "sourceType": "Filing",
+      "sourceName": "SEC EDGAR",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526483808/d165481d8k.htm",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "Corporate Filings",
+        "Precision Diagnostics",
+        "Healthcare AI"
+      ],
+      "tags": [
+        "SEC",
+        "8-K",
+        "TEM"
+      ],
+      "fact": "SEC EDGAR lists accession 0001193125-26-483808 for Tempus AI, Form 8-K, filed on 2026-12-01.",
+      "report": "SEC metadata describes the primary document as: 8-K.",
+      "inference": "The event was automatically routed as Corporate Update from the SEC form type only. No conclusion was drawn from the filing content.",
+      "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
+    },
+    {
+      "id": "evidence-sec-0001434265-000143426526000167",
+      "signalId": "sec-0001434265-000143426526000167",
+      "companyIds": [
+        "genmab"
+      ],
+      "publishedAt": "2026-12-01",
+      "snapshotDate": "2026-12-02",
+      "title": "Genmab filed Form 6-K",
+      "eventType": "Corporate Update",
+      "evidenceKind": "Corporate Filing",
+      "sourceType": "Filing",
+      "sourceName": "SEC EDGAR",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000167/gmab_20261201x6kx1.htm",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "Corporate Filings",
+        "Antibody / ADC"
+      ],
+      "tags": [
+        "SEC",
+        "6-K",
+        "GMAB"
+      ],
+      "fact": "SEC EDGAR lists accession 0001434265-26-000167 for Genmab, Form 6-K, filed on 2026-12-01.",
+      "report": "SEC metadata describes the primary document as: 6-K.",
+      "inference": "The event was automatically routed as Corporate Update from the SEC form type only. No conclusion was drawn from the filing content.",
+      "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
     },
     {
       "id": "evidence-pubmed-43109728",
       "signalId": "pubmed-43109728",
       "companyIds": [],
       "publishedAt": "2026-11-30",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Contrastive Dynamics-Guided 3D Molecular Generation for Structure-Based AI Drug Discovery.",
       "eventType": "Research",
       "evidenceKind": "Scientific Publication",
@@ -232,7 +274,7 @@
       "signalId": "pubmed-43109145",
       "companyIds": [],
       "publishedAt": "2026-11-30",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Protein folding with prebiotic amino acids: How far can we go?",
       "eventType": "Research",
       "evidenceKind": "Scientific Publication",
@@ -257,134 +299,73 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "evidence-pubmed-43108763",
-      "signalId": "pubmed-43108763",
+      "id": "evidence-pubmed-43115759",
+      "signalId": "pubmed-43115759",
       "companyIds": [],
       "publishedAt": "2026-11-30",
-      "snapshotDate": "2026-12-01",
-      "title": "AminSFlow: Composing Position-Aware Discrete Flow Matching for Smooth Inverse Folding.",
-      "eventType": "Research",
+      "snapshotDate": "2026-12-02",
+      "title": "MRD achievements and perspectives in the European Union: Contribution to the Special Issue: Molecular Residual Disease in Gastrointestinal Cancers-Gastroenterology Report.",
+      "eventType": "Clinical Study",
       "evidenceKind": "Scientific Publication",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43108763/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115759/",
       "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": false,
-      "themes": [
-        "AI for Biology",
-        "Drug Discovery"
-      ],
-      "tags": [
-        "AI 制药",
-        "蛋白设计",
-        "分子生成"
-      ],
-      "fact": "PubMed 记录显示该文献收录于 Bioinformatics (Oxford, England)，PMID 为 43108763。",
-      "report": "Protein inverse folding is a fundamental task in computational protein design that aims to generate amino acid sequences compatible with a given protein backbone structure. However, the inherently one-to-many relationship between protein structures and sequenc...",
-      "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "evidence-pubmed-43108489",
-      "signalId": "pubmed-43108489",
-      "companyIds": [],
-      "publishedAt": "2026-11-30",
-      "snapshotDate": "2026-12-01",
-      "title": "PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning.",
-      "eventType": "Research",
-      "evidenceKind": "Scientific Publication",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43108489/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": false,
-      "themes": [
-        "AI for Biology",
-        "Drug Discovery"
-      ],
-      "tags": [
-        "AI 制药",
-        "蛋白设计",
-        "分子生成"
-      ],
-      "fact": "PubMed 记录显示该文献收录于 Genomics, proteomics & bioinformatics，PMID 为 43108489。",
-      "report": "Protein design is to generate new protein sequences with specific functions or structures based on the known protein sequences and facilities, which has the potential to revolutionize drug discovery and the biomedical field. In recent years, deep generative mo...",
-      "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "evidence-pubmed-43111993",
-      "signalId": "pubmed-43111993",
-      "companyIds": [],
-      "publishedAt": "2026-11-30",
-      "snapshotDate": "2026-12-01",
-      "title": "Multimodal cfDNA analysis reveals genomic heterogeneity and chromatin accessibility changes during acquired resistance to anti-EGFR therapy in metastatic colorectal cancer.",
-      "eventType": "Research",
-      "evidenceKind": "Scientific Publication",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43111993/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
+      "evidenceLevel": "High",
       "needsReview": false,
       "themes": [
         "Diagnostics",
         "Precision Medicine",
         "Clinical Evidence",
         "Regulatory Watch",
-        "Precision Oncology"
+        "Precision Oncology",
+        "Multi-omics"
       ],
       "tags": [
         "诊断",
         "精准医疗",
         "临床",
         "监管",
-        "肿瘤"
+        "肿瘤",
+        "多组学"
       ],
-      "fact": "PubMed 记录显示该文献收录于 Clinical cancer research : an official journal of the American Association for Cancer Research，PMID 为 43111993。",
-      "report": "EGFR blockade combined with chemotherapy remains the standard of care for most colorectal cancers (CRCs), but resistance frequently arises through poorly understood mechanisms. In the VALENTINO trial, patients with RAS wild-type metastatic CRC received panitum...",
+      "fact": "PubMed 记录显示该文献收录于 Gastroenterology report，PMID 为 43115759。",
+      "report": "Minimal residual disease (MRD) detection represents one of the most rapidly evolving areas of research and clinical practice in gastrointestinal (GI) oncology. GI cancers collectively account for approximately one-quarter of global cancer incidence and one-thi...",
       "inference": "自动分类命中规则：Diagnostics & Precision Medicine, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "evidence-pubmed-43109265",
-      "signalId": "pubmed-43109265",
+      "id": "evidence-pubmed-43115461",
+      "signalId": "pubmed-43115461",
       "companyIds": [],
       "publishedAt": "2026-11-30",
-      "snapshotDate": "2026-12-01",
-      "title": "Surgical management of plexiform neurofibromas in NF1 patients in the era of MEK inhibitors.",
-      "eventType": "Review",
+      "snapshotDate": "2026-12-02",
+      "title": "Personalized Cancer Treatment: Genetic Insight and the Future of Precision Oncology-A Narrative Review.",
+      "eventType": "Research",
       "evidenceKind": "Scientific Publication",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43109265/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115461/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
       "themes": [
         "Diagnostics",
         "Precision Medicine",
-        "Clinical Evidence",
-        "Regulatory Watch",
-        "Longevity",
-        "Biomarkers",
-        "Precision Oncology"
+        "Precision Oncology",
+        "Drug Screening",
+        "Multi-omics"
       ],
       "tags": [
         "诊断",
         "精准医疗",
-        "临床",
-        "监管",
-        "衰老",
-        "biomarker",
-        "longevity",
-        "肿瘤"
+        "肿瘤",
+        "药筛",
+        "多组学"
       ],
-      "fact": "PubMed 记录显示该文献收录于 Expert review of anticancer therapy，PMID 为 43109265。",
-      "report": "Neurofibromatosis type 1 (NF1) is the most common childhood tumor-predisposition syndrome. Plexiform neurofibromas (PNs) are benign but infiltrative tumors that can cause pain, disfigurement, functional compromise, and occasional malignant transformation to ma...",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine, Clinical Evidence, Aging Biology。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "fact": "PubMed 记录显示该文献收录于 Health science reports，PMID 为 43115461。",
+      "report": "Cancer is genetically and phenotypically heterogeneous, producing variable clinical behavior and treatment response. Traditional therapies frequently fail to account for intertumoral and intratumorally genomic complexity and evolution under therapeutic pressur...",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
@@ -394,7 +375,7 @@
         "genmab"
       ],
       "publishedAt": "2026-11-30",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -419,186 +400,31 @@
       "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
     },
     {
-      "id": "evidence-pubmed-43106262",
-      "signalId": "pubmed-43106262",
+      "id": "evidence-pubmed-43116719",
+      "signalId": "pubmed-43116719",
       "companyIds": [],
-      "publishedAt": "2026-11-28",
-      "snapshotDate": "2026-12-01",
-      "title": "Artificial Intelligence and Machine Learning in Protein Research: Transforming Structural Biology, Drug Discovery, and Precision Medicine.",
-      "eventType": "Review",
-      "evidenceKind": "Scientific Publication",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43106262/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "AI for Biology",
-        "Drug Discovery",
-        "Diagnostics",
-        "Precision Medicine"
-      ],
-      "tags": [
-        "AI 制药",
-        "蛋白设计",
-        "分子生成",
-        "诊断",
-        "精准医疗"
-      ],
-      "fact": "PubMed 记录显示该文献收录于 The protein journal，PMID 为 43106262。",
-      "report": "Proteins are fundamental biomolecules governing nearly all biological processes, including catalysis, signaling, transport, and immune responses. Traditional protein research methodologies, although powerful, are often labor-intensive, time-consuming, and expe...",
-      "inference": "自动分类命中规则：AI-enabled Discovery, Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "evidence-pubmed-43109781",
-      "signalId": "pubmed-43109781",
-      "companyIds": [],
-      "publishedAt": "2026-11-28",
-      "snapshotDate": "2026-12-01",
-      "title": "AI-accelerated systems-biology approaches to resolving disease in the coral holobiont.",
-      "eventType": "Review",
-      "evidenceKind": "Scientific Publication",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43109781/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": false,
-      "themes": [
-        "Biotech",
-        "Multi-omics"
-      ],
-      "tags": [
-        "biotech",
-        "多组学"
-      ],
-      "fact": "PubMed 记录显示该文献收录于 Trends in microbiology，PMID 为 43109781。",
-      "report": "Coral diseases are intensifying overall reef decline, yet the causative agents and mechanisms underlying most syndromes remain unresolved. Understanding disease etiologies has been limited by the complexity of the coral holobiont, where host response, microbia...",
-      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "evidence-pubmed-43106816",
-      "signalId": "pubmed-43106816",
-      "companyIds": [],
-      "publishedAt": "2026-11-27",
-      "snapshotDate": "2026-12-01",
-      "title": "Generating proteins with computationally predicted functions and multiple states via multimodal diffusion.",
+      "publishedAt": "2026-11-26",
+      "snapshotDate": "2026-12-02",
+      "title": "Inflammatory signaling reshapes metabolic pathways in pediatric Crohn's disease ileal organoids.",
       "eventType": "Research",
       "evidenceKind": "Scientific Publication",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43106816/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": false,
-      "themes": [
-        "AI for Biology",
-        "Drug Discovery"
-      ],
-      "tags": [
-        "AI 制药",
-        "蛋白设计",
-        "分子生成"
-      ],
-      "fact": "PubMed 记录显示该文献收录于 Nature machine intelligence，PMID 为 43106816。",
-      "report": "Generating proteins with the full diversity and complexity of functions found in nature is a grand challenge in protein design. Here we present protein diffusion transformer (ProDiT), a multimodal diffusion model that unifies sequence and structure modelling p...",
-      "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "evidence-pubmed-43111475",
-      "signalId": "pubmed-43111475",
-      "companyIds": [],
-      "publishedAt": "2026-11-27",
-      "snapshotDate": "2026-12-01",
-      "title": "Neurotropic HSV-1 infection-derived Trojan exosomes in Alzheimer's disease: Emerging links between Extracellular vesicles and Neurodegeneration.",
-      "eventType": "Review",
-      "evidenceKind": "Scientific Publication",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43111475/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43116719/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
       "themes": [
-        "Diagnostics",
-        "Precision Medicine",
-        "Longevity",
-        "Biomarkers"
+        "Organoids",
+        "Advanced Disease Models"
       ],
       "tags": [
-        "诊断",
-        "精准医疗",
-        "衰老",
-        "biomarker",
-        "longevity"
+        "类器官",
+        "疾病模型"
       ],
-      "fact": "PubMed 记录显示该文献收录于 Journal of neurovirology，PMID 为 43111475。",
-      "report": "Alzheimer's disease (AD) is a progressive neurodegenerative disorder characterized by amyloid-β (Aβ) deposition, tau hyperphosphorylation, synaptic dysfunction, chronic neuroinflammation, and neuronal loss. Increasing evidence suggests that herpes simplex viru...",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine, Aging Biology。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "evidence-pubmed-43111074",
-      "signalId": "pubmed-43111074",
-      "companyIds": [],
-      "publishedAt": "2026-11-25",
-      "snapshotDate": "2026-12-01",
-      "title": "Chromosomal instability in urinary exfoliated cells as a non-invasive tool for prostate cancer diagnosis and prognosis - A single-center prospective study.",
-      "eventType": "Research",
-      "evidenceKind": "Scientific Publication",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43111074/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Biotech",
-        "Precision Oncology",
-        "Multi-omics"
-      ],
-      "tags": [
-        "biotech",
-        "肿瘤",
-        "多组学"
-      ],
-      "fact": "PubMed 记录显示该文献收录于 Neoplasia (New York, N.Y.)，PMID 为 43111074。",
-      "report": "The limitations of PSA pose significant challenges to both early diagnosis and precise prognosis of PCa. CIN in DNA derived from urinary exfoliated cells represents a promising yet insufficiently explored biomarker for PCa management. The study aims to evaluat...",
-      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "evidence-pubmed-43109851",
-      "signalId": "pubmed-43109851",
-      "companyIds": [],
-      "publishedAt": "2026-11-25",
-      "snapshotDate": "2026-12-01",
-      "title": "SERPA-guided identification of tumor-associated autoantibodies enables a multi-stage validation approach for pancreatic cancer detection.",
-      "eventType": "Research",
-      "evidenceKind": "Scientific Publication",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43109851/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Biotech",
-        "Precision Oncology",
-        "Drug Screening"
-      ],
-      "tags": [
-        "biotech",
-        "肿瘤",
-        "药筛"
-      ],
-      "fact": "PubMed 记录显示该文献收录于 Pancreatology : official journal of the International Association of Pancreatology (IAP) ... [et al.]，PMID 为 43109851。",
-      "report": "Tumor-associated autoantibodies (TAAbs) are promising biomarkers for the early detection of pancreatic cancer (PC). This study aimed to identify TAAbs and develop a TAAb-based adjunctive model for PC detection. Serological proteome analysis (SERPA) was used to...",
-      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "fact": "PubMed 记录显示该文献收录于 Scientific reports，PMID 为 43116719。",
+      "report": "Metabolic changes in the mucosa occur during Crohn's disease (CD), but the underlying mechanisms remain unclear. The goal of our study was to mechanistically investigate the connection of metabolic pathways to cytokine signaling within intestinal epithelial ce...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
@@ -608,7 +434,7 @@
         "tempus-ai"
       ],
       "publishedAt": "2026-11-25",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Tempus AI filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -638,7 +464,7 @@
       "signalId": "pubmed-43079208",
       "companyIds": [],
       "publishedAt": "2026-11-24",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "SparseKG-Flow: A Virtual Cell Generative Architecture Unifying Structural Causal Models and Knowledge Graph Priors for Single-Cell Drug Perturbation Prediction.",
       "eventType": "Research",
       "evidenceKind": "Scientific Publication",
@@ -672,7 +498,7 @@
         "genmab"
       ],
       "publishedAt": "2026-11-24",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -697,11 +523,39 @@
       "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
     },
     {
+      "id": "evidence-pubmed-43112745",
+      "signalId": "pubmed-43112745",
+      "companyIds": [],
+      "publishedAt": "2026-11-23",
+      "snapshotDate": "2026-12-02",
+      "title": "Site-agnostic binding confidence in de novo nanobody design: A structural audit of a 30,000-sequence Boltz campaign against KRAS G12D.",
+      "eventType": "Research",
+      "evidenceKind": "Scientific Publication",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43112745/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "Biotech",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "biotech",
+        "肿瘤"
+      ],
+      "fact": "PubMed 记录显示该文献收录于 Biochemical and biophysical research communications，PMID 为 43112745。",
+      "report": "KRAS is one of the most frequently mutated oncogenes in human cancer, and KRAS G12D is the predominant substitution in pancreatic ductal adenocarcinoma. We set out to design single-domain antibody fragments (nanobodies) against the Switch-II pocket (S-IIP) of...",
+      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
       "id": "evidence-pubmed-43061985",
       "signalId": "pubmed-43061985",
       "companyIds": [],
       "publishedAt": "2026-11-20",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Virtual Knockout in the Era of Generative AI: From Intracellular Networks to Spatial and Cross-Modal Functional Simulations.",
       "eventType": "Review",
       "evidenceKind": "Scientific Publication",
@@ -731,17 +585,17 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "evidence-pubmed-43061976",
-      "signalId": "pubmed-43061976",
+      "id": "evidence-pubmed-43115993",
+      "signalId": "pubmed-43115993",
       "companyIds": [],
       "publishedAt": "2026-11-20",
-      "snapshotDate": "2026-12-01",
-      "title": "Engineering of Microbial Cell Factories for Flavonoid Production: from Flavanone Platforms to Tailored Derivatives.",
-      "eventType": "Review",
+      "snapshotDate": "2026-12-02",
+      "title": "A Step-by-Step UniDesign Protocol for the Fully Computational Design of PAM-Relaxed CRISPR-Cas Point-Mutation Variants.",
+      "eventType": "Research",
       "evidenceKind": "Scientific Publication",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43061976/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115993/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": false,
@@ -751,8 +605,8 @@
       "tags": [
         "biotech"
       ],
-      "fact": "PubMed 记录显示该文献收录于 ACS synthetic biology，PMID 为 43061976。",
-      "report": "Flavonoids are valuable plant polyphenols used in foods, nutraceuticals, cosmetics, and pharmaceuticals. However, their production is limited by the low abundance of many flavonoids in plants and the structural complexity that complicates chemical synthesis. M...",
+      "fact": "PubMed 记录显示该文献收录于 Bio-protocol，PMID 为 43115993。",
+      "report": "Engineering CRISPR nucleases with expanded protospacer-adjacent motif (PAM) compatibility can increase the number of genomic sites accessible to genome editing. This protocol describes a fully computational UniDesign workflow for engineering point-mutant Staph...",
       "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
@@ -761,7 +615,7 @@
       "signalId": "pubmed-43087944",
       "companyIds": [],
       "publishedAt": "2026-11-19",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Digital Twins in Oncology: Current Evidence, Multiscale Modeling Approaches, and Challenges in Clinical Translation-A Narrative Review.",
       "eventType": "Review",
       "evidenceKind": "Scientific Publication",
@@ -807,7 +661,7 @@
         "genmab"
       ],
       "publishedAt": "2026-11-18",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -838,7 +692,7 @@
         "tempus-ai"
       ],
       "publishedAt": "2026-11-18",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Tempus AI filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -864,13 +718,108 @@
       "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
     },
     {
+      "id": "evidence-pubmed-43115846",
+      "signalId": "pubmed-43115846",
+      "companyIds": [],
+      "publishedAt": "2026-11-16",
+      "snapshotDate": "2026-12-02",
+      "title": "Extracellular vesicle-associated microRNAs in pancreatic cancer: therapeutic resistance and translational prospects.",
+      "eventType": "Review",
+      "evidenceKind": "Scientific Publication",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115846/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Diagnostics",
+        "Precision Medicine",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "诊断",
+        "精准医疗",
+        "肿瘤"
+      ],
+      "fact": "PubMed 记录显示该文献收录于 Frontiers in oncology，PMID 为 43115846。",
+      "report": "Pancreatic ductal adenocarcinoma (PDAC) remains difficult to treat because of late diagnosis, desmoplasia, and multiple mechanisms of therapeutic resistance. Extracellular vesicle (EV)-associated microRNAs (miRNAs) have been implicated in communication between...",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "evidence-pubmed-43115575",
+      "signalId": "pubmed-43115575",
+      "companyIds": [],
+      "publishedAt": "2026-11-16",
+      "snapshotDate": "2026-12-02",
+      "title": "Engineered extracellular vesicles for peritoneal dialysis-associated peritoneal fibrosis: therapeutic engineering and translational strategies.",
+      "eventType": "Review",
+      "evidenceKind": "Scientific Publication",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115575/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models",
+        "Diagnostics",
+        "Precision Medicine",
+        "Multi-omics"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型",
+        "诊断",
+        "精准医疗",
+        "多组学"
+      ],
+      "fact": "PubMed 记录显示该文献收录于 Frontiers in immunology，PMID 为 43115575。",
+      "report": "Peritoneal fibrosis (PF) is a major complication that limits the long-term use of peritoneal dialysis. Its core pathological mechanisms include chronic inflammation, mesothelial-mesenchymal transition, and imbalances in extracellular matrix metabolism. Extrace...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "evidence-clinicaltrials-NCT07937969",
+      "signalId": "clinicaltrials-NCT07937969",
+      "companyIds": [],
+      "publishedAt": "2026-11-16",
+      "snapshotDate": "2026-12-02",
+      "title": "Taiwan Blue Zone Pilot Study",
+      "eventType": "Clinical Trial",
+      "evidenceKind": "Clinical Registry Record",
+      "sourceType": "Registry",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07937969",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Clinical Trials",
+        "Longevity",
+        "Biomarkers",
+        "Recruiting"
+      ],
+      "tags": [
+        "临床试验",
+        "衰老",
+        "biomarker"
+      ],
+      "fact": "ClinicalTrials.gov lists NCT07937969 with status RECRUITING, phase NA, enrollment 32, lead sponsor National Health Research Institutes, Taiwan, countries Taiwan.",
+      "report": "This study aims to pilot test a program that encompasses physical activities and cooking workshops (to facilitate EAT-Lancet Planetary Health Diet) on 1. diet quality 2. cognitive function 3. intrinsic capacity as defined by the World Health Organization 4. ot...",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
+      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
+    },
+    {
       "id": "evidence-sec-0001682852-000168285226000208",
       "signalId": "sec-0001682852-000168285226000208",
       "companyIds": [
         "moderna"
       ],
       "publishedAt": "2026-11-16",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Moderna filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -901,7 +850,7 @@
         "guardant-health"
       ],
       "publishedAt": "2026-11-16",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Guardant Health filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -930,7 +879,7 @@
       "signalId": "pubmed-43088082",
       "companyIds": [],
       "publishedAt": "2026-11-15",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "A Testable Framework for Mechanics-Conditioned Perturbation Models in Drug Discovery.",
       "eventType": "Review",
       "evidenceKind": "Scientific Publication",
@@ -963,7 +912,7 @@
         "intellia"
       ],
       "publishedAt": "2026-11-13",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Intellia Therapeutics filed Form 8-K/A",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -994,7 +943,7 @@
         "moderna"
       ],
       "publishedAt": "2026-11-13",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Moderna filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1025,7 +974,7 @@
         "intellia"
       ],
       "publishedAt": "2026-11-12",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Intellia Therapeutics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1056,7 +1005,7 @@
         "genmab"
       ],
       "publishedAt": "2026-11-12",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1087,7 +1036,7 @@
         "genmab"
       ],
       "publishedAt": "2026-11-12",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1118,7 +1067,7 @@
         "genmab"
       ],
       "publishedAt": "2026-11-12",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1149,7 +1098,7 @@
         "genmab"
       ],
       "publishedAt": "2026-11-12",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1180,7 +1129,7 @@
         "genmab"
       ],
       "publishedAt": "2026-11-10",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1211,7 +1160,7 @@
         "autolus"
       ],
       "publishedAt": "2026-11-10",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Autolus Therapeutics filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -1242,7 +1191,7 @@
         "autolus"
       ],
       "publishedAt": "2026-11-10",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Autolus Therapeutics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1273,7 +1222,7 @@
         "legend-biotech"
       ],
       "publishedAt": "2026-11-10",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Legend Biotech filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1298,13 +1247,56 @@
       "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
     },
     {
+      "id": "evidence-clinicaltrials-NCT06934239",
+      "signalId": "clinicaltrials-NCT06934239",
+      "companyIds": [],
+      "publishedAt": "2026-11-09",
+      "snapshotDate": "2026-12-02",
+      "title": "A Trial Comparing Screening Mammography With and Without Assistance From Artificial Intelligence for Breast Cancer Detection and Recall Rates in Adult Patients",
+      "eventType": "Clinical Trial",
+      "evidenceKind": "Clinical Registry Record",
+      "sourceType": "Registry",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06934239",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Clinical Trials",
+        "Diagnostics",
+        "Precision Medicine",
+        "Healthcare AI",
+        "Medical AI",
+        "Longevity",
+        "Biomarkers",
+        "Oncology",
+        "Precision Oncology",
+        "Recruiting"
+      ],
+      "tags": [
+        "临床试验",
+        "诊断",
+        "精准医疗",
+        "医疗 AI",
+        "临床决策支持",
+        "衰老",
+        "biomarker",
+        "肿瘤",
+        "乳腺癌"
+      ],
+      "fact": "ClinicalTrials.gov lists NCT06934239 with status RECRUITING, phase PHASE4, enrollment 400000, lead sponsor Jonsson Comprehensive Cancer Center, countries United States.",
+      "report": "The goal of this clinical trial is to compare patient-centered outcomes when screening digital breast tomosynthesis (DBT) exams are interpreted with versus without a leading FDA-cleared artificial intelligence (AI) decision-support tool in real-world U.S. sett...",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Diagnostics, Precision Medicine, Healthcare AI, Medical AI, Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
+      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
+    },
+    {
       "id": "evidence-sec-0000874015-000087401526000271",
       "signalId": "sec-0000874015-000087401526000271",
       "companyIds": [
         "ionis"
       ],
       "publishedAt": "2026-11-09",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Ionis Pharmaceuticals filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -1335,7 +1327,7 @@
         "ionis"
       ],
       "publishedAt": "2026-11-09",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Ionis Pharmaceuticals filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1360,43 +1352,13 @@
       "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
     },
     {
-      "id": "evidence-clinicaltrials-NCT07922135",
-      "signalId": "clinicaltrials-NCT07922135",
-      "companyIds": [],
-      "publishedAt": "2026-11-06",
-      "snapshotDate": "2026-12-01",
-      "title": "Moderately Hypofractionated Versus Conventional Chemoradiotherapy With Consolidation Immunotherapy in Patients With Unresectable, Non-Targetable Stage III Non Small Cell Lung Cancer (NSCLC)",
-      "eventType": "Clinical Trial",
-      "evidenceKind": "Clinical Registry Record",
-      "sourceType": "Registry",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07922135",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Clinical Trials",
-        "Oncology",
-        "Precision Oncology",
-        "Recruiting"
-      ],
-      "tags": [
-        "临床试验",
-        "肿瘤"
-      ],
-      "fact": "ClinicalTrials.gov lists NCT07922135 with status NOT_YET_RECRUITING, phase NA, enrollment 300, lead sponsor Trans Tasman Radiation Oncology Group, countries N/A.",
-      "report": "This is an open-label, multi-centre, phase 3 randomised controlled trial comparing 4 weeks with 6 weeks of Chemoradiotherapy (CRT) followed by consolidation immunotherapy in patients with unresectable, non-targetable stage 3 NSCLC given with curative intent.",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：clinical registry。登记状态和设计字段不能直接证明疗效或安全性。",
-      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-    },
-    {
       "id": "evidence-sec-0001682852-000168285226000197",
       "signalId": "sec-0001682852-000168285226000197",
       "companyIds": [
         "moderna"
       ],
       "publishedAt": "2026-11-06",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Moderna filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -1427,7 +1389,7 @@
         "moderna"
       ],
       "publishedAt": "2026-11-06",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Moderna filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1458,7 +1420,7 @@
         "10x-genomics"
       ],
       "publishedAt": "2026-11-06",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "10x Genomics filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -1489,7 +1451,7 @@
         "guardant-health"
       ],
       "publishedAt": "2026-11-05",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Guardant Health filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -1520,7 +1482,7 @@
         "natera"
       ],
       "publishedAt": "2026-11-05",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Natera filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -1551,7 +1513,7 @@
         "intellia"
       ],
       "publishedAt": "2026-11-05",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Intellia Therapeutics filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -1582,7 +1544,7 @@
         "guardant-health"
       ],
       "publishedAt": "2026-11-05",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Guardant Health filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1613,7 +1575,7 @@
         "10x-genomics"
       ],
       "publishedAt": "2026-11-05",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "10x Genomics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1644,7 +1606,7 @@
         "natera"
       ],
       "publishedAt": "2026-11-05",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Natera filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1675,7 +1637,7 @@
         "genmab"
       ],
       "publishedAt": "2026-11-05",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1706,7 +1668,7 @@
         "intellia"
       ],
       "publishedAt": "2026-11-05",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Intellia Therapeutics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1737,7 +1699,7 @@
         "alnylam"
       ],
       "publishedAt": "2026-11-05",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Alnylam Pharmaceuticals filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1768,7 +1730,7 @@
         "c4-therapeutics"
       ],
       "publishedAt": "2026-11-05",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "C4 Therapeutics filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -1799,7 +1761,7 @@
         "c4-therapeutics"
       ],
       "publishedAt": "2026-11-05",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "C4 Therapeutics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1830,7 +1792,7 @@
         "beone-medicines"
       ],
       "publishedAt": "2026-11-05",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "BeOne Medicines filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -1862,7 +1824,7 @@
         "beone-medicines"
       ],
       "publishedAt": "2026-11-05",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "BeOne Medicines filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1894,7 +1856,7 @@
         "legend-biotech"
       ],
       "publishedAt": "2026-11-04",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Legend Biotech filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1925,7 +1887,7 @@
         "guardant-health"
       ],
       "publishedAt": "2026-11-03",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Guardant Health filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -1956,7 +1918,7 @@
         "arvinas"
       ],
       "publishedAt": "2026-11-03",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Arvinas filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -1987,7 +1949,7 @@
         "nurix"
       ],
       "publishedAt": "2026-11-03",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Nurix Therapeutics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2018,7 +1980,7 @@
         "beam-therapeutics"
       ],
       "publishedAt": "2026-11-03",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Beam Therapeutics filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -2049,7 +2011,7 @@
         "beam-therapeutics"
       ],
       "publishedAt": "2026-11-03",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Beam Therapeutics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2080,7 +2042,7 @@
         "guardant-health"
       ],
       "publishedAt": "2026-11-03",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Guardant Health filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2111,7 +2073,7 @@
         "arvinas"
       ],
       "publishedAt": "2026-11-03",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Arvinas filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2136,11 +2098,41 @@
       "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
     },
     {
+      "id": "evidence-pubmed-43115049",
+      "signalId": "pubmed-43115049",
+      "companyIds": [],
+      "publishedAt": "2026-11-02",
+      "snapshotDate": "2026-12-02",
+      "title": "Toward immune virtual cells: an immune-aware benchmark of perturbation-prediction generalization.",
+      "eventType": "Research",
+      "evidenceKind": "Scientific Publication",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115049/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "Virtual Cell",
+        "AI for Biology",
+        "Multi-omics"
+      ],
+      "tags": [
+        "虚拟细胞",
+        "细胞基础模型",
+        "多组学"
+      ],
+      "fact": "PubMed 记录显示该文献收录于 Briefings in bioinformatics，PMID 为 43115049。",
+      "report": "Single-cell perturbation prediction is a core component of virtual-cell models, and immunology is a particularly important application because vaccines, immunotherapies, and autoimmune-disease treatments depend on anticipating how immune states respond to defi...",
+      "inference": "自动分类命中规则：Virtual Cell / Cell Foundation Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
       "id": "evidence-pubmed-43076351",
       "signalId": "pubmed-43076351",
       "companyIds": [],
       "publishedAt": "2026-11-02",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "MitoLODE: a virtual mitochondrion framework with knowledge graph priors for trajectory modeling and mechanistic perturbation analysis.",
       "eventType": "Research",
       "evidenceKind": "Scientific Publication",
@@ -2176,7 +2168,7 @@
         "recursion"
       ],
       "publishedAt": "2026-11-02",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Recursion Pharmaceuticals filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -2207,7 +2199,7 @@
         "recursion"
       ],
       "publishedAt": "2026-11-02",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Recursion Pharmaceuticals filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2238,7 +2230,7 @@
         "crispr-therapeutics"
       ],
       "publishedAt": "2026-11-02",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "CRISPR Therapeutics filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -2269,7 +2261,7 @@
         "crispr-therapeutics"
       ],
       "publishedAt": "2026-11-02",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "CRISPR Therapeutics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2300,7 +2292,7 @@
         "10x-genomics"
       ],
       "publishedAt": "2026-11-02",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "10x Genomics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2331,7 +2323,7 @@
         "tempus-ai"
       ],
       "publishedAt": "2026-11-02",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Tempus AI filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -2363,7 +2355,7 @@
         "tempus-ai"
       ],
       "publishedAt": "2026-11-02",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Tempus AI filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2395,7 +2387,7 @@
         "illumina"
       ],
       "publishedAt": "2026-10-30",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Illumina filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -2426,7 +2418,7 @@
         "illumina"
       ],
       "publishedAt": "2026-10-29",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Illumina filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2457,7 +2449,7 @@
         "alnylam"
       ],
       "publishedAt": "2026-10-29",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Alnylam Pharmaceuticals filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -2488,7 +2480,7 @@
         "alnylam"
       ],
       "publishedAt": "2026-10-29",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Alnylam Pharmaceuticals filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2519,7 +2511,7 @@
         "genmab"
       ],
       "publishedAt": "2026-10-28",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2550,7 +2542,7 @@
         "ionis"
       ],
       "publishedAt": "2026-10-23",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Ionis Pharmaceuticals filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2581,7 +2573,7 @@
         "genmab"
       ],
       "publishedAt": "2026-10-23",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2612,7 +2604,7 @@
         "tempus-ai"
       ],
       "publishedAt": "2026-10-23",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Tempus AI filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2644,7 +2636,7 @@
         "tempus-ai"
       ],
       "publishedAt": "2026-10-21",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Tempus AI filed Form 424B3",
       "eventType": "Offering",
       "evidenceKind": "Corporate Filing",
@@ -2676,7 +2668,7 @@
         "ionis"
       ],
       "publishedAt": "2026-10-21",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Ionis Pharmaceuticals filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2707,7 +2699,7 @@
         "crispr-therapeutics"
       ],
       "publishedAt": "2026-10-19",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "CRISPR Therapeutics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2738,7 +2730,7 @@
         "recursion"
       ],
       "publishedAt": "2026-10-15",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Recursion Pharmaceuticals filed Form 424B5",
       "eventType": "Offering",
       "evidenceKind": "Corporate Filing",
@@ -2769,7 +2761,7 @@
         "recursion"
       ],
       "publishedAt": "2026-10-15",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Recursion Pharmaceuticals filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2800,7 +2792,7 @@
         "recursion"
       ],
       "publishedAt": "2026-10-15",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Recursion Pharmaceuticals filed Form 424B5",
       "eventType": "Offering",
       "evidenceKind": "Corporate Filing",
@@ -2831,7 +2823,7 @@
         "legend-biotech"
       ],
       "publishedAt": "2026-10-15",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Legend Biotech filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2862,7 +2854,7 @@
         "illumina"
       ],
       "publishedAt": "2026-10-13",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Illumina filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2893,7 +2885,7 @@
         "genmab"
       ],
       "publishedAt": "2026-10-13",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2924,7 +2916,7 @@
         "legend-biotech"
       ],
       "publishedAt": "2026-10-13",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Legend Biotech filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -2955,7 +2947,7 @@
         "nurix"
       ],
       "publishedAt": "2026-10-13",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Nurix Therapeutics filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -2986,7 +2978,7 @@
         "nurix"
       ],
       "publishedAt": "2026-10-13",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Nurix Therapeutics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3017,7 +3009,7 @@
         "genmab"
       ],
       "publishedAt": "2026-10-07",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3048,7 +3040,7 @@
         "genmab"
       ],
       "publishedAt": "2026-10-05",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3073,49 +3065,13 @@
       "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
     },
     {
-      "id": "evidence-clinicaltrials-NCT07855848",
-      "signalId": "clinicaltrials-NCT07855848",
-      "companyIds": [],
-      "publishedAt": "2026-10-02",
-      "snapshotDate": "2026-12-01",
-      "title": "AI-Assisted Precision Hyperbaric Oxygen Therapy Based on Dynamic BIS-EEG Feedback for Patients With Disorders of Consciousness",
-      "eventType": "Clinical Trial",
-      "evidenceKind": "Clinical Registry Record",
-      "sourceType": "Registry",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07855848",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Clinical Trials",
-        "Healthcare AI",
-        "Medical AI",
-        "Longevity",
-        "Biomarkers",
-        "Recruiting"
-      ],
-      "tags": [
-        "临床试验",
-        "医疗 AI",
-        "临床决策支持",
-        "衰老",
-        "biomarker",
-        "中国"
-      ],
-      "fact": "ClinicalTrials.gov lists NCT07855848 with status NOT_YET_RECRUITING, phase NA, enrollment 200, lead sponsor Boston Intelligent Medical Research Center, Shenzhen United Scheme Technology Co., Ltd., countries China.",
-      "report": "Disorders of consciousness (DoC) are severe neurological conditions characterized by impaired awareness and reduced interaction with the environment. Although hyperbaric oxygen therapy (HBOT) may promote neurological recovery, the optimal treatment strategy fo...",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Healthcare AI, Medical AI, Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
-      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-    },
-    {
       "id": "evidence-sec-0001434265-000143426526000129",
       "signalId": "sec-0001434265-000143426526000129",
       "companyIds": [
         "genmab"
       ],
       "publishedAt": "2026-10-02",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3146,7 +3102,7 @@
         "moderna"
       ],
       "publishedAt": "2026-09-30",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Moderna filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3177,7 +3133,7 @@
         "genmab"
       ],
       "publishedAt": "2026-09-29",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3208,7 +3164,7 @@
         "legend-biotech"
       ],
       "publishedAt": "2026-09-25",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Legend Biotech filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3239,7 +3195,7 @@
         "c4-therapeutics"
       ],
       "publishedAt": "2026-09-25",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "C4 Therapeutics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3270,7 +3226,7 @@
         "legend-biotech"
       ],
       "publishedAt": "2026-09-24",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Legend Biotech filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3301,7 +3257,7 @@
         "genmab"
       ],
       "publishedAt": "2026-09-24",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3326,13 +3282,46 @@
       "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
     },
     {
+      "id": "evidence-clinicaltrials-NCT07611383",
+      "signalId": "clinicaltrials-NCT07611383",
+      "companyIds": [],
+      "publishedAt": "2026-09-23",
+      "snapshotDate": "2026-12-02",
+      "title": "Effect of AI-Supported Case Analysis on Nursing Students",
+      "eventType": "Clinical Trial",
+      "evidenceKind": "Clinical Registry Record",
+      "sourceType": "Registry",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07611383",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Clinical Trials",
+        "Healthcare AI",
+        "Medical AI",
+        "Oncology",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "临床试验",
+        "医疗 AI",
+        "临床决策支持",
+        "肿瘤"
+      ],
+      "fact": "ClinicalTrials.gov lists NCT07611383 with status COMPLETED, phase NA, enrollment 42, lead sponsor Nevsehir Haci Bektas Veli University, countries Turkey (Türkiye).",
+      "report": "The aim of this study is to determine the effect of AI-supported oncology case analysis on nursing students' knowledge, level of learning satisfaction, and clinical decision-making skills. This study is planned to be conducted using a single-blind randomized c...",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Healthcare AI, Medical AI。登记状态和设计字段不能直接证明疗效或安全性。",
+      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
+    },
+    {
       "id": "evidence-sec-0000874015-000114036126037371",
       "signalId": "sec-0000874015-000114036126037371",
       "companyIds": [
         "ionis"
       ],
       "publishedAt": "2026-09-23",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Ionis Pharmaceuticals filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3363,7 +3352,7 @@
         "autolus"
       ],
       "publishedAt": "2026-09-22",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Autolus Therapeutics filed Form 424B3",
       "eventType": "Offering",
       "evidenceKind": "Corporate Filing",
@@ -3388,13 +3377,46 @@
       "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
     },
     {
+      "id": "evidence-clinicaltrials-NCT07183202",
+      "signalId": "clinicaltrials-NCT07183202",
+      "companyIds": [],
+      "publishedAt": "2026-09-21",
+      "snapshotDate": "2026-12-02",
+      "title": "Artificial Intelligence Assisted Teaching of Structured Nursing Care According to ERAS Protocol",
+      "eventType": "Clinical Trial",
+      "evidenceKind": "Clinical Registry Record",
+      "sourceType": "Registry",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07183202",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Clinical Trials",
+        "Healthcare AI",
+        "Medical AI",
+        "Oncology",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "临床试验",
+        "医疗 AI",
+        "临床决策支持",
+        "肿瘤"
+      ],
+      "fact": "ClinicalTrials.gov lists NCT07183202 with status COMPLETED, phase NA, enrollment 76, lead sponsor Sakarya University, countries Turkey (Türkiye).",
+      "report": "This study evaluates an AI-supported case-based educational approach for teaching nursing care of gynecologic oncology patients according to the Enhanced Recovery After Surgery (ERAS) protocol. This single-center, parallel-group randomized controlled trial was...",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Healthcare AI, Medical AI。登记状态和设计字段不能直接证明疗效或安全性。",
+      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
+    },
+    {
       "id": "evidence-sec-0001601830-000160183026000112",
       "signalId": "sec-0001601830-000160183026000112",
       "companyIds": [
         "recursion"
       ],
       "publishedAt": "2026-09-21",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Recursion Pharmaceuticals filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3425,7 +3447,7 @@
         "legend-biotech"
       ],
       "publishedAt": "2026-09-15",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Legend Biotech filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3456,7 +3478,7 @@
         "legend-biotech"
       ],
       "publishedAt": "2026-09-14",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Legend Biotech filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3481,13 +3503,44 @@
       "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
     },
     {
+      "id": "evidence-pubmed-43114599",
+      "signalId": "pubmed-43114599",
+      "companyIds": [],
+      "publishedAt": "2026-09-09",
+      "snapshotDate": "2026-12-02",
+      "title": "Pharmacophore model guided 3D molecular generation through diffusion model.",
+      "eventType": "Research",
+      "evidenceKind": "Scientific Publication",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43114599/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "AI for Biology",
+        "Drug Discovery",
+        "Multi-omics"
+      ],
+      "tags": [
+        "AI 制药",
+        "蛋白设计",
+        "分子生成",
+        "多组学"
+      ],
+      "fact": "PubMed 记录显示该文献收录于 Journal of cheminformatics，PMID 为 43114599。",
+      "report": "Generating three-dimensional (3D) molecules under pharmacophore guidance remains challenging in de novo drug design, particularly when both spatial feature alignment and structural exploration are required. Here we present DiffPharm, a pharmacophore-guided dif...",
+      "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
       "id": "evidence-sec-0001434265-000143426526000123",
       "signalId": "sec-0001434265-000143426526000123",
       "companyIds": [
         "genmab"
       ],
       "publishedAt": "2026-09-09",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3518,7 +3571,7 @@
         "genmab"
       ],
       "publishedAt": "2026-09-09",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3549,7 +3602,7 @@
         "intellia"
       ],
       "publishedAt": "2026-09-08",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Intellia Therapeutics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3580,7 +3633,7 @@
         "genmab"
       ],
       "publishedAt": "2026-09-08",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3611,7 +3664,7 @@
         "ionis"
       ],
       "publishedAt": "2026-09-04",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Ionis Pharmaceuticals filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3642,7 +3695,7 @@
         "intellia"
       ],
       "publishedAt": "2026-09-04",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Intellia Therapeutics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3673,7 +3726,7 @@
         "ionis"
       ],
       "publishedAt": "2026-09-04",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Ionis Pharmaceuticals filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3704,7 +3757,7 @@
         "moderna"
       ],
       "publishedAt": "2026-09-01",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Moderna filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3735,7 +3788,7 @@
         "beone-medicines"
       ],
       "publishedAt": "2026-08-26",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "BeOne Medicines filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3761,13 +3814,44 @@
       "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
     },
     {
+      "id": "evidence-clinicaltrials-NCT07762703",
+      "signalId": "clinicaltrials-NCT07762703",
+      "companyIds": [],
+      "publishedAt": "2026-08-19",
+      "snapshotDate": "2026-12-02",
+      "title": "Combination Immunotherapy Treatment for Locally Advanced Unresectable or Metastatic, PD-L1 Negative (CPS<10), gBRCA Negative, Triple Negative Breast Cancer Including BreakVax ImmunoTreatment (Designed and Manufactured Per Patient), Chemotherapy and Anti PD-1 Therapy",
+      "eventType": "Clinical Trial",
+      "evidenceKind": "Clinical Registry Record",
+      "sourceType": "Registry",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07762703",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Clinical Trials",
+        "Oncology",
+        "Precision Oncology",
+        "Recruiting"
+      ],
+      "tags": [
+        "临床试验",
+        "肿瘤",
+        "乳腺癌"
+      ],
+      "fact": "ClinicalTrials.gov lists NCT07762703 with status NOT_YET_RECRUITING, phase PHASE1, PHASE2, enrollment 10, lead sponsor BreakBio Corp, countries United States.",
+      "report": "The objective of this study is to evaluate the safety, feasibility, and preliminary antitumor activity of this multi-component immunotherapy strategy in patients with advanced solid tumors. The study is designed to assess whether coordinated enhancement of ant...",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：clinical registry。登记状态和设计字段不能直接证明疗效或安全性。",
+      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
+    },
+    {
       "id": "evidence-sec-0001801198-000117184326005623",
       "signalId": "sec-0001801198-000117184326005623",
       "companyIds": [
         "legend-biotech"
       ],
       "publishedAt": "2026-08-18",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Legend Biotech filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3792,13 +3876,48 @@
       "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
     },
     {
+      "id": "evidence-clinicaltrials-NCT06500481",
+      "signalId": "clinicaltrials-NCT06500481",
+      "companyIds": [],
+      "publishedAt": "2026-08-17",
+      "snapshotDate": "2026-12-02",
+      "title": "Testing Proton Craniospinal Radiation Therapy Versus the Usual Radiation Therapy for Leptomeningeal Metastasis, RADIATE-LM Trial",
+      "eventType": "Clinical Trial",
+      "evidenceKind": "Clinical Registry Record",
+      "sourceType": "Registry",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06500481",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Clinical Trials",
+        "Longevity",
+        "Biomarkers",
+        "Oncology",
+        "Precision Oncology",
+        "Recruiting"
+      ],
+      "tags": [
+        "临床试验",
+        "衰老",
+        "biomarker",
+        "肿瘤",
+        "乳腺癌"
+      ],
+      "fact": "ClinicalTrials.gov lists NCT06500481 with status RECRUITING, phase PHASE3, enrollment 115, lead sponsor NRG Oncology, countries United States.",
+      "report": "This phase III trial compares proton craniospinal irradiation (pCSI) to involved-field radiation therapy (IFRT) for the treatment of breast or non-small cell lung cancer that has spread from where it first started to the cerebrospinal fluid filled space that s...",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
+      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
+    },
+    {
       "id": "evidence-sec-0001110803-000119312526354010",
       "signalId": "sec-0001110803-000119312526354010",
       "companyIds": [
         "illumina"
       ],
       "publishedAt": "2026-08-17",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Illumina filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3829,7 +3948,7 @@
         "illumina"
       ],
       "publishedAt": "2026-08-13",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Illumina filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3860,7 +3979,7 @@
         "illumina"
       ],
       "publishedAt": "2026-08-12",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Illumina filed Form 424B2",
       "eventType": "Offering",
       "evidenceKind": "Corporate Filing",
@@ -3891,7 +4010,7 @@
         "genmab"
       ],
       "publishedAt": "2026-08-12",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3922,7 +4041,7 @@
         "illumina"
       ],
       "publishedAt": "2026-08-12",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Illumina filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -3953,7 +4072,7 @@
         "autolus"
       ],
       "publishedAt": "2026-08-11",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Autolus Therapeutics filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -3984,7 +4103,7 @@
         "genmab"
       ],
       "publishedAt": "2026-08-11",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -4015,7 +4134,7 @@
         "legend-biotech"
       ],
       "publishedAt": "2026-08-11",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Legend Biotech filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -4046,7 +4165,7 @@
         "autolus"
       ],
       "publishedAt": "2026-08-11",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Autolus Therapeutics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -4077,7 +4196,7 @@
         "c4-therapeutics"
       ],
       "publishedAt": "2026-08-11",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "C4 Therapeutics filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -4108,7 +4227,7 @@
         "c4-therapeutics"
       ],
       "publishedAt": "2026-08-11",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "C4 Therapeutics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -4139,7 +4258,7 @@
         "illumina"
       ],
       "publishedAt": "2026-08-10",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Illumina filed Form 424B2",
       "eventType": "Offering",
       "evidenceKind": "Corporate Filing",
@@ -4170,7 +4289,7 @@
         "illumina"
       ],
       "publishedAt": "2026-08-07",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Illumina filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -4201,7 +4320,7 @@
         "natera"
       ],
       "publishedAt": "2026-08-07",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Natera filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -4232,7 +4351,7 @@
         "10x-genomics"
       ],
       "publishedAt": "2026-08-07",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "10x Genomics filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -4263,7 +4382,7 @@
         "intellia"
       ],
       "publishedAt": "2026-08-06",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Intellia Therapeutics filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -4294,7 +4413,7 @@
         "legend-biotech"
       ],
       "publishedAt": "2026-08-06",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Legend Biotech filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -4325,7 +4444,7 @@
         "natera"
       ],
       "publishedAt": "2026-08-06",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Natera filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -4356,7 +4475,7 @@
         "10x-genomics"
       ],
       "publishedAt": "2026-08-06",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "10x Genomics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -4387,7 +4506,7 @@
         "genmab"
       ],
       "publishedAt": "2026-08-06",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Genmab filed Form 6-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -4418,7 +4537,7 @@
         "intellia"
       ],
       "publishedAt": "2026-08-06",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Intellia Therapeutics filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -4449,7 +4568,7 @@
         "recursion"
       ],
       "publishedAt": "2026-08-05",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Recursion Pharmaceuticals filed Form 10-Q",
       "eventType": "Periodic Report",
       "evidenceKind": "Corporate Filing",
@@ -4480,7 +4599,7 @@
         "recursion"
       ],
       "publishedAt": "2026-08-05",
-      "snapshotDate": "2026-12-01",
+      "snapshotDate": "2026-12-02",
       "title": "Recursion Pharmaceuticals filed Form 8-K",
       "eventType": "Corporate Update",
       "evidenceKind": "Corporate Filing",
@@ -4505,215 +4624,17 @@
       "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
     },
     {
-      "id": "evidence-sec-0001651308-000162828026052878",
-      "signalId": "sec-0001651308-000162828026052878",
-      "companyIds": [
-        "beone-medicines"
-      ],
-      "publishedAt": "2026-08-05",
-      "snapshotDate": "2026-12-01",
-      "title": "BeOne Medicines filed Form 10-Q",
-      "eventType": "Periodic Report",
-      "evidenceKind": "Corporate Filing",
-      "sourceType": "Filing",
-      "sourceName": "SEC EDGAR",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026052878/bgne-20260630.htm",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": false,
-      "themes": [
-        "Corporate Filings",
-        "Antibody / ADC",
-        "Oncology"
-      ],
-      "tags": [
-        "SEC",
-        "10-Q",
-        "ONC"
-      ],
-      "fact": "SEC EDGAR lists accession 0001628280-26-052878 for BeOne Medicines, Form 10-Q, filed on 2026-08-05.",
-      "report": "SEC metadata describes the primary document as: 10-Q.",
-      "inference": "The event was automatically routed as Periodic Report from the SEC form type only. No conclusion was drawn from the filing content.",
-      "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
-    },
-    {
-      "id": "evidence-sec-0001651308-000162828026052877",
-      "signalId": "sec-0001651308-000162828026052877",
-      "companyIds": [
-        "beone-medicines"
-      ],
-      "publishedAt": "2026-08-05",
-      "snapshotDate": "2026-12-01",
-      "title": "BeOne Medicines filed Form 8-K",
-      "eventType": "Corporate Update",
-      "evidenceKind": "Corporate Filing",
-      "sourceType": "Filing",
-      "sourceName": "SEC EDGAR",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026052877/bgne-20260805.htm",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": false,
-      "themes": [
-        "Corporate Filings",
-        "Antibody / ADC",
-        "Oncology"
-      ],
-      "tags": [
-        "SEC",
-        "8-K",
-        "ONC"
-      ],
-      "fact": "SEC EDGAR lists accession 0001628280-26-052877 for BeOne Medicines, Form 8-K, filed on 2026-08-05.",
-      "report": "SEC metadata describes the primary document as: 8-K.",
-      "inference": "The event was automatically routed as Corporate Update from the SEC form type only. No conclusion was drawn from the filing content.",
-      "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
-    },
-    {
-      "id": "evidence-clinicaltrials-NCT06907342",
-      "signalId": "clinicaltrials-NCT06907342",
+      "id": "evidence-clinicaltrials-NCT07731451",
+      "signalId": "clinicaltrials-NCT07731451",
       "companyIds": [],
-      "publishedAt": "2026-07-20",
-      "snapshotDate": "2026-12-01",
-      "title": "Testing a Functional Precision Medicine Approach to Select Chemotherapy for Metastatic Colorectal Cancer (COSENSE-1)",
+      "publishedAt": "2026-07-28",
+      "snapshotDate": "2026-12-02",
+      "title": "The Role of Brain Lactate Metabolism in Neuroprotection During Healthy Aging",
       "eventType": "Clinical Trial",
       "evidenceKind": "Clinical Registry Record",
       "sourceType": "Registry",
       "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06907342",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Clinical Trials",
-        "Organoids",
-        "Advanced Disease Models",
-        "Oncology",
-        "Precision Oncology",
-        "Recruiting"
-      ],
-      "tags": [
-        "临床试验",
-        "类器官",
-        "疾病模型",
-        "肿瘤"
-      ],
-      "fact": "ClinicalTrials.gov lists NCT06907342 with status RECRUITING, phase PHASE2, enrollment 148, lead sponsor St. Olavs Hospital, countries Norway.",
-      "report": "COSENSE-1 is an unblinded, phase II, single-armed, single center feasibility study for using a functional precision medicine platform to select oxaliplatin-based versus irinotecan-based chemotherapy regimens, for male and female participants aged 18 and older,...",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Organoids, Advanced Disease Models。登记状态和设计字段不能直接证明疗效或安全性。",
-      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-    },
-    {
-      "id": "evidence-clinicaltrials-NCT07513818",
-      "signalId": "clinicaltrials-NCT07513818",
-      "companyIds": [],
-      "publishedAt": "2026-06-05",
-      "snapshotDate": "2026-12-01",
-      "title": "Implementing Low-dose ct Lung Cancer Screening in France.",
-      "eventType": "Clinical Trial",
-      "evidenceKind": "Clinical Registry Record",
-      "sourceType": "Registry",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07513818",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Clinical Trials",
-        "Diagnostics",
-        "Precision Medicine",
-        "Oncology",
-        "Precision Oncology",
-        "Recruiting"
-      ],
-      "tags": [
-        "临床试验",
-        "诊断",
-        "精准医疗",
-        "肿瘤"
-      ],
-      "fact": "ClinicalTrials.gov lists NCT07513818 with status RECRUITING, phase NA, enrollment 20000, lead sponsor Assistance Publique - Hôpitaux de Paris, countries France.",
-      "report": "The main objective is to estimate the detection rate of lung cancer in the population screened by low-dose chest CT scans.",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Diagnostics, Precision Medicine。登记状态和设计字段不能直接证明疗效或安全性。",
-      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-    },
-    {
-      "id": "evidence-clinicaltrials-NCT06196840",
-      "signalId": "clinicaltrials-NCT06196840",
-      "companyIds": [],
-      "publishedAt": "2026-03-06",
-      "snapshotDate": "2026-12-01",
-      "title": "Safety and Efficacy of LX102 Gene Therapy in Patients With Neovascular Age-related Macular Degeneration (nAMD) (VENUS)",
-      "eventType": "Clinical Trial",
-      "evidenceKind": "Clinical Registry Record",
-      "sourceType": "Registry",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06196840",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Clinical Trials",
-        "Gene Therapy",
-        "Genetic Medicine",
-        "Recruiting"
-      ],
-      "tags": [
-        "临床试验",
-        "基因治疗",
-        "基因编辑",
-        "中国"
-      ],
-      "fact": "ClinicalTrials.gov lists NCT06196840 with status ACTIVE_NOT_RECRUITING, phase PHASE2, enrollment 50, lead sponsor Innostellar Biotherapeutics Co.,Ltd, countries China.",
-      "report": "The goal of this study is to evaluate the overall safety and efficacy of LX102 gene therapy for nAMD.",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Gene Therapy, Genetic Medicine。登记状态和设计字段不能直接证明疗效或安全性。",
-      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-    },
-    {
-      "id": "evidence-clinicaltrials-NCT07351513",
-      "signalId": "clinicaltrials-NCT07351513",
-      "companyIds": [],
-      "publishedAt": "2026-01-20",
-      "snapshotDate": "2026-12-01",
-      "title": "A Phase II Trial of Organoid Drug Sensitivity Testing to Guide Therapy in Unresectable Hepatocellular Carcinoma",
-      "eventType": "Clinical Trial",
-      "evidenceKind": "Clinical Registry Record",
-      "sourceType": "Registry",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07351513",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Clinical Trials",
-        "Organoids",
-        "Advanced Disease Models",
-        "Oncology",
-        "Precision Oncology",
-        "Recruiting"
-      ],
-      "tags": [
-        "临床试验",
-        "类器官",
-        "疾病模型",
-        "肿瘤"
-      ],
-      "fact": "ClinicalTrials.gov lists NCT07351513 with status NOT_YET_RECRUITING, phase PHASE2, enrollment 94, lead sponsor Eastern Hepatobiliary Surgery Hospital, countries N/A.",
-      "report": "This is a prospective, non-randomized, open-label, single-center phase II clinical trial. It aims to evaluate the efficacy and feasibility of using patient-derived tumor organoid drug sensitivity testing (DST) to guide personalized systemic therapy for patient...",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Organoids, Advanced Disease Models。登记状态和设计字段不能直接证明疗效或安全性。",
-      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-    },
-    {
-      "id": "evidence-clinicaltrials-NCT03419689",
-      "signalId": "clinicaltrials-NCT03419689",
-      "companyIds": [],
-      "publishedAt": "2025-12-04",
-      "snapshotDate": "2026-12-01",
-      "title": "Study Looking at Biomarkers in Ovarian Cancer",
-      "eventType": "Clinical Trial",
-      "evidenceKind": "Clinical Registry Record",
-      "sourceType": "Registry",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT03419689",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07731451",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
@@ -4721,291 +4642,152 @@
         "Clinical Trials",
         "Longevity",
         "Biomarkers",
-        "Oncology",
-        "Precision Oncology",
         "Recruiting"
-      ],
-      "tags": [
-        "临床试验",
-        "衰老",
-        "biomarker",
-        "肿瘤"
-      ],
-      "fact": "ClinicalTrials.gov lists NCT03419689 with status RECRUITING, phase NA, enrollment 510, lead sponsor University Health Network, Toronto, countries Canada.",
-      "report": "This is a sample study that will collect biological samples (blood, tumor tissue, ascites, and/or other fluids) from gynecological cancer patients for biomarker research. In addition, the results of the testing done on the samples will be given to the particip...",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
-      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-    },
-    {
-      "id": "evidence-clinicaltrials-NCT06485076",
-      "signalId": "clinicaltrials-NCT06485076",
-      "companyIds": [],
-      "publishedAt": "2025-12-03",
-      "snapshotDate": "2026-12-01",
-      "title": "Early Palliative Care for Patients With Multiple Myeloma and Aggressive Lymphoma",
-      "eventType": "Clinical Trial",
-      "evidenceKind": "Clinical Registry Record",
-      "sourceType": "Registry",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06485076",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Clinical Trials",
-        "Oncology",
-        "Precision Oncology",
-        "Recruiting"
-      ],
-      "tags": [
-        "临床试验",
-        "肿瘤",
-        "乳腺癌"
-      ],
-      "fact": "ClinicalTrials.gov lists NCT06485076 with status RECRUITING, phase NA, enrollment 144, lead sponsor University Health Network, Toronto, countries Canada.",
-      "report": "Patients with multiple myeloma experience a wide range of physical and psychological symptoms from the time of their diagnosis. Meanwhile, patients with aggressive lymphomas undergo unpredictable illness courses, resulting in goals of care conversations occurr...",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：clinical registry。登记状态和设计字段不能直接证明疗效或安全性。",
-      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-    },
-    {
-      "id": "evidence-clinicaltrials-NCT06592716",
-      "signalId": "clinicaltrials-NCT06592716",
-      "companyIds": [],
-      "publishedAt": "2025-11-18",
-      "snapshotDate": "2026-12-01",
-      "title": "Can Recurrence of Cancer in the Oropharynx be Detected by Blood Samples?",
-      "eventType": "Clinical Trial",
-      "evidenceKind": "Clinical Registry Record",
-      "sourceType": "Registry",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06592716",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Clinical Trials",
-        "Diagnostics",
-        "Precision Medicine",
-        "Oncology",
-        "Precision Oncology",
-        "Recruiting"
-      ],
-      "tags": [
-        "临床试验",
-        "诊断",
-        "精准医疗",
-        "肿瘤"
-      ],
-      "fact": "ClinicalTrials.gov lists NCT06592716 with status ACTIVE_NOT_RECRUITING, phase N/A, enrollment 200, lead sponsor Copenhagen University Hospital, Rigshospitalet, countries Denmark.",
-      "report": "This study investigates if longitudinal analyses of cell-free HPV-DNA in blood samples can be utilized to detect recurrence in patients diagnosed and treated for HPV-positive oropharyngeal squamous cell carcinoma.",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Diagnostics, Precision Medicine。登记状态和设计字段不能直接证明疗效或安全性。",
-      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-    },
-    {
-      "id": "evidence-clinicaltrials-NCT07152093",
-      "signalId": "clinicaltrials-NCT07152093",
-      "companyIds": [],
-      "publishedAt": "2025-11-18",
-      "snapshotDate": "2026-12-01",
-      "title": "Development of an Artificial Intelligence-Based Model for Predicting Difficult Intubation Using Video Laryngoscopic Images and Cormack-Lehane Classification",
-      "eventType": "Clinical Trial",
-      "evidenceKind": "Clinical Registry Record",
-      "sourceType": "Registry",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07152093",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Clinical Trials",
-        "Healthcare AI",
-        "Medical AI"
-      ],
-      "tags": [
-        "临床试验",
-        "医疗 AI",
-        "临床决策支持"
-      ],
-      "fact": "ClinicalTrials.gov lists NCT07152093 with status COMPLETED, phase N/A, enrollment 132, lead sponsor Duzce University, countries Turkey (Türkiye).",
-      "report": "This prospective observational study aims to develop an artificial intelligence model that can automatically determine the Cormack-Lehane classification from video laryngoscopy images in patients undergoing elective surgery. It also aims to predict the risk of...",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Healthcare AI, Medical AI。登记状态和设计字段不能直接证明疗效或安全性。",
-      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-    },
-    {
-      "id": "evidence-clinicaltrials-NCT06310759",
-      "signalId": "clinicaltrials-NCT06310759",
-      "companyIds": [],
-      "publishedAt": "2025-10-10",
-      "snapshotDate": "2026-12-01",
-      "title": "Prospective Validation Study of High Volume Urine DNA Testing in Individuals With Suspicion of Urothelial Cancer",
-      "eventType": "Clinical Trial",
-      "evidenceKind": "Clinical Registry Record",
-      "sourceType": "Registry",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06310759",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Clinical Trials",
-        "Oncology",
-        "Precision Oncology",
-        "Recruiting"
-      ],
-      "tags": [
-        "临床试验",
-        "肿瘤"
-      ],
-      "fact": "ClinicalTrials.gov lists NCT06310759 with status RECRUITING, phase N/A, enrollment 3000, lead sponsor Tampere University Hospital, countries United States, Canada, Finland, Japan.",
-      "report": "Urothelial cancers of the bladder and upper urinary tract account for over 200,000 deaths and 600,000 diagnoses annually worldwide. The most common presenting symptom is hematuria (blood in urine), triggering a cascade of tests, including an invasive examinati...",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：clinical registry。登记状态和设计字段不能直接证明疗效或安全性。",
-      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-    },
-    {
-      "id": "evidence-clinicaltrials-NCT04504747",
-      "signalId": "clinicaltrials-NCT04504747",
-      "companyIds": [],
-      "publishedAt": "2025-06-15",
-      "snapshotDate": "2026-12-01",
-      "title": "Real Time Molecular Analysis of Breast Cancer Receiving Neo-adjuvant Chemotherapy",
-      "eventType": "Clinical Trial",
-      "evidenceKind": "Clinical Registry Record",
-      "sourceType": "Registry",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04504747",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Clinical Trials",
-        "Organoids",
-        "Advanced Disease Models",
-        "Oncology",
-        "Precision Oncology",
-        "Recruiting"
-      ],
-      "tags": [
-        "临床试验",
-        "类器官",
-        "疾病模型",
-        "肿瘤",
-        "乳腺癌"
-      ],
-      "fact": "ClinicalTrials.gov lists NCT04504747 with status RECRUITING, phase N/A, enrollment 150, lead sponsor Institut Paoli-Calmettes, countries France.",
-      "report": "The present project aims at identifying robust candidates for drug resistance in BC patients eligible for NAC. Its originality lies upon the combination of three different and complementary prospective approaches: from the molecular analyses of biopsies sample...",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Organoids, Advanced Disease Models。登记状态和设计字段不能直接证明疗效或安全性。",
-      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-    },
-    {
-      "id": "evidence-clinicaltrials-NCT05312398",
-      "signalId": "clinicaltrials-NCT05312398",
-      "companyIds": [],
-      "publishedAt": "2025-05-25",
-      "snapshotDate": "2026-12-01",
-      "title": "CAPRI 2 GOIM Study: Investigate the Efficacy and Safety of a Bio-marker Driven Cetuximab-based Treatment Regimen",
-      "eventType": "Clinical Trial",
-      "evidenceKind": "Clinical Registry Record",
-      "sourceType": "Registry",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05312398",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Clinical Trials",
-        "Diagnostics",
-        "Precision Medicine",
-        "Oncology",
-        "Precision Oncology",
-        "Recruiting"
-      ],
-      "tags": [
-        "临床试验",
-        "诊断",
-        "精准医疗",
-        "肿瘤"
-      ],
-      "fact": "ClinicalTrials.gov lists NCT05312398 with status ACTIVE_NOT_RECRUITING, phase PHASE2, enrollment 219, lead sponsor University of Campania Luigi Vanvitelli, countries Italy.",
-      "report": "This clinical program aims to evaluate the activity and efficacy of cetuximab continuation of treatment for three lines of therapy with rotation of chemotherapy (FOLFIRI, FOLFOX, irinotecan) in mCRC patients, whose tumors remain RAS/BRAF WT. The study will als...",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Diagnostics, Precision Medicine。登记状态和设计字段不能直接证明疗效或安全性。",
-      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-    },
-    {
-      "id": "evidence-clinicaltrials-NCT05207397",
-      "signalId": "clinicaltrials-NCT05207397",
-      "companyIds": [],
-      "publishedAt": "2025-05-14",
-      "snapshotDate": "2026-12-01",
-      "title": "Lactate for Energy and Neurocognition",
-      "eventType": "Clinical Trial",
-      "evidenceKind": "Clinical Registry Record",
-      "sourceType": "Registry",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05207397",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Clinical Trials",
-        "Longevity",
-        "Biomarkers"
       ],
       "tags": [
         "临床试验",
         "衰老",
         "biomarker"
       ],
-      "fact": "ClinicalTrials.gov lists NCT05207397 with status COMPLETED, phase N/A, enrollment 24, lead sponsor University of Kansas Medical Center, countries United States.",
-      "report": "Improved cardiorespiratory fitness following an aerobic exercise program elicits cognitive benefit in elderly subjects and memory improvement in Alzheimer's disease (AD). The physiological mechanism may be related to exercise-mediated change in circulating fac...",
+      "fact": "ClinicalTrials.gov lists NCT07731451 with status NOT_YET_RECRUITING, phase EARLY_PHASE1, enrollment 40, lead sponsor Northern Arizona University, countries United States.",
+      "report": "The brain's primary source of fuel is glucose. Unfortunately, the brain's ability to use glucose declines during normal aging. This decline in brain glucose metabolism makes it vulnerable to cognitive impairment and Alzheimer's disease. The brain can use anoth...",
       "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
       "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
     },
     {
-      "id": "evidence-clinicaltrials-NCT06616688",
-      "signalId": "clinicaltrials-NCT06616688",
+      "id": "evidence-pubmed-43115982",
+      "signalId": "pubmed-43115982",
       "companyIds": [],
-      "publishedAt": "2024-10-08",
-      "snapshotDate": "2026-12-01",
-      "title": "Innovative Therapeutic Treatments to Inhibit Perineural Invasion in Pancreatic Adenocarcinoma",
+      "publishedAt": "2026-06-18",
+      "snapshotDate": "2026-12-02",
+      "title": "Novel Biomarkers in Breast Cancer for Precision Therapy and Adaptive Treatment Strategies.",
+      "eventType": "Research",
+      "evidenceKind": "Scientific Publication",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115982/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Diagnostics",
+        "Precision Medicine",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "诊断",
+        "精准医疗",
+        "肿瘤"
+      ],
+      "fact": "PubMed 记录显示该文献收录于 Advances in translational research，PMID 为 43115982。",
+      "report": "Breast cancer is a biologically heterogeneous disease in which clinical outcomes are strongly influenced by molecular characteristics that guide therapeutic decision-making. While the traditional framework based on estrogen receptor (ER), progesterone receptor...",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "evidence-clinicaltrials-NCT04840979",
+      "signalId": "clinicaltrials-NCT04840979",
+      "companyIds": [],
+      "publishedAt": "2026-05-14",
+      "snapshotDate": "2026-12-02",
+      "title": "Discovery and Validation of Genetic Variants Affecting Microglial Activation in Alzheimer's Disease",
       "eventType": "Clinical Trial",
       "evidenceKind": "Clinical Registry Record",
       "sourceType": "Registry",
       "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06616688",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04840979",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
       "themes": [
         "Clinical Trials",
-        "Organoids",
-        "Advanced Disease Models",
-        "Oncology",
-        "Precision Oncology",
+        "Longevity",
+        "Biomarkers",
         "Recruiting"
       ],
       "tags": [
         "临床试验",
-        "类器官",
-        "疾病模型",
-        "肿瘤"
+        "衰老",
+        "biomarker"
       ],
-      "fact": "ClinicalTrials.gov lists NCT06616688 with status NOT_YET_RECRUITING, phase N/A, enrollment 50, lead sponsor IRCCS San Raffaele, countries N/A.",
-      "report": "The overall goal of this project is to develop new therapeutic approaches to limit Perineural invasion (PNI) in pancreatic ductal adenocarcinoma (PDAC). PNI, has its higher incidence in PDAC, in which it is a recognized risk factor of poor survival. Considerin...",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Organoids, Advanced Disease Models。登记状态和设计字段不能直接证明疗效或安全性。",
+      "fact": "ClinicalTrials.gov lists NCT04840979 with status ACTIVE_NOT_RECRUITING, phase PHASE2, enrollment 107, lead sponsor Columbia University, countries United States.",
+      "report": "The primary objectives are to validate that a previously identified gene variant influences the proportion of activated microglia (PAM) and the amount of TSPO binding on PET imaging, to identify novel loci that influence PAM and TSPO PET, and to understand the...",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
       "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
     },
     {
-      "id": "evidence-clinicaltrials-NCT03089320",
-      "signalId": "clinicaltrials-NCT03089320",
+      "id": "evidence-pubmed-43115423",
+      "signalId": "pubmed-43115423",
       "companyIds": [],
-      "publishedAt": "2024-04-15",
-      "snapshotDate": "2026-12-01",
-      "title": "Financial Incentives, Randomization With Stepped Treatment Trial",
+      "publishedAt": "2026-03-28",
+      "snapshotDate": "2026-12-02",
+      "title": "Implementation of urinary exosome-based liquid biopsy in clinical laboratories for prostate cancer diagnosis.",
+      "eventType": "Research",
+      "evidenceKind": "Scientific Publication",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115423/",
+      "reliability": "High",
+      "evidenceLevel": "Low",
+      "needsReview": true,
+      "themes": [
+        "Diagnostics",
+        "Precision Medicine",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "诊断",
+        "精准医疗",
+        "肿瘤"
+      ],
+      "fact": "PubMed 记录显示该文献收录于 Asian journal of urology，PMID 为 43115423。",
+      "report": "PubMed 记录未提供摘要。",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "evidence-clinicaltrials-NCT05881239",
+      "signalId": "clinicaltrials-NCT05881239",
+      "companyIds": [],
+      "publishedAt": "2026-03-06",
+      "snapshotDate": "2026-12-02",
+      "title": "Digital Accessible Remote Olfactory Mediated Health Assessments for Preclinical AD",
+      "eventType": "Clinical Trial",
+      "evidenceKind": "Clinical Registry Record",
+      "sourceType": "Registry",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05881239",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Clinical Trials",
+        "Longevity",
+        "Biomarkers",
+        "Recruiting"
+      ],
+      "tags": [
+        "临床试验",
+        "衰老",
+        "biomarker"
+      ],
+      "fact": "ClinicalTrials.gov lists NCT05881239 with status RECRUITING, phase N/A, enrollment 250, lead sponsor Massachusetts General Hospital, countries United States.",
+      "report": "The goal of this study is to objectively test one's sense of smell, called olfaction, in participants with Subjective Cognitive Concerns (SCC), Mild Cognitive Impairment, Mild Behavioral Impairment (MBI), and age-matched controls. The main question it aims to...",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
+      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
+    },
+    {
+      "id": "evidence-clinicaltrials-NCT01919086",
+      "signalId": "clinicaltrials-NCT01919086",
+      "companyIds": [],
+      "publishedAt": "2026-03-02",
+      "snapshotDate": "2026-12-02",
+      "title": "Response Adapted Therapy With Bortezomib/Dexamethasone Followed by Addition of Lenalidomide in Non Responders as Initial Treatment for Patients With Multiple Myeloma",
       "eventType": "Clinical Trial Results",
       "evidenceKind": "Clinical Registry Record",
       "sourceType": "Registry",
       "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT03089320",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT01919086",
       "reliability": "High",
       "evidenceLevel": "High",
       "needsReview": true,
@@ -5015,175 +4797,189 @@
       "tags": [
         "临床试验"
       ],
-      "fact": "ClinicalTrials.gov lists NCT03089320 with status COMPLETED, phase NA, enrollment 120, lead sponsor Yale University, countries United States.",
-      "report": "The investigators plan to determine the effectiveness of contingency management (CM) plus stepped care for unhealthy alcohol use in HIV-positive patients.",
+      "fact": "ClinicalTrials.gov lists NCT01919086 with status COMPLETED, phase PHASE2, enrollment 30, lead sponsor Memorial Sloan Kettering Cancer Center, countries United States.",
+      "report": "The purpose of this study is to see if researchers could get the same good results with less toxicity by using this new approach. We already know that the three drugs bortezomib, lenalidomide, and dexamethasone given together at the same time are effective. Mo...",
       "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：clinical registry。登记状态和设计字段不能直接证明疗效或安全性。",
       "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
     },
     {
-      "id": "evidence-clinicaltrials-NCT04086849",
-      "signalId": "clinicaltrials-NCT04086849",
+      "id": "evidence-clinicaltrials-NCT06468124",
+      "signalId": "clinicaltrials-NCT06468124",
       "companyIds": [],
-      "publishedAt": "2023-04-11",
-      "snapshotDate": "2026-12-01",
-      "title": "Analysis of Patterns of Recurrence in Head and Neck Cancer Using Clinicopathomic Markers",
+      "publishedAt": "2025-12-22",
+      "snapshotDate": "2026-12-02",
+      "title": "Sensitivity of Organoids to Predict Treatment Outcome in Breast Cancer Metastases",
       "eventType": "Clinical Trial",
       "evidenceKind": "Clinical Registry Record",
       "sourceType": "Registry",
       "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04086849",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06468124",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
       "themes": [
         "Clinical Trials",
-        "Longevity",
-        "Biomarkers",
-        "Oncology",
-        "Precision Oncology"
-      ],
-      "tags": [
-        "临床试验",
-        "衰老",
-        "biomarker",
-        "肿瘤"
-      ],
-      "fact": "ClinicalTrials.gov lists NCT04086849 with status COMPLETED, phase N/A, enrollment 450, lead sponsor Sunnybrook Health Sciences Centre, countries Canada.",
-      "report": "Here, the investigators will develop a clinicopathomic assay from biomarkers obtained from digital pathologies of resected whole-mount oral cavity and oropharyngeal squamous cell carcinoma (OCSCC and OPSCC) specimens with the goal of administering personalized...",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
-      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-    },
-    {
-      "id": "evidence-clinicaltrials-NCT03183115",
-      "signalId": "clinicaltrials-NCT03183115",
-      "companyIds": [],
-      "publishedAt": "2023-03-03",
-      "snapshotDate": "2026-12-01",
-      "title": "RFA to Prevent Metachronous Squamous Neoplasia Recurrence After Complete Endoscopic Submucosal Dissection",
-      "eventType": "Clinical Trial",
-      "evidenceKind": "Clinical Registry Record",
-      "sourceType": "Registry",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT03183115",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Clinical Trials",
-        "Longevity",
-        "Biomarkers",
+        "Organoids",
+        "Advanced Disease Models",
         "Oncology",
         "Precision Oncology",
         "Recruiting"
       ],
       "tags": [
         "临床试验",
-        "衰老",
-        "biomarker",
+        "类器官",
+        "疾病模型",
+        "肿瘤",
+        "乳腺癌"
+      ],
+      "fact": "ClinicalTrials.gov lists NCT06468124 with status RECRUITING, phase N/A, enrollment 20, lead sponsor King's College London, countries United Kingdom.",
+      "report": "The aim of the study is to generate patient-derived organoids (PDOs) from brain resection or biopsied extra-cranial metastases. The preliminary data collected will be used to assess the ability of PDOs to predict patients' treatment response and their radio-se...",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Organoids, Advanced Disease Models。登记状态和设计字段不能直接证明疗效或安全性。",
+      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
+    },
+    {
+      "id": "evidence-clinicaltrials-NCT05456880",
+      "signalId": "clinicaltrials-NCT05456880",
+      "companyIds": [
+        "beam-therapeutics"
+      ],
+      "publishedAt": "2025-12-16",
+      "snapshotDate": "2026-12-02",
+      "title": "BEACON: A Study Evaluating the Safety and Efficacy of BEAM-101 in Patients With Severe Sickle Cell Disease",
+      "eventType": "Clinical Trial",
+      "evidenceKind": "Clinical Registry Record",
+      "sourceType": "Registry",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05456880",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Clinical Trials",
+        "Cell Therapy",
+        "Oncology",
+        "Recruiting"
+      ],
+      "tags": [
+        "临床试验",
+        "细胞治疗",
         "肿瘤"
       ],
-      "fact": "ClinicalTrials.gov lists NCT03183115 with status RECRUITING, phase NA, enrollment 100, lead sponsor E-DA Hospital, countries Taiwan.",
-      "report": "Esophageal cancer is a highly lethal disease, and its incidence is still increasing in the world. Recent advances in image-enhanced techniques such as Lugol chromoendoscopy and narrow band imaging, the number of patients with early esophageal squamous cell neo...",
+      "fact": "ClinicalTrials.gov lists NCT05456880 with status ACTIVE_NOT_RECRUITING, phase PHASE1, PHASE2, enrollment 15, lead sponsor Beam Therapeutics Inc., countries United States.",
+      "report": "This is an open-label, single-arm, multicenter, Phase 1/2 study evaluating the safety and efficacy of the administration of autologous base edited CD34+ HSPCs (BEAM-101) in patients with severe SCD",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Cell Therapy, Oncology。登记状态和设计字段不能直接证明疗效或安全性。",
+      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
+    },
+    {
+      "id": "evidence-clinicaltrials-NCT07246551",
+      "signalId": "clinicaltrials-NCT07246551",
+      "companyIds": [],
+      "publishedAt": "2025-11-24",
+      "snapshotDate": "2026-12-02",
+      "title": "Gamified Training and AI Support for Improving Ear Infection Diagnosis in Primary Care",
+      "eventType": "Clinical Trial",
+      "evidenceKind": "Clinical Registry Record",
+      "sourceType": "Registry",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07246551",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Clinical Trials",
+        "Healthcare AI",
+        "Medical AI",
+        "Recruiting"
+      ],
+      "tags": [
+        "临床试验",
+        "医疗 AI",
+        "临床决策支持"
+      ],
+      "fact": "ClinicalTrials.gov lists NCT07246551 with status NOT_YET_RECRUITING, phase NA, enrollment 200, lead sponsor Vastra Gotaland Region, countries N/A.",
+      "report": "Acute otitis media (AOM), or middle ear infection, is one of the most common childhood infections and a leading cause of antibiotic prescribing in primary care. Diagnosing AOM can be challenging, as ear symptoms and eardrum appearances often overlap with mild...",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Healthcare AI, Medical AI。登记状态和设计字段不能直接证明疗效或安全性。",
+      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
+    },
+    {
+      "id": "evidence-clinicaltrials-NCT06270394",
+      "signalId": "clinicaltrials-NCT06270394",
+      "companyIds": [],
+      "publishedAt": "2025-08-13",
+      "snapshotDate": "2026-12-02",
+      "title": "FAP PET/CT or PET/MR Production in the Diagnosis, Staging, and Efficacy Assessment of Malignant Tumors Application",
+      "eventType": "Clinical Trial",
+      "evidenceKind": "Clinical Registry Record",
+      "sourceType": "Registry",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06270394",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Clinical Trials",
+        "Longevity",
+        "Biomarkers",
+        "Oncology",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "临床试验",
+        "衰老",
+        "biomarker",
+        "肿瘤",
+        "中国"
+      ],
+      "fact": "ClinicalTrials.gov lists NCT06270394 with status COMPLETED, phase NA, enrollment 22, lead sponsor The First Affiliated Hospital of Anhui Medical University, countries China.",
+      "report": "This clinical trial aims to investigate the value of fibroblast activation protein PET/CT(PET/MR) in the diagnosis, staging, and evaluation of treatment outcomes in malignant tumors. The main question it aims to answer is: Fibroblast Activation Protein PET/CT(...",
       "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
       "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
     },
     {
-      "id": "evidence-clinicaltrials-NCT04606420",
-      "signalId": "clinicaltrials-NCT04606420",
+      "id": "evidence-clinicaltrials-NCT02910895",
+      "signalId": "clinicaltrials-NCT02910895",
       "companyIds": [],
-      "publishedAt": "2022-09-15",
-      "snapshotDate": "2026-12-01",
-      "title": "Can Lifestyle Changes Reverse Early-Stage Alzheimer's Disease",
+      "publishedAt": "2024-06-07",
+      "snapshotDate": "2026-12-02",
+      "title": "A Platform of Patient Derived Xenografts (PDX) and 2D/3D Cell Cultures of Soft Tissue Sarcomas (STS)",
       "eventType": "Clinical Trial",
       "evidenceKind": "Clinical Registry Record",
       "sourceType": "Registry",
       "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04606420",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Clinical Trials"
-      ],
-      "tags": [
-        "临床试验"
-      ],
-      "fact": "ClinicalTrials.gov lists NCT04606420 with status UNKNOWN, phase NA, enrollment 51, lead sponsor Preventive Medicine Research Institute, countries United States.",
-      "report": "The objective of this study is to determine if comprehensive lifestyle changes may slow, stop, or reverse the progression of early-stage Alzheimer's disease.",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：clinical registry。登记状态和设计字段不能直接证明疗效或安全性。",
-      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-    },
-    {
-      "id": "evidence-clinicaltrials-NCT05511883",
-      "signalId": "clinicaltrials-NCT05511883",
-      "companyIds": [],
-      "publishedAt": "2022-08-23",
-      "snapshotDate": "2026-12-01",
-      "title": "Periosteal Chondrosarcoma: a Single Institution Experience",
-      "eventType": "Clinical Trial",
-      "evidenceKind": "Clinical Registry Record",
-      "sourceType": "Registry",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05511883",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02910895",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
       "themes": [
         "Clinical Trials",
+        "Organoids",
+        "Advanced Disease Models",
         "Oncology",
         "Precision Oncology"
       ],
       "tags": [
         "临床试验",
+        "类器官",
+        "疾病模型",
         "肿瘤"
       ],
-      "fact": "ClinicalTrials.gov lists NCT05511883 with status COMPLETED, phase N/A, enrollment 55, lead sponsor Istituto Ortopedico Rizzoli, countries Italy.",
-      "report": "Periosteal chondrosarcoma is a low-grade, malignant cartilaginous bone neoplasm that arises on the surface of bone, predominantly in the metaphysis of long bones. Periosteal chondrosarcoma is an infrequent chondrosarcoma subtype which accounts for less than 1%...",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：clinical registry。登记状态和设计字段不能直接证明疗效或安全性。",
+      "fact": "ClinicalTrials.gov lists NCT02910895 with status UNKNOWN, phase NA, enrollment 40, lead sponsor The Netherlands Cancer Institute, countries Netherlands.",
+      "report": "Outside the setting of well-designed prospective clinical studies, the current standard preoperative RT should be a conventionally 1.8-2 Gy fractionated regimen to a total dose of 50 Gy in 5-6 weeks. However, given the vast diversity of sarcoma subtypes, it is...",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Organoids, Advanced Disease Models。登记状态和设计字段不能直接证明疗效或安全性。",
       "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
     },
     {
-      "id": "evidence-clinicaltrials-NCT05348161",
-      "signalId": "clinicaltrials-NCT05348161",
+      "id": "evidence-clinicaltrials-NCT02613988",
+      "signalId": "clinicaltrials-NCT02613988",
       "companyIds": [],
-      "publishedAt": "2022-04-27",
-      "snapshotDate": "2026-12-01",
-      "title": "Dynamic Multiomics Evaluation of Anti-HER2 and Immunotherapy in HER2 Positive Gastric Cancer",
+      "publishedAt": "2024-05-14",
+      "snapshotDate": "2026-12-02",
+      "title": "Advanced MR Imaging as Predictor of Treatment Response in Newly Diagnosed Glioblastomas",
       "eventType": "Clinical Trial",
       "evidenceKind": "Clinical Registry Record",
       "sourceType": "Registry",
       "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05348161",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Clinical Trials",
-        "Oncology",
-        "Precision Oncology"
-      ],
-      "tags": [
-        "临床试验",
-        "肿瘤",
-        "中国"
-      ],
-      "fact": "ClinicalTrials.gov lists NCT05348161 with status UNKNOWN, phase NA, enrollment 100, lead sponsor Peking University, countries China.",
-      "report": "Dynamic multiomics explore the efficacy and mechanism of anti-HER2 \\& immunotherapy of HER2 Positive GC",
-      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：clinical registry。登记状态和设计字段不能直接证明疗效或安全性。",
-      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-    },
-    {
-      "id": "evidence-clinicaltrials-NCT04897373",
-      "signalId": "clinicaltrials-NCT04897373",
-      "companyIds": [],
-      "publishedAt": "2021-05-21",
-      "snapshotDate": "2026-12-01",
-      "title": "Active Older Adult Program on Health and Well-being",
-      "eventType": "Clinical Trial",
-      "evidenceKind": "Clinical Registry Record",
-      "sourceType": "Registry",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04897373",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02613988",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
@@ -5197,23 +4993,164 @@
         "衰老",
         "biomarker"
       ],
-      "fact": "ClinicalTrials.gov lists NCT04897373 with status COMPLETED, phase N/A, enrollment 33, lead sponsor Mayo Clinic, countries United States.",
-      "report": "The purpose of this study is to determine whether a structured 12-week program designed for older adults will improve physical function and, in parallel, circulating biomarkers of aging",
+      "fact": "ClinicalTrials.gov lists NCT02613988 with status UNKNOWN, phase NA, enrollment 100, lead sponsor Asan Medical Center, countries South Korea.",
+      "report": "This clinical trial studies advanced MR imaging techniques in measuring early response of standard treatment may become predictors of long-term treatment response in patients with newly diagnosed glioblastomas.",
       "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
       "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
     },
     {
-      "id": "evidence-clinicaltrials-NCT00003276",
-      "signalId": "clinicaltrials-NCT00003276",
+      "id": "evidence-clinicaltrials-NCT03283527",
+      "signalId": "clinicaltrials-NCT03283527",
       "companyIds": [],
-      "publishedAt": "2016-07-06",
-      "snapshotDate": "2026-12-01",
-      "title": "Irinotecan in Treating Patients With Advanced Gallbladder or Bile Duct Cancer",
+      "publishedAt": "2023-09-28",
+      "snapshotDate": "2026-12-02",
+      "title": "Organoid Based Response Prediction in Esophageal Cancer",
       "eventType": "Clinical Trial",
       "evidenceKind": "Clinical Registry Record",
       "sourceType": "Registry",
       "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT00003276",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03283527",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Clinical Trials",
+        "Organoids",
+        "Advanced Disease Models",
+        "Cell Therapy",
+        "Oncology",
+        "Longevity",
+        "Biomarkers",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "临床试验",
+        "类器官",
+        "疾病模型",
+        "细胞治疗",
+        "肿瘤",
+        "衰老",
+        "biomarker"
+      ],
+      "fact": "ClinicalTrials.gov lists NCT03283527 with status UNKNOWN, phase N/A, enrollment 100, lead sponsor University Medical Center Groningen, countries Netherlands.",
+      "report": "Rationale: Current standard treatment of localized esophageal cancer (EC) with neoadjuvant chemoradiotherapy (nCRT) followed by esophagectomy with curative intent results in 30% complete, 40-60% partial and 20% no-response at pathologic examination. Clinical r...",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Organoids, Advanced Disease Models, Cell Therapy, Oncology, Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
+      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
+    },
+    {
+      "id": "evidence-clinicaltrials-NCT04768270",
+      "signalId": "clinicaltrials-NCT04768270",
+      "companyIds": [],
+      "publishedAt": "2023-08-31",
+      "snapshotDate": "2026-12-02",
+      "title": "The Culture of Ovarian Cancer Organoids and Drug Screening",
+      "eventType": "Clinical Trial",
+      "evidenceKind": "Clinical Registry Record",
+      "sourceType": "Registry",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04768270",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Clinical Trials",
+        "Organoids",
+        "Advanced Disease Models",
+        "Diagnostics",
+        "Precision Medicine",
+        "Oncology",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "临床试验",
+        "类器官",
+        "疾病模型",
+        "诊断",
+        "精准医疗",
+        "肿瘤",
+        "中国"
+      ],
+      "fact": "ClinicalTrials.gov lists NCT04768270 with status UNKNOWN, phase N/A, enrollment 30, lead sponsor Chongqing University Cancer Hospital, countries China.",
+      "report": "The tumor organoids platform can provide the precise genetic information and phenotype, as well as the heterogeneity of the tumor, thus provide information on drug sensitivity specific to the patient.This is an exploratory research to see if organoids testing...",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Organoids, Advanced Disease Models, Diagnostics, Precision Medicine。登记状态和设计字段不能直接证明疗效或安全性。",
+      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
+    },
+    {
+      "id": "evidence-clinicaltrials-NCT04111029",
+      "signalId": "clinicaltrials-NCT04111029",
+      "companyIds": [],
+      "publishedAt": "2023-05-03",
+      "snapshotDate": "2026-12-02",
+      "title": "Liquid Biopsy in Hepatocellular Carcinoma",
+      "eventType": "Clinical Trial",
+      "evidenceKind": "Clinical Registry Record",
+      "sourceType": "Registry",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04111029",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Clinical Trials",
+        "Diagnostics",
+        "Precision Medicine",
+        "Oncology",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "临床试验",
+        "诊断",
+        "精准医疗",
+        "肿瘤"
+      ],
+      "fact": "ClinicalTrials.gov lists NCT04111029 with status UNKNOWN, phase N/A, enrollment 30, lead sponsor Post Graduate Institute of Medical Education and Research, Chandigarh, countries India.",
+      "report": "Circulating tumor DNA (ctDNA) carrying tumor-specific sequence alterations has been found in the cell-free fraction of blood. Hepatocellular carcinoma (HCC) specimens are difficult to obtain, and noninvasive methods are required to assess cancer progression an...",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Diagnostics, Precision Medicine。登记状态和设计字段不能直接证明疗效或安全性。",
+      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
+    },
+    {
+      "id": "evidence-clinicaltrials-NCT03846362",
+      "signalId": "clinicaltrials-NCT03846362",
+      "companyIds": [],
+      "publishedAt": "2023-03-16",
+      "snapshotDate": "2026-12-02",
+      "title": "A Prospective Multicenter Clinical Trial of MRD-based Treatment Strategy in Children and Young Adults With AML",
+      "eventType": "Clinical Trial",
+      "evidenceKind": "Clinical Registry Record",
+      "sourceType": "Registry",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03846362",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Clinical Trials",
+        "Cell Therapy",
+        "Oncology",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "临床试验",
+        "细胞治疗",
+        "肿瘤"
+      ],
+      "fact": "ClinicalTrials.gov lists NCT03846362 with status UNKNOWN, phase PHASE3, enrollment 500, lead sponsor Federal Research Institute of Pediatric Hematology, Oncology and Immunology, countries Russia.",
+      "report": "Minimal-residual disease (MRD) will be measured either by flow cytometry, or polymerase chain reaction (PCR) methods, in 3 check-points and it will be one of the decision-making control parameter for the optimal therapy tactics. Patients with initially high-ri...",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Cell Therapy, Oncology。登记状态和设计字段不能直接证明疗效或安全性。",
+      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
+    },
+    {
+      "id": "evidence-clinicaltrials-NCT04918069",
+      "signalId": "clinicaltrials-NCT04918069",
+      "companyIds": [],
+      "publishedAt": "2022-05-20",
+      "snapshotDate": "2026-12-02",
+      "title": "Capsaicin to Prevent Delayed Chemotherapy Induced Nausea and Vomiting (CapCIN)",
+      "eventType": "Clinical Trial",
+      "evidenceKind": "Clinical Registry Record",
+      "sourceType": "Registry",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04918069",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
@@ -5226,23 +5163,23 @@
         "临床试验",
         "肿瘤"
       ],
-      "fact": "ClinicalTrials.gov lists NCT00003276 with status COMPLETED, phase PHASE2, enrollment 40, lead sponsor Alliance for Clinical Trials in Oncology, countries United States, Canada.",
-      "report": "RATIONALE: Drugs used in chemotherapy use different ways to stop tumor cells from dividing so they stop growing or die. PURPOSE: Phase II trial to study the effectiveness of irinotecan in treating patients with advanced gallbladder or bile duct cancer that can...",
+      "fact": "ClinicalTrials.gov lists NCT04918069 with status COMPLETED, phase PHASE2, enrollment 160, lead sponsor Christian Medical College, Vellore, India, countries India.",
+      "report": "Chemotherapy-induced nausea and vomiting (CINV) is one of the few most severe adverse effects of chemotherapy, which often panic patients undergoing cancer treatment. Though acute episodes of CINV are well controlled with pharmacologic agents, delayed CINV con...",
       "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：clinical registry。登记状态和设计字段不能直接证明疗效或安全性。",
       "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
     },
     {
-      "id": "evidence-clinicaltrials-NCT00542841",
-      "signalId": "clinicaltrials-NCT00542841",
+      "id": "evidence-clinicaltrials-NCT01334996",
+      "signalId": "clinicaltrials-NCT01334996",
       "companyIds": [],
-      "publishedAt": "2015-12-14",
-      "snapshotDate": "2026-12-01",
-      "title": "Examining Genetic Differences Among People With 21-Hydroxylase Deficiency",
+      "publishedAt": "2020-04-10",
+      "snapshotDate": "2026-12-02",
+      "title": "Use of Tamoxifen in Systemic Mastocytosis",
       "eventType": "Clinical Trial",
       "evidenceKind": "Clinical Registry Record",
       "sourceType": "Registry",
       "sourceName": "ClinicalTrials.gov",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT00542841",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT01334996",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
@@ -5252,8 +5189,65 @@
       "tags": [
         "临床试验"
       ],
-      "fact": "ClinicalTrials.gov lists NCT00542841 with status COMPLETED, phase NA, enrollment 99, lead sponsor Maria I. New, countries United States, Brazil.",
-      "report": "Congenital adrenal hyperplasia (CAH) is a genetic disorder that affects the amount of steroids that the body forms. The most common form of CAH is 21-hydroxylase deficiency (21OHD), which leads to cortisol deficiency. This, in turn, causes the development of m...",
+      "fact": "ClinicalTrials.gov lists NCT01334996 with status COMPLETED, phase N/A, enrollment 1, lead sponsor Mayo Clinic, countries United States.",
+      "report": "In this study, the investigators will determine the utility of Tamoxifen, a non-cytotoxic agent, to improve quality of life, biochemical parameters, and bone marrow involvement in systemic mastocytosis patients having 1) up to 40% bone marrow infiltration by m...",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：clinical registry。登记状态和设计字段不能直接证明疗效或安全性。",
+      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
+    },
+    {
+      "id": "evidence-clinicaltrials-NCT03923166",
+      "signalId": "clinicaltrials-NCT03923166",
+      "companyIds": [],
+      "publishedAt": "2019-04-22",
+      "snapshotDate": "2026-12-02",
+      "title": "Pyrotinib Combined With Capecitabine Metronomic Therapy in HER2-postitive Advanced Breast Cancer",
+      "eventType": "Clinical Trial",
+      "evidenceKind": "Clinical Registry Record",
+      "sourceType": "Registry",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03923166",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Clinical Trials",
+        "Oncology",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "临床试验",
+        "肿瘤",
+        "乳腺癌",
+        "中国"
+      ],
+      "fact": "ClinicalTrials.gov lists NCT03923166 with status UNKNOWN, phase PHASE2, enrollment 35, lead sponsor Chinese Academy of Medical Sciences, countries China.",
+      "report": "Overexpression of the HER2 gene accounts for 20% to 30% of breast cancer. Although trastuzumab combined with chemotherapy has become the basic treatment for patients with HER2-positive advanced breast cancer, For patients who have progressed or relapsed after...",
+      "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：clinical registry。登记状态和设计字段不能直接证明疗效或安全性。",
+      "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
+    },
+    {
+      "id": "evidence-clinicaltrials-NCT00106639",
+      "signalId": "clinicaltrials-NCT00106639",
+      "companyIds": [],
+      "publishedAt": "2013-03-12",
+      "snapshotDate": "2026-12-02",
+      "title": "A 6-Month Study Of CP-690,550 Versus Tacrolimus In Kidney Transplant Patients",
+      "eventType": "Clinical Trial Results",
+      "evidenceKind": "Clinical Registry Record",
+      "sourceType": "Registry",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT00106639",
+      "reliability": "High",
+      "evidenceLevel": "High",
+      "needsReview": true,
+      "themes": [
+        "Clinical Trials"
+      ],
+      "tags": [
+        "临床试验"
+      ],
+      "fact": "ClinicalTrials.gov lists NCT00106639 with status COMPLETED, phase PHASE2, enrollment 61, lead sponsor Pfizer, countries United States.",
+      "report": "This Phase 2 study was designed to evaluate the safety and efficacy of 2 dose levels of CP-690,550 (15 mg twice daily and 30 mg twice) against tacrolimus, in combination with basiliximab induction, mycophenolate mofetil and corticosteroids, in kidney transplan...",
       "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：clinical registry。登记状态和设计字段不能直接证明疗效或安全性。",
       "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
     },

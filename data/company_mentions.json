@@ -1,68 +1,87 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_mentions",
-  "asOfDate": "2026-12-01",
+  "asOfDate": "2026-12-02",
   "mentions": [
     {
-      "id": "mention-clinicaltrials-fdb07608b5288dd5",
-      "observedName": "Innostellar Biotherapeutics Co.,Ltd",
-      "normalizedName": "innostellar biotherapeutics",
+      "id": "mention-clinicaltrials-23cac542e80ade90",
+      "observedName": "Millennium Pharmaceuticals, Inc.",
+      "normalizedName": "millennium pharmaceuticals",
       "sourceType": "ClinicalTrials",
       "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT06196840",
-      "sourceDate": "2026-03-06",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06196840",
+      "sourceRole": "collaborator",
+      "sourceRecordId": "NCT01919086",
+      "sourceDate": "2026-03-02",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT01919086",
       "knownCompanyIds": [],
       "identifiers": {},
       "biotechHints": [
         "Clinical Trials",
-        "Gene Therapy",
-        "Genetic Medicine",
+        "临床试验"
+      ],
+      "activitySignals": [
+        "phased_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "Response Adapted Therapy With Bortezomib/Dexamethasone Followed by Addition of Lenalidomide in Non Responders as Initial Treatment for Patients With Multiple Myeloma"
+    },
+    {
+      "id": "mention-clinicaltrials-63f3431ad63eda36",
+      "observedName": "Beam Therapeutics Inc.",
+      "normalizedName": "beam therapeutics",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT05456880",
+      "sourceDate": "2025-12-16",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05456880",
+      "knownCompanyIds": [
+        "beam-therapeutics"
+      ],
+      "identifiers": {},
+      "biotechHints": [
+        "Cell Therapy",
+        "Clinical Trials",
+        "Oncology",
         "Recruiting",
-        "中国",
         "临床试验",
-        "基因治疗",
-        "基因编辑"
+        "细胞治疗",
+        "肿瘤"
       ],
       "activitySignals": [
         "active_trial",
         "phased_trial",
         "trial_intervention"
       ],
-      "contextTitle": "Safety and Efficacy of LX102 Gene Therapy in Patients With Neovascular Age-related Macular Degeneration (nAMD) (VENUS)"
+      "contextTitle": "BEACON: A Study Evaluating the Safety and Efficacy of BEAM-101 in Patients With Severe Sickle Cell Disease"
     },
     {
-      "id": "mention-clinicaltrials-ff2c01d3f0db047d",
-      "observedName": "Boston Intelligent Medical Research Center, Shenzhen United Scheme Technology Co., Ltd.",
-      "normalizedName": "boston intelligent medical research center shenzhen united scheme technology",
+      "id": "mention-clinicaltrials-f4d4218e2dd8ce99",
+      "observedName": "BreakBio Corp",
+      "normalizedName": "breakbio",
       "sourceType": "ClinicalTrials",
       "sourceName": "ClinicalTrials.gov",
       "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT07855848",
-      "sourceDate": "2026-10-02",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07855848",
+      "sourceRecordId": "NCT07762703",
+      "sourceDate": "2026-08-19",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07762703",
       "knownCompanyIds": [],
       "identifiers": {},
       "biotechHints": [
-        "Biomarkers",
         "Clinical Trials",
-        "Healthcare AI",
-        "Longevity",
-        "Medical AI",
+        "Oncology",
+        "Precision Oncology",
         "Recruiting",
-        "biomarker",
-        "中国",
-        "临床决策支持",
         "临床试验",
-        "医疗 AI",
-        "衰老"
+        "乳腺癌",
+        "肿瘤"
       ],
       "activitySignals": [
         "active_trial",
+        "phased_trial",
         "trial_intervention"
       ],
-      "contextTitle": "AI-Assisted Precision Hyperbaric Oxygen Therapy Based on Dynamic BIS-EEG Feedback for Patients With Disorders of Consciousness"
+      "contextTitle": "Combination Immunotherapy Treatment for Locally Advanced Unresectable or Metastatic, PD-L1 Negative (CPS<10), gBRCA Negative, Triple Negative Breast Cancer Including BreakVax ImmunoTreatment (Designed and Manufactured Per Patient), Chemotherapy and Anti PD-1 Therapy"
     },
     {
       "id": "mention-csi-08169a02bbcfe599",
