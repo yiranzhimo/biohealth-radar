@@ -5947,13 +5947,13 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-arvinas-official-7a4d088dc241",
+      "id": "evidence-company-arvinas-official-70d213ed5408",
       "signalId": null,
       "companyIds": [
         "arvinas"
       ],
-      "publishedAt": "2026-12-01",
-      "snapshotDate": "2026-12-01",
+      "publishedAt": "2026-12-03",
+      "snapshotDate": "2026-12-03",
       "title": "Targeted Protein Degradation Therapeutics | Arvinas",
       "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
@@ -5971,7 +5971,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 7a4d088dc24151f167458f45e1991901ebe326a8d37f468abdef02c235ef2f36.",
+      "fact": "The official page was captured with normalized-content hash 70d213ed540861b89f7a1584dc584198627a960d4dc3b2fc3a871c74ba75de09.",
       "report": "公司官方页面表述：Arvinas 是一家临床阶段的生物技术公司，在靶向蛋白降解治疗领域处于领先地位。",
       "reportOriginal": "Arvinas is a clinical-stage biotechnology company leading the way in targeted protein degradation therapeutics.",
       "reportCn": "Arvinas 是一家临床阶段的生物技术公司，在靶向蛋白降解治疗领域处于领先地位。",
@@ -5984,7 +5984,7 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "7a4d088dc24151f167458f45e1991901ebe326a8d37f468abdef02c235ef2f36",
+      "contentHash": "70d213ed540861b89f7a1584dc584198627a960d4dc3b2fc3a871c74ba75de09",
       "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
@@ -25126,7 +25126,7 @@
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "c644ef5800889c16ce5a108d1d3410762d0b2b5e9b236f74a57b56b8bab3ff56",
-      "changeType": "new",
+      "changeType": "unchanged",
       "lastCheckStatus": "success",
       "excerpts": [
         "This company's Exchange Act registration has been revoked",
@@ -49792,15 +49792,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-crispr-therapeutics-official-8243b33a01de",
+      "id": "evidence-company-crispr-therapeutics-official-0792c878cc6b",
       "signalId": null,
       "companyIds": [
         "crispr-therapeutics"
       ],
-      "publishedAt": "2026-11-11",
-      "snapshotDate": "2026-11-11",
+      "publishedAt": "2026-12-03",
+      "snapshotDate": "2026-12-03",
       "title": "Home | CRISPR Therapeutics",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "CRISPR Therapeutics — Official Website",
@@ -49816,35 +49816,37 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 8243b33a01de38b12eb61b3cb56e85ac349a92f39233299a94bc0c5ed0aa748c.",
-      "report": "公司官方页面表述：CASGEVY™（exagamglogene autotemcel）是一种源于公司与 Vertex Pharmaceuticals Incorporated 合作的 CRISPR/Cas9 基因编辑疗法；该疗法已在部分国家获批，用于某些符合条件的镰状细胞病或输血依赖型 β 地中海贫血患者。",
-      "reportOriginal": "CASGEVY™ (exagamglogene autotemcel), a CRISPR/Cas9 gene-edited therapy arising out of our collaboration with Vertex Pharmaceuticals Incorporated, is approved in some countries for certain eligible patients with sickle cell disease or transfusion-dependent beta thalassemia.",
-      "reportCn": "CASGEVY™（exagamglogene autotemcel）是一种源于公司与 Vertex Pharmaceuticals Incorporated 合作的 CRISPR/Cas9 基因编辑疗法；该疗法已在部分国家获批，用于某些符合条件的镰状细胞病或输血依赖型 β 地中海贫血患者。",
+      "fact": "The official page was captured with normalized-content hash 0792c878cc6b6eeb01e1cec355618f046bf62c08433d34bc30ccf5b80830f45b.",
+      "report": "公司官方页面表述：我们正在推动一个涵盖下一代基因编辑、siRNA和细胞疗法的广泛平台",
+      "reportOriginal": "We are advancing a broad platform spanning next-generation gene editing, siRNA, and cell therapy",
+      "reportCn": "我们正在推动一个涵盖下一代基因编辑、siRNA和细胞疗法的广泛平台",
       "translation": {
         "status": "translated",
-        "provider": "manual_bootstrap",
-        "model": null,
-        "translatedAt": "2026-08-10T12:30:00+00:00",
-        "sourceTextHash": "c35bea6c74ac0e7ce744506487958fd5a32e58a4c89967f2d6252747bbfa3011"
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "translatedAt": "2026-12-03T04:12:30+00:00",
+        "sourceTextHash": "65691bc8f8fa407d9a5e7abde5edead0f38eaacd13d14ccb0932add8e324f051"
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "8243b33a01de38b12eb61b3cb56e85ac349a92f39233299a94bc0c5ed0aa748c",
-      "changeType": "unchanged",
+      "contentHash": "0792c878cc6b6eeb01e1cec355618f046bf62c08433d34bc30ccf5b80830f45b",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
+        "We are advancing a broad platform spanning next-generation gene editing, siRNA, and cell therapy",
         "CASGEVY™ (exagamglogene autotemcel), a CRISPR/Cas9 gene-edited therapy arising out of our collaboration with Vertex Pharmaceuticals Incorporated, is approved in some countries for certain eligible patients with sickle cell disease or transfusion-dependent beta thalassemia.",
         "CRISPR Therapeutics Corporate Presentation",
-        "Creating the next generation of cell therapies for cancer enabled by gene editing.",
-        "Broadening the applications of stem cells through gene editing."
+        "First approved gene-edited therapy for eligible patients with sickle cell disease (SCD) or transfusion-dependent beta thalassemia (TDT)"
       ],
       "businessExcerpts": [
-        "View our corporate presentation to learn more about our company.",
-        "We are pioneers of the CRISPR technology and at the forefront of what’s next"
+        "We are advancing a broad platform spanning next-generation gene editing, siRNA, and cell therapy",
+        "View our corporate presentation to learn more about our company."
       ],
       "productExcerpts": [
+        "We are advancing a broad platform spanning next-generation gene editing, siRNA, and cell therapy",
         "CASGEVY™ (exagamglogene autotemcel), a CRISPR/Cas9 gene-edited therapy arising out of our collaboration with Vertex Pharmaceuticals Incorporated, is approved in some countries for certain eligible patients with sickle cell disease or transfusion-dependent beta thalassemia.",
-        "First-Ever Approved CRISPR-Based Therapy"
+        "First approved gene-edited therapy for eligible patients with sickle cell disease (SCD) or transfusion-dependent beta thalassemia (TDT)",
+        "Precise gene correction for rare diseases with our SyNTase™ editing platform"
       ],
       "planExcerpts": []
     },
@@ -51309,15 +51311,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-moderna-official-7e5ab9d83d12",
+      "id": "evidence-company-moderna-official-11dfe5836589",
       "signalId": null,
       "companyIds": [
         "moderna"
       ],
-      "publishedAt": "2026-11-30",
-      "snapshotDate": "2026-11-30",
+      "publishedAt": "2026-12-03",
+      "snapshotDate": "2026-12-03",
       "title": "Pioneering mRNA technology - Moderna",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Moderna — Official Website",
@@ -51333,7 +51335,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 7e5ab9d83d127de429737593c275303ffba0e9c16ac5893d00663eb495e05b8a.",
+      "fact": "The official page was captured with normalized-content hash 11dfe583658904780b1ab1f9e24479e34862737048b7e6f857bf3367b558e000.",
       "report": "公司官方页面表述：了解 Moderna 如何改变医学世界。查看职业机会、产品管线和媒体资料，并进一步认识 Moderna。",
       "reportOriginal": "Learn how we’re changing the world of medicine. Discover career opportunities, our product pipeline, and browse media resources. Meet Moderna.",
       "reportCn": "了解 Moderna 如何改变医学世界。查看职业机会、产品管线和媒体资料，并进一步认识 Moderna。",
@@ -51346,8 +51348,8 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "7e5ab9d83d127de429737593c275303ffba0e9c16ac5893d00663eb495e05b8a",
-      "changeType": "unchanged",
+      "contentHash": "11dfe583658904780b1ab1f9e24479e34862737048b7e6f857bf3367b558e000",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Moderna's mission is to deliver the greatest possible impact to people through mRNA medicines.",
@@ -51361,7 +51363,8 @@
       ],
       "productExcerpts": [
         "Our platform enables rapid design, research and testing of multiple mRNAs, within days.",
-        "Discover career opportunities, our product pipeline, and browse media resources."
+        "Discover career opportunities, our product pipeline, and browse media resources.",
+        "Technical Program Manager, Cybersecurity Remediation"
       ],
       "planExcerpts": []
     },
@@ -51811,15 +51814,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-nykode-therapeutics-official-95601ba903b7",
+      "id": "evidence-company-nykode-therapeutics-official-60322135905e",
       "signalId": null,
       "companyIds": [
         "nykode-therapeutics"
       ],
-      "publishedAt": "2026-11-23",
-      "snapshotDate": "2026-11-23",
+      "publishedAt": "2026-12-03",
+      "snapshotDate": "2026-12-03",
       "title": "Home - Nykode",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Nykode Therapeutics — Official Website",
@@ -51835,7 +51838,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 95601ba903b771ab2b786d9a31f781d8c093101e59cb9f0d64f0a1bdc10dfd94.",
+      "fact": "The official page was captured with normalized-content hash 60322135905e12b2b030daed978d57cb902a34be723063a503e8f2faf836a952.",
       "report": "公司官方页面表述：Nykode Therapeutics平台围绕Vaccibody分子构建：一种面向医学未来的免疫治疗平台。",
       "reportOriginal": "The Nykode Therapeutics platform is built around the Vaccibody molecule: An immunotherapy platform for the future of medicine.",
       "reportCn": "Nykode Therapeutics平台围绕Vaccibody分子构建：一种面向医学未来的免疫治疗平台。",
@@ -51848,14 +51851,14 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "95601ba903b771ab2b786d9a31f781d8c093101e59cb9f0d64f0a1bdc10dfd94",
-      "changeType": "unchanged",
+      "contentHash": "60322135905e12b2b030daed978d57cb902a34be723063a503e8f2faf836a952",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Nykode Therapeutics to Showcase APC-Targeted DNA Vaccine Platform at ...",
         "The Nykode Therapeutics platform is built around the Vaccibody molecule: An immunotherapy platform for the future of medicine.",
         "The Nykode Therapeutics platform is built around the Vaccibody molecule.",
-        "Nykode Therapeutics reports Q3 2026 Financial Results"
+        "Nykode Therapeutics – update on tax case"
       ],
       "businessExcerpts": [],
       "productExcerpts": [
@@ -51926,15 +51929,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-oxford-nanopore-official-14974e8aab11",
+      "id": "evidence-company-oxford-nanopore-official-9b42b9aaa47e",
       "signalId": null,
       "companyIds": [
         "oxford-nanopore"
       ],
-      "publishedAt": "2026-11-30",
-      "snapshotDate": "2026-11-30",
+      "publishedAt": "2026-12-03",
+      "snapshotDate": "2026-12-03",
       "title": "Welcome to Oxford Nanopore Technologies",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Oxford Nanopore Technologies — Official Website",
@@ -51950,7 +51953,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 14974e8aab1181fd285faa7b4b72b28f6c9378712459d38ebd9dcb17946b1495.",
+      "fact": "The official page was captured with normalized-content hash 9b42b9aaa47e8d39ee96597bb4b890554171113dc92ec24f501a889e97c6fbae.",
       "report": "公司官方页面表述：发现新一代分子感知技术，提供从短到超长的天然 DNA 和 RNA 测序。",
       "reportOriginal": "Discover a new generation of molecular sensing technology which offers short to ultra-long native DNA and RNA reads.",
       "reportCn": "发现新一代分子感知技术，提供从短到超长的天然 DNA 和 RNA 测序。",
@@ -51963,8 +51966,8 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "14974e8aab1181fd285faa7b4b72b28f6c9378712459d38ebd9dcb17946b1495",
-      "changeType": "unchanged",
+      "contentHash": "9b42b9aaa47e8d39ee96597bb4b890554171113dc92ec24f501a889e97c6fbae",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Oxford Nanopore Technologies products are RUO.",

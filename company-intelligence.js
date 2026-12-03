@@ -14522,7 +14522,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "We are a biotechnology company that developed the first FDA-approved PROTAC, a type of heterobifunctional protein degrader therapy, and are advancing targeted protein degradation therapeutics in neurology and oncology.",
             "text": "We are a biotechnology company that developed the first FDA-approved PROTAC, a type of heterobifunctional protein degrader therapy, and are advancing targeted protein degradation therapeutics in neurology and oncology.",
-            "evidenceId": "evidence-company-arvinas-official-7a4d088dc241",
+            "evidenceId": "evidence-company-arvinas-official-70d213ed5408",
             "sourceUrl": "https://www.arvinas.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -14530,7 +14530,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "With multiple products in development, we are exploring how PROTAC protein degraders bridge our preclinical platform into the clinic.",
             "text": "With multiple products in development, we are exploring how PROTAC protein degraders bridge our preclinical platform into the clinic.",
-            "evidenceId": "evidence-company-arvinas-official-7a4d088dc241",
+            "evidenceId": "evidence-company-arvinas-official-70d213ed5408",
             "sourceUrl": "https://www.arvinas.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -14538,7 +14538,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Our Mission is to improve the lives of patients with serious diseases by pioneering therapies created with our revolutionary PROTAC protein degradation platform.",
             "text": "Our Mission is to improve the lives of patients with serious diseases by pioneering therapies created with our revolutionary PROTAC protein degradation platform.",
-            "evidenceId": "evidence-company-arvinas-official-7a4d088dc241",
+            "evidenceId": "evidence-company-arvinas-official-70d213ed5408",
             "sourceUrl": "https://www.arvinas.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -14546,7 +14546,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Partnerships are a Pivotal Part of Our Process We partner with leading drug companies, academic experts, and innovative partners to further broaden and accelerate our clinical programs.",
             "text": "Partnerships are a Pivotal Part of Our Process We partner with leading drug companies, academic experts, and innovative partners to further broaden and accelerate our clinical programs.",
-            "evidenceId": "evidence-company-arvinas-official-7a4d088dc241",
+            "evidenceId": "evidence-company-arvinas-official-70d213ed5408",
             "sourceUrl": "https://www.arvinas.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -14554,7 +14554,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Arvinas is a clinical-stage biotechnology company leading the way in targeted protein degradation therapeutics.",
             "text": "Arvinas 是一家临床阶段的生物技术公司，在靶向蛋白降解治疗领域处于领先地位。",
-            "evidenceId": "evidence-company-arvinas-official-7a4d088dc241",
+            "evidenceId": "evidence-company-arvinas-official-70d213ed5408",
             "sourceUrl": "https://www.arvinas.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -14570,7 +14570,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-arvinas-official-7a4d088dc241",
+          "evidence-company-arvinas-official-70d213ed5408",
           "evidence-company-arvinas-investor_relations-d3181f2759ac",
           "evidence-company-arvinas-pipeline-f3abb305f229",
           "evidence-sec-0001655759-000162828026069464",
@@ -14593,14 +14593,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "observedMoves": [
           {
-            "id": "event-evidence-company-arvinas-official-7a4d088dc241",
-            "date": "2026-12-01",
+            "id": "event-evidence-company-arvinas-official-70d213ed5408",
+            "date": "2026-12-03",
             "title": "Targeted Protein Degradation Therapeutics | Arvinas",
             "eventType": "Official Source Update",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
-            "evidenceId": "evidence-company-arvinas-official-7a4d088dc241",
+            "evidenceId": "evidence-company-arvinas-official-70d213ed5408",
             "sourceUrl": "https://www.arvinas.com/"
           },
           {
@@ -14661,7 +14661,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "Company": 3,
           "Filing": 2
         },
-        "lastEvidenceDate": "2026-12-01",
+        "lastEvidenceDate": "2026-12-03",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -14671,14 +14671,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
       },
       "recentEvents": [
         {
-          "id": "event-evidence-company-arvinas-official-7a4d088dc241",
-          "date": "2026-12-01",
+          "id": "event-evidence-company-arvinas-official-70d213ed5408",
+          "date": "2026-12-03",
           "title": "Targeted Protein Degradation Therapeutics | Arvinas",
           "eventType": "Official Source Update",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-company-arvinas-official-7a4d088dc241",
+          "evidenceId": "evidence-company-arvinas-official-70d213ed5408",
           "sourceUrl": "https://www.arvinas.com/"
         },
         {
@@ -35940,54 +35940,54 @@ window.BHR_COMPANY_INTELLIGENCE = {
       "currentBusiness": {
         "status": "company_reported",
         "summaryType": "Report",
-        "summary": "公司官方页面表述：CRISPR Therapeutics 投资者关系网站面向股东、潜在投资者和金融分析师提供公司业务信息。；公司官方页面表述：CASGEVY™（exagamglogene autotemcel）是一种源于公司与 Vertex Pharmaceuticals Incorporated 合作的 CRISPR/Cas9 基因编辑疗法；该疗法已在部分国家获批，用于某些符合条件的镰状细胞病或输血依赖型 β 地中海贫血患者。",
-        "summaryOriginal": "The Investor Relations website contains information about CRISPR Therapeutics's business for stockholders, potential investors, and financial analysts. CASGEVY™ (exagamglogene autotemcel), a CRISPR/Cas9 gene-edited therapy arising out of our collaboration with Vertex Pharmaceuticals Incorporated, is approved in some countries for certain eligible patients with sickle cell disease or transfusion-dependent beta thalassemia.",
+        "summary": "公司官方页面表述：我们正在推动一个涵盖下一代基因编辑、siRNA和细胞疗法的广泛平台；公司官方页面表述：CRISPR Therapeutics 投资者关系网站面向股东、潜在投资者和金融分析师提供公司业务信息。",
+        "summaryOriginal": "We are advancing a broad platform spanning next-generation gene editing, siRNA, and cell therapy The Investor Relations website contains information about CRISPR Therapeutics's business for stockholders, potential investors, and financial analysts.",
         "translationStatus": "translated",
         "businessModel": [],
         "commercialProducts": [
           {
+            "textOriginal": "We are advancing a broad platform spanning next-generation gene editing, siRNA, and cell therapy",
+            "text": "我们正在推动一个涵盖下一代基因编辑、siRNA和细胞疗法的广泛平台",
+            "evidenceId": "evidence-company-crispr-therapeutics-official-0792c878cc6b",
+            "sourceUrl": "https://crisprtx.com/",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "CASGEVY™ (exagamglogene autotemcel), a CRISPR/Cas9 gene-edited therapy arising out of our collaboration with Vertex Pharmaceuticals Incorporated, is approved in some countries for certain eligible patients with sickle cell disease or transfusion-dependent beta thalassemia.",
+            "text": "CASGEVY™（exagamglogene autotemcel）是一种源于公司与 Vertex Pharmaceuticals Incorporated 合作的 CRISPR/Cas9 基因编辑疗法；该疗法已在部分国家获批，用于某些符合条件的镰状细胞病或输血依赖型 β 地中海贫血患者。",
+            "evidenceId": "evidence-company-crispr-therapeutics-official-0792c878cc6b",
+            "sourceUrl": "https://crisprtx.com/",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "First approved gene-edited therapy for eligible patients with sickle cell disease (SCD) or transfusion-dependent beta thalassemia (TDT)",
+            "text": "First approved gene-edited therapy for eligible patients with sickle cell disease (SCD) or transfusion-dependent beta thalassemia (TDT)",
+            "evidenceId": "evidence-company-crispr-therapeutics-official-0792c878cc6b",
+            "sourceUrl": "https://crisprtx.com/",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "Precise gene correction for rare diseases with our SyNTase™ editing platform",
+            "text": "Precise gene correction for rare diseases with our SyNTase™ editing platform",
+            "evidenceId": "evidence-company-crispr-therapeutics-official-0792c878cc6b",
+            "sourceUrl": "https://crisprtx.com/",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "CRISPR Therapeutics Corporate Presentation",
+            "text": "CRISPR Therapeutics Corporate Presentation",
+            "evidenceId": "evidence-company-crispr-therapeutics-official-0792c878cc6b",
+            "sourceUrl": "https://crisprtx.com/",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
             "textOriginal": "2018 Annual Meeting of The Society for Immunotherapy of Cancer (SITC) Poster: CRISPR/Cas9 Enables the Efficient Production of Allogeneic CAR-T Cells Engineered to Contain Multiple Genome Edits to Enhance Therapeutic T Cell Function",
             "text": "2018 Annual Meeting of The Society for Immunotherapy of Cancer (SITC) Poster: CRISPR/Cas9 Enables the Efficient Production of Allogeneic CAR-T Cells Engineered to Contain Multiple Genome Edits to Enhance Therapeutic T Cell Function",
-            "evidenceId": "evidence-company-crispr-therapeutics-investor_relations-aa53cee949d8",
-            "sourceUrl": "https://ir.crisprtx.com/",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
-            "textOriginal": "2018 American Society of Gene & Cell Therapy (ASGCT) Annual Meeting Poster: Allogeneic CAR-T Cells with Multiple Therapeutically Favorable Edits Can Be Created Efficiently Using CRISPR/Cas9",
-            "text": "2018 American Society of Gene & Cell Therapy (ASGCT) Annual Meeting Poster: Allogeneic CAR-T Cells with Multiple Therapeutically Favorable Edits Can Be Created Efficiently Using CRISPR/Cas9",
-            "evidenceId": "evidence-company-crispr-therapeutics-investor_relations-aa53cee949d8",
-            "sourceUrl": "https://ir.crisprtx.com/",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
-            "textOriginal": "2018 Annual Meeting of The American Society of Hematology (ASH) Poster: Preclinical Development of CTX120, an Allogeneic CAR-T Cell Product Candidate Targeting BCMA",
-            "text": "2018 Annual Meeting of The American Society of Hematology (ASH) Poster: Preclinical Development of CTX120, an Allogeneic CAR-T Cell Product Candidate Targeting BCMA",
-            "evidenceId": "evidence-company-crispr-therapeutics-investor_relations-aa53cee949d8",
-            "sourceUrl": "https://ir.crisprtx.com/",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
-            "textOriginal": "2020 ASGCT Annual Meeting Poster: Insertion of Short Double-Stranded Oligonucleotides Using CRISPR/Cas9 as a Therapeutic Approach for Glycogen Storage Disease Type 1a",
-            "text": "2020 ASGCT Annual Meeting Poster: Insertion of Short Double-Stranded Oligonucleotides Using CRISPR/Cas9 as a Therapeutic Approach for Glycogen Storage Disease Type 1a",
-            "evidenceId": "evidence-company-crispr-therapeutics-investor_relations-aa53cee949d8",
-            "sourceUrl": "https://ir.crisprtx.com/",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
-            "textOriginal": "The Investor Relations website contains information about CRISPR Therapeutics's business for stockholders, potential investors, and financial analysts.",
-            "text": "CRISPR Therapeutics 投资者关系网站面向股东、潜在投资者和金融分析师提供公司业务信息。",
-            "evidenceId": "evidence-company-crispr-therapeutics-investor_relations-aa53cee949d8",
-            "sourceUrl": "https://ir.crisprtx.com/",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
-            "textOriginal": "2020 AACR II Virtual Meeting Poster: Allogeneic CAR-T cell products containing 10 gene edits using CRISPR/Cas9 can retain full functionality in vivo and in vitro",
-            "text": "2020 AACR II Virtual Meeting Poster: Allogeneic CAR-T cell products containing 10 gene edits using CRISPR/Cas9 can retain full functionality in vivo and in vitro",
             "evidenceId": "evidence-company-crispr-therapeutics-investor_relations-aa53cee949d8",
             "sourceUrl": "https://ir.crisprtx.com/",
             "needsReview": true,
@@ -35996,8 +35996,8 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "programCandidateIds": [],
         "evidenceIds": [
+          "evidence-company-crispr-therapeutics-official-0792c878cc6b",
           "evidence-company-crispr-therapeutics-investor_relations-aa53cee949d8",
-          "evidence-company-crispr-therapeutics-official-8243b33a01de",
           "evidence-sec-0001674416-000119312526443665",
           "evidence-sec-0001674416-000119312526443644",
           "evidence-sec-0001674416-000119312526425243",
@@ -36008,6 +36008,17 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "reportedPlans": [],
         "observedMoves": [
           {
+            "id": "event-evidence-company-crispr-therapeutics-official-0792c878cc6b",
+            "date": "2026-12-03",
+            "title": "Home | CRISPR Therapeutics",
+            "eventType": "Official Source Update",
+            "sourceType": "Company",
+            "evidenceLevel": "Medium",
+            "needsReview": true,
+            "evidenceId": "evidence-company-crispr-therapeutics-official-0792c878cc6b",
+            "sourceUrl": "https://crisprtx.com/"
+          },
+          {
             "id": "event-evidence-company-crispr-therapeutics-investor_relations-aa53cee949d8",
             "date": "2026-11-19",
             "title": "OVERVIEW | CRISPR Therapeutics",
@@ -36017,17 +36028,6 @@ window.BHR_COMPANY_INTELLIGENCE = {
             "needsReview": true,
             "evidenceId": "evidence-company-crispr-therapeutics-investor_relations-aa53cee949d8",
             "sourceUrl": "https://ir.crisprtx.com/"
-          },
-          {
-            "id": "event-evidence-company-crispr-therapeutics-official-8243b33a01de",
-            "date": "2026-11-11",
-            "title": "Home | CRISPR Therapeutics",
-            "eventType": "Official Source Snapshot",
-            "sourceType": "Company",
-            "evidenceLevel": "Medium",
-            "needsReview": true,
-            "evidenceId": "evidence-company-crispr-therapeutics-official-8243b33a01de",
-            "sourceUrl": "https://crisprtx.com/"
           },
           {
             "id": "event-sec-0001674416-000119312526443665",
@@ -36076,7 +36076,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "Company": 3,
           "Filing": 3
         },
-        "lastEvidenceDate": "2026-11-19",
+        "lastEvidenceDate": "2026-12-03",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -36085,6 +36085,17 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ]
       },
       "recentEvents": [
+        {
+          "id": "event-evidence-company-crispr-therapeutics-official-0792c878cc6b",
+          "date": "2026-12-03",
+          "title": "Home | CRISPR Therapeutics",
+          "eventType": "Official Source Update",
+          "sourceType": "Company",
+          "evidenceLevel": "Medium",
+          "needsReview": true,
+          "evidenceId": "evidence-company-crispr-therapeutics-official-0792c878cc6b",
+          "sourceUrl": "https://crisprtx.com/"
+        },
         {
           "id": "event-evidence-company-crispr-therapeutics-investor_relations-aa53cee949d8",
           "date": "2026-11-19",
@@ -36095,17 +36106,6 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "needsReview": true,
           "evidenceId": "evidence-company-crispr-therapeutics-investor_relations-aa53cee949d8",
           "sourceUrl": "https://ir.crisprtx.com/"
-        },
-        {
-          "id": "event-evidence-company-crispr-therapeutics-official-8243b33a01de",
-          "date": "2026-11-11",
-          "title": "Home | CRISPR Therapeutics",
-          "eventType": "Official Source Snapshot",
-          "sourceType": "Company",
-          "evidenceLevel": "Medium",
-          "needsReview": true,
-          "evidenceId": "evidence-company-crispr-therapeutics-official-8243b33a01de",
-          "sourceUrl": "https://crisprtx.com/"
         },
         {
           "id": "event-sec-0001674416-000119312526443665",
@@ -56841,7 +56841,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Our platform enables rapid design, research and testing of multiple mRNAs, within days.",
             "text": "Our platform enables rapid design, research and testing of multiple mRNAs, within days.",
-            "evidenceId": "evidence-company-moderna-official-7e5ab9d83d12",
+            "evidenceId": "evidence-company-moderna-official-11dfe5836589",
             "sourceUrl": "https://www.modernatx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -56849,7 +56849,15 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Discover career opportunities, our product pipeline, and browse media resources.",
             "text": "Discover career opportunities, our product pipeline, and browse media resources.",
-            "evidenceId": "evidence-company-moderna-official-7e5ab9d83d12",
+            "evidenceId": "evidence-company-moderna-official-11dfe5836589",
+            "sourceUrl": "https://www.modernatx.com/",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "Technical Program Manager, Cybersecurity Remediation",
+            "text": "Technical Program Manager, Cybersecurity Remediation",
+            "evidenceId": "evidence-company-moderna-official-11dfe5836589",
             "sourceUrl": "https://www.modernatx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -56857,7 +56865,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Moderna's mission is to deliver the greatest possible impact to people through mRNA medicines.",
             "text": "Moderna's mission is to deliver the greatest possible impact to people through mRNA medicines.",
-            "evidenceId": "evidence-company-moderna-official-7e5ab9d83d12",
+            "evidenceId": "evidence-company-moderna-official-11dfe5836589",
             "sourceUrl": "https://www.modernatx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -56865,7 +56873,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "mRNA medicine contains no animal products or preservatives, making medicine accessible for as many people as possible.",
             "text": "mRNA medicine contains no animal products or preservatives, making medicine accessible for as many people as possible.",
-            "evidenceId": "evidence-company-moderna-official-7e5ab9d83d12",
+            "evidenceId": "evidence-company-moderna-official-11dfe5836589",
             "sourceUrl": "https://www.modernatx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -56877,19 +56885,11 @@ window.BHR_COMPANY_INTELLIGENCE = {
             "sourceUrl": "https://www.modernatx.com/research/product-pipeline",
             "needsReview": true,
             "claimType": "Report"
-          },
-          {
-            "textOriginal": "Track the development of Moderna’s mRNA medicines.",
-            "text": "Track the development of Moderna’s mRNA medicines.",
-            "evidenceId": "evidence-company-moderna-pipeline-a55d2060f5cb",
-            "sourceUrl": "https://www.modernatx.com/research/product-pipeline",
-            "needsReview": true,
-            "claimType": "Report"
           }
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-moderna-official-7e5ab9d83d12",
+          "evidence-company-moderna-official-11dfe5836589",
           "evidence-sec-0001682852-000168285226000208",
           "evidence-sec-0001682852-000168285226000205",
           "evidence-company-moderna-pipeline-a55d2060f5cb",
@@ -56904,14 +56904,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "reportedPlans": [],
         "observedMoves": [
           {
-            "id": "event-evidence-company-moderna-official-7e5ab9d83d12",
-            "date": "2026-11-30",
+            "id": "event-evidence-company-moderna-official-11dfe5836589",
+            "date": "2026-12-03",
             "title": "Pioneering mRNA technology - Moderna",
-            "eventType": "Official Source Snapshot",
+            "eventType": "Official Source Update",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
-            "evidenceId": "evidence-company-moderna-official-7e5ab9d83d12",
+            "evidenceId": "evidence-company-moderna-official-11dfe5836589",
             "sourceUrl": "https://www.modernatx.com/"
           },
           {
@@ -56971,7 +56971,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "Company": 3,
           "Filing": 6
         },
-        "lastEvidenceDate": "2026-11-30",
+        "lastEvidenceDate": "2026-12-03",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -56980,14 +56980,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
       },
       "recentEvents": [
         {
-          "id": "event-evidence-company-moderna-official-7e5ab9d83d12",
-          "date": "2026-11-30",
+          "id": "event-evidence-company-moderna-official-11dfe5836589",
+          "date": "2026-12-03",
           "title": "Pioneering mRNA technology - Moderna",
-          "eventType": "Official Source Snapshot",
+          "eventType": "Official Source Update",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-company-moderna-official-7e5ab9d83d12",
+          "evidenceId": "evidence-company-moderna-official-11dfe5836589",
           "sourceUrl": "https://www.modernatx.com/"
         },
         {
@@ -59798,7 +59798,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Nykode Therapeutics to Showcase APC-Targeted DNA Vaccine Platform at ...",
             "text": "Nykode Therapeutics to Showcase APC-Targeted DNA Vaccine Platform at ...",
-            "evidenceId": "evidence-company-nykode-therapeutics-official-95601ba903b7",
+            "evidenceId": "evidence-company-nykode-therapeutics-official-60322135905e",
             "sourceUrl": "https://nykode.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59806,7 +59806,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "The Nykode Therapeutics platform is built around the Vaccibody molecule: An immunotherapy platform for the future of medicine.",
             "text": "Nykode Therapeutics平台围绕Vaccibody分子构建：一种面向医学未来的免疫治疗平台。",
-            "evidenceId": "evidence-company-nykode-therapeutics-official-95601ba903b7",
+            "evidenceId": "evidence-company-nykode-therapeutics-official-60322135905e",
             "sourceUrl": "https://nykode.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59814,7 +59814,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "The Nykode Therapeutics platform is built around the Vaccibody molecule.",
             "text": "The Nykode Therapeutics platform is built around the Vaccibody molecule.",
-            "evidenceId": "evidence-company-nykode-therapeutics-official-95601ba903b7",
+            "evidenceId": "evidence-company-nykode-therapeutics-official-60322135905e",
             "sourceUrl": "https://nykode.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59822,15 +59822,15 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "An immunotherapy platform that unlocks unlimited possibilities for the future of medicine",
             "text": "An immunotherapy platform that unlocks unlimited possibilities for the future of medicine",
-            "evidenceId": "evidence-company-nykode-therapeutics-official-95601ba903b7",
+            "evidenceId": "evidence-company-nykode-therapeutics-official-60322135905e",
             "sourceUrl": "https://nykode.com/",
             "needsReview": true,
             "claimType": "Report"
           },
           {
-            "textOriginal": "Nykode Therapeutics reports Q3 2026 Financial Results",
-            "text": "Nykode Therapeutics reports Q3 2026 Financial Results",
-            "evidenceId": "evidence-company-nykode-therapeutics-official-95601ba903b7",
+            "textOriginal": "Nykode Therapeutics – update on tax case",
+            "text": "Nykode Therapeutics – update on tax case",
+            "evidenceId": "evidence-company-nykode-therapeutics-official-60322135905e",
             "sourceUrl": "https://nykode.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59846,7 +59846,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-nykode-therapeutics-official-95601ba903b7",
+          "evidence-company-nykode-therapeutics-official-60322135905e",
           "evidence-company-nykode-therapeutics-pipeline-d5568715734e",
           "evidence-company-nykode-therapeutics-investor_relations-d8d12c464eb4"
         ]
@@ -59855,14 +59855,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "reportedPlans": [],
         "observedMoves": [
           {
-            "id": "event-evidence-company-nykode-therapeutics-official-95601ba903b7",
-            "date": "2026-11-23",
+            "id": "event-evidence-company-nykode-therapeutics-official-60322135905e",
+            "date": "2026-12-03",
             "title": "Home - Nykode",
-            "eventType": "Official Source Snapshot",
+            "eventType": "Official Source Update",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
-            "evidenceId": "evidence-company-nykode-therapeutics-official-95601ba903b7",
+            "evidenceId": "evidence-company-nykode-therapeutics-official-60322135905e",
             "sourceUrl": "https://nykode.com/"
           },
           {
@@ -59899,7 +59899,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "evidenceBySourceType": {
           "Company": 3
         },
-        "lastEvidenceDate": "2026-11-23",
+        "lastEvidenceDate": "2026-12-03",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -59908,14 +59908,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
       },
       "recentEvents": [
         {
-          "id": "event-evidence-company-nykode-therapeutics-official-95601ba903b7",
-          "date": "2026-11-23",
+          "id": "event-evidence-company-nykode-therapeutics-official-60322135905e",
+          "date": "2026-12-03",
           "title": "Home - Nykode",
-          "eventType": "Official Source Snapshot",
+          "eventType": "Official Source Update",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-company-nykode-therapeutics-official-95601ba903b7",
+          "evidenceId": "evidence-company-nykode-therapeutics-official-60322135905e",
           "sourceUrl": "https://nykode.com/"
         },
         {
@@ -61181,7 +61181,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Products labelled/branded as Oxford Nanopore Diagnostics may be RUO or may be regulated as in‐vitro diagnostic devices in some jurisdictions, please check individual product labelling.",
             "text": "Products labelled/branded as Oxford Nanopore Diagnostics may be RUO or may be regulated as in‐vitro diagnostic devices in some jurisdictions, please check individual product labelling.",
-            "evidenceId": "evidence-company-oxford-nanopore-official-14974e8aab11",
+            "evidenceId": "evidence-company-oxford-nanopore-official-9b42b9aaa47e",
             "sourceUrl": "https://nanoporetech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -61189,7 +61189,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Oxford Nanopore Technologies products are RUO.",
             "text": "Oxford Nanopore Technologies products are RUO.",
-            "evidenceId": "evidence-company-oxford-nanopore-official-14974e8aab11",
+            "evidenceId": "evidence-company-oxford-nanopore-official-9b42b9aaa47e",
             "sourceUrl": "https://nanoporetech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -61197,7 +61197,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Oxford Nanopore and National Initiative for RNA Biology and its Applications collaborate to advance large-scale direct RNA research",
             "text": "Oxford Nanopore and National Initiative for RNA Biology and its Applications collaborate to advance large-scale direct RNA research",
-            "evidenceId": "evidence-company-oxford-nanopore-official-14974e8aab11",
+            "evidenceId": "evidence-company-oxford-nanopore-official-9b42b9aaa47e",
             "sourceUrl": "https://nanoporetech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -61205,7 +61205,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Search Oxford Nanopore Technologies Which site do you wish to search in?",
             "text": "Search Oxford Nanopore Technologies Which site do you wish to search in?",
-            "evidenceId": "evidence-company-oxford-nanopore-official-14974e8aab11",
+            "evidenceId": "evidence-company-oxford-nanopore-official-9b42b9aaa47e",
             "sourceUrl": "https://nanoporetech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -61213,7 +61213,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Oxford Nanopore marks a decade of sequencing in space",
             "text": "Oxford Nanopore marks a decade of sequencing in space",
-            "evidenceId": "evidence-company-oxford-nanopore-official-14974e8aab11",
+            "evidenceId": "evidence-company-oxford-nanopore-official-9b42b9aaa47e",
             "sourceUrl": "https://nanoporetech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -61229,7 +61229,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-oxford-nanopore-official-14974e8aab11",
+          "evidence-company-oxford-nanopore-official-9b42b9aaa47e",
           "evidence-company-oxford-nanopore-pipeline-4b9be1e95e50"
         ]
       },
@@ -61237,14 +61237,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "reportedPlans": [],
         "observedMoves": [
           {
-            "id": "event-evidence-company-oxford-nanopore-official-14974e8aab11",
-            "date": "2026-11-30",
+            "id": "event-evidence-company-oxford-nanopore-official-9b42b9aaa47e",
+            "date": "2026-12-03",
             "title": "Welcome to Oxford Nanopore Technologies",
-            "eventType": "Official Source Snapshot",
+            "eventType": "Official Source Update",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
-            "evidenceId": "evidence-company-oxford-nanopore-official-14974e8aab11",
+            "evidenceId": "evidence-company-oxford-nanopore-official-9b42b9aaa47e",
             "sourceUrl": "https://nanoporetech.com/"
           },
           {
@@ -61270,7 +61270,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "evidenceBySourceType": {
           "Company": 2
         },
-        "lastEvidenceDate": "2026-11-30",
+        "lastEvidenceDate": "2026-12-03",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -61279,14 +61279,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
       },
       "recentEvents": [
         {
-          "id": "event-evidence-company-oxford-nanopore-official-14974e8aab11",
-          "date": "2026-11-30",
+          "id": "event-evidence-company-oxford-nanopore-official-9b42b9aaa47e",
+          "date": "2026-12-03",
           "title": "Welcome to Oxford Nanopore Technologies",
-          "eventType": "Official Source Snapshot",
+          "eventType": "Official Source Update",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-company-oxford-nanopore-official-14974e8aab11",
+          "evidenceId": "evidence-company-oxford-nanopore-official-9b42b9aaa47e",
           "sourceUrl": "https://nanoporetech.com/"
         },
         {
