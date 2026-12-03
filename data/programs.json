@@ -1,31 +1,6 @@
 {
   "schemaVersion": "1.0",
   "kind": "program_candidates",
-  "asOfDate": "2026-12-02",
-  "programs": [
-    {
-      "id": "program-candidate-beam-therapeutics-beam-101",
-      "companyId": "beam-therapeutics",
-      "name": "BEAM-101",
-      "verificationStatus": "candidate",
-      "relationship": "trial_intervention",
-      "ownershipVerified": false,
-      "trialIds": [
-        "NCT05456880"
-      ],
-      "indications": [
-        "Sickle Cell Disease"
-      ],
-      "phases": [
-        "PHASE1",
-        "PHASE2"
-      ],
-      "trialStatuses": [
-        "ACTIVE_NOT_RECRUITING"
-      ],
-      "evidenceUrls": [
-        "https://clinicaltrials.gov/study/NCT05456880"
-      ]
-    }
-  ]
+  "asOfDate": "2026-12-03",
+  "programs": []
 }

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-02T02:51:32.237654+00:00",
+  "capturedAt": "2026-12-03T07:39:44.369000+00:00",
   "source": "PubMed",
   "queries": [
     "(\"organoid\"[Title/Abstract] OR \"organoids\"[Title/Abstract] OR \"assembloid\"[Title/Abstract] OR \"organ-on-a-chip\"[Title/Abstract])",
@@ -10,148 +10,195 @@
     "(\"aging biomarker\"[Title/Abstract] OR \"longevity\"[Title/Abstract] OR \"geroscience\"[Title/Abstract])"
   ],
   "dateWindow": {
-    "start": "2025-12-02",
-    "end": "2026-12-02"
+    "start": "2025-12-03",
+    "end": "2026-12-03"
   },
   "pmids": [
-    "43118260",
-    "43118255",
-    "43117670",
-    "43117451",
-    "43117108",
-    "43116719",
+    "43126648",
+    "43126309",
+    "43124684",
+    "43123832",
+    "43123678",
+    "43123440",
+    "43123298",
+    "43122122",
     "43115049",
     "43088082",
     "43087944",
     "43079208",
-    "43076351",
-    "43061985",
-    "43117187",
-    "43115993",
-    "43114599",
-    "43112745",
-    "43109728",
-    "43109145",
-    "43115982",
-    "43115846",
-    "43115759",
-    "43115575",
-    "43115461",
-    "43115423"
+    "43125824",
+    "43125000",
+    "43124519",
+    "43124516",
+    "43124186",
+    "43124084",
+    "43126677",
+    "43126242",
+    "43125940",
+    "43125220",
+    "43124986",
+    "43126796"
   ],
   "records": [
     {
-      "pmid": "43118260",
-      "title": "D-alanine aminotransferase (Dat) promotes Staphylococcus aureus colonization fitness on human nasal respiratory epithelium.",
-      "abstract": "Nasal colonization by Staphylococcus aureus is an established risk factor for invasive infection, yet bacterial determinants promoting fitness on human nasal mucosa remain incompletely defined. To identify genes required for early colonization of human nasal respiratory epithelium, we colonized human nasal epithelial organoids differentiated at an air-liquid interface (HNO-ALI) with a high-density transposon (Tn) library of the methicillin-resistant USA300 strain LAC. TnSeq analysis identified 164 genes that met our threshold for candidate colonization fitness factors. Among these, genes involved in D-alanine biosynthesis and use were enriched, including two encoding the enzymes that separately synthesize D-alanine in S. aureus: alanine racemase 1 (alr1) and D-alanine aminotransferase (dat). Alr1 is the major producer of D-alanine in culture media. However, disruption of dat reduced colonization fitness in competition with the parental strain by ≥ 1,000 fold across 4 different strains from clonal complexes 8, 5, and 30. In competition with the parental strain during HNO-ALI colonization, a dat::Tn mutant was 34-fold less fit than an alr1::Tn mutant. Genetic complementation with single-copy dat expressed from its native operon promoter restored parental colonization levels. Supplementation with exogenous D-alanine or L-alanine also rescued the dat::Tn colonization defect, whereas D-glutamate did not, consistent with Dat primarily producing D-alanine on nasal mucos a. Additionally, only L-alanine (and not D-alanine) rescued the ∆alr1 colonization defect suggesting Alr1's primary fitness role on nasal epithelium is endogenous L-alanine production. Together, these new findings demonstrate that Dat is the major source of D-alanine during colonization of human nasal mucosa and is required for S. aureus fitness in this environment.",
-      "journal": "PLoS pathogens",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Department of Molecular Virology and Microbiology, Baylor College of Medicine, Houston, Texas, United States of America.",
-        "Alkek Center for Metagenomics and Microbiome Research, Baylor College of Medicine, Houston, Texas, United States of America.",
-        "Department of Microbiology, University of Tennessee, Knoxville, Tennessee, United States of America.",
-        "Division of Infectious Diseases, Texas Children's Hospital and Department of Pediatrics, Baylor College of Medicine, Houston, Texas, United States of America."
-      ],
-      "doi": "10.1371/journal.ppat.1014332",
-      "date": "2026-12-01",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43118260/"
-    },
-    {
-      "pmid": "43118255",
-      "title": "Regulation of FGF/MAPK signaling at the primary cilium base controls the proliferation-neurogenesis balance in human cerebellar organoids.",
-      "abstract": "The primary cilium acts as a specialized signaling compartment that coordinates multiple developmental pathways, yet its role in regulating signaling activity during human brain development remains poorly understood. Biallelic mutations in ciliary genes cause neurodevelopmental ciliopathies such as Joubert syndrome, which are characterized by cerebellar hypoplasia and dysplasia. Here, we generated human cerebellar organoids carrying null or patient-derived mutations in RPGRIP1L, a ciliary transition zone gene associated with Joubert syndrome, to investigate how ciliary dysfunction alters human cerebellar neurogenesis. While control organoids robustly express markers of cerebellar glutamatergic and GABAergic lineages including Purkinje cells, RPGRIP1L-deficient organoids display a consistent and severe reduction in Purkinje cell markers, accompanied by impaired neurogenesis and increased progenitor proliferation. These defects coincide with prolonged overactivation of the FGF/MAPK signaling pathway. We further show that the MAPK effector pMEK1/2 localizes at the base of primary cilia, where its levels are significantly increased in RPGRIP1L-deficient cerebellar progenitors. Pharmacological inhibition of FGF receptors reduces pMEK1/2 activation at cilia base and rescues both the proliferation-neurogenesis imbalance and Purkinje lineage defects, without restoring the underlying ciliary abnormalities. Together, our findings identify the primary cilium as a compartment that refines FGF/MAPK signaling in human cerebellar progenitors, and support a model in which RPGRIP1L restrains FGF pathway activity to promote neurogenesis. These results provide a mechanism linking ciliary dysfunction to altered cerebellar development and provide new insight into the developmental origin of cerebellar impairment in neurodevelopmental ciliopathies.",
-      "journal": "PLoS biology",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Sorbonne Université, CNRS, Inserm, Development, Adaptation and Aging, Dev2A, Paris, France.",
-        "Sorbonne Université, CNRS, Inserm, Institut de Biologie Paris Seine, IBPS, Paris, France.",
-        "Genomics and Development of Childhood Cancers Lab, Inserm U1330, Institut Curie, PSL University, SIREDO Oncology Center, Paris, France.",
-        "Department of Molecular Medicine, University of Pavia, Pavia, Italy.",
-        "Neurogenetics Research Center, IRCCS Mondino Foundation, Pavia, Italy."
-      ],
-      "doi": "10.1371/journal.pbio.3004133",
-      "date": "2026-12-01",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43118255/"
-    },
-    {
-      "pmid": "43117670",
-      "title": "How translational research may advance the treatment of pituitary adenomas.",
-      "abstract": "To synthesize the most clinically consequential translational advances in pituitary adenoma research and outline near-term priorities for translating these findings into clinical practice. Methods Narrative synthesis of recent translational advances in pituitary tumor research. Relevant recent research in pituitary tumors was reviewed and integrated across five translational pillars: patient-relevant experimental platforms (including organoid-like models), high-resolution tumor mapping (single-cell and spatial profiling), molecular stratification beyond lineage (transcriptome subclasses and alternative splicing), biomarkers with clinical intent (tissue and circulating readouts), and pathway-defined vulnerabilities in aggressive pituitary tumors and metastatic pituitary tumors. Patient-derived pituitary tumor organoids enabled functional drug-response testing, including assessment of tumor growth and hormone secretion. Single-cell and spatial profiling identified macrophage populations associated with bone invasion and immune remodeling during tumor progression. Transcriptomic classification identified prolactinoma and somatotropinoma subtypes associated with variable sensitivity to dopamine agonists and somatostatin analogs, while alternative splicing improved molecular classification. A multiomic study identified lineage-specific histomolecular signatures of aggressiveness and defined high-risk subsets of pituitary tumors. Recent findings indicate a shift toward clinical utility in pituitary adenoma research, candidate splicing-informed classification methods, decision-oriented biomarkers, and pathway-focused vulnerabilities. Prospective and harmonized cohorts are now essential for capturing incremental value beyond current predictors and enabling the development of rational, targeted therapeutic interventions.",
-      "journal": "Pituitary",
+      "pmid": "43126648",
+      "title": "A New Dimension in Alzheimer's Disease Modeling: 3D Cell Cultures as Emerging Platforms for Therapeutic Screening.",
+      "abstract": "Alzheimer's disease is a progressive neurodegenerative disease, resulting in dementia around the world. Despite decades of research, there are still limited effective therapeutic options available. Traditional 2D in vitro cell cultures and transgenic animal models have played crucial roles in the advancement of drug development; however, they fail to adequately mimic the human-specific pathophysiology associated with Alzheimer's disease, such as amyloid-beta accumulation, tau hyperphosphorylation, and neuroinflammatory responses, which contribute significantly to high rates of failure in drug development. In recent years, 3D in vitro platforms, including scaffold-based cultures, neurospheroids, brain organoids, and microfluidic organ-on-a-chip systems, have emerged as promising models as drug screening platforms for Alzheimer's disease. These platforms offer more realistic cytoarchitecture, cellular heterogeneity, and microenvironment of the human brain. Furthermore, they also facilitate long-term cultures, complex cell-cell interactions, and physiologically relevant drug responses. This review provides a critical overview of recent advances in 3D Alzheimer's disease modeling, with particular emphasis on the methodologies, cellular components, and platform-specific design strategies used to recapitulate key disease-associated phenotypes. It also discusses the current therapeutic landscape and summarizes how 3D platforms are increasingly being explored as supportive platforms for drug screening. Additionally, this review discusses how 3D methodologies can advance understanding of Alzheimer's disease and provide more physiologically relevant platforms for future therapeutic screening and evaluation.",
+      "journal": "The European journal of neuroscience",
       "publicationTypes": [
         "Journal Article",
         "Review"
       ],
       "affiliations": [
-        "Laboratório de Endocrinologia Celular E Molecular/LIM25, Disciplina de Endocrinologia, Faculdade de Medicina, Hospital das Clinicas HCFMUSP, Universidade de Sao Paulo, Av. Dr. Arnaldo, 455, 3° Andar, Sala 3105, Sao Paulo, SP, 01246-903, Brazil. rafael.loch@hc.fm.usp.br.",
-        "Instituto Do Câncer Do Estado de São Paulo (ICESP), Faculdade de Medicina da Universidade de São Paulo, São Paulo, Brazil. rafael.loch@hc.fm.usp.br.",
-        "Laboratório de Endocrinologia Celular E Molecular/LIM25, Disciplina de Endocrinologia, Faculdade de Medicina, Hospital das Clinicas HCFMUSP, Universidade de Sao Paulo, Av. Dr. Arnaldo, 455, 3° Andar, Sala 3105, Sao Paulo, SP, 01246-903, Brazil.",
-        "Centre for Endocrinology, William Harvey Research Institute, Barts and the London School of Medicine and Dentistry, Queen Mary University of London, London, UK."
+        "Stem Cell and Tissue Engineering Application and Research Center (ISUKOK), Istinye University, Istanbul, Turkey.",
+        "AdBioInk Biosystem Technology, Marmara Technopark (MARTEK), Kocaeli, Turkey.",
+        "Department of Biological Sciences, Khalifa University, Main Campus, Abu Dhabi, UAE.",
+        "Center for Biotechnology, Khalifa University, Main Campus, Abu Dhabi, UAE.",
+        "Functional Biomaterials Group, Khalifa University, San Campus, Abu Dhabi, UAE.",
+        "Biotechnology Center (BTC), Khalifa University, Abu Dhabi, UAE.",
+        "Department of Stem Cell and Tissue Engineering, Institute of Graduate Education, Istinye University, Istanbul, Turkey.",
+        "Department of Analytical Chemistry, Faculty of Pharmacy, Istinye University, Istanbul, Turkey."
       ],
-      "doi": "10.1007/s11102-026-01798-z",
+      "doi": "10.1111/ejn.70768",
       "date": "2026-12-01",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43117670/"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126648/"
     },
     {
-      "pmid": "43117451",
-      "title": "Human Brain Organoid-Based Neuroimmune-Vascular Coculture Systems for Alzheimer's Disease Modeling: Engineering Strategies and Translational Challenges.",
-      "abstract": "Alzheimer's disease (AD) is a prevalent neurodegenerative disorder that significantly affects patients' quality of life. Its pathogenesis remains incompletely understood, and effective therapeutic options remain limited. Brain organoids are stem cell-derived three-dimensional models capable of partially recapitulating human brain architecture and function, providing valuable platforms for AD research. However, many conventional brain organoids incompletely represent the immune and vascular components of the brain microenvironment, limiting their ability to model complex multicellular interactions. Coculture strategies integrating immune cells and vascular components enable more physiologically relevant modeling of the neuroimmune-vascular interactions involved in AD pathogenesis. This review compares three major model types: immune-integrated brain organoids, vascularized brain organoids, and vascularized neuroimmune organoids. We summarize their construction strategies, functional characteristics, and applications in AD research. Current limitations include incomplete maturation, restricted perfusion, immune dysregulation, batch variability, and insufficient aging features. Future advances will require standardized quality control, optimized cellular integration, organoid-on-chip systems, and aging-relevant models. Neuroimmune-vascular coculture systems represent a promising bridge between simplified in vitro models and the human AD brain.",
-      "journal": "Stem cell reviews and reports",
+      "pmid": "43126309",
+      "title": "Colorectal Cancer Liver Metastasis: From Niche Formation to Precision Therapy.",
+      "abstract": "Colorectal cancer liver metastasis (CRLM) is the principal determinant of mortality in patients with colorectal cancer, as the liver receives the majority of the hematogenous metastasis through portal venous circulation. Metastatic colonization of the liver is not a passive event but an orchestrated, multistep process that begins long before tumor cells reach the liver: Primary tumor-derived exosomes, cytokines, and myeloid cells remodel the hepatic parenchyma into a permissive premetastatic niche that is characterized by vascular leakiness, immune suppression, and stromal activation. Once seeded, disseminated tumor cells co-opt Kupffer cells, hepatic stellate cells, cancer-associated fibroblasts, and liver sinusoidal endothelial cells to construct a self-sustaining metastatic niche that further tolerizes the local and systemic immune system, which partly explains the poor efficacy of immune checkpoint blockade in patients with liver metastases. Parallel advances in tumor genomics (RAS, BRAF, HER2, mismatch-repair status), liquid biopsy, and patient-derived organoid platforms have led to the translation of this mechanistic understanding into precision therapy, including KRAS G12C inhibitors, BRAF/MEK-directed regimens, HER2-targeted antibody‒drug conjugates, microsatellite instability-directed immunotherapy, and niche-directed strategies such as liver-directed radiotherapy, macrophage reprogramming, and gut microbiota modulation. This review synthesizes current knowledge of premetastatic and metastatic niche biology in CRLM and maps these mechanisms onto emerging precision oncology strategies, with the goal of highlighting unresolved questions that will shape the next generation of niche-informed therapeutics.",
+      "journal": "Cancer letters",
       "publicationTypes": [
         "Journal Article",
         "Review"
       ],
       "affiliations": [
-        "State Key Laboratory of Chinese Medicine Modernization, Tianjin University of Traditional Chinese Medicine, 10 Poyanghu Road, West Area, Tuanbo New Town, Jinghai District, Tianjin, 301617, P. R. China.",
-        "State Key Laboratory of Chinese Medicine Modernization, Tianjin University of Traditional Chinese Medicine, 10 Poyanghu Road, West Area, Tuanbo New Town, Jinghai District, Tianjin, 301617, P. R. China. zhujinqiang1860@163.com."
+        "Department of Pathology, Ohio State University, Columbus, OH, USA.",
+        "Department of Pathology, Ohio State University, Columbus, OH, USA; Comprehensive Cancer Center, Ohio State University, Columbus, OH, USA.",
+        "Department of Pathology, Ohio State University, Columbus, OH, USA; Comprehensive Cancer Center, Ohio State University, Columbus, OH, USA; Division of Medical Oncology, Department of Internal Medicine, Ohio State University, Columbus, OH, USA. Electronic address: Sujit.Basu@osumc.edu."
       ],
-      "doi": "10.1007/s12015-026-11276-5",
-      "date": "2026-12-01",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43117451/"
+      "doi": "10.1016/j.canlet.2026.219017",
+      "date": "2026-12-02",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126309/"
     },
     {
-      "pmid": "43117108",
-      "title": "Screening Environmental Toxicants for Neurodevelopmental Disorders Using a hPSC-Based Mitochondrial Redox Biosensor.",
-      "abstract": "Environmental chemical exposure during prenatal development significantly elevates the risk of neurodevelopmental disorders (NDDs), with mitochondrial oxidative stress representing a central convergent mechanism. However, existing screening platforms lack the genetic stability and developmental stage specificity required for systematic identification of neurotoxic hazards across human neural lineage progression. Here, we established a human pluripotent stem cell (hPSC)-based mitochondrial redox biosensor by CRISPR/Cas9-mediated targeted integration of the genetically encoded H2O2 probe mito-HyPer7 into the AAVS1 safe-harbor locus, ensuring stable expression across pluripotent, neurogenic, and neuronal stages. Using this platform, we screened 76 epidemiologically relevant industrial chemicals and identified reactive oxygen species-inducing toxicants (ROS-ITs) with lineage-stage-selective profiles across neural lineages. Neural progenitor cells (NPCs) exhibited the broadest sensitivity spectrum, revealing neurogenesis as a critical developmental window. Among the screened compounds, bisphenol G (BPG)─an emerging alternative in plastic production─displayed cross-stage toxicity surpassing that of bisphenol A (BPA). In three-dimensional cortical organoids, BPG impaired radial glial cell (RGC) proliferation, triggered precocious neurogenic transition, and induced apoptosis, culminating in disrupted cortical architecture. Mechanistically, BPG aberrantly activated thyroid hormone receptor (TR)-mediated transcription, and the resulting developmental impairment was partially ameliorated by the receptor antagonist NH-3. Collectively, this study presents an integrative framework that unites a genetically stable platform for high-throughput mitochondrial redox screening with organoid-based pathological and mechanistic validation, providing a comprehensive paradigm for identifying and characterizing environmental toxicants that threaten human neurodevelopment.",
-      "journal": "Environmental science & technology",
+      "pmid": "43124684",
+      "title": "Periplocymarin Suppresses Nonsmall Cell Lung Cancer Progression by Modulating MAPK14 Phosphorylation: An Integrated Multiomics and Preclinical Study.",
+      "abstract": "Nonsmall cell lung cancer (NSCLC) remains a leading malignancy with limited therapies, calling for natural product-derived anticancer candidates with well-defined mechanisms. In this study, Periplocymarin was identified as a selective anti-NSCLC candidate. Its antitumor activity was verified in cell proliferation, apoptosis, migration assays and patient-derived organoid models. To dissect its antitumor mechanism, we employed an integrated strategy combining transcriptome sequencing, network pharmacology, thermal proteome profiling (TPP), microscale thermophoresis (MST) and molecular simulations, and validated the involvement of p38α MAPK (MAPK14) phosphorylation via Western blot. Finally, the in vivo antitumor efficacy and safety of Periplocymarin were validated using nude mouse xenograft and patient-derived xenograft (PDX) models. Periplocymarin inhibited proliferation and migration and induced apoptosis in NSCLC cells in a concentration-dependent manner, while also suppressing Patient-Derived Organoid (PDO) growth. Integrated analyses and experimental validation indicated MAPK14 as a candidate target associated with Periplocymarin treatment. Periplocymarin reduced MAPK14 phosphorylation, and MAPK14 knockdown partially attenuated its antitumor effects. In vivo, Periplocymarin significantly suppressed tumor growth in nude mouse subcutaneous xenograft and PDX models, with decreased Ki-67 and phospho-MAPK14 levels and no evident toxicity. This study demonstrates Periplocymarin exerts anti-NSCLC activity via modulating MAPK14 phosphorylation, supporting its further development for NSCLC therapy.",
+      "journal": "Journal of proteome research",
       "publicationTypes": [
         "Journal Article"
       ],
       "affiliations": [
-        "State Key Laboratory of Biomacromolecules, Institute of Biophysics, Chinese Academy of Sciences, Beijing100101, China.",
-        "University of Chinese Academy of Sciences, Beijing100049, China.",
-        "Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing100101, China.",
-        "Laboratory of Pathogen Microbiology and Immunology, Institute of Microbiology, Chinese Academy of Sciences, Beijing100101, China.",
-        "State Key Laboratory of Environmental Chemistry and Ecotoxicology, Research Center for Eco-Environmental Sciences, Chinese Academy of Sciences, Beijing100085, China.",
-        "Faculty of Synthetic Biology, Shenzhen University of Advanced Technology, Shenzhen518107, China."
+        "Department of Oncology, Affiliated Hospital of Nantong University, Nantong, Jiangsu226001, China.",
+        "Medical School, Nantong University, Nantong, Jiangsu226001, China.",
+        "Department of Oncology, Affiliated Jiangyin Hospital of Nantong University, Jiangyin, Jiangsu214400, China.",
+        "Department of Thoracic Surgery, Affiliated Hospital of Nantong University, Nantong, Jiangsu226001, China.",
+        "Department of Radiotherapy, Nantong Third People's Hospital, Affiliated Nantong Hospital 3 of Nantong University, Nantong, Jiangsu226001, China.",
+        "Department of Pathology, Affiliated Hospital of Nantong University, Nantong, Jiangsu226001, China.",
+        "Department of Radiotherapy, Affiliated Jiangyin Hospital of Nantong University, Jiangyin, Jiangsu214400, China.",
+        "The Jiangyin Clinical College of Xuzhou Medical University, Jiangyin, Jiangsu214400, China.",
+        "Department of Radiotherapy, Affiliated Hospital of Nantong University, Nantong, Jiangsu226001, China."
       ],
-      "doi": "10.1021/acs.est.6c08598",
-      "date": "2026-12-01",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43117108/"
+      "doi": "10.1021/acs.jproteome.6c00598",
+      "date": "2026-11-18",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43124684/"
     },
     {
-      "pmid": "43116719",
-      "title": "Inflammatory signaling reshapes metabolic pathways in pediatric Crohn's disease ileal organoids.",
-      "abstract": "Metabolic changes in the mucosa occur during Crohn's disease (CD), but the underlying mechanisms remain unclear. The goal of our study was to mechanistically investigate the connection of metabolic pathways to cytokine signaling within intestinal epithelial cells. We used ileal patient derived organoids (PDOs) from individuals with CD and non-CD controls (N = 10, 5/5) and a combination of immunofluorescence, LC-MS, and in-vitro biochemical assays to characterize epithelial-specific metabolic responses under cytokine stimulation. GLUT1 protein levels increased in response to TNF-α/IFN-γ but intracellular ATP levels decreased. This effect on ATP was partially reversible with atorvastatin exposure, suggesting involvement of the mevalonate pathway during inflammation. Metabolic profiling suggested that glycolysis and amino acid metabolism were altered in CD PDOs at baseline and in response to TNF-α/IFN-γ exposure. Many of the CD-specific metabolic features were exemplified by non-CD PDOs when stimulated by TNF-α/IFN-γ. Secretory responses to TNF-α/IFN-γ measured in PDO conditioned media by Luminex were largely similar between CD and non-CD PDOs. However, using a computational assessment across experimental conditions, we detected subtle stoichiometric differences in secretome profiles and their association with metabolites at baseline and during TNF-α/IFN-γ stimulation. Taken together, we provide a framework for investigating metabolic changes in epithelial cells during CD.",
-      "journal": "Scientific reports",
+      "pmid": "43123832",
+      "title": "Using Stereolithography Apparatus and Digital Light Processing 3D printing to fabricate anatomically accurate scala tympani models: A comparative study with nominal-actual analysis.",
+      "abstract": "This study investigates the precision and transparency of Stereolithography Apparatus (SLA) and Digital Light Processing (DLP) 3D printing technologies in fabricating small spiral hollow channels in cochlea and scala tympani models, with a specific emphasis on the post-processing methodologies used. Micro-computer tomography scans of human cadaveric cochlea were obtained and reconstructed using Fusion 360 software. Segmentation techniques were analysed, with negative space segmentation being superior due to its facilitation of direct heat map visualisation on the model's surface. SLA and DLP technologies were performed on Formlabs Form 3B and CADworks3D printers, respectively. Post-processing techniques were trialled and analysed according to print transparency, water resistance, and surface quality. Nominal actual analysis with deviation compensation were also performed. Examination of post-processing techniques indicated that using compressed air resulted in higher surface deviations in both SLA and DLP printed scala tympani models (an increase in mean surface deviation of approximately 38% for DLP and 34% for SLA relative to standard processing), while a resin coating enhanced model transparency but led to larger surface deviations. In contrast, an acrylic coating achieved superior transparency with only minor effects on model precision (mean deviation approximately 32 µm over 90% of the surface at a 30 µm layer height; the effect of the acrylic coating on accuracy was not statistically significant, p = 0.236). DLP technology with a 30 µm layer height was found to yield superior surface quality than a 5 µm layer height, and when combined with acrylic coating, produced the most precise luminal surface and optically transparent scala tympani models. The findings of this study demonstrate new avenues for fabricating detailed and accurate artificial cochlea models to help advance cochlear implant design and auditory research going forward. This workflow also has potential applications in the development and fabrication of other artificial research platforms wanting to replicate luminal structures, such as in microfluidic organ-on-a-chip devices or other complex anatomical models.",
+      "journal": "PloS one",
+      "publicationTypes": [
+        "Journal Article",
+        "Comparative Study"
+      ],
+      "affiliations": [
+        "Department of Clinical Neurosciences, University of Cambridge, Cambridge, United Kingdom.",
+        "Cambridge Hearing Group, Cambridge, United Kingdom.",
+        "Central European Institute of Technology, Brno, Czech Republic.",
+        "Department of Physiology, Development & Neuroscience, University of Cambridge, Cambridge, United Kingdom."
+      ],
+      "doi": "10.1371/journal.pone.0346293",
+      "date": "2026-12-02",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43123832/"
+    },
+    {
+      "pmid": "43123678",
+      "title": "Human first-trimester apical-out trophoblast organoids model syncytiotrophoblast injury and regeneration.",
+      "abstract": "In humans, villous syncytiotrophoblast (SYN) forms the placental interface with maternal blood, the site of maternal-fetal transport. SYN is damaged by turbulent maternal blood flow or oxidative stress but then regenerates, a process critical for its functions including nutrient transfer and protection from infections. We describe first-trimester apical-out trophoblast organoids (TOs) that form an external syncytial layer that enables direct modeling of syncytial damage and regeneration. The model also captures immune interactions at the maternal-fetal interface as the syncytial injury attracts maternal monocytes, which, in co-cultures, selectively localize to the damaged sites. This in vitro model to investigate syncytial biology has relevance for important pregnancy disorders including pre-eclampsia, where syncytial breaks often occur, as well as vertical infections, where maternal monocytes that adhere to the SYN could be the source of transmission.",
+      "journal": "Cell reports",
       "publicationTypes": [
         "Journal Article"
       ],
       "affiliations": [
-        "Department of Pediatrics, Division of Gastroenterology, Hepatology, and Nutrition, Emory University School of Medicine, Atlanta, GA USA.",
-        "Center for CF and Airways Disease Research, Children's Healthcare of Atlanta, Atlanta, GA USA.",
-        "Pediatric Gastroenterology, Children's Healthcare of Atlanta, Atlanta, GA USA.",
-        "Department of Pediatrics, Division of Pulmonology, Asthma, Cystic Fibrosis and Sleep, Emory University School of Medicine, Atlanta, GA USA.",
-        "Division of Pediatric Gastroenterology, Duke University Medical Center, Duke Clinical Research Institute, Durham, NC USA.",
-        "Department of Pediatrics, Division of Gastroenterology, Hepatology and Nutrition, Emory University School of Medicine, Health Science Research Building, 1760 Haygood Dr, Room: E-246, 30322 Atlanta, GA USA."
+        "Friedrich Miescher Institute for Biomedical Research, Fabrikstrasse 24, 4056 Basel, Switzerland.",
+        "Department of Pathology, University of Cambridge, Tennis Court Road, Cambridge CB2 1QP, UK; Loke Centre for Trophoblast Research, University of Cambridge, Cambridge CB2 3EG, UK.",
+        "Medical Genetics, Institute of Medical Genetics and Pathology, University Hospital Basel, Basel, Switzerland.",
+        "Pathology, Institute of Medical Genetics and Pathology, University Hospital Basel, Basel, Switzerland.",
+        "Women's Clinic Obstetrics and Prenatal Medicine, University Hospital Basel, Basel, Switzerland.",
+        "Friedrich Miescher Institute for Biomedical Research, Fabrikstrasse 24, 4056 Basel, Switzerland; SIB Swiss Institute of Bioinformatics, Basel, Switzerland.",
+        "Friedrich Miescher Institute for Biomedical Research, Fabrikstrasse 24, 4056 Basel, Switzerland. Electronic address: margherita.turco@fmi.ch."
       ],
-      "doi": "10.1038/s41598-026-77639-7",
-      "date": "2026-11-26",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43116719/"
+      "doi": "10.1016/j.celrep.2026.118351",
+      "date": "2026-12-02",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43123678/"
+    },
+    {
+      "pmid": "43123440",
+      "title": "Correction: Personalized Medicine in Cystic Fibrosis: Characterization of Eight Rare CFTR Variants in Intestinal Organoids and Cellular Models.",
+      "abstract": "",
+      "journal": "Molecular diagnosis & therapy",
+      "publicationTypes": [
+        "Published Erratum"
+      ],
+      "affiliations": [
+        "BioISI-Biosystems and Integrative Sciences Institute, Faculty of Sciences, University of Lisboa, Campo Grande, Lisbon, Portugal.",
+        "S2AQUAcoLAB, EPPO, Olhão, Portugal.",
+        "Department of Paediatrics, Second Faculty of Medicine Charles University and Motol University Hospital, Prague, Czech Republic.",
+        "Paediatric Pulmonology Unit, Department of Paediatrics, Dona Estefânia Hospital, Central Lisboa University Hospital Centre, Lisbon, Portugal.",
+        "Cystic Fibrosis Reference Centre, Santa Maria Hospital, Lisboa North Hospital Centre EPE, Lisbon, Portugal.",
+        "Paediatric Gastroenterology and Nutrition Unit, Paediatric Hospital, Coimbra Hospital and University Centre, Coimbra, Portugal.",
+        "BioISI-Biosystems and Integrative Sciences Institute, Faculty of Sciences, University of Lisboa, Campo Grande, Lisbon, Portugal. cmfarinha@fc.ul.pt.",
+        "BioISI-Biosystems and Integrative Sciences Institute, Faculty of Sciences, University of Lisboa, Campo Grande, Lisbon, Portugal. mdamaral@fc.ul.pt."
+      ],
+      "doi": "10.1007/s40291-026-00887-w",
+      "date": "2026-12-02",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43123440/"
+    },
+    {
+      "pmid": "43123298",
+      "title": "Deep learning integration of single-cell and spatial transcriptomics reveals a neutrophil-associated mesenchymal niche and a candidate translocon dependency in lung adenocarcinoma.",
+      "abstract": "In lung adenocarcinoma, epithelial-mesenchymal transition drives treatment resistance and metastasis but has been dissected mainly through SPP1⁺ macrophages, leaving neutrophils under-resolved; we asked whether integrating consensus non-negative matrix factorization, variational-autoencoder label transfer, reference-based spatial deconvolution and transformer-based in silico perturbation could resolve this niche and nominate tumor-intrinsic dependencies. We built a machine learning framework integrating seven single-cell RNA-sequencing cohorts, two spatial transcriptomic cohorts, bulk RNA sequencing with survival, CRISPR essentiality and three immunotherapy cohorts. Unsupervised consensus matrix factorization defined malignant programs; deep generative models (scVI/scANVI) resolved neutrophil states; probabilistic deep learning (cell2location) with random forest multi-view modeling mapped spatial niches; and a transformer-based single-cell foundation model (Geneformer) performed in silico gene deletion perturbation across three coupled state transitions, feeding a four-endpoint orthogonal validation cascade. Consensus factorization resolved four malignant meta-programs. The mesenchymal/interferon program MP3 carried prognostic information only in the context of the other three programs (hazard ratio 1.43 per 1 SD, 95% CI 1.12-1.82, p = 0.0045), and the composite score z(MP3) - z(MP4) was prognostic on its own (hazard ratio 1.40, p = 3.4 × 10-6), reciprocally balanced by a protective alveolar-like MP4 (0.72, p = 0.010). We resolved an OSM-primed neutrophil axis forming a partitioned dual circuit with SPP1+ macrophages; spatially, OSM flux was directed toward macrophages and fibroblasts rather than toward malignant cells, so any effect on the malignant compartment is likely indirect. Spatial deconvolution localized the circuit to a reproducible two-compartment niche across both cohorts. Foundation model perturbation followed by orthogonal validation nominated SEC61G with convergent support across four orthogonal endpoints (overall survival hazard ratio 1.64, p = 1.3 × 10-6; higher expression in immunotherapy non-responders in two of three cohorts, significant in one). The cascade re-derived SEC61G, a gene with independent published support in lung adenocarcinoma, de novo-we therefore treat it as a positive control rather than a new nomination, and the property we report as new is that its prognostic signal is independent of 7p11.2 copy number. The foundation model perturbation plus multi-endpoint validation framework offers a generalizable strategy-foundation model perturbation followed by multi-endpoint orthogonal validation-for nominating candidate targets in plasticity-driven solid tumors.",
+      "journal": "Cancer immunology, immunotherapy : CII",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Department of Medical Oncology, Xinhua Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, 200092, China.",
+        "Department of Medical Oncology, Xinhua Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, 200092, China. siyu.chen@shsmu.edu.cn."
+      ],
+      "doi": "10.1007/s00262-026-04560-3",
+      "date": "2026-09-12",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43123298/"
+    },
+    {
+      "pmid": "43122122",
+      "title": "TwAIns: how artificial intelligence transforms biological digital twins from cell to population, and why validation is the limiting factor.",
+      "abstract": "Artificial intelligence has changed what a biological model can be. The digital twin, a computational replica kept in step with its living original through continuous data assimilation, is now being built at every level of biological organization, from the single cell to the whole population. I argue that deep learning, transformer architectures, physics-informed neural networks, generative models, and the first biological foundation models have moved the twin from a static system of differential equations toward an adaptive, human-relevant instrument, and that this shift is the most promising route yet to replace animal experiments with New Approach Methodologies. I trace five nested scales: the cellular AI Virtual Cell, the in vitro process and organoid twin, the physics-informed organ twin, the individual Virtual Human Twin of precision medicine, and the population twin of the Exposome and virtual control groups. At each level, I ask what the twin genuinely replaces today and what remains aspiration, resisting the temptation to sell a lifetime replica of a human that no one has yet built. The twin will not earn scientific and regulatory trust on cleverness alone. It needs next-generation validation, agreed credibility standards, and lifecycle governance. That, and not more computing, is the work ahead.",
+      "journal": "Frontiers in artificial intelligence",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Bloomberg School of Public Health and Whiting School of Engineering, Center for Alternatives to Animal Testing (CAAT), Johns Hopkins University, Baltimore, MD, United States.",
+        "CAAT-Europe, University of Konstanz, Konstanz, Germany.",
+        "Doerenkamp-Zbinden Chair for Evidence-Based Toxicology, Baltimore, MD, United States.",
+        "CAATevents, Solingen, Germany."
+      ],
+      "doi": "10.3389/frai.2026.1965597",
+      "date": "2026-11-17",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43122122/"
     },
     {
       "pmid": "43115049",
@@ -221,375 +268,272 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43079208/"
     },
     {
-      "pmid": "43076351",
-      "title": "MitoLODE: a virtual mitochondrion framework with knowledge graph priors for trajectory modeling and mechanistic perturbation analysis.",
-      "abstract": "Mitochondria play a central role in the pathogenesis of major diseases. Tracking how they evolve under disease conditions is valuable for understanding pathological mechanisms and identifying intervention windows. Existing single-cell trajectory inference methods rely on pseudotime rather than a real temporal axis, and rarely model disease and control as independent trajectories. Virtual cell methods target one-shot drug perturbation responses and do not handle the continuous temporal evolution of disease phenotypes. To address these gaps, we propose a virtual mitochondrion research paradigm. We first curate and construct MitoKG, a mitochondria-specific heterogeneous knowledge graph integrated from five authoritative databases. MitoKG contains 2549 nodes of four types and 23 019 edges of five relation types. Building on these priors, we develop MitoLODE, a conditioned dual-trajectory neural ordinary differential equation framework. MitoLODE embeds graph priors and temporal features throughout encoding, continuous-time dynamics, and decoding, modeling disease and control evolution as two coupled paths. Benchmarked against eight baselines across four datasets covering Parkinson's disease, cardiac, and pancreatic differentiation, MitoLODE leads in most settings and remains robust under low-data regimes and extrapolation to unseen time points. Two synthetic datasets with known ground truth validate its trajectory recovery under controlled conditions. Building on the trained model, we design a gradient-guided perturbation procedure that identifies potential intervention targets aligned with known Parkinson's pathology. We develop MGMI, a large language model-based reasoning module that grounds model outputs in MitoKG nodes and turns them into confidence-graded mechanistic hypotheses, which nonetheless require experimental validation.",
-      "journal": "Briefings in bioinformatics",
+      "pmid": "43125824",
+      "title": "Divergent precipitation micro-environments drive conformational reprogramming of Moringa oleifera seed proteins: From distinct assembly pathways to tailored functionalities.",
+      "abstract": "Current research on Moringa oleifera seed protein (MOSP) extraction overlooks how precipitation reprograms protein conformation and function. We applied conformational interventions - salting-out (MOSSP), acidic protonation (MOSAP), and alkaline deprotonation (MOSBP) - driving identical backbones into divergent assembly pathways. Unexpectedly, the solubility profile exhibits two pH-dependent minima, challenging the paradigm that protein precipitation occurs predominantly at the isoelectric point. MOSAP induced hydrophobic collapse into rigid aggregates with high thermal stability and exceptional emulsion stability, suitable for heat-resistant processing. MOSBP triggered unfolding and rearrangement, yielding aggregates with high α-helix content, low surface hydrophobicity, and improved water-holding capacity. Strikingly, MOSSP retains an arginine-rich network and net positive charge across pH 2-12, conferring pH-universal solubility (> 60%) and superior emulsifying and foaming properties, breaking the isoelectric insolubility barrier of plant proteins. This study elucidates conformational reprogramming and functional customization by divergent precipitation, offering a basis for directed MOSP extraction and tailored plant protein design.",
+      "journal": "Food chemistry",
       "publicationTypes": [
         "Journal Article"
       ],
       "affiliations": [
-        "School of Computer Science and Technology, Xinjiang University, 777 Huarui Street, Shuimogou District, Urumqi 830046, Xinjiang, China.",
-        "Academy of Military Medical Sciences, 27 Taiping Road, Haidian District, Beijing 100850, China.",
-        "School of Intelligence Science and Technology, Xinjiang University, 777 Huarui Street, Shuimogou District, Urumqi 830046, Xinjiang, China.",
-        "Department of Electronic Engineering, Tsinghua University, 30 Shuangqing Road, Haidian District, Beijing 100084, China.",
-        "College of Software, Xinjiang University, 499 Xibei Road, Saybagh District, Urumqi 830046, Xinjiang, China.",
-        "Affiliated Cancer Hospital of Xinjiang Medical University, 789 Suzhou East Street, Xinshi District, Urumqi 830011, Xinjiang, China.",
-        "Beijing University of Chinese Medicine, 11 North Third Ring East Road, Chaoyang District, Beijing 100029, China.",
-        "State Key Laboratory of Chinese Medicine Modernization, Tianjin University of Traditional Chinese Medicine, 10 Poyanghu Road, Tuanbo New City West Area, Jinghai District, Tianjin 301617, China.",
-        "Department of Plant Biotechnology and Bioinformatics, Ghent University, Ledeganckstraat 35, 9000 Ghent, Belgium.",
-        "Center for Plant Systems Biology, VIB, Technologiepark 71, 9052 Ghent, Belgium.",
-        "Institute of Traditional Chinese Medicine, Tianjin University of Traditional Chinese Medicine, 10 Poyanghu Road, Tuanbo New City West Area, Jinghai District, Tianjin 301617, China."
+        "State Key Laboratory of Food Science and Resources, Nanchang University, Jiangxi, Nanchang 330047, China.",
+        "Jiangxi Provincial Key Laboratory of Oral Diseases, Department of Stomatology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330006, China.",
+        "Jiangxi Provincial Key Laboratory of Oral Diseases, Department of Stomatology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330006, China; Jiangxi Medicine Academy of Nutrition and Health Management, Jiangxi, Nanchang 330006, China. Electronic address: ndyfy02134@ncu.edu.cn.",
+        "State Key Laboratory of Food Science and Resources, Nanchang University, Jiangxi, Nanchang 330047, China; Jiangxi Medicine Academy of Nutrition and Health Management, Jiangxi, Nanchang 330006, China. Electronic address: qiangzhao@ncu.edu.cn."
       ],
-      "doi": "10.1093/bib/bbag536",
-      "date": "2026-11-02",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43076351/"
+      "doi": "10.1016/j.foodchem.2026.152403",
+      "date": "2026-11-28",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43125824/"
     },
     {
-      "pmid": "43061985",
-      "title": "Virtual Knockout in the Era of Generative AI: From Intracellular Networks to Spatial and Cross-Modal Functional Simulations.",
-      "abstract": "Single-cell perturbation data have enabled computational models that predict intervention-associated cellular responses. This narrative review organizes explicit gene-regulatory-network simulations, latent and compositional response models, graph, optimal-transport, and dynamical approaches, foundation-model representations, and emerging spatial or cross-modal settings through a virtual-knockout lens. We distinguish representation-level ablation from causal genetic intervention and separate held-out regimes for genes, cell types or contexts, perturbation combinations, chemical structures, and doses. We compare representative methods, experimental resources, metrics, and benchmark frameworks and operationally define a prospective holographic virtual cell by its modalities, regulatory and physical constraints, intervention-conditioned outputs with calibrated uncertainty, and prospective validation requirements. The holographic virtual cell and Design-Build-Test-Learn roadmap are presented as future-facing criteria rather than as an achieved clinical capability.",
+      "pmid": "43125000",
+      "title": "ProSpect-Stab: Task-Specific Modeling of OGT-Associated Thermal Adaptation and Mutation-Level ΔΔG Effects.",
+      "abstract": "Accurately predicting protein thermostability and identifying mutations with favorable stability effects remain major challenges in protein engineering. Existing approaches often treat stability-related prediction as a single learning problem, despite the distinct biological scales underlying optimal growth temperature (OGT)-associated thermal adaptation and mutation-induced changes in unfolding free energy (ΔΔG). Although protein language models (PLMs) have substantially improved sequence-based prediction, downstream representations derived from globally pooled PLM embeddings may obscure localized mutation-associated signals and dilute residue-interaction patterns. Here, we present ProSpect-Stab, an interaction-aware deep learning framework that extracts implicit residue dependency signals directly from transformer attention maps without requiring experimental three-dimensional structures. ProSpect-Stab integrates a dual-branch OGT-associated temperature-threshold classifier with a difference-aware Siamese regressor for mutation-level ΔΔG prediction. On the >60 °C OGT-associated classification task, the full dual-branch classifier achieved an average precision (AP) of 0.7909 under the controlled frozen-backbone evaluation; however, sequence-only and capacity-matched sequence-only controls achieved comparable AP values of 0.7909 and 0.7924, respectively. For the primary mutation-level ΔΔG evaluation, the microscopic rational design module achieved a root mean squared error (RMSE) of 1.553, a Pearson correlation of 0.358, and a Spearman correlation of 0.380 under protein-grouped five-fold cross-validation on S669. When applied without retraining or calibration to 4778 curated single-mutant records from FireProtDB with experimentally measured mutation-induced changes in melting temperature (ΔTm), the model showed a modest cross-property association (Pearson r = 0.217; Spearman ρ = 0.274). Overall, ProSpect-Stab provides a sequence-based framework for OGT-associated protein screening and mutation-level ΔΔG prediction without requiring experimental three-dimensional structures as model inputs.",
       "journal": "ACS synthetic biology",
       "publicationTypes": [
-        "Journal Article",
-        "Review"
+        "Journal Article"
       ],
       "affiliations": [
-        "School of Life Science and Technology, Key Laboratory for Space Biosciences & Biotechnology, Institute of Special Environmental Biophysics, Research Center of Special Environmental Biomechanics and Medical Engineering, Engineering Research Center of Chinese Ministry of Education for Biological Diagnosis, Treatment and Protection Technology and Equipment, Northwestern Polytechnical University, Xi'an710072, Shaanxi Province, China."
+        "Key Laboratory of Industrial Fermentation Microbiology, Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, Tianjin300457, P. R. China.",
+        "College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, P. R. China."
       ],
-      "doi": "10.1021/acssynbio.6c00191",
-      "date": "2026-11-20",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43061985/"
+      "doi": "10.1021/acssynbio.6c00500",
+      "date": "2026-11-27",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43125000/"
     },
     {
-      "pmid": "43117187",
-      "title": "De novo engineering of moderate-affinity reversible albumin-binding miniproteins for peptide fusion.",
-      "abstract": "We targeted moderate-affinity, reversible albumin binding as a strategy for peptide delivery. We designed three-helix miniproteins to bind domain II of human serum albumin with a structure-guided computational workflow and evaluated the candidates by molecular dynamics simulations. Two designs co-eluted with human serum albumin, and ABD257 was selected for kinetic and functional characterization. Biolayer interferometry showed reversible binding with apparent kinetic dissociation constants of 160 nanomolar (95% confidence interval, 147-173 nanomolar) for human serum albumin and 1.56 micromolar (95% confidence interval, 1.46-1.67 micromolar) for mouse serum albumin. Fusion of ABD257 to a protease-resistant glucagon-like peptide-1 analog retained receptor activation in cells. In mice, the fusion preserved acute glucose-lowering activity and lowered glucose area under the curve from two to five hours compared with the unfused peptide. Reversible albumin binding by ABD257 and sustained glucose lowering by the fusion in mice support further pharmacokinetic evaluation for peptide delivery.",
-      "journal": "Protein engineering, design & selection : PEDS",
+      "pmid": "43124519",
+      "title": "CROWN: Curated Repository of Well-Resolved Noncovalent Interactions.",
+      "abstract": "The usefulness of structural data sets for machine-learning models of protein-ligand recognition depends not only on their size, but also on how structural imperfections are handled. Existing resources typically trade structural rigor for scale. Recent data sets such as SPINDR improve large-scale structural data through systematic preprocessing, but restrictive inclusion criteria still discard much of the chemical and biological complexity represented in the Protein Data Bank (PDB). Here, we present Curated Repository Of Well-resolved Noncovalent interactions (CROWN), a machine-learning-ready data set built around a repair-first curation philosophy: structural inconsistencies are corrected whenever this can be done without compromising experimental evidence at the binding interface, while filtering is reserved for cases that cannot be repaired conservatively. Starting directly from deposited PDB structures, CROWN resolves alternate conformers and connectivity errors, reconstructs complete interaction environments, repairs missing or nonstandard regions outside the binding pocket, assigns protonation states at physiological pH and applies constrained energy minimization using flat-bottomed restraints to relieve local strain while preserving experimentally supported geometry. This strategy yields 193,374 protein-ligand complexes spanning 81,606 PDB entries and 18,516 UniProt accessions, representing more than a 5-fold increase in both complex count and protein diversity relative to SPINDR while retaining a uniform structural representation. Rather than organizing the data set around sparsely available binding-affinity measurements, CROWN adopts a geometry-centric design in which the three-dimensional arrangement of atoms at the binding interface provides the primary source of information. On CASF-2016, CROWN-trained knowledge-based potentials achieved the highest scoring and ranking performance among five training resources, while matching PDBbind- and HiQBind-trained models in docking and screening and consistently outperforming SPINDR-trained counterparts. Together with multiaxis similarity annotations and a companion web interface, CROWN provides a scalable resource for scoring-function development, pose prediction, binder generation, ligand-conditioned protein design, and other structure-based machine-learning applications.",
+      "journal": "Journal of chemical information and modeling",
       "publicationTypes": [
         "Journal Article"
       ],
       "affiliations": [
-        "Department of Agricultural Biotechnology, and Research Institute of Agriculture and Life Sciences, CALS, Seoul National University, Seoul 08826, Republic of Korea.",
-        "Chaoxin (Nanjing) Biotechnology Co., Ltd., Nanjing 210046, Jiangsu, China.",
-        "Genopeptide Innovation Co., Ltd., Nanjing 210044, Jiangsu, China.",
-        "Department of Bioengineering, College of Life Science, Dalian Minzu University, Dalian 116600, Liaoning, China.",
-        "Center for Food and Bioconvergence, Seoul National University, Seoul 08826, Republic of Korea."
+        "Department of Chemistry, KU LeuvenLeuven3000, Belgium.",
+        "Department of Electrical Engineering, KU Leuven, Leuven3000, Belgium.",
+        "Department of Automation and Applied Informatics, BME, Budapest1111, Hungary."
       ],
-      "doi": "10.1093/protein/gzag035",
+      "doi": "10.1021/acs.jcim.6c03343",
+      "date": "2026-11-12",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43124519/"
+    },
+    {
+      "pmid": "43124516",
+      "title": "CadreAI: Agentic AI for Semantically Decoupled Protein-Drug Design and Optimization.",
+      "abstract": "De novo drug design must balance global drug properties with local structural determinants of target specificity. However, existing methods often reduce both objectives to local geometric optimization, relying on blind, reward-driven perturbations that can disrupt essential scaffolds and compromise overall drug-likeness. To resolve this destructive optimization trap, we propose CadreAI, a semantically decoupled agentic de novo drug design framework. CadreAI explicitly decomposes the entire drug design process into two independent subtasks: target-oriented semantic planning and plan-conditioned molecular generation. This strict separation mitigates potential task interference, allowing each module to focus exclusively on its dedicated objective without mutual disruption. Crucially, the strategic logic of how to formulate these target-oriented plans is driven by Simulation-Guided Insight Consolidation (SGIC). To eliminate trial-and-error guessing, this persistent memory mechanism translates transient numerical docking feedback into reusable textual heuristics, allowing the agent to continuously learn and logically deduce subsequent structural edits. Evaluated on the CrossDocked2020 and DrugGen benchmarks, molecules generated by CadreAI achieve superior docking performance with suitable drug-likeness and synthetic accessibility. Additional Boltz-2 evaluations provide orthogonal computational validation of predicted structural plausibility and binding affinity. These results demonstrate that semantically decoupled reasoning offers a highly controllable and practical route for in silico therapeutic design.",
+      "journal": "Journal of chemical information and modeling",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Department of Computer Science, Hong Kong Baptist University, Hong Kong999077, China.",
+        "School of Computer Science and Artificial Intelligence, Wuhan University of Technology, Wuhan430070, China."
+      ],
+      "doi": "10.1021/acs.jcim.6c02788",
+      "date": "2026-11-13",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43124516/"
+    },
+    {
+      "pmid": "43124186",
+      "title": "High-throughput antibody screening with high-quality factor nanophotonics and bioprinting.",
+      "abstract": "Empirical investigation of the quintillion-scale, functionally diverse antibody repertoires that can be generated synthetically or naturally is critical for identifying potential biotherapeutic leads yet remains burdensome. We present high-throughput nanophotonics- and bioprinter-enabled screening (HT-NaBS), a multiplexed assay for large-scale, sample-efficient, and rapid characterization of antibody libraries. Our platform is built upon independently addressable pixelated nanoantennas exhibiting wavelength-scale mode volumes, high-quality factors exceeding 5000, and pattern densities exceeding 1 million sensors per square centimeter. Our custom-built acoustic bioprinter enables individual sensor functionalization via the deposition of picoliter droplets from a library of capture antigens at rates up to 25,000 droplets per second. We detect subtle differentiation in the target binding signature through spatially resolved spectral imaging of hundreds of resonators simultaneously, elucidating antigen-antibody binding kinetic rates, affinity constant, and specificity. We demonstrate HT-NaBS on a panel of antibodies targeting severe acute respiratory syndrome coronavirus 2, influenza A, and influenza B antigens, with a subpicomolar limit of detection within 30 minutes. Furthermore, through epitope binning analysis, we demonstrate the competence and diversity of a library of native antibodies targeting functional epitopes on a priority pathogen (H5N1 bird flu) and on glycosylated therapeutic cetuximab antibodies against epidermal growth factor receptor. With a roadmap to image tens of thousands of sensors simultaneously, this high-throughput, resource-efficient, and label-free platform can rapidly screen for high-affinity and broad epitope coverage, accelerating biotherapeutic discovery and de novo protein design.",
+      "journal": "Science advances",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Department of Materials Science and Engineering, Stanford University, Stanford, CA, USA.",
+        "Department of Ophthalmology, Stanford University, Stanford, CA, USA.",
+        "Department of Chemical Biology and Drug Discovery, Utrecht University, Utrecht, Netherlands.",
+        "Department of Electrical Engineering, Stanford University, Stanford, CA, USA.",
+        "Geballe Laboratory for Advanced Materials, Stanford University, Stanford, CA, USA.",
+        "Institute for Photonic Quantum Systems (PhoQS), Paderborn University, Paderborn, Germany.",
+        "Department of Physics, Paderborn University, Warburger Str. 100, 33098 Paderborn, Germany.",
+        "Pumpkinseed Technologies, Palo Alto, CA, Stanford.",
+        "Department of Radiology, Stanford University, Stanford, CA, USA."
+      ],
+      "doi": "10.1126/sciadv.ady1529",
+      "date": "2026-12-02",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43124186/"
+    },
+    {
+      "pmid": "43124084",
+      "title": "Machine-Learning-Guided Design of Efficient MR-TADF Molecules: Structure-Property Relationship Prediction and Photophysical Calculation.",
+      "abstract": "Multiresonance thermally activated delayed fluorescence (MR-TADF) molecules are considered ideal emitters for wide-gamut organic light-emitting diodes (OLEDs) because of their narrowband emission and high color purity, yet their design is constrained by the chemical space and by trade-offs among multiple requirements. Here we build a machine-learning framework for property prediction and molecular generation tailored to MR-TADF molecules. For property prediction, four models (random forest, feedforward neural network, XGBoost, and graph convolutional neural network (GCN)) are compared for PLQY prediction. SHAP analysis identifies the descriptors that govern PLQY, while the GCN attention weights localize the atoms and bonds that control luminescence efficiency, in line with the photophysical mechanism. For molecular generation, a variational autoencoder (VAE) with a GCN encoder and a fully connected neural-network decoder is trained on an MR-TADF data set and generates more than 14712 nonredundant candidates. After several rounds of screening, the P-series molecules were obtained, and their photophysical properties were calculated using first-principles and thermal vibration correlation functions (TVCF). The calculations show that the P-series molecules have red-shifted emission, faster radiative rates, and reverse intersystem crossing rates. This work provides a workable computational tool and strategy for the rational design and rapid screening of efficient MR-TADF emitters.",
+      "journal": "The journal of physical chemistry. A",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Shandong Key Laboratory of Medical Physics and Image Processing, Shandong Engineering Research Center for Medical Physical Imaging Technology, School of Physics and Physical Engineering, Qufu Normal University, Qufu, Shandong273165, China.",
+        "Shandong Province Key Laboratory of Medical Physics and Image Processing Technology, School of Physics and Electronics, Shandong Normal University, Jinan250014, China."
+      ],
+      "doi": "10.1021/acs.jpca.6c05932",
+      "date": "2026-11-28",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43124084/"
+    },
+    {
+      "pmid": "43126677",
+      "title": "Pancreatic Cancer and Non-Coding RNAs: Insights Into Epigenetic and Pharmacogenetic Implications.",
+      "abstract": "Pancreatic cancer (PC) remains one of the most aggressive malignancies, with poor outcomes driven by late diagnosis, metastatic progression, and resistance to systemic therapies. Non-coding RNAs (ncRNAs), including microRNAs (miRNAs), long non-coding RNAs (lncRNAs), circular RNAs (circRNAs), and PIWI-interacting RNAs (piRNAs), have emerged as important regulators of pancreatic cancer biology and therapeutic response. This review summarizes current evidence on the biological and clinical roles of ncRNAs in pancreatic cancer, including their molecular targets, involvement in tumor progression and drug resistance, and potential as biomarkers and therapeutic targets. It also considers associations between inherited genetic variants and treatment outcomes, as well as the relationship between epigenetic regulation, ncRNA activity, and therapeutic resistance. Dysregulated miRNAs modulate oncogenic and tumor-suppressive pathways through post-transcriptional regulation of target genes, including signaling networks such as PI3K/AKT, MAPK, JAK/STAT, NF-κB, and TGF-β. In precursor lesions such as intraductal papillary mucinous neoplasms (IPMNs), altered miRNA profiles may contribute to neoplastic progression and malignant transformation through regulation of genes involved in proliferation, apoptosis, and epigenetic control. miRNAs such as miR-221/222 have also been implicated in gemcitabine resistance, including through modulation of PTEN-associated survival signaling. lncRNAs regulate pancreatic cancer through diverse mechanisms involving chromatin remodeling, transcriptional regulation, competing endogenous RNA networks, protein interactions, and signaling pathways, with HOTAIR, HOTTIP, MALAT1, PVT1, and other lncRNAs implicated in tumor progression and therapeutic resistance. circRNAs, owing to their structural stability and ability to regulate miRNA availability, signaling pathways, and tumor-microenvironment interactions, have emerged as potential regulators of metastasis, chemoresistance, and liquid-biopsy biomarkers. piRNAs and PIWI proteins represent an emerging ncRNA axis that may influence pancreatic carcinogenesis through epigenetic and post-transcriptional mechanisms, although mechanistic and clinical evidence remains comparatively limited. In an observational study of locally advanced pancreatic cancer, inherited variants in genes involved in gemcitabine metabolism and transport were associated with treatment response and severe neutropenia. Separately, preclinical findings link epigenetic regulation of the lncRNA PVT1 to gemcitabine resistance in pancreatic cancer models. Collectively, ncRNAs constitute a multilayered regulatory network connecting epigenetic control, post-transcriptional regulation, oncogenic signaling, tumor-microenvironment interactions, and therapeutic response in pancreatic cancer. Despite promising diagnostic, prognostic, and therapeutic implications, most evidence remains preclinical or derived from relatively limited clinical cohorts. The reported associations between inherited variants and outcomes of gemcitabine-based treatment require further validation before they can inform treatment selection. Standardized detection methods, mechanistic validation, prospective multicenter studies, and evaluation of clinically applicable delivery and targeting strategies are required before ncRNA-based approaches can be incorporated into routine pancreatic cancer management.",
+      "journal": "Cancer reports (Hoboken, N.J.)",
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "affiliations": [
+        "Golestan Research Center of Gastroenterology and Hepatology, Golestan University of Medical Sciences, Gorgan, Iran.",
+        "Medical Genomic Research Center, TeMS.C., Islamic Azad University, Tehran, Iran.",
+        "Personalized Medicine Research Center, Endocrinology and Metabolism Clinical Sciences Institute, Tehran University of Medical Sciences, Tehran, Iran.",
+        "Department of Surgical Oncology, Tehran University of Medical Medicine, Tehran, Iran.",
+        "School of Medicine, Guilan University of Medical Sciences, Guilan, Iran.",
+        "School of Medicine, Tbilisi State Medical University, Tbilisi, Georgia.",
+        "School of Medicine, Shiraz University of Medical Sciences, Shiraz, Iran.",
+        "School of Medicine, Isfahan University of Medical Sciences, Isfahan, Iran.",
+        "School of Medicine, Islamic Azad University of Medical Sciences, Tehran Branch, Tehran, Iran."
+      ],
+      "doi": "10.1002/cnr2.70787",
       "date": "2026-12-01",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43117187/"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126677/"
     },
     {
-      "pmid": "43115993",
-      "title": "A Step-by-Step UniDesign Protocol for the Fully Computational Design of PAM-Relaxed CRISPR-Cas Point-Mutation Variants.",
-      "abstract": "Engineering CRISPR nucleases with expanded protospacer-adjacent motif (PAM) compatibility can increase the number of genomic sites accessible to genome editing. This protocol describes a fully computational UniDesign workflow for engineering point-mutant Staphylococcus aureus Cas9 (SaCas9) variants with relaxed PAM recognition. Starting from the SaCas9-sgRNA-DNA complex structure, the protocol provides step-by-step instructions for installing and configuring UniDesign, preparing PAM-altered structural models, selecting mutable and repackable residues, constructing RESFILEs, performing three iterative design steps, and analyzing the resulting variants. The first step identifies substitutions that reduce energetic discrimination among four PAM models, yielding R1015H as the fixed background for subsequent design. The second step searches for compensatory mutations that restore protein-DNA binding strength through favorable, sequence-independent interactions. The third step combines promising substitutions to generate and prioritize triple mutants based on mean PAM-binding energy, mean absolute deviation, and structural plausibility. Designed for users with limited computational experience, this protocol enables reproduction of the SaCas9 PAM-relaxation workflow and provides an adaptable framework for engineering other protein-nucleic acid interactions. Key features • Provides a step-by-step, fully computational workflow for designing PAM-relaxed SaCas9 point-mutant variants using UniDesign. • Uses mutation-count and duplicate-sequence constraints to efficiently generate diverse single, double, and triple mutants. • Integrates cross-PAM energetic analysis with structural inspection to balance relaxed PAM specificity and retained protein-DNA binding strength. • Can be adapted to other protein-nucleic acid interfaces by modifying the input structure, design sites, allowed substitutions, and mutation constraints.",
-      "journal": "Bio-protocol",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Center for Advanced Models for Translational Sciences and Therapeutics, University of Michigan Medical School, Ann Arbor, MI, USA."
-      ],
-      "doi": "10.21769/BioProtoc.5885",
-      "date": "2026-11-20",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115993/"
-    },
-    {
-      "pmid": "43114599",
-      "title": "Pharmacophore model guided 3D molecular generation through diffusion model.",
-      "abstract": "Generating three-dimensional (3D) molecules under pharmacophore guidance remains challenging in de novo drug design, particularly when both spatial feature alignment and structural exploration are required. Here we present DiffPharm, a pharmacophore-guided diffusion framework that injects graph-based pharmacophore control into a pretrained unconditional 3D denoising model, rather than training a fully conditional generator from scratch. In DiffPharm, pharmacophore information is encoded as pharmacophore graphs and introduced into the denoising trajectory through a Graph ControlNet architecture, enabling generation under user-specified pharmacophore constraints while retaining the generative prior of the base model. In addition, DiffPharm supports an inpainting-style generation mode under simultaneous substructure and pharmacophore constraints, extending the framework to local molecular redesign tasks relevant to lead optimization. In the benchmark study, DiffPharm consistently demonstrates competitive performance in terms of pharmacophore alignment, scaffold diversity, and docking scores. Application of the framework to the design of epidermal growth factor receptor (EGFR) mutant inhibitors led to the identification of a potent compound in biochemical assay, further supporting the potential of DiffPharm for real-world drug discovery.Scientific contributionDiffPharm introduces a pharmacophore-guided 3D molecular generation framework that injects graph-based pharmacophore control into a pretrained unconditional 3D denoising prior, avoiding the need to train a fully conditional generator from scratch. It supports both de novo generation and dual-constrained molecular optimization under simultaneous pharmacophore and substructure constraints.",
-      "journal": "Journal of cheminformatics",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "School of Computer Science and Engineering, Sun Yat-Sen University, Guangzhou, 510006, China.",
-        "Guangzhou National Laboratory, Guangzhou, 510005, China.",
-        "State Key Laboratory of Virology, Wuhan Institute of Virology, Chinese Academy of Sciences, Wuhan, 430071, China.",
-        "Guangzhou National Laboratory, Guangzhou, 510005, China. mingyuan.xu.sci@gmail.com.",
-        "Guangzhou National Laboratory, Guangzhou, 510005, China. shang_jinsai@gzlab.ac.cn.",
-        "Guangzhou Medical University, Guangzhou, 511495, China. shang_jinsai@gzlab.ac.cn.",
-        "Guangzhou National Laboratory, Guangzhou, 510005, China. chen_hongming@gzlab.ac.cn.",
-        "Guangzhou Medical University, Guangzhou, 511495, China. chen_hongming@gzlab.ac.cn."
-      ],
-      "doi": "10.1186/s13321-026-01298-z",
-      "date": "2026-09-09",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43114599/"
-    },
-    {
-      "pmid": "43112745",
-      "title": "Site-agnostic binding confidence in de novo nanobody design: A structural audit of a 30,000-sequence Boltz campaign against KRAS G12D.",
-      "abstract": "KRAS is one of the most frequently mutated oncogenes in human cancer, and KRAS G12D is the predominant substitution in pancreatic ductal adenocarcinoma. We set out to design single-domain antibody fragments (nanobodies) against the Switch-II pocket (S-IIP) of KRAS G12D using a Boltz-based pipeline, but instead report an audit of that pipeline, which is the substantive result of this work. A total of 30,000 candidates were generated against the KRAS G12D structure (PDB: 8F0M): 29,000 in a single job that specified no epitope residues, and 1000 in a pilot that specified the 13 S-IIP residues. Composite-score ranking by binding confidence, interface-predicted TM-score (ipTM), and predicted aligned error selected ten candidates, all from the epitope-free job. Structural audit of the predicted complexes shows that none of the ten contacts any S-IIP residue: all ten dock on the α4-α5 face, with their nearest atoms 19-22 Å from Asp12 and at least 9.7 Å from the nearest epitope atom. A symmetric control panel of 112 predictions establishes two further points. First, the candidates do not discriminate residue 12: they reach ipTM 0.91-0.95 on G12D, wild-type, G12V, and G12R KRAS alike, in either nucleotide state, and contact no epitope residue in any sample, so we withdraw the G12D-selectivity claim of the submitted version. Second, the scoring function is miscalibrated against the one interaction in the panel that is known to exist: the 12D5 monobody, whose S-IIP engagement is established crystallographically, scored ipTM 0.57-0.70, below every candidate that never approaches the pocket. Replicate 100 ns all-atom simulations show that the predicted α4-α5 interfaces persist in the force field, which speaks to the force field, not evidence that those interfaces exist. No molecule reported here has been expressed, folded, or subjected to any physical measurement; polyspecificity has not been assessed, and several values reported in the submitted version proved irreproducible and have been withdrawn. Three transferable lessons follow: binding confidence is site-agnostic unless the epitope is specified; a wild-type comparison is uninterpretable unless both arms run in the same mode and the predicted complexes occupy the mutated site; and equilibration must be verified against the predicted pose, with per-chain RMSD never offered as evidence of interface stability.",
-      "journal": "Biochemical and biophysical research communications",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "CsrDD Lab, Bioinformatics Division, Department of Marine Biotechnology, AMET University (Deemed to Be University), East Coast Road, Kanathur, Chennai, Tamil Nadu, 603112, India.",
-        "Department of Microbiology, Dr. D. Y. Patil Medical College Hospital and Research Centre, Dr. D. Y. Patil Vidyapeeth (Deemed to be University), Pimpri, Pune, 411018, India.",
-        "Department of Medical Laboratory Sciences, College of Applied Medical Sciences, Majmaah University, Al Majmaah, 11952, Saudi Arabia.",
-        "Department of Biology, College of Science in Zulfi Majmaah University, Al Majmaah, 11952, Saudi Arabia.",
-        "Centre for Research Impact and Outcome, Chitkara University, Rajpura, 140417, Punjab, India; Center for Innovation and Inclusive Research, Sharda University, Greater Noida, Uttar Pradesh, India.",
-        "Department of General Medicine, Government Medical College and Hospital, Ariyalur, Tamil Nadu, 621713, India.",
-        "Department of Anatomy, All India Institute of Medical Sciences (AIIMS), Nagpur, Maharashtra, India.",
-        "Department of Research, Meenakshi Academy of Higher Education and Research (MAHER), Chennai, Tamil Nadu, India.",
-        "Computer Aided Drug Design and Molecular Modeling Lab, Department of Bioinformatics, Alagappa University, Karaikudi, India.",
-        "CsrDD Lab, Bioinformatics Division, Department of Marine Biotechnology, AMET University (Deemed to Be University), East Coast Road, Kanathur, Chennai, Tamil Nadu, 603112, India. Electronic address: selva@csrdd.org."
-      ],
-      "doi": "10.1016/j.bbrc.2026.154927",
-      "date": "2026-11-23",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43112745/"
-    },
-    {
-      "pmid": "43109728",
-      "title": "Contrastive Dynamics-Guided 3D Molecular Generation for Structure-Based AI Drug Discovery.",
-      "abstract": "Structure-based 3D molecular generation aims to design ligand molecules that bind to specified protein pockets while retaining chemically plausible structures. Flow-matching models provide an efficient continuous-time framework for this task, but existing methods remain limited by unstable intermediate trajectories, weak use of chemical semantic priors, and insufficient local protein-ligand interaction guidance. We propose VeCoS, a velocity-contrast and chemical-semantics guided framework for protein-specific 3D molecular generation. VeCoS combines contrastive dynamics regularization, SMILES-supervised semantic conditioning, and interaction-aware cross-attention. On CrossDocked2020, VeCoS improves Vina Score, Vina Min, and Vina Dock relative to representative autoregressive, diffusion-based, and flow-based baselines, while maintaining competitive QED and SA distributions. Protein-level and ablation analyses show that the three modules contribute complementary effects on trajectory stability, chemical quality, and pocket-local spatial allocation. Source code and processed data are available at https://github.com/RanSuLab/VeCos. Supplementary data are available at Bioinformatics online.",
-      "journal": "Bioinformatics (Oxford, England)",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "College of Intelligence and Computing, Tianjin University, Tianjin, China.",
-        "CSIRO Data61, NSW, Australia.",
-        "Academy of Medical Engineering and Translational Medicine, Tianjin University, Tianjin, China.",
-        "Tianjin Key Laboratory of Brain Science and Neuroengineering, Tianjin, China.",
-        "State Key Laboratory of Advanced Medical Materials and Devices, Tianjin, China.",
-        "Haihe Laboratory of Brain-Computer Interaction and Human-Machine Integration, Tianjin, China.",
-        "School of Pharmaceutical Science and Technology, Faculty of Medicine, Tianjin University, Tianjin, China.",
-        "Engineering Research Centre of Applied Technology on Machine Translation and Artificial Intelligence, Macao Polytechnic University, Macao SAR, China.",
-        "Centre for Artificial Intelligence driven Drug Discovery, Faculty of Applied Science, Macao Polytechnic University, Macao SAR, China."
-      ],
-      "doi": "10.1093/bioinformatics/btag895",
-      "date": "2026-11-30",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43109728/"
-    },
-    {
-      "pmid": "43109145",
-      "title": "Protein folding with prebiotic amino acids: How far can we go?",
-      "abstract": "The earliest proteins likely emerged from a restricted repertoire of amino acids, raising the question of how much structural diversity was accessible before the expansion to the modern 20-letter alphabet. In their study, Půbal et al. systematically explore more than a thousand reduced alphabets composed of prebiotic amino acids. Their computational results for 100 residues long-chains suggest that increasing alphabet size in the range 2-10 broadens the diversity of predicted protein folds, extending beyond predominantly helical structures to more complex architectures. The experimental characterization of a protein designed from an eight-letter alphabet demonstrates that thermal stability can be substantially enhanced through sequence optimization without introducing additional amino acids. Together, these findings open new avenues for investigating the folding capabilities of proteins built exclusively from prebiotic amino acids. In particular, extending this framework to longer sequences, potentially capable of encoding more complex folds (e.g., deeply knotted proteins), would provide a means to probe a broader range of structural complexity accessible to prebiotic amino acid alphabets and test the limits of sequence optimization within these restricted chemical repertoires.",
-      "journal": "The FEBS journal",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Departamento de Física and BioISI - Biosystems and Integrative Sciences Institute, Faculdade de Ciências, Universidade de Lisboa, Lisbon, Portugal."
-      ],
-      "doi": "10.1111/febs.70800",
-      "date": "2026-11-30",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43109145/"
-    },
-    {
-      "pmid": "43115982",
-      "title": "Novel Biomarkers in Breast Cancer for Precision Therapy and Adaptive Treatment Strategies.",
-      "abstract": "Breast cancer is a biologically heterogeneous disease in which clinical outcomes are strongly influenced by molecular characteristics that guide therapeutic decision-making. While the traditional framework based on estrogen receptor (ER), progesterone receptor (PR), and human epidermal growth factor receptor 2 (HER2) has enabled major advances in patient stratification, it provides only a limited and static representation of tumor biology. Increasing evidence indicates that breast cancer evolves dynamically under therapeutic pressure, necessitating biomarkers that capture baseline tumor features while also reflecting adaptive molecular changes over time. Recent advances have expanded the biomarker landscape to include clinically actionable genomic alterations, such as PIK3CA and ESR1 mutations, as well as composite signatures reflecting DNA repair deficiency, immune activation, and functional transcriptional states. Liquid biopsy approaches, particularly circulating tumor DNA analysis, enable real-time monitoring of tumor resistance mechanism evolution, supporting a shift toward longitudinal biomarker assessment. In parallel, biomarkers derived from the tumor microenvironment-including immune gene expression signatures-are emerging as predictors of response to immunotherapy, often outperforming single-marker assays. Despite these advances, significant challenges remain in translating complex biomarker data into clinically actionable strategies, including issues of standardization, validation, and context-dependent interpretation. The most promising future directions lie in the integration of multi-modal biomarker platforms and the development of predictive models that reflect the evolving biology of the disease. Collectively, these developments support a paradigm shift in which biomarkers guide adaptive, personalized treatment strategies in breast cancer.",
-      "journal": "Advances in translational research",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Department of Pathology, Johns Hopkins University School of Medicine, Baltimore, MD 21218, USA.",
-        "Department of Pathology and Experimental Cancer Research, Semmelweis University, Budapest, Hungary."
-      ],
-      "doi": "10.1556/1661.2026.00016",
-      "date": "2026-06-18",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115982/"
-    },
-    {
-      "pmid": "43115846",
-      "title": "Extracellular vesicle-associated microRNAs in pancreatic cancer: therapeutic resistance and translational prospects.",
-      "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains difficult to treat because of late diagnosis, desmoplasia, and multiple mechanisms of therapeutic resistance. Extracellular vesicle (EV)-associated microRNAs (miRNAs) have been implicated in communication between PDAC cells and stromal or immune populations. This mini review critically distinguishes three levels of evidence: functional delivery of EV-associated miRNAs to recipient cells, associations between vesicle-associated miRNAs and clinical phenotypes, and non-vesicular or intracellular miRNA observations that provide contextual but not direct evidence of EV-mediated effects. Mechanistic studies implicate stromal miR-21 and miR-106b, tumour-associated miR-155 and miR-210, hypoxia-associated miR-301a and miR-30b-5p, and miR-212-3p in tumour-microenvironment interactions or treatment-related phenotypes, although the strength of causal transfer evidence varies. Plasma, serum and salivary EV-miRNA signatures are being explored for liquid biopsy, but they require prospective validation. Engineered EV-mediated siRNA delivery has reached early clinical evaluation in PDAC; this must not be conflated with clinical validation of EV-based miRNA therapeutics. We integrate mechanistic, biomarker and delivery evidence, emphasizing EV nomenclature, functional-transfer controls, and translational limitations.",
-      "journal": "Frontiers in oncology",
+      "pmid": "43126242",
+      "title": "MicroRNAs in Gallbladder Cancer: Historical Perspective, Molecular Mechanisms, and Clinical Implications.",
+      "abstract": "Gallbladder cancer (GBC) is the most common and aggressive biliary tract malignancy, notorious for insidious early presentation, rapid regional invasion, and poor five-year overall survival (< 10%). MicroRNAs (miRNAs), a class of small (~18-25 nucleotides) non-coding regulatory RNAs, have emerged as pivotal post-transcriptional regulators governing GBC pathogenesis, cellular heterogeneity, and progression. In this systematic review, we comprehensively analyze literature encompassing high-throughput profiling, functional molecular biology, and clinical cohorts to elucidate the regulatory landscape of miRNAs in GBC. We examine how oncogenic miRNAs (oncomiRs, e.g., miR-20a, miR-21, miR-155, miR-182) and tumor-suppressive miRNAs (e.g., miR-7-2-3p, miR-29c-3p, miR-143, miR-218-5p) critically modulate core intracellular signaling cascades, including the PI3K/AKT/mTOR, Rap1/SIPA1L2, MAPK/ERK/CPEB4, and TGF-β/EMT pathways. We evaluate non-coding RNA networks, including competitive endogenous RNA (ceRNA) axes such as circFOXP1/miR-4477a/PD-L1 and SNHG1/miR-23b-3p/PTEN, which drive immune evasion and gemcitabine resistance. In assessing clinical translation, we critically analyze circulating miRNAs (e.g., plasma miR-146a, serum miR-4533, and miR-671-5p) as non-invasive liquid biopsy biomarkers, highlighting both their diagnostic promise and the substantial inconsistencies caused by pre-analytical variables, normalization disparities, and background inflammatory conditions (e.g., gallstone cholecystitis). Finally, we articulate the pharmacological principles and bioengineering challenges of miRNA-based therapeutics; contrasting mimic replacement and locked nucleic acid (LNA) antagomiR inhibition, and propose rational combination regimens with standard-of-care gemcitabine/cisplatin (GemCis) and immune checkpoint blockade. By integrating molecular mechanics with the clinical realities of high-endemic populations, this review establishes an evidence-based roadmap for translating miRNA biology into precision surgical oncology.",
+      "journal": "Mutation research. Reviews in mutation research",
       "publicationTypes": [
         "Journal Article",
         "Review"
       ],
       "affiliations": [
-        "School of Biosciences, Faculty of Health and Medical Sciences, Taylor's University, Selangor, Malaysia.",
-        "Department of Chemistry, Texas A&M University, College Station, TX, United States.",
-        "Department of Medical Microbiology, Faculty of Medicine, Universiti Malaya, Kuala Lumpur, Malaysia.",
-        "Department of Biotechnology, Faculty of Applied Sciences, UCSI University, Kuala Lumpur, Malaysia."
+        "Department of Surgical Oncology, Institute of Medical Sciences, Banaras Hindu University, Varanasi 221005, India. Electronic address: singh.pooja@bhu.ac.in.",
+        "Department of Surgical Oncology, Institute of Medical Sciences, Banaras Hindu University, Varanasi 221005, India; DHR-ICMR Advanced Molecular Oncology Diagnostic Services (DIAMOnDS), Institute of Medical Sciences, Banaras Hindu University, Varanasi 221005, India; Health Technology Assessment India (HTAIn) resource center, Institute of Medical Sciences, Banaras Hindu University, Varanasi 221005, India. Electronic address: mpandey66@bhu.ac.in."
       ],
-      "doi": "10.3389/fonc.2026.1969651",
-      "date": "2026-11-16",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115846/"
+      "doi": "10.1016/j.mrrev.2026.108618",
+      "date": "2026-12-02",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126242/"
     },
     {
-      "pmid": "43115759",
-      "title": "MRD achievements and perspectives in the European Union: Contribution to the Special Issue: Molecular Residual Disease in Gastrointestinal Cancers-Gastroenterology Report.",
-      "abstract": "Minimal residual disease (MRD) detection represents one of the most rapidly evolving areas of research and clinical practice in gastrointestinal (GI) oncology. GI cancers collectively account for approximately one-quarter of global cancer incidence and one-third of cancer-related deaths, with recurrence rates remaining high despite multimodal treatment advances. Circulating tumour DNA (ctDNA) has emerged as the most analytically measurable liquid biopsy analyte for MRD detection, supported by its tumour-specific molecular content, short plasma half-life, and dynamic reflection of tumour burden. Tumour-informed approaches currently achieve the highest sensitivity, with detection limits reaching tumour fractions as low as 10- 6. Tumour-agnostic strategies integrating genetic changes, methylation signatures, and copy-number variation offer operationally simpler alternatives without requiring prior tumour tissue, with multi-omics combinations improving sensitivity beyond mutation-only approaches. Colorectal cancer provides the most mature evidence base, with randomized proof-of-concept for ctDNA-guided adjuvant de-escalation in stage II disease and multiple European interventional trials actively recruiting; across GI cancers; however, clinical utility has so far been demonstrated in this single indication. In oesophagogastric, pancreatic, and hepatic malignancies, strong prognostic signals have been established across prospective cohorts, but clinical utility remains undemonstrated. Implementation across European health systems faces structural barriers including assay heterogeneity, the regulatory complexity introduced by the In Vitro Diagnostic Regulation, fragmented reimbursement pathways, and insufficient cost-effectiveness evidence. Closing the gap between prognostic validation and actionable clinical utility will require harmonized pan-European trials, artificial intelligence-supported cell-free DNA analytics, and health-economic modelling tailored to European payer frameworks.",
-      "journal": "Gastroenterology report",
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "affiliations": [
-        "Department of Gastroenterology and Digestive Oncology, Georges Pompidou European Hospital, SIRIC CARPEM, Université Paris-Cité, 75015 Paris, France.",
-        "Personalized Medicine, Pharmacogenomics and Therapeutic Optimization, Centre de Recherche des Cordeliers, Sorbonne Université, Inserm, Université Paris Cité, 75006 Paris, France.",
-        "Department of Biology, Institut du Cancer Paris CARPEM, APHP. Centre, Hôpital Européen Georges Pompidou, 75015 Paris, France."
-      ],
-      "doi": "10.1093/gastro/goag120",
-      "date": "2026-11-30",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115759/"
-    },
-    {
-      "pmid": "43115575",
-      "title": "Engineered extracellular vesicles for peritoneal dialysis-associated peritoneal fibrosis: therapeutic engineering and translational strategies.",
-      "abstract": "Peritoneal fibrosis (PF) is a major complication that limits the long-term use of peritoneal dialysis. Its core pathological mechanisms include chronic inflammation, mesothelial-mesenchymal transition, and imbalances in extracellular matrix metabolism. Extracellular vesicles (EVs), as key mediators of intercellular communication, have demonstrated unique value in the early diagnosis and therapeutic intervention of PF in recent years. EVs in peritoneal dialysis effluent carry molecular cargo, including aquaporin-1 (AQP1), miR-432-5p, glycoprotein 96 (gp96), and integrin-linked kinase (ILK), that can dynamically reflect the severity of ultrafiltration failure and fibrosis, thereby establishing a framework for a noninvasive liquid biopsy. Functionally, EVs play dual roles in both promoting and inhibiting fibrosis: ILK-rich EVs derived from mesothelial cells activate fibroblasts via the p38 MAPK pathway, whereas EVs derived from mesenchymal stem cells (MSCs) inhibit the mesothelial-to-mesenchymal transition (MMT). Engineered EVs are emerging as a hot topic in translational research. However, EV heterogeneity, insufficient in vivo tracing, and the model-clinical gap remain key bottlenecks. The integration of single-EV analysis, peritoneal organoids, and AI-driven multi-omics approaches is expected to drive a paradigm shift from \"populations of vesicles\" to \"spatiotemporal functions of individual vesicles.\"",
-      "journal": "Frontiers in immunology",
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "affiliations": [
-        "First Clinical Medical College of Gannan Medical University, Ganzhou, China.",
-        "Department of Nephrology, the First Affiliated Hospital of Gannan Medical University, Ganzhou, China.",
-        "Department of Traditional Chinese Medicine, the First Affiliated Hospital of Gannan Medical University, Ganzhou, China."
-      ],
-      "doi": "10.3389/fimmu.2026.1980526",
-      "date": "2026-11-16",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115575/"
-    },
-    {
-      "pmid": "43115461",
-      "title": "Personalized Cancer Treatment: Genetic Insight and the Future of Precision Oncology-A Narrative Review.",
-      "abstract": "Cancer is genetically and phenotypically heterogeneous, producing variable clinical behavior and treatment response. Traditional therapies frequently fail to account for intertumoral and intratumorally genomic complexity and evolution under therapeutic pressure. Precision oncology aims to personalize therapy with tumor-related molecular signatures but continues to be challenging to transfer into effective and equitable treatment. This narrative review synthesizes existing evidence on how somatic and germline genetic alterations direct personalized cancer therapy, emphasizes limitations of existing biomarkers and population representation in genomic databases, and evaluates technology innovation for detection and monitoring of tumor evolution. Relevant literature published between January 2010 and March 2025 was identified through systematic searches of PubMed, Web of Science, Scopus, and Google Scholar. Studies addressing genomics-based precision oncology, including NGS, liquid biopsy, multi-omics, gene editing, and personalized immunotherapies, were screened using predefined eligibility criteria and critically assessed for methodological quality and clinical relevance. We compare analytical sensitivity, scalability and clinical utility of NGS, ddPCR and single-cell approaches and summarize translational promise and current limitation of liquid biopsy, CRISPR diagnostics and neoantigen vaccines for early detection and resistance monitoring. We highlight underrepresentation of non-Western populations in genomic resources and discuss how tumor genomic dynamics under treatment reduce biomarker predictability. Combining actionable genetic data with new molecular tools holds the promise to facilitate cancer detection, monitoring, and personalization of therapy. Future studies should focus on prospective clinical validation, longitudinal tumor evaluation, and sampling varied groups in order to fill translational gaps.",
-      "journal": "Health science reports",
+      "pmid": "43125940",
+      "title": "Detecting malignant pleural effusions by cell-free DNA methylation profiling.",
+      "abstract": "Lung cancer is the leading cause of cancer death in the United States. Up to 15% of patients with non-small cell lung cancer (NSCLC) present with a malignant pleural effusion (MPE), which portends a poor prognosis. Accurately diagnosing an MPE is essential as its presence significantly affects management. Cytology, the standard method for MPE detection, has a sensitivity of only 60%. If cytology is inconclusive, thoracoscopy may be used, but is invasive and not feasible in many patients. Improving MPE detection is a critical issue in lung cancer diagnostics. We hypothesize that epigenetic profiling of pleural fluid cell-free DNA (cfDNA) would improve MPE detection by identifying an MPE-specific cfDNA methylation signature. Likewise, we banked pleural effusion specimens from patients with MPEs (n = 13) and patients without (n = 11) and performed whole genome methylation profiling to identify differentially methylated regions (DMRs). These DMRs occur near genes that are dysregulated in lung cancer. We trained a machine learning classifier to demonstrate feasibility for cohort discrimination (AUC 0.87, accuracy 79%). In a validation cohort our classifier agreed with cytology in 86% of cases. This proof-of-concept demonstrates the potential of genome-wide epigenetic profiling of pleural fluid cfDNA for MPE detection.",
+      "journal": "Cancer treatment and research communications",
       "publicationTypes": [
         "Journal Article"
       ],
       "affiliations": [
-        "Department of Biochemistry and Biotechnology Khwaja Yunus Ali University Sirajganj Bangladesh.",
-        "Department of Biochemistry and Biotechnology University of Science & Technology Chittagong (USTC) Chittagong Bangladesh.",
-        "Department of Public Health Daffodil International University Dhaka Bangladesh.",
-        "Department of Chemistry Ulipur Government College Ulipur Bangladesh.",
-        "Department of Preclinical Courses Faculty of Veterinary and Animal Sciences Gono Biswabidyalay Dhaka Bangladesh."
+        "Division of Hematology, Department of Medicine, Washington University School of Medicine, St. Louis, MO, 63110, United States.",
+        "Division of Oncology, Department of Medicine, Washington University School of Medicine, St. Louis, MO, 63110, United States.",
+        "Swedish Health Services, Seattle, WA, 98104, United States.",
+        "Division of Hematology, Department of Medicine, Washington University School of Medicine, St. Louis, MO, 63110, United States. Electronic address: alyoung@wustl.edu."
       ],
-      "doi": "10.1002/hsr2.73582",
-      "date": "2026-11-30",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115461/"
+      "doi": "10.1016/j.ctarc.2026.101557",
+      "date": "2026-11-26",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43125940/"
     },
     {
-      "pmid": "43115423",
-      "title": "Implementation of urinary exosome-based liquid biopsy in clinical laboratories for prostate cancer diagnosis.",
-      "abstract": "",
-      "journal": "Asian journal of urology",
+      "pmid": "43125220",
+      "title": "MS-Based Proteomic Assessment of Serum and Plasma EV Protein Enrichment Using SAX Magnetic Beads on an Automated Platform.",
+      "abstract": "The analysis of liquid biopsy is of increasing interest, as it offers new opportunities to retrieve detailed molecular information from patients, allowing for their proper classification and stratification. Proteomics is the technology of choice to analyze biological fluids when it comes to determining and characterizing candidate biomarkers of a protein nature. The main disadvantage associated with the study of these samples is the wide dynamic range of protein concentration, spanning to over 10 logs. To overcome this drawback, new sample preparation methods have been developed, allowing for an ample coverage of the plasma proteome. In this study we have tested several analytical workflows using MagReSyn SAX (Strong Anion Exchange) magnetic beads (Mag-Net) as a common element. We present an automated protocol using the OT2 platform comparing its efficiency with the manual procedure in serum and plasma. Moreover, the performance of DDA and DIA data acquisition modes were investigated using different MS instruments. Finally, several data processing pipelines were benchmarked. Together, our results provide an automated procedure for processing plasma samples and a systematic estimation of the impact of several variables.",
+      "journal": "Journal of proteome research",
       "publicationTypes": [
-        "Editorial"
+        "Journal Article"
       ],
       "affiliations": [
-        "Department of Urology, North Hospital, Centre Hospitalier Universitaire de Saint-Étienne, Saint-Étienne, France.",
-        "Department of Medical Oncology, North Hospital, Centre Hospitalier Universitaire de Saint-Étienne, Saint-Étienne, France.",
-        "Laboratory of Biochemistry, North Hospital, Centre Hospitalier Universitaire de Saint-Étienne, Saint-Étienne, France.",
-        "Laboratory of Flow Cytometry, Immunology Laboratory, North Hospital, Centre Hospitalier Universitaire de Saint-Étienne, Saint-Étienne, France.",
-        "Laboratory of Molecular Biology, North Hospital, Centre Hospitalier Universitaire de Saint-Étienne, Saint-Étienne, France.",
-        "Department of Urology, Hospital Edouard Herriot, Hospices Civils de Lyon, Lyon, France."
+        "Functional Proteomics Facility, Centro Nacional de Biotecnología (CNB-CSIC), 28049Madrid, Spain.",
+        "Division of Obstetrics and Maternal Fetal Medicine, La Paz University Hospital, 28046Madrid, Spain.",
+        "Department of Medicine and Medical Specialties, Faculty of Medicine and Health Sciences, University of Alcalá, 28805Alcala de Henares, Spain."
       ],
-      "doi": "10.1016/j.ajur.2026.01.001",
-      "date": "2026-03-28",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115423/"
+      "doi": "10.1021/acs.jproteome.6c00563",
+      "date": "2026-11-26",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43125220/"
+    },
+    {
+      "pmid": "43124986",
+      "title": "Synergistic CHA and CRISPR/Cas12a Amplification-Enhanced SERS Biosensor for Sensitive ctDNA Detection in Lung Cancer.",
+      "abstract": "A surface-enhanced Raman scattering (SERS) biochip integrating CRISPR/Cas12a with catalytic hairpin assembly (CHA) was developed for the ultrasensitive and precise quantification of circulating tumour DNA (ctDNA) harbouring non-small-cell lung cancer (NSCLC) associated mutations. Upon hybridization with target ctDNA, the CHA circuit generates abundant H1-H2 duplexes, which efficiently activate the trans-cleavage activity of Cas12a. The activated Cas12a indiscriminately cleaves linker single-stranded DNA (ssDNA), thereby disrupting the programmed self-assembly of SERS nanoprobes (Au@MBN@Ag NPs) on a two-dimensional Ag-coated silicon substrate. This disruption reduces local electromagnetic \"hot spots\", producing a ratiometric SERS signal inversely proportional to ctDNA concentration. The intrinsic silicon Raman band at 520 cm-1 was used as an internal reference, reducing measurement variability and improving the reproducibility of the ratiometric SERS response under the investigated conditions. Under the investigated conditions, the estimated limits of detection were calculated to be 24.06 aM for EGFR L858R and 15.6 aM for EGFR Del19 based on the corresponding calibration models. The biosensor exhibited sequence-dependent responses and limited interference from the tested non-target DNA sequences. In a preliminary clinical evaluation involving 23 serum samples, the biosensor showed concordant EGFR mutation classifications with the corresponding tissue biopsy and NGS findings. Although these results support the feasibility of the proposed strategy for ctDNA analysis, further validation in larger and independent clinical cohorts is required to establish its diagnostic performance and clinical utility.",
+      "journal": "Analytical chemistry",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Clinical Oncology School of Fujian Medical University, Fujian Cancer Hospital, No. 420 Fuma Road, Fuzhou350014, China.",
+        "School of Physics and Information Engineering, Minnan Normal University, Zhangzhou363000, China.",
+        "Key Laboratory of Optoelectronic Science and Technology for Medicine Ministry of Education Fujian Provincial Key Laboratory for Photonics Technology, Fujian Normal University, Fuzhou350117, PR China.",
+        "Fujian Provincial Key Laboratory for Advanced Micro-nano Photonics Technology and Devices Fujian Provincial Collaborative Innovation Center for Ultra-Precision Optical Engineering and Applications Institute for Photonics Technology, Quanzhou Normal University, Quanzhou362000, China.",
+        "NHC Key Laboratory of Cancer and Metabolism (Fujian Cancer Hospital), No. 420 Fuma Road, Fuzhou350014, China."
+      ],
+      "doi": "10.1021/acs.analchem.6c05427",
+      "date": "2026-11-22",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43124986/"
+    },
+    {
+      "pmid": "43126796",
+      "title": "From Algorithmic Promise to Clinical Trust: Artificial Intelligence in Tinnitus Care.",
+      "abstract": "Artificial intelligence is entering tinnitus care faster than clinicians can appraise it. This article reframes the question from \"how good is the algorithm?\" to \"how far along the path from laboratory to bedside is this evidence?\" It adapts a pragmatic clinical readiness ladder to tinnitus, maps established reporting and risk-of-bias standards onto it, applies the same criteria to 3 published models, including one of our own, and distils practical red flags for the clinic.",
+      "journal": "Otolaryngologic clinics of North America",
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "affiliations": [
+        "Department of Computing, School of Digital, Technology, Innovation and Business, University of Staffordshire, Staffordshire, UK. Electronic address: ali.sadegh-zadeh@staffs.ac.uk.",
+        "Queen Elizabeth Hospital Birmingham, University Hospitals Birmingham, Birmingham, UK.",
+        "School of Computer Science and Electronic Engineering, University of Essex, UK.",
+        "Universiti Teknologi Malaysia, Kuala Lumpur, Malaysia."
+      ],
+      "doi": "10.1016/j.otc.2026.10.011",
+      "date": "2026-12-02",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126796/"
     }
   ],
   "signals": [
     {
-      "id": "pubmed-43118260",
-      "date": "2026-12-01",
-      "title": "D-alanine aminotransferase (Dat) promotes Staphylococcus aureus colonization fitness on human nasal respiratory epithelium.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43118260/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 PLoS pathogens，PMID 为 43118260。",
-      "report": "Nasal colonization by Staphylococcus aureus is an established risk factor for invasive infection, yet bacterial determinants promoting fitness on human nasal mucosa remain incompletely defined. To identify genes required for early colonization of human nasal r...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43118255",
-      "date": "2026-12-01",
-      "title": "Regulation of FGF/MAPK signaling at the primary cilium base controls the proliferation-neurogenesis balance in human cerebellar organoids.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43118255/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 PLoS biology，PMID 为 43118255。",
-      "report": "The primary cilium acts as a specialized signaling compartment that coordinates multiple developmental pathways, yet its role in regulating signaling activity during human brain development remains poorly understood. Biallelic mutations in ciliary genes cause...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43117670",
-      "date": "2026-12-01",
-      "title": "How translational research may advance the treatment of pituitary adenomas.",
+      "id": "pubmed-43126309",
+      "date": "2026-12-02",
+      "title": "Colorectal Cancer Liver Metastasis: From Niche Formation to Precision Therapy.",
       "entity": "Organoid Research",
       "primaryCategory": "Biotech 技术平台",
       "subCategory": "Organoids & Advanced Disease Models",
       "eventType": "Review",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43117670/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126309/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
       "themes": [
         "Organoids",
         "Advanced Disease Models",
-        "Precision Oncology",
-        "Multi-omics"
+        "Diagnostics",
+        "Precision Medicine",
+        "Precision Oncology"
       ],
       "tags": [
         "类器官",
         "疾病模型",
-        "肿瘤",
-        "多组学"
+        "诊断",
+        "精准医疗",
+        "肿瘤"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Pituitary，PMID 为 43117670。",
-      "report": "To synthesize the most clinically consequential translational advances in pituitary adenoma research and outline near-term priorities for translating these findings into clinical practice. Methods Narrative synthesis of recent translational advances in pituita...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "fact": "PubMed 记录显示该文献收录于 Cancer letters，PMID 为 43126309。",
+      "report": "Colorectal cancer liver metastasis (CRLM) is the principal determinant of mortality in patients with colorectal cancer, as the liver receives the majority of the hematogenous metastasis through portal venous circulation. Metastatic colonization of the liver is...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "pubmed-43117451",
-      "date": "2026-12-01",
-      "title": "Human Brain Organoid-Based Neuroimmune-Vascular Coculture Systems for Alzheimer's Disease Modeling: Engineering Strategies and Translational Challenges.",
+      "id": "pubmed-43123832",
+      "date": "2026-12-02",
+      "title": "Using Stereolithography Apparatus and Digital Light Processing 3D printing to fabricate anatomically accurate scala tympani models: A comparative study with nominal-actual analysis.",
       "entity": "Organoid Research",
       "primaryCategory": "Biotech 技术平台",
       "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Review",
+      "eventType": "Research",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43117451/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43123832/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
@@ -602,22 +546,171 @@
         "疾病模型"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Stem cell reviews and reports，PMID 为 43117451。",
-      "report": "Alzheimer's disease (AD) is a prevalent neurodegenerative disorder that significantly affects patients' quality of life. Its pathogenesis remains incompletely understood, and effective therapeutic options remain limited. Brain organoids are stem cell-derived t...",
+      "fact": "PubMed 记录显示该文献收录于 PloS one，PMID 为 43123832。",
+      "report": "This study investigates the precision and transparency of Stereolithography Apparatus (SLA) and Digital Light Processing (DLP) 3D printing technologies in fabricating small spiral hollow channels in cochlea and scala tympani models, with a specific emphasis on...",
       "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "pubmed-43117108",
-      "date": "2026-12-01",
-      "title": "Screening Environmental Toxicants for Neurodevelopmental Disorders Using a hPSC-Based Mitochondrial Redox Biosensor.",
+      "id": "pubmed-43123678",
+      "date": "2026-12-02",
+      "title": "Human first-trimester apical-out trophoblast organoids model syncytiotrophoblast injury and regeneration.",
       "entity": "Organoid Research",
       "primaryCategory": "Biotech 技术平台",
       "subCategory": "Organoids & Advanced Disease Models",
       "eventType": "Research",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43117108/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43123678/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Cell reports，PMID 为 43123678。",
+      "report": "In humans, villous syncytiotrophoblast (SYN) forms the placental interface with maternal blood, the site of maternal-fetal transport. SYN is damaged by turbulent maternal blood flow or oxidative stress but then regenerates, a process critical for its functions...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43123440",
+      "date": "2026-12-02",
+      "title": "Correction: Personalized Medicine in Cystic Fibrosis: Characterization of Eight Rare CFTR Variants in Intestinal Organoids and Cellular Models.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43123440/",
+      "reliability": "High",
+      "evidenceLevel": "Low",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Molecular diagnosis & therapy，PMID 为 43123440。",
+      "report": "PubMed 记录未提供摘要。",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43124186",
+      "date": "2026-12-02",
+      "title": "High-throughput antibody screening with high-quality factor nanophotonics and bioprinting.",
+      "entity": "AI Drug Discovery Research",
+      "primaryCategory": "AI Drug Discovery",
+      "subCategory": "AI-enabled Discovery",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43124186/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "AI for Biology",
+        "Drug Discovery",
+        "Drug Screening",
+        "Multi-omics"
+      ],
+      "tags": [
+        "AI 制药",
+        "蛋白设计",
+        "分子生成",
+        "药筛",
+        "多组学"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Science advances，PMID 为 43124186。",
+      "report": "Empirical investigation of the quintillion-scale, functionally diverse antibody repertoires that can be generated synthetically or naturally is critical for identifying potential biotherapeutic leads yet remains burdensome. We present high-throughput nanophoto...",
+      "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43126242",
+      "date": "2026-12-02",
+      "title": "MicroRNAs in Gallbladder Cancer: Historical Perspective, Molecular Mechanisms, and Clinical Implications.",
+      "entity": "Diagnostics Research",
+      "primaryCategory": "Diagnostics & Precision Medicine",
+      "subCategory": "Diagnostics & Precision Medicine",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126242/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Diagnostics",
+        "Precision Medicine",
+        "Clinical Evidence",
+        "Regulatory Watch",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "诊断",
+        "精准医疗",
+        "临床",
+        "监管",
+        "肿瘤"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Mutation research. Reviews in mutation research，PMID 为 43126242。",
+      "report": "Gallbladder cancer (GBC) is the most common and aggressive biliary tract malignancy, notorious for insidious early presentation, rapid regional invasion, and poor five-year overall survival (< 10%). MicroRNAs (miRNAs), a class of small (~18-25 nucleotides) non...",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43126796",
+      "date": "2026-12-02",
+      "title": "From Algorithmic Promise to Clinical Trust: Artificial Intelligence in Tinnitus Care.",
+      "entity": "Biotech Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "General Biotech Research",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126796/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Biotech"
+      ],
+      "tags": [
+        "biotech"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Otolaryngologic clinics of North America，PMID 为 43126796。",
+      "report": "Artificial intelligence is entering tinnitus care faster than clinicians can appraise it. This article reframes the question from \"how good is the algorithm?\" to \"how far along the path from laboratory to bedside is this evidence?\" It adapts a pragmatic clinic...",
+      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43126648",
+      "date": "2026-12-01",
+      "title": "A New Dimension in Alzheimer's Disease Modeling: 3D Cell Cultures as Emerging Platforms for Therapeutic Screening.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126648/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
@@ -632,79 +725,52 @@
         "药筛"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Environmental science & technology，PMID 为 43117108。",
-      "report": "Environmental chemical exposure during prenatal development significantly elevates the risk of neurodevelopmental disorders (NDDs), with mitochondrial oxidative stress representing a central convergent mechanism. However, existing screening platforms lack the...",
+      "fact": "PubMed 记录显示该文献收录于 The European journal of neuroscience，PMID 为 43126648。",
+      "report": "Alzheimer's disease is a progressive neurodegenerative disease, resulting in dementia around the world. Despite decades of research, there are still limited effective therapeutic options available. Traditional 2D in vitro cell cultures and transgenic animal mo...",
       "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "pubmed-43117187",
+      "id": "pubmed-43126677",
       "date": "2026-12-01",
-      "title": "De novo engineering of moderate-affinity reversible albumin-binding miniproteins for peptide fusion.",
-      "entity": "Biotech Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "General Biotech Research",
-      "eventType": "Research",
+      "title": "Pancreatic Cancer and Non-Coding RNAs: Insights Into Epigenetic and Pharmacogenetic Implications.",
+      "entity": "Clinical Evidence",
+      "primaryCategory": "Clinical & Regulatory",
+      "subCategory": "Clinical Evidence",
+      "eventType": "Review",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43117187/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126677/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
       "themes": [
-        "Biotech"
+        "Clinical Evidence",
+        "Regulatory Watch",
+        "Precision Oncology"
       ],
       "tags": [
-        "biotech"
+        "临床",
+        "监管",
+        "肿瘤"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Protein engineering, design & selection : PEDS，PMID 为 43117187。",
-      "report": "We targeted moderate-affinity, reversible albumin binding as a strategy for peptide delivery. We designed three-helix miniproteins to bind domain II of human serum albumin with a structure-guided computational workflow and evaluated the candidates by molecular...",
-      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "fact": "PubMed 记录显示该文献收录于 Cancer reports (Hoboken, N.J.)，PMID 为 43126677。",
+      "report": "Pancreatic cancer (PC) remains one of the most aggressive malignancies, with poor outcomes driven by late diagnosis, metastatic progression, and resistance to systemic therapies. Non-coding RNAs (ncRNAs), including microRNAs (miRNAs), long non-coding RNAs (lnc...",
+      "inference": "自动分类命中规则：Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "pubmed-43109728",
-      "date": "2026-11-30",
-      "title": "Contrastive Dynamics-Guided 3D Molecular Generation for Structure-Based AI Drug Discovery.",
+      "id": "pubmed-43125824",
+      "date": "2026-11-28",
+      "title": "Divergent precipitation micro-environments drive conformational reprogramming of Moringa oleifera seed proteins: From distinct assembly pathways to tailored functionalities.",
       "entity": "AI Drug Discovery Research",
       "primaryCategory": "AI Drug Discovery",
       "subCategory": "AI-enabled Discovery",
       "eventType": "Research",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43109728/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "AI for Biology",
-        "Drug Discovery",
-        "Multi-omics"
-      ],
-      "tags": [
-        "AI 制药",
-        "蛋白设计",
-        "分子生成",
-        "多组学"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Bioinformatics (Oxford, England)，PMID 为 43109728。",
-      "report": "Structure-based 3D molecular generation aims to design ligand molecules that bind to specified protein pockets while retaining chemically plausible structures. Flow-matching models provide an efficient continuous-time framework for this task, but existing meth...",
-      "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43109145",
-      "date": "2026-11-30",
-      "title": "Protein folding with prebiotic amino acids: How far can we go?",
-      "entity": "AI Drug Discovery Research",
-      "primaryCategory": "AI Drug Discovery",
-      "subCategory": "AI-enabled Discovery",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43109145/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43125824/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
@@ -718,107 +784,124 @@
         "分子生成"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 The FEBS journal，PMID 为 43109145。",
-      "report": "The earliest proteins likely emerged from a restricted repertoire of amino acids, raising the question of how much structural diversity was accessible before the expansion to the modern 20-letter alphabet. In their study, Půbal et al. systematically explore mo...",
+      "fact": "PubMed 记录显示该文献收录于 Food chemistry，PMID 为 43125824。",
+      "report": "Current research on Moringa oleifera seed protein (MOSP) extraction overlooks how precipitation reprograms protein conformation and function. We applied conformational interventions - salting-out (MOSSP), acidic protonation (MOSAP), and alkaline deprotonation...",
       "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "pubmed-43115759",
-      "date": "2026-11-30",
-      "title": "MRD achievements and perspectives in the European Union: Contribution to the Special Issue: Molecular Residual Disease in Gastrointestinal Cancers-Gastroenterology Report.",
-      "entity": "Diagnostics Research",
-      "primaryCategory": "Diagnostics & Precision Medicine",
-      "subCategory": "Diagnostics & Precision Medicine",
-      "eventType": "Clinical Study",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115759/",
-      "reliability": "High",
-      "evidenceLevel": "High",
-      "needsReview": true,
-      "themes": [
-        "Diagnostics",
-        "Precision Medicine",
-        "Clinical Evidence",
-        "Regulatory Watch",
-        "Precision Oncology",
-        "Multi-omics"
-      ],
-      "tags": [
-        "诊断",
-        "精准医疗",
-        "临床",
-        "监管",
-        "肿瘤",
-        "多组学"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Gastroenterology report，PMID 为 43115759。",
-      "report": "Minimal residual disease (MRD) detection represents one of the most rapidly evolving areas of research and clinical practice in gastrointestinal (GI) oncology. GI cancers collectively account for approximately one-quarter of global cancer incidence and one-thi...",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43115461",
-      "date": "2026-11-30",
-      "title": "Personalized Cancer Treatment: Genetic Insight and the Future of Precision Oncology-A Narrative Review.",
-      "entity": "Diagnostics Research",
-      "primaryCategory": "Diagnostics & Precision Medicine",
-      "subCategory": "Diagnostics & Precision Medicine",
+      "id": "pubmed-43124084",
+      "date": "2026-11-28",
+      "title": "Machine-Learning-Guided Design of Efficient MR-TADF Molecules: Structure-Property Relationship Prediction and Photophysical Calculation.",
+      "entity": "AI Drug Discovery Research",
+      "primaryCategory": "AI Drug Discovery",
+      "subCategory": "AI-enabled Discovery",
       "eventType": "Research",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115461/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43124084/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
       "themes": [
-        "Diagnostics",
-        "Precision Medicine",
-        "Precision Oncology",
-        "Drug Screening",
-        "Multi-omics"
+        "AI for Biology",
+        "Drug Discovery",
+        "Drug Screening"
       ],
       "tags": [
-        "诊断",
-        "精准医疗",
-        "肿瘤",
-        "药筛",
-        "多组学"
+        "AI 制药",
+        "蛋白设计",
+        "分子生成",
+        "药筛"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Health science reports，PMID 为 43115461。",
-      "report": "Cancer is genetically and phenotypically heterogeneous, producing variable clinical behavior and treatment response. Traditional therapies frequently fail to account for intertumoral and intratumorally genomic complexity and evolution under therapeutic pressur...",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "fact": "PubMed 记录显示该文献收录于 The journal of physical chemistry. A，PMID 为 43124084。",
+      "report": "Multiresonance thermally activated delayed fluorescence (MR-TADF) molecules are considered ideal emitters for wide-gamut organic light-emitting diodes (OLEDs) because of their narrowband emission and high color purity, yet their design is constrained by the ch...",
+      "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "pubmed-43116719",
-      "date": "2026-11-26",
-      "title": "Inflammatory signaling reshapes metabolic pathways in pediatric Crohn's disease ileal organoids.",
-      "entity": "Organoid Research",
+      "id": "pubmed-43125000",
+      "date": "2026-11-27",
+      "title": "ProSpect-Stab: Task-Specific Modeling of OGT-Associated Thermal Adaptation and Mutation-Level ΔΔG Effects.",
+      "entity": "Biotech Research",
       "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
+      "subCategory": "General Biotech Research",
       "eventType": "Research",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43116719/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43125000/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
       "themes": [
-        "Organoids",
-        "Advanced Disease Models"
+        "Biotech",
+        "Drug Screening"
       ],
       "tags": [
-        "类器官",
-        "疾病模型"
+        "biotech",
+        "药筛"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Scientific reports，PMID 为 43116719。",
-      "report": "Metabolic changes in the mucosa occur during Crohn's disease (CD), but the underlying mechanisms remain unclear. The goal of our study was to mechanistically investigate the connection of metabolic pathways to cytokine signaling within intestinal epithelial ce...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "fact": "PubMed 记录显示该文献收录于 ACS synthetic biology，PMID 为 43125000。",
+      "report": "Accurately predicting protein thermostability and identifying mutations with favorable stability effects remain major challenges in protein engineering. Existing approaches often treat stability-related prediction as a single learning problem, despite the dist...",
+      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43125940",
+      "date": "2026-11-26",
+      "title": "Detecting malignant pleural effusions by cell-free DNA methylation profiling.",
+      "entity": "Biotech Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "General Biotech Research",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43125940/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Biotech",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "biotech",
+        "肿瘤"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Cancer treatment and research communications，PMID 为 43125940。",
+      "report": "Lung cancer is the leading cause of cancer death in the United States. Up to 15% of patients with non-small cell lung cancer (NSCLC) present with a malignant pleural effusion (MPE), which portends a poor prognosis. Accurately diagnosing an MPE is essential as...",
+      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43125220",
+      "date": "2026-11-26",
+      "title": "MS-Based Proteomic Assessment of Serum and Plasma EV Protein Enrichment Using SAX Magnetic Beads on an Automated Platform.",
+      "entity": "Diagnostics Research",
+      "primaryCategory": "Diagnostics & Precision Medicine",
+      "subCategory": "Diagnostics & Precision Medicine",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43125220/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Diagnostics",
+        "Precision Medicine"
+      ],
+      "tags": [
+        "诊断",
+        "精准医疗"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Journal of proteome research，PMID 为 43125220。",
+      "report": "The analysis of liquid biopsy is of increasing interest, as it offers new opportunities to retrieve detailed molecular information from patients, allowing for their proper classification and stratification. Proteomics is the technology of choice to analyze bio...",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
@@ -854,16 +937,16 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "pubmed-43112745",
-      "date": "2026-11-23",
-      "title": "Site-agnostic binding confidence in de novo nanobody design: A structural audit of a 30,000-sequence Boltz campaign against KRAS G12D.",
+      "id": "pubmed-43124986",
+      "date": "2026-11-22",
+      "title": "Synergistic CHA and CRISPR/Cas12a Amplification-Enhanced SERS Biosensor for Sensitive ctDNA Detection in Lung Cancer.",
       "entity": "Biotech Research",
       "primaryCategory": "Biotech 技术平台",
       "subCategory": "General Biotech Research",
       "eventType": "Research",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43112745/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43124986/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
@@ -876,68 +959,8 @@
         "肿瘤"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Biochemical and biophysical research communications，PMID 为 43112745。",
-      "report": "KRAS is one of the most frequently mutated oncogenes in human cancer, and KRAS G12D is the predominant substitution in pancreatic ductal adenocarcinoma. We set out to design single-domain antibody fragments (nanobodies) against the Switch-II pocket (S-IIP) of...",
-      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43061985",
-      "date": "2026-11-20",
-      "title": "Virtual Knockout in the Era of Generative AI: From Intracellular Networks to Spatial and Cross-Modal Functional Simulations.",
-      "entity": "Virtual Cell Model",
-      "primaryCategory": "AI Drug Discovery",
-      "subCategory": "Virtual Cell / Cell Foundation Models",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43061985/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Virtual Cell",
-        "AI for Biology",
-        "Multi-omics",
-        "Clinical Evidence",
-        "Regulatory Watch"
-      ],
-      "tags": [
-        "虚拟细胞",
-        "细胞基础模型",
-        "多组学",
-        "临床",
-        "监管"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 ACS synthetic biology，PMID 为 43061985。",
-      "report": "Single-cell perturbation data have enabled computational models that predict intervention-associated cellular responses. This narrative review organizes explicit gene-regulatory-network simulations, latent and compositional response models, graph, optimal-tran...",
-      "inference": "自动分类命中规则：Virtual Cell / Cell Foundation Models, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43115993",
-      "date": "2026-11-20",
-      "title": "A Step-by-Step UniDesign Protocol for the Fully Computational Design of PAM-Relaxed CRISPR-Cas Point-Mutation Variants.",
-      "entity": "Biotech Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "General Biotech Research",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115993/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Biotech"
-      ],
-      "tags": [
-        "biotech"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Bio-protocol，PMID 为 43115993。",
-      "report": "Engineering CRISPR nucleases with expanded protospacer-adjacent motif (PAM) compatibility can increase the number of genomic sites accessible to genome editing. This protocol describes a fully computational UniDesign workflow for engineering point-mutant Staph...",
+      "fact": "PubMed 记录显示该文献收录于 Analytical chemistry，PMID 为 43124986。",
+      "report": "A surface-enhanced Raman scattering (SERS) biochip integrating CRISPR/Cas12a with catalytic hairpin assembly (CHA) was developed for the ultrasensitive and precise quantification of circulating tumour DNA (ctDNA) harbouring non-small-cell lung cancer (NSCLC) a...",
       "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
@@ -986,67 +1009,85 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "pubmed-43115846",
-      "date": "2026-11-16",
-      "title": "Extracellular vesicle-associated microRNAs in pancreatic cancer: therapeutic resistance and translational prospects.",
-      "entity": "Diagnostics Research",
-      "primaryCategory": "Diagnostics & Precision Medicine",
-      "subCategory": "Diagnostics & Precision Medicine",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115846/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Diagnostics",
-        "Precision Medicine",
-        "Precision Oncology"
-      ],
-      "tags": [
-        "诊断",
-        "精准医疗",
-        "肿瘤"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Frontiers in oncology，PMID 为 43115846。",
-      "report": "Pancreatic ductal adenocarcinoma (PDAC) remains difficult to treat because of late diagnosis, desmoplasia, and multiple mechanisms of therapeutic resistance. Extracellular vesicle (EV)-associated microRNAs (miRNAs) have been implicated in communication between...",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43115575",
-      "date": "2026-11-16",
-      "title": "Engineered extracellular vesicles for peritoneal dialysis-associated peritoneal fibrosis: therapeutic engineering and translational strategies.",
+      "id": "pubmed-43124684",
+      "date": "2026-11-18",
+      "title": "Periplocymarin Suppresses Nonsmall Cell Lung Cancer Progression by Modulating MAPK14 Phosphorylation: An Integrated Multiomics and Preclinical Study.",
       "entity": "Organoid Research",
       "primaryCategory": "Biotech 技术平台",
       "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Review",
+      "eventType": "Research",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115575/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43124684/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
       "themes": [
         "Organoids",
         "Advanced Disease Models",
-        "Diagnostics",
-        "Precision Medicine",
+        "Clinical Evidence",
+        "Regulatory Watch",
+        "Precision Oncology",
         "Multi-omics"
       ],
       "tags": [
         "类器官",
         "疾病模型",
-        "诊断",
-        "精准医疗",
+        "临床",
+        "监管",
+        "肿瘤",
         "多组学"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Frontiers in immunology，PMID 为 43115575。",
-      "report": "Peritoneal fibrosis (PF) is a major complication that limits the long-term use of peritoneal dialysis. Its core pathological mechanisms include chronic inflammation, mesothelial-mesenchymal transition, and imbalances in extracellular matrix metabolism. Extrace...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "fact": "PubMed 记录显示该文献收录于 Journal of proteome research，PMID 为 43124684。",
+      "report": "Nonsmall cell lung cancer (NSCLC) remains a leading malignancy with limited therapies, calling for natural product-derived anticancer candidates with well-defined mechanisms. In this study, Periplocymarin was identified as a selective anti-NSCLC candidate. Its...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43122122",
+      "date": "2026-11-17",
+      "title": "TwAIns: how artificial intelligence transforms biological digital twins from cell to population, and why validation is the limiting factor.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43122122/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models",
+        "Virtual Cell",
+        "AI for Biology",
+        "Multi-omics",
+        "Drug Discovery",
+        "Diagnostics",
+        "Precision Medicine",
+        "Clinical Evidence",
+        "Regulatory Watch"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型",
+        "虚拟细胞",
+        "细胞基础模型",
+        "多组学",
+        "AI 制药",
+        "蛋白设计",
+        "分子生成",
+        "诊断",
+        "精准医疗",
+        "临床",
+        "监管"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Frontiers in artificial intelligence，PMID 为 43122122。",
+      "report": "Artificial intelligence has changed what a biological model can be. The digital twin, a computational replica kept in step with its living original through continuous data assimilation, is now being built at every level of biological organization, from the sin...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Virtual Cell / Cell Foundation Models, AI-enabled Discovery, Diagnostics & Precision Medicine, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
@@ -1081,6 +1122,66 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
+      "id": "pubmed-43124516",
+      "date": "2026-11-13",
+      "title": "CadreAI: Agentic AI for Semantically Decoupled Protein-Drug Design and Optimization.",
+      "entity": "AI Drug Discovery Research",
+      "primaryCategory": "AI Drug Discovery",
+      "subCategory": "AI-enabled Discovery",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43124516/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "AI for Biology",
+        "Drug Discovery"
+      ],
+      "tags": [
+        "AI 制药",
+        "蛋白设计",
+        "分子生成"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Journal of chemical information and modeling，PMID 为 43124516。",
+      "report": "De novo drug design must balance global drug properties with local structural determinants of target specificity. However, existing methods often reduce both objectives to local geometric optimization, relying on blind, reward-driven perturbations that can dis...",
+      "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43124519",
+      "date": "2026-11-12",
+      "title": "CROWN: Curated Repository of Well-Resolved Noncovalent Interactions.",
+      "entity": "AI Drug Discovery Research",
+      "primaryCategory": "AI Drug Discovery",
+      "subCategory": "AI-enabled Discovery",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43124519/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "AI for Biology",
+        "Drug Discovery",
+        "Drug Screening"
+      ],
+      "tags": [
+        "AI 制药",
+        "蛋白设计",
+        "分子生成",
+        "药筛"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Journal of chemical information and modeling，PMID 为 43124519。",
+      "report": "The usefulness of structural data sets for machine-learning models of protein-ligand recognition depends not only on their size, but also on how structural imperfections are handled. Existing resources typically trade structural rigor for scale. Recent data se...",
+      "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
       "id": "pubmed-43115049",
       "date": "2026-11-02",
       "title": "Toward immune virtual cells: an immune-aware benchmark of perturbation-prediction generalization.",
@@ -1111,16 +1212,16 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "pubmed-43076351",
-      "date": "2026-11-02",
-      "title": "MitoLODE: a virtual mitochondrion framework with knowledge graph priors for trajectory modeling and mechanistic perturbation analysis.",
+      "id": "pubmed-43123298",
+      "date": "2026-09-12",
+      "title": "Deep learning integration of single-cell and spatial transcriptomics reveals a neutrophil-associated mesenchymal niche and a candidate translocon dependency in lung adenocarcinoma.",
       "entity": "Virtual Cell Model",
       "primaryCategory": "AI Drug Discovery",
       "subCategory": "Virtual Cell / Cell Foundation Models",
       "eventType": "Research",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43076351/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43123298/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
@@ -1128,111 +1229,22 @@
         "Virtual Cell",
         "AI for Biology",
         "Multi-omics",
-        "Healthcare AI",
-        "Medical LLM"
+        "Drug Discovery",
+        "Precision Oncology"
       ],
       "tags": [
         "虚拟细胞",
         "细胞基础模型",
         "多组学",
-        "医疗 AI",
-        "临床决策支持"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Briefings in bioinformatics，PMID 为 43076351。",
-      "report": "Mitochondria play a central role in the pathogenesis of major diseases. Tracking how they evolve under disease conditions is valuable for understanding pathological mechanisms and identifying intervention windows. Existing single-cell trajectory inference meth...",
-      "inference": "自动分类命中规则：Virtual Cell / Cell Foundation Models, Medical AI。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43114599",
-      "date": "2026-09-09",
-      "title": "Pharmacophore model guided 3D molecular generation through diffusion model.",
-      "entity": "AI Drug Discovery Research",
-      "primaryCategory": "AI Drug Discovery",
-      "subCategory": "AI-enabled Discovery",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43114599/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "AI for Biology",
-        "Drug Discovery",
-        "Multi-omics"
-      ],
-      "tags": [
         "AI 制药",
         "蛋白设计",
         "分子生成",
-        "多组学"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Journal of cheminformatics，PMID 为 43114599。",
-      "report": "Generating three-dimensional (3D) molecules under pharmacophore guidance remains challenging in de novo drug design, particularly when both spatial feature alignment and structural exploration are required. Here we present DiffPharm, a pharmacophore-guided dif...",
-      "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43115982",
-      "date": "2026-06-18",
-      "title": "Novel Biomarkers in Breast Cancer for Precision Therapy and Adaptive Treatment Strategies.",
-      "entity": "Diagnostics Research",
-      "primaryCategory": "Diagnostics & Precision Medicine",
-      "subCategory": "Diagnostics & Precision Medicine",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115982/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Diagnostics",
-        "Precision Medicine",
-        "Precision Oncology"
-      ],
-      "tags": [
-        "诊断",
-        "精准医疗",
         "肿瘤"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Advances in translational research，PMID 为 43115982。",
-      "report": "Breast cancer is a biologically heterogeneous disease in which clinical outcomes are strongly influenced by molecular characteristics that guide therapeutic decision-making. While the traditional framework based on estrogen receptor (ER), progesterone receptor...",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43115423",
-      "date": "2026-03-28",
-      "title": "Implementation of urinary exosome-based liquid biopsy in clinical laboratories for prostate cancer diagnosis.",
-      "entity": "Diagnostics Research",
-      "primaryCategory": "Diagnostics & Precision Medicine",
-      "subCategory": "Diagnostics & Precision Medicine",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115423/",
-      "reliability": "High",
-      "evidenceLevel": "Low",
-      "needsReview": true,
-      "themes": [
-        "Diagnostics",
-        "Precision Medicine",
-        "Precision Oncology"
-      ],
-      "tags": [
-        "诊断",
-        "精准医疗",
-        "肿瘤"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Asian journal of urology，PMID 为 43115423。",
-      "report": "PubMed 记录未提供摘要。",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "fact": "PubMed 记录显示该文献收录于 Cancer immunology, immunotherapy : CII，PMID 为 43123298。",
+      "report": "In lung adenocarcinoma, epithelial-mesenchymal transition drives treatment resistance and metastasis but has been dissected mainly through SPP1⁺ macrophages, leaving neutrophils under-resolved; we asked whether integrating consensus non-negative matrix factori...",
+      "inference": "自动分类命中规则：Virtual Cell / Cell Foundation Models, AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     }
   ]

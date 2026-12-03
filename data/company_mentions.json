@@ -1,18 +1,42 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_mentions",
-  "asOfDate": "2026-12-02",
+  "asOfDate": "2026-12-03",
   "mentions": [
     {
-      "id": "mention-clinicaltrials-23cac542e80ade90",
-      "observedName": "Millennium Pharmaceuticals, Inc.",
-      "normalizedName": "millennium pharmaceuticals",
+      "id": "mention-clinicaltrials-eb08254e81807887",
+      "observedName": "RDC Clinical Pty Ltd",
+      "normalizedName": "rdc clinical pty",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT06629103",
+      "sourceDate": "2026-09-09",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06629103",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "Recruiting",
+        "临床试验"
+      ],
+      "activitySignals": [
+        "active_trial",
+        "phased_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "A Study in Healthy Subjects to Compare the Bioavailability of EPA + DHA"
+    },
+    {
+      "id": "mention-clinicaltrials-f00b410d321587fe",
+      "observedName": "Merck Sharp & Dohme LLC",
+      "normalizedName": "merck sharp and dohme",
       "sourceType": "ClinicalTrials",
       "sourceName": "ClinicalTrials.gov",
       "sourceRole": "collaborator",
-      "sourceRecordId": "NCT01919086",
-      "sourceDate": "2026-03-02",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT01919086",
+      "sourceRecordId": "NCT00561327",
+      "sourceDate": "2007-11-20",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT00561327",
       "knownCompanyIds": [],
       "identifiers": {},
       "biotechHints": [
@@ -20,68 +44,9 @@
         "临床试验"
       ],
       "activitySignals": [
-        "phased_trial",
         "trial_intervention"
       ],
-      "contextTitle": "Response Adapted Therapy With Bortezomib/Dexamethasone Followed by Addition of Lenalidomide in Non Responders as Initial Treatment for Patients With Multiple Myeloma"
-    },
-    {
-      "id": "mention-clinicaltrials-63f3431ad63eda36",
-      "observedName": "Beam Therapeutics Inc.",
-      "normalizedName": "beam therapeutics",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT05456880",
-      "sourceDate": "2025-12-16",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05456880",
-      "knownCompanyIds": [
-        "beam-therapeutics"
-      ],
-      "identifiers": {},
-      "biotechHints": [
-        "Cell Therapy",
-        "Clinical Trials",
-        "Oncology",
-        "Recruiting",
-        "临床试验",
-        "细胞治疗",
-        "肿瘤"
-      ],
-      "activitySignals": [
-        "active_trial",
-        "phased_trial",
-        "trial_intervention"
-      ],
-      "contextTitle": "BEACON: A Study Evaluating the Safety and Efficacy of BEAM-101 in Patients With Severe Sickle Cell Disease"
-    },
-    {
-      "id": "mention-clinicaltrials-f4d4218e2dd8ce99",
-      "observedName": "BreakBio Corp",
-      "normalizedName": "breakbio",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT07762703",
-      "sourceDate": "2026-08-19",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07762703",
-      "knownCompanyIds": [],
-      "identifiers": {},
-      "biotechHints": [
-        "Clinical Trials",
-        "Oncology",
-        "Precision Oncology",
-        "Recruiting",
-        "临床试验",
-        "乳腺癌",
-        "肿瘤"
-      ],
-      "activitySignals": [
-        "active_trial",
-        "phased_trial",
-        "trial_intervention"
-      ],
-      "contextTitle": "Combination Immunotherapy Treatment for Locally Advanced Unresectable or Metastatic, PD-L1 Negative (CPS<10), gBRCA Negative, Triple Negative Breast Cancer Including BreakVax ImmunoTreatment (Designed and Manufactured Per Patient), Chemotherapy and Anti PD-1 Therapy"
+      "contextTitle": "PPARgamma Activation by Losartan in Hypertensive Patients: The Importance of Losartan-Metabolites"
     },
     {
       "id": "mention-csi-08169a02bbcfe599",
