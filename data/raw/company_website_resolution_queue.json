@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_website_resolution_queue",
-  "capturedAt": "2026-12-01T21:11:18+00:00",
-  "count": 592,
+  "capturedAt": "2026-12-03T02:24:23+00:00",
+  "count": 591,
   "items": [
     {
       "companyId": "candidate-3sbio",
@@ -4737,7 +4737,7 @@
           "0002000684"
         ],
         "ticker": [
-          "DHGR"
+          "DVHGF"
         ]
       },
       "sourceTypes": [
@@ -9325,23 +9325,6 @@
         ],
         "ticker": [
           "ZIVO"
-        ]
-      },
-      "sourceTypes": [
-        "Biological Products, Except Diagnostic Substances"
-      ],
-      "status": "needs_official_domain"
-    },
-    {
-      "companyId": "candidate-zura-bio",
-      "name": "Zura Bio Ltd",
-      "marketPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001855644",
-      "identifiers": {
-        "cik": [
-          "0001855644"
-        ],
-        "ticker": [
-          "ZURA"
         ]
       },
       "sourceTypes": [
