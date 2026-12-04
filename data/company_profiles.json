@@ -41873,6 +41873,14 @@
           {
             "form": "6-K",
             "label": "半年报/临时报告",
+            "date": "2026-12-04",
+            "title": "Genmab filed Form 6-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000177/gmab_20261204x6k.htm",
+            "source": "SEC EDGAR"
+          },
+          {
+            "form": "6-K",
+            "label": "半年报/临时报告",
             "date": "2026-12-03",
             "title": "Genmab filed Form 6-K",
             "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000175/gmab_20261202x6kx2.htm",
@@ -41924,14 +41932,6 @@
             "date": "2026-11-18",
             "title": "Genmab filed Form 6-K",
             "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000160/gmab_20261118x6k.htm",
-            "source": "SEC EDGAR"
-          },
-          {
-            "form": "6-K",
-            "label": "半年报/临时报告",
-            "date": "2026-11-12",
-            "title": "Genmab filed Form 6-K",
-            "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000157/gmab_20261112x6kx4.htm",
             "source": "SEC EDGAR"
           }
         ],
@@ -42000,6 +42000,7 @@
         ],
         "programCandidateIds": [],
         "evidenceIds": [
+          "evidence-sec-0001434265-000143426526000177",
           "evidence-sec-0001434265-000143426526000175",
           "evidence-sec-0001434265-000143426526000173",
           "evidence-sec-0001434265-000143426526000170",
@@ -42033,6 +42034,17 @@
       "futureDirection": {
         "reportedPlans": [],
         "observedMoves": [
+          {
+            "id": "event-sec-0001434265-000143426526000177",
+            "date": "2026-12-04",
+            "title": "Genmab filed Form 6-K",
+            "eventType": "Corporate Update",
+            "sourceType": "Filing",
+            "evidenceLevel": "Medium",
+            "needsReview": false,
+            "evidenceId": "evidence-sec-0001434265-000143426526000177",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000177/gmab_20261204x6k.htm"
+          },
           {
             "id": "event-sec-0001434265-000143426526000175",
             "date": "2026-12-03",
@@ -42076,17 +42088,6 @@
             "needsReview": false,
             "evidenceId": "evidence-sec-0001434265-000143426526000167",
             "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000167/gmab_20261201x6kx1.htm"
-          },
-          {
-            "id": "event-sec-0001434265-000143426526000164",
-            "date": "2026-11-30",
-            "title": "Genmab filed Form 6-K",
-            "eventType": "Corporate Update",
-            "sourceType": "Filing",
-            "evidenceLevel": "Medium",
-            "needsReview": false,
-            "evidenceId": "evidence-sec-0001434265-000143426526000164",
-            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000164/gmab_11302026x6k.htm"
           }
         ],
         "inferences": [],
@@ -42097,12 +42098,12 @@
         ]
       },
       "coverage": {
-        "evidenceCount": 28,
+        "evidenceCount": 29,
         "evidenceBySourceType": {
           "Company": 2,
-          "Filing": 26
+          "Filing": 27
         },
-        "lastEvidenceDate": "2026-12-03",
+        "lastEvidenceDate": "2026-12-04",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -42111,6 +42112,17 @@
         ]
       },
       "recentEvents": [
+        {
+          "id": "event-sec-0001434265-000143426526000177",
+          "date": "2026-12-04",
+          "title": "Genmab filed Form 6-K",
+          "eventType": "Corporate Update",
+          "sourceType": "Filing",
+          "evidenceLevel": "Medium",
+          "needsReview": false,
+          "evidenceId": "evidence-sec-0001434265-000143426526000177",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000177/gmab_20261204x6k.htm"
+        },
         {
           "id": "event-sec-0001434265-000143426526000175",
           "date": "2026-12-03",
@@ -42187,17 +42199,6 @@
           "needsReview": true,
           "evidenceId": "evidence-company-genmab-investor_relations-2f17581be3b5",
           "sourceUrl": "https://ir.genmab.com/genmab-news"
-        },
-        {
-          "id": "event-sec-0001434265-000143426526000160",
-          "date": "2026-11-18",
-          "title": "Genmab filed Form 6-K",
-          "eventType": "Corporate Update",
-          "sourceType": "Filing",
-          "evidenceLevel": "Medium",
-          "needsReview": false,
-          "evidenceId": "evidence-sec-0001434265-000143426526000160",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000160/gmab_20261118x6k.htm"
         }
       ]
     },
@@ -43363,7 +43364,6 @@
           "evidence-company-guardant-health-official-e8bc20b25cae",
           "evidence-company-guardant-health-investor_relations-90c972567e3e",
           "evidence-sec-0001576280-000119312526463573",
-          "evidence-pubmed-43129463",
           "evidence-sec-0001576280-000157628026000044",
           "evidence-sec-0001576280-000157628026000043",
           "evidence-sec-0001576280-000119312526445514",
@@ -43408,17 +43408,6 @@
             "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1576280/000119312526463573/d128095d8k.htm"
           },
           {
-            "id": "event-pubmed-43129463",
-            "date": "2026-11-09",
-            "title": "Impact of Peer-Developed Education on the Clinical Utility of Liquid Biopsy for Advanced Practitioners.",
-            "eventType": "Research",
-            "sourceType": "Paper",
-            "evidenceLevel": "Medium",
-            "needsReview": true,
-            "evidenceId": "evidence-pubmed-43129463",
-            "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43129463/"
-          },
-          {
             "id": "event-sec-0001576280-000157628026000044",
             "date": "2026-11-05",
             "title": "Guardant Health filed Form 10-Q",
@@ -43428,6 +43417,17 @@
             "needsReview": false,
             "evidenceId": "evidence-sec-0001576280-000157628026000044",
             "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1576280/000157628026000044/gh-20260930.htm"
+          },
+          {
+            "id": "event-sec-0001576280-000157628026000043",
+            "date": "2026-11-05",
+            "title": "Guardant Health filed Form 8-K",
+            "eventType": "Corporate Update",
+            "sourceType": "Filing",
+            "evidenceLevel": "Medium",
+            "needsReview": false,
+            "evidenceId": "evidence-sec-0001576280-000157628026000043",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1576280/000157628026000043/gh-20261105.htm"
           }
         ],
         "inferences": [],
@@ -43437,11 +43437,10 @@
         ]
       },
       "coverage": {
-        "evidenceCount": 9,
+        "evidenceCount": 8,
         "evidenceBySourceType": {
           "Company": 3,
-          "Filing": 5,
-          "Paper": 1
+          "Filing": 5
         },
         "lastEvidenceDate": "2026-11-21",
         "programCandidateCount": 0,
@@ -43483,17 +43482,6 @@
           "needsReview": false,
           "evidenceId": "evidence-sec-0001576280-000119312526463573",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1576280/000119312526463573/d128095d8k.htm"
-        },
-        {
-          "id": "event-pubmed-43129463",
-          "date": "2026-11-09",
-          "title": "Impact of Peer-Developed Education on the Clinical Utility of Liquid Biopsy for Advanced Practitioners.",
-          "eventType": "Research",
-          "sourceType": "Paper",
-          "evidenceLevel": "Medium",
-          "needsReview": true,
-          "evidenceId": "evidence-pubmed-43129463",
-          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43129463/"
         },
         {
           "id": "event-sec-0001576280-000157628026000044",
@@ -43538,6 +43526,17 @@
           "needsReview": false,
           "evidenceId": "evidence-sec-0001576280-000119312526444416",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1576280/000119312526444416/d457424d8k.htm"
+        },
+        {
+          "id": "event-evidence-company-guardant-health-pipeline-a2e78138ba78",
+          "date": "2026-08-10",
+          "title": "Guardant Complete® for Early and Advanced Stage Cancer | Guardant Health",
+          "eventType": "Official Source Snapshot",
+          "sourceType": "Company",
+          "evidenceLevel": "Medium",
+          "needsReview": true,
+          "evidenceId": "evidence-company-guardant-health-pipeline-a2e78138ba78",
+          "sourceUrl": "https://guardanthealth.com/products/tests-for-patients-with-early-and-advanced-stage-cancer/"
         }
       ]
     },
@@ -45678,6 +45677,7 @@
         ],
         "programCandidateIds": [],
         "evidenceIds": [
+          "evidence-pubmed-43136862",
           "evidence-company-illumina-investor_relations-022f76841de8",
           "evidence-company-illumina-official-9d8f40c61105",
           "evidence-sec-0001110803-000111080326000207",
@@ -45695,6 +45695,17 @@
       "futureDirection": {
         "reportedPlans": [],
         "observedMoves": [
+          {
+            "id": "event-pubmed-43136862",
+            "date": "2026-12-01",
+            "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+            "eventType": "Research",
+            "sourceType": "Paper",
+            "evidenceLevel": "Medium",
+            "needsReview": false,
+            "evidenceId": "evidence-pubmed-43136862",
+            "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43136862/"
+          },
           {
             "id": "event-evidence-company-illumina-investor_relations-022f76841de8",
             "date": "2026-11-19",
@@ -45738,17 +45749,6 @@
             "needsReview": false,
             "evidenceId": "evidence-sec-0001110803-000111080326000202",
             "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1110803/000111080326000202/ilmn-20261029.htm"
-          },
-          {
-            "id": "event-evidence-company-illumina-pipeline-3e2858fee81b",
-            "date": "2026-10-22",
-            "title": "Lab Instruments | Illumina",
-            "eventType": "Official Source Snapshot",
-            "sourceType": "Company",
-            "evidenceLevel": "Medium",
-            "needsReview": true,
-            "evidenceId": "evidence-company-illumina-pipeline-3e2858fee81b",
-            "sourceUrl": "https://www.illumina.com/systems.html"
           }
         ],
         "inferences": [],
@@ -45759,12 +45759,13 @@
         ]
       },
       "coverage": {
-        "evidenceCount": 12,
+        "evidenceCount": 13,
         "evidenceBySourceType": {
           "Company": 3,
-          "Filing": 9
+          "Filing": 9,
+          "Paper": 1
         },
-        "lastEvidenceDate": "2026-11-19",
+        "lastEvidenceDate": "2026-12-01",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -45773,6 +45774,17 @@
         ]
       },
       "recentEvents": [
+        {
+          "id": "event-pubmed-43136862",
+          "date": "2026-12-01",
+          "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+          "eventType": "Research",
+          "sourceType": "Paper",
+          "evidenceLevel": "Medium",
+          "needsReview": false,
+          "evidenceId": "evidence-pubmed-43136862",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43136862/"
+        },
         {
           "id": "event-evidence-company-illumina-investor_relations-022f76841de8",
           "date": "2026-11-19",
@@ -45849,17 +45861,6 @@
           "needsReview": false,
           "evidenceId": "evidence-sec-0001110803-000119312526354010",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1110803/000119312526354010/d51146d8k.htm"
-        },
-        {
-          "id": "event-sec-0001110803-000095015726000888",
-          "date": "2026-08-13",
-          "title": "Illumina filed Form 8-K",
-          "eventType": "Corporate Update",
-          "sourceType": "Filing",
-          "evidenceLevel": "Medium",
-          "needsReview": false,
-          "evidenceId": "evidence-sec-0001110803-000095015726000888",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1110803/000095015726000888/form8-k.htm"
         }
       ]
     },
@@ -58110,8 +58111,7 @@
           "evidence-sec-0001604821-000162828026071145",
           "evidence-sec-0001604821-000160482126000032",
           "evidence-company-natera-pipeline-d6265767b3d9",
-          "evidence-sec-0001604821-000162828026054525",
-          "evidence-sec-0001604821-000160482126000015"
+          "evidence-sec-0001604821-000162828026054525"
         ]
       },
       "futureDirection": {
@@ -58180,10 +58180,10 @@
         ]
       },
       "coverage": {
-        "evidenceCount": 7,
+        "evidenceCount": 6,
         "evidenceBySourceType": {
           "Company": 3,
-          "Filing": 4
+          "Filing": 3
         },
         "lastEvidenceDate": "2026-11-30",
         "programCandidateCount": 0,
@@ -58258,17 +58258,6 @@
           "needsReview": false,
           "evidenceId": "evidence-sec-0001604821-000162828026054525",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1604821/000162828026054525/ntra-20260630.htm"
-        },
-        {
-          "id": "event-sec-0001604821-000160482126000015",
-          "date": "2026-08-06",
-          "title": "Natera filed Form 8-K",
-          "eventType": "Corporate Update",
-          "sourceType": "Filing",
-          "evidenceLevel": "Medium",
-          "needsReview": false,
-          "evidenceId": "evidence-sec-0001604821-000160482126000015",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1604821/000160482126000015/ntra-20260806.htm"
         }
       ]
     },

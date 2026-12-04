@@ -4,42 +4,40 @@
   "asOfDate": "2026-12-04",
   "mentions": [
     {
-      "id": "mention-clinicaltrials-1954a09aeda1017d",
-      "observedName": "Nuritas Ltd",
-      "normalizedName": "nuritas",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT07528469",
-      "sourceDate": "2026-09-28",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07528469",
-      "knownCompanyIds": [],
-      "identifiers": {},
-      "biotechHints": [
-        "Biomarkers",
-        "Clinical Trials",
-        "Longevity",
-        "Recruiting",
-        "biomarker",
-        "临床试验",
-        "衰老"
-      ],
-      "activitySignals": [
-        "active_trial",
-        "trial_intervention"
-      ],
-      "contextTitle": "The Effects of PeptiStrong and Whey on Muscle Function In Older Adults"
-    },
-    {
-      "id": "mention-clinicaltrials-55662aba1534f517",
-      "observedName": "The Emmes Company, LLC",
-      "normalizedName": "emmes",
+      "id": "mention-clinicaltrials-066392be0912a20e",
+      "observedName": "Genentech, Inc.",
+      "normalizedName": "genentech",
       "sourceType": "ClinicalTrials",
       "sourceName": "ClinicalTrials.gov",
       "sourceRole": "collaborator",
-      "sourceRecordId": "NCT00555373",
-      "sourceDate": "2013-02-26",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT00555373",
+      "sourceRecordId": "NCT00890786",
+      "sourceDate": "2018-05-02",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT00890786",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "Oncology",
+        "Precision Oncology",
+        "临床试验",
+        "肿瘤"
+      ],
+      "activitySignals": [
+        "phased_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "A Study of Bevacizumab Therapy in Patients With Newly Diagnosed High-Grade Gliomas and Diffuse Intrinsic Pontine Gliomas"
+    },
+    {
+      "id": "mention-clinicaltrials-2719eace2b629976",
+      "observedName": "Merck Sharp & Dohme LLC",
+      "normalizedName": "merck sharp and dohme",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "collaborator",
+      "sourceRecordId": "NCT03630042",
+      "sourceDate": "2024-11-07",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03630042",
       "knownCompanyIds": [],
       "identifiers": {},
       "biotechHints": [
@@ -47,68 +45,64 @@
         "临床试验"
       ],
       "activitySignals": [
-        "trial_intervention"
-      ],
-      "contextTitle": "Pediatric Kidney Transplant Study of Sirolimus, Mycophenolate Mofetil, and Corticosteroids vs Calcineurin Inhibitor Based Immunosuppression"
-    },
-    {
-      "id": "mention-clinicaltrials-d6510643cd71fd3a",
-      "observedName": "EdiGene Inc.",
-      "normalizedName": "edigene",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "collaborator",
-      "sourceRecordId": "NCT06014073",
-      "sourceDate": "2025-05-25",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06014073",
-      "knownCompanyIds": [],
-      "identifiers": {},
-      "biotechHints": [
-        "Cell Therapy",
-        "Clinical Trials",
-        "Gene Therapy",
-        "Genetic Medicine",
-        "Oncology",
-        "Precision Oncology",
-        "Recruiting",
-        "中国",
-        "临床试验",
-        "基因治疗",
-        "基因编辑",
-        "细胞治疗",
-        "肿瘤"
-      ],
-      "activitySignals": [
-        "active_trial",
         "phased_trial",
         "trial_intervention"
       ],
-      "contextTitle": "TRAC and Power3 (SPPL3) Genes Knock-out Allogeneic CD19-targeting CAR-T Cell Therapy in r/r B-NHL"
+      "contextTitle": "Investigating the Safety and Efficacy of Rituximab and Pembrolizumab in Relapsed/Refractory Waldenström's Macroglobulinaemia"
     },
     {
-      "id": "mention-clinicaltrials-e01e9a40d360363e",
-      "observedName": "Isagenix International LLC",
-      "normalizedName": "isagenix international",
+      "id": "mention-clinicaltrials-44675223d1112262",
+      "observedName": "Celgene Corporation",
+      "normalizedName": "celgene",
       "sourceType": "ClinicalTrials",
       "sourceName": "ClinicalTrials.gov",
       "sourceRole": "collaborator",
-      "sourceRecordId": "NCT04327141",
-      "sourceDate": "2024-04-08",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04327141",
+      "sourceRecordId": "NCT02358161",
+      "sourceDate": "2020-01-09",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02358161",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "Oncology",
+        "Precision Oncology",
+        "临床试验",
+        "肿瘤"
+      ],
+      "activitySignals": [
+        "phased_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "Phase I/II Study of LDE225 With Gemcitabine and Nab-paclitaxel in Patients With Pancreatic Cancer"
+    },
+    {
+      "id": "mention-clinicaltrials-65b60f84049f378e",
+      "observedName": "Faeth Therapeutics",
+      "normalizedName": "faeth therapeutics",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT05275673",
+      "sourceDate": "2025-04-24",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05275673",
       "knownCompanyIds": [],
       "identifiers": {},
       "biotechHints": [
         "Biomarkers",
         "Clinical Trials",
         "Longevity",
+        "Oncology",
+        "Precision Oncology",
         "biomarker",
         "临床试验",
+        "肿瘤",
         "衰老"
       ],
       "activitySignals": [
+        "phased_trial",
         "trial_intervention"
       ],
-      "contextTitle": "Low Sugar Protein Pacing, Intermittent Fasting Diet in Men and Women"
+      "contextTitle": "A Study of Sapanisertib in Relapsed/Refractory NFE2L2-Mutated and Wild-Type Squamous Non-Small Cell Lung Cancer"
     },
     {
       "id": "mention-csi-08169a02bbcfe599",
