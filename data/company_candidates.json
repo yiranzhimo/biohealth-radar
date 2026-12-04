@@ -1,32 +1,40 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_candidates",
-  "asOfDate": "2026-12-03",
+  "asOfDate": "2026-12-04",
   "candidates": [
     {
-      "id": "candidate-rdc-clinical-pty",
-      "name": "RDC Clinical Pty Ltd",
+      "id": "candidate-nuritas",
+      "name": "Nuritas Ltd",
       "aliases": [
-        "RDC Clinical Pty Ltd"
+        "Nuritas Ltd"
       ],
-      "normalizedName": "rdc clinical pty",
+      "normalizedName": "nuritas",
       "status": "needs_review",
       "candidateType": "Biotech Company",
       "discoveryScore": 0.86,
       "autoPromotionEligible": false,
-      "firstSeenAt": "2026-09-09",
-      "lastSeenAt": "2026-09-09",
+      "firstSeenAt": "2026-09-28",
+      "lastSeenAt": "2026-09-28",
       "identifiers": {},
       "classificationHints": {
         "directions": [
+          "Biomarkers",
           "Clinical Trials",
+          "Longevity",
           "Recruiting",
-          "临床试验"
+          "biomarker",
+          "临床试验",
+          "衰老"
         ],
         "themes": [
+          "Biomarkers",
           "Clinical Trials",
+          "Longevity",
           "Recruiting",
-          "临床试验"
+          "biomarker",
+          "临床试验",
+          "衰老"
         ],
         "tags": []
       },
@@ -39,22 +47,22 @@
       "sourceCount": 1,
       "mentionCount": 1,
       "mentionIds": [
-        "mention-clinicaltrials-eb08254e81807887"
+        "mention-clinicaltrials-1954a09aeda1017d"
       ],
       "sources": [
         {
           "sourceType": "ClinicalTrials",
           "sourceName": "ClinicalTrials.gov",
           "sourceRole": "lead_sponsor",
-          "sourceDate": "2026-09-09",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT06629103",
-          "externalId": "NCT06629103",
-          "contextTitle": "A Study in Healthy Subjects to Compare the Bioavailability of EPA + DHA"
+          "sourceDate": "2026-09-28",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07528469",
+          "externalId": "NCT07528469",
+          "contextTitle": "The Effects of PeptiStrong and Whey on Muscle Function In Older Adults"
         }
       ],
       "intakeReview": {
-        "candidateId": "candidate-rdc-clinical-pty",
-        "candidateInputHash": "5f0ed780fb9045fe199a2d7c8138d4746bf2b9d0d0b1d38920f57ad13ea892c5",
+        "candidateId": "candidate-nuritas",
+        "candidateInputHash": "ce2087d82a4a45d08a6f0f538de470692783e9d3c4ceba2ba85c2b1ccd3388a8",
         "decision": "needs_human",
         "decisionMode": "automatic",
         "humanReviewRequired": true,
@@ -69,30 +77,210 @@
         "flags": [
           "insufficient_identity_evidence"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "ClinicalTrials"
         ],
         "stableIdentifiers": {},
         "evidenceMentionIds": [
-          "mention-clinicaltrials-eb08254e81807887"
+          "mention-clinicaltrials-1954a09aeda1017d"
         ]
       }
     },
     {
-      "id": "candidate-merck-sharp-and-dohme",
-      "name": "Merck Sharp & Dohme LLC",
+      "id": "candidate-edigene",
+      "name": "EdiGene Inc.",
       "aliases": [
-        "Merck Sharp & Dohme LLC"
+        "EdiGene Inc."
       ],
-      "normalizedName": "merck sharp and dohme",
+      "normalizedName": "edigene",
       "status": "needs_review",
       "candidateType": "Biotech Company",
       "discoveryScore": 0.66,
       "autoPromotionEligible": false,
-      "firstSeenAt": "2007-11-20",
-      "lastSeenAt": "2007-11-20",
+      "firstSeenAt": "2025-05-25",
+      "lastSeenAt": "2025-05-25",
+      "identifiers": {},
+      "classificationHints": {
+        "directions": [
+          "Cell Therapy",
+          "Clinical Trials",
+          "Gene Therapy",
+          "Genetic Medicine",
+          "Oncology",
+          "Precision Oncology",
+          "Recruiting",
+          "中国",
+          "临床试验",
+          "基因治疗",
+          "基因编辑",
+          "细胞治疗",
+          "肿瘤"
+        ],
+        "themes": [
+          "Cell Therapy",
+          "Clinical Trials",
+          "Gene Therapy",
+          "Genetic Medicine",
+          "Oncology",
+          "Precision Oncology",
+          "Recruiting",
+          "中国",
+          "临床试验",
+          "基因治疗",
+          "基因编辑",
+          "细胞治疗",
+          "肿瘤"
+        ],
+        "tags": []
+      },
+      "discoveryReasons": [
+        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
+      ],
+      "sourceTypes": [
+        "ClinicalTrials"
+      ],
+      "sourceCount": 1,
+      "mentionCount": 1,
+      "mentionIds": [
+        "mention-clinicaltrials-d6510643cd71fd3a"
+      ],
+      "sources": [
+        {
+          "sourceType": "ClinicalTrials",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceRole": "collaborator",
+          "sourceDate": "2025-05-25",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT06014073",
+          "externalId": "NCT06014073",
+          "contextTitle": "TRAC and Power3 (SPPL3) Genes Knock-out Allogeneic CD19-targeting CAR-T Cell Therapy in r/r B-NHL"
+        }
+      ],
+      "intakeReview": {
+        "candidateId": "candidate-edigene",
+        "candidateInputHash": "0106af18b675e8558711b416a8f6bca9b0425f7b6755e6645a1db39ffd54e380",
+        "decision": "needs_human",
+        "decisionMode": "automatic",
+        "humanReviewRequired": true,
+        "universeEligible": false,
+        "identityStatus": "unverified",
+        "biotechStatus": "provisional",
+        "profileStatus": "not_started",
+        "reviewScore": 0.66,
+        "reviewReasons": [
+          "当前缺少可唯一确认法律实体的稳定标识符或足够的官方来源支持。"
+        ],
+        "flags": [
+          "insufficient_identity_evidence"
+        ],
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
+        "policyVersion": "company-intake-v3",
+        "sourceTypes": [
+          "ClinicalTrials"
+        ],
+        "stableIdentifiers": {},
+        "evidenceMentionIds": [
+          "mention-clinicaltrials-d6510643cd71fd3a"
+        ]
+      }
+    },
+    {
+      "id": "candidate-isagenix-international",
+      "name": "Isagenix International LLC",
+      "aliases": [
+        "Isagenix International LLC"
+      ],
+      "normalizedName": "isagenix international",
+      "status": "needs_review",
+      "candidateType": "Biotech Company",
+      "discoveryScore": 0.66,
+      "autoPromotionEligible": false,
+      "firstSeenAt": "2024-04-08",
+      "lastSeenAt": "2024-04-08",
+      "identifiers": {},
+      "classificationHints": {
+        "directions": [
+          "Biomarkers",
+          "Clinical Trials",
+          "Longevity",
+          "biomarker",
+          "临床试验",
+          "衰老"
+        ],
+        "themes": [
+          "Biomarkers",
+          "Clinical Trials",
+          "Longevity",
+          "biomarker",
+          "临床试验",
+          "衰老"
+        ],
+        "tags": []
+      },
+      "discoveryReasons": [
+        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
+      ],
+      "sourceTypes": [
+        "ClinicalTrials"
+      ],
+      "sourceCount": 1,
+      "mentionCount": 1,
+      "mentionIds": [
+        "mention-clinicaltrials-e01e9a40d360363e"
+      ],
+      "sources": [
+        {
+          "sourceType": "ClinicalTrials",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceRole": "collaborator",
+          "sourceDate": "2024-04-08",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT04327141",
+          "externalId": "NCT04327141",
+          "contextTitle": "Low Sugar Protein Pacing, Intermittent Fasting Diet in Men and Women"
+        }
+      ],
+      "intakeReview": {
+        "candidateId": "candidate-isagenix-international",
+        "candidateInputHash": "fce5188b3e51e41d2c4a9a94279f4614531634de65ced6424ee7036c634eb50c",
+        "decision": "needs_human",
+        "decisionMode": "automatic",
+        "humanReviewRequired": true,
+        "universeEligible": false,
+        "identityStatus": "unverified",
+        "biotechStatus": "provisional",
+        "profileStatus": "not_started",
+        "reviewScore": 0.66,
+        "reviewReasons": [
+          "当前缺少可唯一确认法律实体的稳定标识符或足够的官方来源支持。"
+        ],
+        "flags": [
+          "insufficient_identity_evidence"
+        ],
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
+        "policyVersion": "company-intake-v3",
+        "sourceTypes": [
+          "ClinicalTrials"
+        ],
+        "stableIdentifiers": {},
+        "evidenceMentionIds": [
+          "mention-clinicaltrials-e01e9a40d360363e"
+        ]
+      }
+    },
+    {
+      "id": "candidate-emmes",
+      "name": "The Emmes Company, LLC",
+      "aliases": [
+        "The Emmes Company, LLC"
+      ],
+      "normalizedName": "emmes",
+      "status": "needs_review",
+      "candidateType": "Biotech Company",
+      "discoveryScore": 0.66,
+      "autoPromotionEligible": false,
+      "firstSeenAt": "2013-02-26",
+      "lastSeenAt": "2013-02-26",
       "identifiers": {},
       "classificationHints": {
         "directions": [
@@ -114,22 +302,22 @@
       "sourceCount": 1,
       "mentionCount": 1,
       "mentionIds": [
-        "mention-clinicaltrials-f00b410d321587fe"
+        "mention-clinicaltrials-55662aba1534f517"
       ],
       "sources": [
         {
           "sourceType": "ClinicalTrials",
           "sourceName": "ClinicalTrials.gov",
           "sourceRole": "collaborator",
-          "sourceDate": "2007-11-20",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT00561327",
-          "externalId": "NCT00561327",
-          "contextTitle": "PPARgamma Activation by Losartan in Hypertensive Patients: The Importance of Losartan-Metabolites"
+          "sourceDate": "2013-02-26",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT00555373",
+          "externalId": "NCT00555373",
+          "contextTitle": "Pediatric Kidney Transplant Study of Sirolimus, Mycophenolate Mofetil, and Corticosteroids vs Calcineurin Inhibitor Based Immunosuppression"
         }
       ],
       "intakeReview": {
-        "candidateId": "candidate-merck-sharp-and-dohme",
-        "candidateInputHash": "c9a4521fe0e349a44bfb1cb1b34085e428137ac6da5cccaa4268e80d1b96c6b9",
+        "candidateId": "candidate-emmes",
+        "candidateInputHash": "9b825bda6a2921c8f0f07f2233b2edbb2dbc6a8792465b0c8b0b0b2f8c5924e5",
         "decision": "needs_human",
         "decisionMode": "automatic",
         "humanReviewRequired": true,
@@ -144,14 +332,14 @@
         "flags": [
           "insufficient_identity_evidence"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "ClinicalTrials"
         ],
         "stableIdentifiers": {},
         "evidenceMentionIds": [
-          "mention-clinicaltrials-f00b410d321587fe"
+          "mention-clinicaltrials-55662aba1534f517"
         ]
       }
     },
@@ -225,7 +413,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -310,7 +498,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -395,7 +583,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -480,7 +668,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -565,7 +753,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -650,7 +838,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -735,7 +923,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -820,7 +1008,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -905,7 +1093,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -990,7 +1178,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -1075,7 +1263,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -1160,7 +1348,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -1245,7 +1433,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -1330,7 +1518,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -1415,7 +1603,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -1500,7 +1688,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -1585,7 +1773,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -1670,7 +1858,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -1755,7 +1943,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -1840,7 +2028,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -1925,7 +2113,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -2010,7 +2198,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -2095,7 +2283,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -2180,7 +2368,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -2265,7 +2453,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -2350,7 +2538,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -2435,7 +2623,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -2520,7 +2708,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -2605,7 +2793,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -2690,7 +2878,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -2775,7 +2963,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -2860,7 +3048,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -2945,7 +3133,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -3030,7 +3218,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -3115,7 +3303,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -3200,7 +3388,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -3285,7 +3473,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -3370,7 +3558,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -3455,7 +3643,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -3540,7 +3728,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -3625,7 +3813,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -3710,7 +3898,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -3795,7 +3983,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -3880,7 +4068,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -3965,7 +4153,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -4050,7 +4238,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -4135,7 +4323,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -4220,7 +4408,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -4305,7 +4493,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -4390,7 +4578,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -4475,7 +4663,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -4560,7 +4748,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -4645,7 +4833,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -4730,7 +4918,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -4815,7 +5003,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -4900,7 +5088,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -4985,7 +5173,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -5070,7 +5258,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -5155,7 +5343,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -5240,7 +5428,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -5325,7 +5513,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -5410,7 +5598,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -5495,7 +5683,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -5580,7 +5768,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -5665,7 +5853,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -5750,7 +5938,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -5835,7 +6023,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -5920,7 +6108,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -6005,7 +6193,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -6090,7 +6278,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -6175,7 +6363,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -6260,7 +6448,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -6345,7 +6533,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -6430,7 +6618,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -6515,7 +6703,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -6600,7 +6788,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -6685,7 +6873,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -6770,7 +6958,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -6855,7 +7043,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -6940,7 +7128,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -7025,7 +7213,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -7110,7 +7298,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -7195,7 +7383,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -7280,7 +7468,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -7365,7 +7553,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -7450,7 +7638,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -7535,7 +7723,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -7620,7 +7808,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -7705,7 +7893,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -7790,7 +7978,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -7875,7 +8063,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -7960,7 +8148,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -8045,7 +8233,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -8130,7 +8318,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -8215,7 +8403,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -8300,7 +8488,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -8385,7 +8573,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -8470,7 +8658,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -8555,7 +8743,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -8640,7 +8828,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -8725,7 +8913,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -8810,7 +8998,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -8895,7 +9083,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -8980,7 +9168,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -9065,7 +9253,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -9150,7 +9338,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -9235,7 +9423,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -9320,7 +9508,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -9405,7 +9593,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -9490,7 +9678,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -9575,7 +9763,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -9660,7 +9848,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -9745,7 +9933,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -9830,7 +10018,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -9915,7 +10103,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -10000,7 +10188,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -10085,7 +10273,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -10170,7 +10358,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -10255,7 +10443,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -10340,7 +10528,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -10425,7 +10613,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -10510,7 +10698,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -10595,7 +10783,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -10680,7 +10868,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -10765,7 +10953,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -10850,7 +11038,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -10935,7 +11123,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -11020,7 +11208,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -11105,7 +11293,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -11190,7 +11378,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -11275,7 +11463,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -11360,7 +11548,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -11445,7 +11633,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -11530,7 +11718,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -11615,7 +11803,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -11700,7 +11888,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -11785,7 +11973,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -11870,7 +12058,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -11955,7 +12143,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -12040,7 +12228,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -12125,7 +12313,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -12210,7 +12398,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -12295,7 +12483,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -12380,7 +12568,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -12465,7 +12653,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -12550,7 +12738,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -12635,7 +12823,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -12720,7 +12908,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -12805,7 +12993,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -12890,7 +13078,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -12975,7 +13163,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -13060,7 +13248,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -13145,7 +13333,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -13230,7 +13418,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -13315,7 +13503,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -13400,7 +13588,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -13485,7 +13673,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -13570,7 +13758,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -13655,7 +13843,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -13740,7 +13928,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -13825,7 +14013,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -13910,7 +14098,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -13995,7 +14183,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -14080,7 +14268,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -14165,7 +14353,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -14250,7 +14438,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -14335,7 +14523,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -14420,7 +14608,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -14505,7 +14693,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -14590,7 +14778,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -14675,7 +14863,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -14760,7 +14948,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -14845,7 +15033,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -14930,7 +15118,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -15015,7 +15203,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -15100,7 +15288,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -15185,7 +15373,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -15270,7 +15458,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -15355,7 +15543,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -15440,7 +15628,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -15525,7 +15713,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -15610,7 +15798,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -15695,7 +15883,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -15780,7 +15968,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -15865,7 +16053,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -15950,7 +16138,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -16035,7 +16223,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -16120,7 +16308,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -16205,7 +16393,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -16290,7 +16478,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -16375,7 +16563,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -16460,7 +16648,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -16545,7 +16733,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -16630,7 +16818,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -16715,7 +16903,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -16800,7 +16988,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -16885,7 +17073,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -16970,7 +17158,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -17055,7 +17243,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -17140,7 +17328,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -17225,7 +17413,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -17310,7 +17498,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -17395,7 +17583,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -17480,7 +17668,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -17565,7 +17753,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -17650,7 +17838,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -17735,7 +17923,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -17820,7 +18008,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -17905,7 +18093,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -17990,7 +18178,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -18075,7 +18263,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -18160,7 +18348,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -18245,7 +18433,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -18330,7 +18518,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -18415,7 +18603,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -18500,7 +18688,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -18585,7 +18773,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -18670,7 +18858,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -18755,7 +18943,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -18840,7 +19028,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -18925,7 +19113,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -19010,7 +19198,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -19095,7 +19283,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -19180,7 +19368,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -19265,7 +19453,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -19350,7 +19538,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -19435,7 +19623,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -19520,7 +19708,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -19605,7 +19793,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -19690,7 +19878,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -19775,7 +19963,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -19860,7 +20048,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -19945,7 +20133,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -20030,7 +20218,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -20115,7 +20303,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -20200,7 +20388,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -20285,7 +20473,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -20370,7 +20558,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -20455,7 +20643,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -20540,7 +20728,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -20625,7 +20813,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -20710,7 +20898,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -20795,7 +20983,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -20880,7 +21068,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -20965,7 +21153,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -21050,7 +21238,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -21135,7 +21323,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -21220,7 +21408,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -21305,7 +21493,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -21390,7 +21578,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -21475,7 +21663,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -21560,7 +21748,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -21645,7 +21833,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -21730,7 +21918,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -21815,7 +22003,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -21900,7 +22088,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -21985,7 +22173,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -22070,7 +22258,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -22155,7 +22343,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -22240,7 +22428,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -22325,7 +22513,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -22410,7 +22598,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -22495,7 +22683,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -22580,7 +22768,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -22665,7 +22853,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -22750,7 +22938,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -22835,7 +23023,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -22920,7 +23108,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -23005,7 +23193,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -23090,7 +23278,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -23175,7 +23363,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -23260,7 +23448,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -23345,7 +23533,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -23430,7 +23618,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -23515,7 +23703,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -23600,7 +23788,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -23685,7 +23873,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -23770,7 +23958,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -23855,7 +24043,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -23940,7 +24128,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -24025,7 +24213,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -24110,7 +24298,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -24195,7 +24383,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -24280,7 +24468,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -24365,7 +24553,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -24450,7 +24638,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -24535,7 +24723,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -24620,7 +24808,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -24705,7 +24893,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -24790,7 +24978,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -24875,7 +25063,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -24960,7 +25148,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -25045,7 +25233,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -25130,7 +25318,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -25215,7 +25403,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -25300,7 +25488,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -25385,7 +25573,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -25470,7 +25658,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -25555,7 +25743,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -25640,7 +25828,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -25725,7 +25913,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -25810,7 +25998,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -25895,7 +26083,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -25980,7 +26168,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -26065,7 +26253,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -26150,7 +26338,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -26235,7 +26423,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -26320,7 +26508,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -26405,7 +26593,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -26490,7 +26678,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -26575,7 +26763,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -26660,7 +26848,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -26745,7 +26933,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -26830,7 +27018,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -26915,7 +27103,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -27000,7 +27188,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -27085,7 +27273,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -27170,7 +27358,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -27255,7 +27443,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -27340,7 +27528,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -27425,7 +27613,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -27510,7 +27698,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -27595,7 +27783,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -27680,7 +27868,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -27765,7 +27953,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -27850,7 +28038,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -27935,7 +28123,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -28020,7 +28208,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -28105,7 +28293,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -28190,7 +28378,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -28275,7 +28463,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -28360,7 +28548,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -28445,7 +28633,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -28530,7 +28718,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -28615,7 +28803,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -28700,7 +28888,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -28785,7 +28973,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -28870,7 +29058,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -28955,7 +29143,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -29040,7 +29228,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -29125,7 +29313,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -29210,7 +29398,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -29295,7 +29483,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -29380,7 +29568,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -29465,7 +29653,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -29550,7 +29738,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -29635,7 +29823,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -29720,7 +29908,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -29805,7 +29993,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -29890,7 +30078,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -29975,7 +30163,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -30060,7 +30248,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -30145,7 +30333,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -30230,7 +30418,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -30315,7 +30503,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -30400,7 +30588,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -30485,7 +30673,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -30570,7 +30758,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -30655,7 +30843,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -30740,7 +30928,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -30825,7 +31013,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -30910,7 +31098,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -30995,7 +31183,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -31080,7 +31268,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -31165,7 +31353,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -31250,7 +31438,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -31335,7 +31523,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -31420,7 +31608,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -31505,7 +31693,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -31590,7 +31778,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -31675,7 +31863,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -31760,7 +31948,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -31845,7 +32033,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -31930,7 +32118,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -32015,7 +32203,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -32100,7 +32288,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -32185,7 +32373,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -32270,7 +32458,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -32355,7 +32543,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -32440,7 +32628,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -32525,7 +32713,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -32610,7 +32798,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -32695,7 +32883,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -32780,7 +32968,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -32865,7 +33053,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -32953,7 +33141,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -33041,7 +33229,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -33129,7 +33317,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -33217,7 +33405,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -33305,7 +33493,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -33393,7 +33581,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -33481,7 +33669,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -33569,7 +33757,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -33657,7 +33845,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -33745,7 +33933,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -33833,7 +34021,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -33921,7 +34109,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -34009,7 +34197,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -34097,7 +34285,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -34185,7 +34373,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -34273,7 +34461,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -34361,7 +34549,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -34449,7 +34637,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -34537,7 +34725,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -34625,7 +34813,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -34713,7 +34901,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -34801,7 +34989,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -34889,7 +35077,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -34977,7 +35165,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -35080,7 +35268,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX",
@@ -35185,7 +35373,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX",
@@ -35275,7 +35463,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -35363,7 +35551,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -35451,7 +35639,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -35539,7 +35727,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -35627,7 +35815,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -35715,7 +35903,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -35803,7 +35991,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -35891,7 +36079,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -35979,7 +36167,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -36067,7 +36255,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -36155,7 +36343,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -36243,7 +36431,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -36331,7 +36519,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -36419,7 +36607,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -36507,7 +36695,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -36595,7 +36783,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -36683,7 +36871,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -36771,7 +36959,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -36859,7 +37047,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -36947,7 +37135,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -37035,7 +37223,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -37123,7 +37311,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -37211,7 +37399,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -37314,7 +37502,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX",
@@ -37404,7 +37592,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -37492,7 +37680,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -37580,7 +37768,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -37668,7 +37856,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -37756,7 +37944,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -37844,7 +38032,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -37932,7 +38120,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -38020,7 +38208,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -38108,7 +38296,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -38196,7 +38384,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -38284,7 +38472,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -38372,7 +38560,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -38460,7 +38648,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -38548,7 +38736,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -38636,7 +38824,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -38724,7 +38912,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -38812,7 +39000,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -38900,7 +39088,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -38988,7 +39176,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -39076,7 +39264,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -39164,7 +39352,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -39252,7 +39440,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -39340,7 +39528,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -39428,7 +39616,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -39516,7 +39704,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -39604,7 +39792,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -39692,7 +39880,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -39780,7 +39968,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -39868,7 +40056,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -39956,7 +40144,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -40044,7 +40232,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -40132,7 +40320,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -40220,7 +40408,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -40308,7 +40496,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -40396,7 +40584,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -40484,7 +40672,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -40572,7 +40760,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -40660,7 +40848,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -40748,7 +40936,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -40836,7 +41024,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -40924,7 +41112,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -41012,7 +41200,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -41100,7 +41288,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -41188,7 +41376,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -41276,7 +41464,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -41364,7 +41552,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -41452,7 +41640,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -41540,7 +41728,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -41628,7 +41816,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -41716,7 +41904,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -41812,7 +42000,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -41906,7 +42094,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -42000,7 +42188,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -42094,7 +42282,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -42188,7 +42376,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -42282,7 +42470,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -42376,7 +42564,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -42470,7 +42658,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -42564,7 +42752,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -42658,7 +42846,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -42752,7 +42940,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -42846,7 +43034,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -42940,7 +43128,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -43034,7 +43222,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -43128,7 +43316,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -43222,7 +43410,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -43316,7 +43504,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -43410,7 +43598,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -43504,7 +43692,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -43598,7 +43786,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -43692,7 +43880,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -43786,7 +43974,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -43880,7 +44068,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -43974,7 +44162,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -44068,7 +44256,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -44162,7 +44350,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -44256,7 +44444,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -44350,7 +44538,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -44444,7 +44632,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -44538,7 +44726,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -44632,7 +44820,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -44726,7 +44914,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -44820,7 +45008,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -44914,7 +45102,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -45008,7 +45196,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -45102,7 +45290,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -45196,7 +45384,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -45290,7 +45478,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -45384,7 +45572,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -45478,7 +45666,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -45572,7 +45760,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -45666,7 +45854,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -45760,7 +45948,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -45854,7 +46042,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -45948,7 +46136,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -46042,7 +46230,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -46136,7 +46324,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -46230,7 +46418,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -46324,7 +46512,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -46412,7 +46600,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -46502,7 +46690,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -46596,7 +46784,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -46684,7 +46872,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -46774,7 +46962,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -46866,7 +47054,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -46958,7 +47146,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -47048,7 +47236,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -47138,7 +47326,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -47248,7 +47436,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -47339,7 +47527,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -47435,7 +47623,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -47523,7 +47711,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -47615,7 +47803,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -47707,7 +47895,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -47795,7 +47983,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -47887,7 +48075,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -47975,7 +48163,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -48073,7 +48261,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -48167,7 +48355,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -48259,7 +48447,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -48349,7 +48537,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -48439,7 +48627,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -48527,7 +48715,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -48617,7 +48805,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -48711,7 +48899,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -48807,7 +48995,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -48897,7 +49085,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -48987,7 +49175,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -49079,7 +49267,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -49173,7 +49361,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -49269,7 +49457,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -49361,7 +49549,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -49453,7 +49641,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -49541,7 +49729,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -49629,7 +49817,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -49719,7 +49907,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -49807,7 +49995,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -49905,7 +50093,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -50001,7 +50189,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -50089,7 +50277,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -50185,7 +50373,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -50275,7 +50463,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -50365,7 +50553,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -50467,7 +50655,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -50560,7 +50748,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -50652,7 +50840,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -50746,7 +50934,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -50834,7 +51022,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -50926,7 +51114,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -51018,7 +51206,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -51110,7 +51298,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -51206,7 +51394,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -51298,7 +51486,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -51394,7 +51582,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -51484,7 +51672,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -51572,7 +51760,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -51662,7 +51850,7 @@
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-04T04:20:30+00:00",
+        "reviewedAt": "2026-12-04T07:59:45.453945+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
