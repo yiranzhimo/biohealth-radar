@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-04T20:56:39.698822+00:00",
+  "capturedAt": "2026-12-05T07:57:24.783808+00:00",
   "source": "PubMed",
   "queries": [
     "(\"organoid\"[Title/Abstract] OR \"organoids\"[Title/Abstract] OR \"assembloid\"[Title/Abstract] OR \"organ-on-a-chip\"[Title/Abstract])",
@@ -10,16 +10,17 @@
     "(\"aging biomarker\"[Title/Abstract] OR \"longevity\"[Title/Abstract] OR \"geroscience\"[Title/Abstract])"
   ],
   "dateWindow": {
-    "start": "2025-12-04",
-    "end": "2026-12-04"
+    "start": "2025-12-05",
+    "end": "2026-12-05"
   },
   "pmids": [
+    "43139702",
+    "43139121",
+    "43138594",
+    "43138336",
+    "43138045",
+    "43138044",
     "43137590",
-    "43137556",
-    "43137502",
-    "43137485",
-    "43137479",
-    "43137408",
     "43136895",
     "43123298",
     "43122122",
@@ -31,15 +32,149 @@
     "43133448",
     "43132515",
     "43132269",
+    "43138923",
+    "43138703",
+    "43138488",
+    "43137999",
     "43137230",
-    "43136862",
-    "43136522",
-    "43135829",
-    "43135573",
-    "43135546",
-    "43136221"
+    "43136862"
   ],
   "records": [
+    {
+      "pmid": "43139702",
+      "title": "Customizing functional feed through low-carbon biomanufacturing to promote animal health and growth.",
+      "abstract": "Rising demand for sustainable and functional feed is outpacing the capacity of conventional agriculture, which is constrained by resource inputs and productivity. We report a CO2-to-nutraceutical-rich microbial feed platform coupling electrocatalytic CO2 reduction with microbial biomanufacturing. A two-step electrocatalytic process using nanostructured copper catalysts produced acetate from CO2 at 55% Faradaic efficiency and 600 mA cm-2. We reprogrammed the generally recognized as safe yeast Yarrowia lipolytica via multidimensional metabolic engineering to produce resveratrol from acetate, generating strains with tunable resveratrol-to-biomass ratios and uncovering genetic determinants governing heterologous resveratrol biosynthesis. The optimized strain reached 11.68 g/l resveratrol and 117.80 g/l biomass, with 359- to 106-fold higher spatiotemporal productivities than traditional agriculture. Multilevel organoid-mouse-poultry tests demonstrated the practical applicability of resveratrol-rich microbial feed in maintaining health and promoting growth. These results highlight synthetic microorganisms' potential to deliver customized nutrition, offering a sustainable pathway toward next-generation feed systems and a circular bioeconomy.",
+      "journal": "Trends in biotechnology",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Tianjin Institute of Industrial Biotechnology, Chinese Academy of Sciences, State Key Laboratory of Engineering Biology for Low-Carbon Manufacturing, TIB-UM Joint Laboratory of Synthetic Biology for Traditional Chinese Medicine, Tianjin 300308, PR China; University of Chinese Academy of Sciences, Beijing 100049, PR China.",
+        "Tianjin Institute of Industrial Biotechnology, Chinese Academy of Sciences, State Key Laboratory of Engineering Biology for Low-Carbon Manufacturing, TIB-UM Joint Laboratory of Synthetic Biology for Traditional Chinese Medicine, Tianjin 300308, PR China.",
+        "Hefei National Research Center for Physical Sciences at the Microscale, Key Laboratory of Strongly-Coupled Quantum Matter Physics of the Chinese Academy of Sciences, Key Laboratory of Surface and Interface Chemistry and Energy Catalysis of the Anhui Higher Education Institutes, Department of Chemical Physics, University of Science and Technology of China, Hefei, Anhui 230026, PR China.",
+        "Qingdao Vland Biotech Group Co., Ltd., Qingdao 266102, PR China.",
+        "Tianjin Institute of Industrial Biotechnology, Chinese Academy of Sciences, State Key Laboratory of Engineering Biology for Low-Carbon Manufacturing, TIB-UM Joint Laboratory of Synthetic Biology for Traditional Chinese Medicine, Tianjin 300308, PR China; Institute of Chinese Medical Sciences, State Key Laboratory of Mechanism and Quality of Chinese Medicine, University of Macau, Macao SAR 999078, PR China.",
+        "State Key Laboratory of Druggability Evaluation and Systematic Translational Medicine, Tianjin Institute of Pharmaceutical Research, Tianjin 300462, PR China.",
+        "Institute of Chinese Medical Sciences, State Key Laboratory of Mechanism and Quality of Chinese Medicine, University of Macau, Macao SAR 999078, PR China.",
+        "Institute of Subtropical Agriculture, Chinese Academy of Sciences, Changsha 410125, PR China.",
+        "TMY Life Co., 41673, Gothenburg, Sweden.",
+        "Hefei National Research Center for Physical Sciences at the Microscale, Key Laboratory of Strongly-Coupled Quantum Matter Physics of the Chinese Academy of Sciences, Key Laboratory of Surface and Interface Chemistry and Energy Catalysis of the Anhui Higher Education Institutes, Department of Chemical Physics, University of Science and Technology of China, Hefei, Anhui 230026, PR China; School of Chemistry and Chemical Engineering, Anhui University of Technology, Ma'anshan, Anhui 243002, PR China. Electronic address: zengj@ustc.edu.cn.",
+        "Tianjin Institute of Industrial Biotechnology, Chinese Academy of Sciences, State Key Laboratory of Engineering Biology for Low-Carbon Manufacturing, TIB-UM Joint Laboratory of Synthetic Biology for Traditional Chinese Medicine, Tianjin 300308, PR China. Electronic address: wanggk@tib.cas.cn."
+      ],
+      "doi": "10.1016/j.tibtech.2026.11.008",
+      "date": "2026-12-05",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43139702/"
+    },
+    {
+      "pmid": "43139121",
+      "title": "Targeting Cellular Pseudo-Senescence to Overcome PARP inhibitors Resistance in BRCA1-Mutated Breast Cancer.",
+      "abstract": "Poly (ADP-ribose) polymerase (PARP) inhibitors (PARPi) are a mainstay therapy for homologous recombination (HR)-deficient cancers; however, resistance remains a major clinical challenge. Previously, through a genome wide CRISPR screen, we identified ZNF251 haploinsufficiency as a novel driver of PARPi resistance. In BRCA1-mutant (BRCA1mut) cells, ZNF251 deficiency led to HR hyperactivation, conferring PARPi resistance that could be reversed by RAD51 inhibition. In this study, we further show that ZNF251 deficiency induces replication stress and a pseudo-senescence state, in which cells exhibit molecular and phenotypic markers of senescence while retaining proliferative capacity. Because senomorphic and senolytic therapies can target senescent cells, we tested whether these approaches could overcome PARPi resistance in ZNF251-deficient breast cancer cells. Critically, targeting this senescence-like state with either senomorphic agents, such as cytokine inhibitors, or senolytic agents, such as BCL-2 and BCL-XL inhibitors, overcame PARPi resistance ex vivo and in vivo. Importantly, pseudo-senescence was also observed in other PARPi-resistant contexts driven by HR hyperactivation, including 53BP1- and Shieldin-mutant cells, suggesting that it may represent a broader mechanism underlying PARPi resistance in breast cancer. Furthermore, in two olaparib-resistant, BRCAmut triple-negative breast cancer organoid models, treatment with DT2216, a BCL-XL-targeting PROTAC, sensitized both models to olaparib. Together, our work defines a novel pathway linking HR hyperactivation, replication stress, and pseudo-senescence, and positions both senomorphic and senolytic therapies as promising strategies to overcome PARPi resistance in BRCA1mut breast cancer.",
+      "journal": "Cancer letters",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Coriell Institute for Medical Research, Camden, NJ, United States.",
+        "Fels Cancer Institute for Personalized Medicine, Temple University Lewis Katz School of Medicine, Philadelphia, PA, United States.",
+        "Department of Molecular Pharmacology and Experimental Therapeutics, Mayo Clinic, Rochester, MN, United States.",
+        "Nuclear Dynamics Cancer Program, Fox Chase Cancer Center, Philadelphia, PA, United States.",
+        "Department of Pathology and Laboratory Medicine, Cooper University Health Care, Camden, NJ, United States; Cooper Medical School of Rowan University, Camden, NJ, United States.",
+        "Department of Molecular Pharmacology and Experimental Therapeutics, Mayo Clinic, Rochester, MN, United States; Department of Oncology, Mayo Clinic, Rochester, MN, United States.",
+        "Nuclear Dynamics Cancer Program, Fox Chase Cancer Center, Philadelphia, PA, United States; Department of Oncology, Mayo Clinic, Rochester, MN, United States. Electronic address: Lu.Chen@fccc.edu.",
+        "Fels Cancer Institute for Personalized Medicine, Temple University Lewis Katz School of Medicine, Philadelphia, PA, United States; Nuclear Dynamics Cancer Program, Fox Chase Cancer Center, Philadelphia, PA, United States; Department of Cancer and Cellular Biology, Temple University Lewis Katz School of Medicine, Philadelphia, PA, United States. Electronic address: tomasz.skorski@temple.edu.",
+        "Department of Molecular Pharmacology and Experimental Therapeutics, Mayo Clinic, Rochester, MN, United States. Electronic address: Wang.Liewei@mayo.edu.",
+        "Coriell Institute for Medical Research, Camden, NJ, United States; Cooper Medical School of Rowan University, Camden, NJ, United States. Electronic address: jhuang@coriell.org."
+      ],
+      "doi": "10.1016/j.canlet.2026.219029",
+      "date": "2026-12-04",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43139121/"
+    },
+    {
+      "pmid": "43138594",
+      "title": "[Organoids-on-chip: when microfluidics enhances organoids].",
+      "abstract": "Although organoid generation and organ-on-a-chip engineering are historically and scientifically separate approaches to 3D human tissue modeling, their convergence has led to the emergence of organoids-on-a-chip. This synergy overcomes the limitations of each individual method, allowing for more physiologically relevant 3D models. This advancement better meets the needs of fundamental and pharmacological research, while advancing the promises of regenerative and personalized medicine.",
+      "journal": "Medecine sciences : M/S",
+      "publicationTypes": [
+        "English Abstract",
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Université Grenoble Alpes, CEA, Inserm, IRIG, BIOMICS, Grenoble, France - Conseiller scientifique au CEA, LETI, DTIS, Grenoble, France.",
+        "Université Grenoble Alpes, CEA, LETI, DTIS, Grenoble, France.",
+        "Université Grenoble Alpes, CEA, Inserm, IRIG, BIOMICS, Grenoble, France."
+      ],
+      "doi": "10.1051/medsci/2026180",
+      "date": "2026-12-04",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138594/"
+    },
+    {
+      "pmid": "43138336",
+      "title": "Reprogramming lipid stress generates TME-evasive CAR-γδT cells for cancer immunotherapy.",
+      "abstract": "Uniquely bridging innate and adaptive immunity, γδT cells hold potential for cancer immunotherapy but often struggle in vivo because of poorly understood mechanisms. Here, we identify a tumor microenvironment (TME)-driven axis of γδT cell dysfunction in glioblastoma (GBM), orchestrated by myeloid lipid-induced, protein kinase RNA-like endoplasmic reticulum kinase (PERK)-driven integrated stress response (ISR) that reprograms a network of transcription factors including IRF4, NR4A2/3, and TBX21. Lipidomic analysis revealed macrophage-derived palmitoleic acid as a potent enhancer of PERK's affinity for its substrate eIF2α, triggering ISR and suppressing γδT cell function. Activating transcription factor 4 (ATF4) knockout suppresses αβT cells but activates γδT cells in vivo. PERK ablation enhances γδT cell infiltration and persistence, sensitizing glioblastoma to EGFRvIII chimeric antigen receptor (CAR)-γδT cell therapy in mouse models and patient-derived tumor organoids. Our findings uncover a T cell subtype-specific mechanism of ISR activation and highlight modulation of lipid-inducible, PERK-ATF4-mediated ISR as a promising strategy to engineer TME-evasive CAR-γδT cells for cancer immunotherapy.",
+      "journal": "Science immunology",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Department of Radiation Oncology, University of Pennsylvania, Philadelphia, PA, USA.",
+        "Department of Neuroscience, University of Pennsylvania, Philadelphia, PA, USA.",
+        "Department of Medicine, University of Pennsylvania, Philadelphia, PA, USA.",
+        "Metabolomics and Lipidomics Core, Wistar Institute, Philadelphia, PA, USA.",
+        "Molecular Screening and Protein Expression Core, Wistar Institute, Philadelphia, PA, USA.",
+        "Department of Obstetrics and Gynecology, University of Pennsylvania, Philadelphia, PA, USA.",
+        "Department of Pathology and Laboratory Medicine, University of Pennsylvania, Philadelphia, PA, USA.",
+        "Department of Neurosurgery, University of Pennsylvania, Philadelphia, PA, USA.",
+        "Center for Cellular Immunotherapies, University of Pennsylvania, Philadelphia, PA, USA.",
+        "Department of Biochemistry, Case Western Reserve University, Cleveland, OH, USA.",
+        "Department of Biomedical Sciences, University of Pennsylvania School of Veterinary Medicine, Philadelphia, PA, USA.",
+        "Cyprus Cancer Research Institute, Nicosia, Cyprus.",
+        "Institute for Regenerative Medicine, University of Pennsylvania, Philadelphia, PA, USA.",
+        "Department of Cell and Developmental Biology, University of Pennsylvania, Philadelphia, PA, USA."
+      ],
+      "doi": "10.1126/sciimmunol.aef8851",
+      "date": "2026-12-04",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138336/"
+    },
+    {
+      "pmid": "43138045",
+      "title": "Mutant Huntingtin disrupts global DNA methylation in human iPSC-derived cerebral organoids.",
+      "abstract": "Huntington's disease (HD) is a neurodegenerative disorder caused by CAG repeat expansion (>39) in the HTT gene. Although typically late-onset, HD exhibits early neurodevelopmental alterations, with DNA methylation serving as a key epigenetic mechanism. Here, we sought to explore neurodevelopmental changes in DNA methylation using cerebral organoids derived from juvenile (72Q and 180Q) isogenic HD pluripotent stem cells. HD organoids display extensive, CAG-length-dependent global DNA hypomethylation. This effect is absent in HTT-KO organoids, indicating a gain-of-function mechanism. Conversely, bulk and single-cell RNA-seq reveal neuronal differentiation-related pathways shared between the HTT-KO and HD systems, supporting a loss-of-function origin, along with pathways uniquely altered in 72Q iPSC-derived organoids. Hypomethylated positions are enriched for the DNMT3B motif, and FRET imaging, structural modeling, and co-IP support a direct association between DNMT3B and mutant HTT. Our findings uncover early neurodevelopmental and methylation defects in HD, highlighting disrupted DNA methylation as a core disease pathway.",
+      "journal": "Cell reports",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Department of Genetics, The Alexander Silberman Institute of Life Sciences, Edmond J. Safra Campus, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel.",
+        "Department of Biological Chemistry, The Alexander Silberman Institute of Life Sciences, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel.",
+        "Department of Biological Chemistry, The Alexander Silberman Institute of Life Sciences, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel; The Center for Nanoscience and Nanotechnology, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel.",
+        "Department of Genetics, The Alexander Silberman Institute of Life Sciences, Edmond J. Safra Campus, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel; The Edmond and Lily Center for Brain Sciences (ELSC), Edmond J. Safra Campus, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel. Electronic address: eran.meshorer@mail.huji.ac.il."
+      ],
+      "doi": "10.1016/j.celrep.2026.118447",
+      "date": "2026-12-03",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138045/"
+    },
+    {
+      "pmid": "43138044",
+      "title": "STAT3 regulates basal cell identity and morphogenesis during early esophageal development.",
+      "abstract": "The transcription factor STAT3 plays broad roles in epithelial biology, yet its function in human esophageal development remains undefined. Using 2D and 3D human induced pluripotent stem cell (hiPSC)-derived platforms, we show that STAT3 is dispensable for definitive endoderm and anterior foregut endoderm specification but becomes essential during the transition to esophageal progenitor-like cells. Moreover, inhibition of STAT3 impairs key progenitor and differentiation marker expression, including TP63, and disrupts 3D organoid formation in both hiPSC-derived and primary human fetal organoids, accompanied by reduced proliferation, minimal apoptosis, and selective impairment of epithelial junctional maturation. Notably, STAT3 is highly expressed in human fetal esophageal tissue and hiPSC-derived organoids, while its deletion in the developing mouse esophagus does not affect epithelial architecture despite conserved STAT3 expression, suggesting species-specific differences. Together, these findings suggest that STAT3 contributes to basal cell identity and epithelial morphogenesis, revealing a developmental checkpoint in early human esophageal lineage commitment.",
+      "journal": "Cell reports",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Herbert Irving Comprehensive Cancer Center, Division of Digestive and Liver Diseases, Columbia University Irving Medical Center, New York, NY, USA.",
+        "Department of Biomedical Engineering, Columbia University, New York, NY, USA.",
+        "Division of Pediatric Gastroenterology, Hepatology and Nutrition, Department of Pediatrics, Columbia University Vagelos College of Physicians and Surgeons, New York, NY, USA; Columbia Center for Human Development and Division of Digestive and Liver Disease, Department of Medicine, Columbia University Irving Medical Center, New York, NY, USA.",
+        "College of Dental Medicine, Columbia University Irving Medical Center, New York, NY, USA.",
+        "Barnard College, Columbia University, New York, NY, USA.",
+        "Division of Developmental Biology, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA; Center for Stem Cell and Organoids Medicine (CuSTOM), Cincinnati, OH, USA.",
+        "Herbert Irving Comprehensive Cancer Center, Division of Digestive and Liver Diseases, Columbia University Irving Medical Center, New York, NY, USA; Department of Medicine, Columbia University Irving Medical Center, New York, NY, USA.",
+        "Herbert Irving Comprehensive Cancer Center, Division of Digestive and Liver Diseases, Columbia University Irving Medical Center, New York, NY, USA; College of Dental Medicine, Columbia University Irving Medical Center, New York, NY, USA. Electronic address: rc3350@cumc.columbia.edu."
+      ],
+      "doi": "10.1016/j.celrep.2026.118449",
+      "date": "2026-12-03",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138044/"
+    },
     {
       "pmid": "43137590",
       "title": "Abstract Supplement: Basic Science and Pathogenesis.",
@@ -56,89 +191,6 @@
       "doi": "10.1002/alz71965_003996",
       "date": "2026-12-01",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43137590/"
-    },
-    {
-      "pmid": "43137556",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "abstract": "Alzheimer's disease and related dementias (ADRDs) encompass a spectrum of neurodegenerative disorders frequently united by tau pathology. Frontotemporal dementia with tau pathology (FTD-tau) is the most common dementia in individuals under 60, marked by behavioral, personality, and cognitive decline. Pathogenic mutations in MAPT, the gene encoding tau, lead to abnormal tau accumulation, neuronal dysfunction, and neurodegeneration. While cortical pathology is prominent, neuropathological studies also demonstrate tau inclusions in the basal ganglia and substantia nigra, implicating striatal and midbrain vulnerability. Understanding how MAPT mutations disrupt these interconnected regions is essential to uncover circuit-level mechanisms relevant across ADRDs. We generate human patient-derived induced pluripotent stem cell (iPSC) assembloids integrating cortical, striatal, and midbrain organoids. Unlike animal models, these systems preserve the human MAPT sequence and splicing patterns, overcoming translational barriers. Mice also primarily express 4R tau isoforms, whereas the human brain maintains a 1:1 3R:4R ratio. Together, these species-specific differences underscore the need for human-relevant approaches. Our lab and collaborators have shown that patient-derived MAPT mutant iPSCs generate organoids recapitulating key features of tauopathies. Cortical organoids carrying the MAPT V337M mutation exhibited elevated total and phosphorylated tau, selective glutamatergic neuron loss, and RNA-binding proteins such as ELAVL4. Other studies uncovered cholesterol dyshomeostasis in MAPT mutant organoids, further supporting their capacity to model early disease processes. Together, these findings show iPSC-derived organoids capture molecular and developmental phenotypes relevant to tauopathies. Building on this foundation, the present project expands to assembloids combining cortical, striatal, and midbrain organoids, enabling interrogation of how MAPT mutations affect multiple regions. By modeling long-range projections and inter-regional signaling, this system will reveal how MAPT mutations drive pathology at the circuit level. This approach offers an unprecedented opportunity to explore region-specific susceptibility, cross-regional influences on tau pathology. Ultimately, this project establishes a next-generation human platform for dissecting tau-mediated neurodegeneration in FTD-tau and ADRDs. These models will advance mechanistic understanding of MAPT mutations across interconnected brain regions, clarify how cortical, striatal, and midbrain interactions shape disease progression, and provide a foundation for identifying therapeutic targets in a human-relevant context.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Neural Stem Cell Institute, Albany, NY, USA.",
-        "Department of Psychiatry, Washington University in St Louis, St Louis, MO, USA."
-      ],
-      "doi": "10.1002/alz71965_001991",
-      "date": "2026-12-01",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43137556/"
-    },
-    {
-      "pmid": "43137502",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "abstract": "Microglia play central roles in brain development and in neurodegenerative diseases such as Alzheimer's disease, yet their study in human-relevant experimental systems remains limited. Human induced pluripotent stem cell (iPSC)-derived cerebral organoids recapitulate key aspects of human neural development but do not readily support the long-term maturation and function of human microglia. There is therefore a need for complementary in vitro approaches that provide microglia with a more physiologically relevant brain-like environment. We developed a chimeric co-culture system that combines human iPSC-derived cerebral organoids with ex vivo mouse brain tissue to create a structured neural environment supporting human microglial integration. Human iPSC-derived microglia were introduced into this system, and their integration, morphology, survival, and functional behavior were assessed over extended culture periods using imaging- and marker-based analyses. In the chimeric co-culture system, human cerebral organoids exhibited enhanced neuronal maturation compared to organoid-only conditions. Human iPSC-derived microglia integrated into the organoid tissue, adopted morphologies characteristic of surveillant microglia, and remained viable over long time periods. Microglia in this environment displayed dynamic behaviors and functional responses consistent with an active neuroimmune role, highlighting the importance of tissue context for sustaining microglial function in vitro. This chimeric co-culture platform provides a human-relevant experimental framework for studying microglial biology in a structured neural environment. The system offers a complementary approach for investigating microglial mechanisms relevant to Alzheimer's disease and other neurodegenerative conditions and may support future studies aimed at understanding neuroimmune interactions and evaluating strategies that modulate microglial function.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Body-Brain Cybernetics, Max Planck Institute for Biological Cybernetics, Tübingen, Germany.",
-        "Department of Cellular Neurology, Hertie Institute for Clinical Brain Research & German Center for Neurodegenerative Diseases (DZNE), University of Tübingen, Germany."
-      ],
-      "doi": "10.1002/alz71965_002661",
-      "date": "2026-12-01",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43137502/"
-    },
-    {
-      "pmid": "43137485",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "abstract": "Progressive supranuclear palsy (PSP) is a primary tauopathy characterized by abnormal tau accumulation in neurons and glia. Although the majority of PSP cases are sporadic, previous studies have identified several genetic risk associations. Human induced pluripotent stem cell (hiPSC)-derived organoids are powerful tools to model patient-specific genetic contributions and capture early changes preceding disease progression. Molecular mechanisms that drive PSP pathology remain unknown, and human organoids represent a clinically relevant model system to discover and validate candidate disease mechanisms. Calcium imaging allows for rapid functional characterization, while tissue clearing and 3D microscopy allows for unbiased description of organoid cytoarchitecture. Midbrain organoids from sporadic PSP patient and matched control hiPSC lines were generated using a directed differentiation protocol and cultured for 10 months. For calcium imaging, organoids were incubated with 10uM Fluo-4-AM and imaged in media using a spinning disk confocal microscope. FIJI was used for manual ROI extraction and a custom code was used for event detection and initial exploratory analysis. For tissue clearing, organoids were delipidated with aqueous detergents and immunolabeled for cell-type specific markers and tau proteoforms. Refractive index matching was achieved with EasyIndex. Imaging was performed using confocal and light sheet microscopy, and Imaris 10.2 was used for 3D analysis. Confocal imaging revealed robust Fluo-4-AM signal in all organoids, with activity consistent with neuronal calcium transients. Neurons had a diversity of firing patterns and rates, including tonic and bursting cells. The average firing rate was higher in control organoids (p = 0.049), and this effect was stronger in the 90th percentile of active cells (p = 0.033). Tissue clearing revealed large TH- and MAP2-positive neurons with complex, long-range branching. Phosphorylated tau was seen in a perinuclear and neurite distribution pattern, and varied based on donor status. We demonstrate that midbrain organoids are physiologically active at 10 months with a diverse and morphologically complex neuronal population, with functional differences between PSP and control organoids. Ongoing studies will interrogate network-level activity, neuronal morphology, and 3D quantitative measurements to reveal early changes associated with sporadic disease, ultimately informing therapeutic development.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Pathology, Mount Sinai, New York, NY, USA.",
-        "Pathology, SUNY Downstate, Brooklyn, NY, USA."
-      ],
-      "doi": "10.1002/alz71965_003758",
-      "date": "2026-12-01",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43137485/"
-    },
-    {
-      "pmid": "43137479",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "abstract": "There is an urgent need for therapies that target early molecular mechanisms driving Alzheimer's disease (AD) progression. Synaptic loss, a pathology strongly correlated with cognitive decline in AD, is driven by early impairments in glucose uptake/utilization and reduced cellular energy homeostasis. We demonstrated that the neuroprotective tool compound CP2 binds directly to the quinone site of mitochondrial complex I (mtCI) and acts as a weak inhibitor of its activity. This induces transient energetic stress that activates AMPK and its downstream adaptive stress response pathways. The resulting metabolic reprogramming enhances glucose uptake and utilization, stimulates mitochondrial biogenesis, and restores both synaptic and metabolic function in multiple transgenic mouse models of AD. Using rational drug design and structure-activity relationship studies, we developed selective mtCI inhibitors with improved drug-like properties, culminating in the clinically optimized lead compound C273. The objective was to elucidate the molecular mechanisms by which mtCI inhibitors improve glucose metabolism and mitochondrial bioenergetics in models of AD. We used SH-SY5Y neuroblastoma cells expressing mutant human APP (APPswe) and human iPSC-derived cerebral organoids from late-onset AD (LOAD) patients homozygous for APOE4/4. Glycolysis, mitochondrial respiration, and fatty acid β-oxidation were assessed via a Seahorse Analyzer. Glucose transporter expression and localization were evaluated by flow cytometry and immunofluorescence. Protein expression was analyzed by Western blot and ELISA; glucose uptake was quantified via the Glucose Uptake-Glo™ assay. Metabolic flux was assessed using 13C-labeled glucose coupled with targeted metabolomics. APPswe cells presented elevated Aβ40 levels, impaired mitochondrial respiration and glycolysis, reduced glucose uptake, and increased reliance on fatty acid oxidation and amino acid metabolism. At physiologically relevant concentrations, CP2 and C273 improved mitochondrial bioenergetics, enhanced glucose uptake, and promoted GLUT3 and GLUT4 translocation to the plasma membrane. Increased glucose utilization was associated with reduced p-PDH and increased pyruvate-to-acetyl-CoA conversion, fueling the TCA cycle and generating signaling metabolites critical for AMPK-dependent gene regulation. In LOAD patient-derived cerebral organoids, mtCI inhibitors activated an AMPK-dependent adaptive stress response and reduced Aβ and pTau levels. These data support the development of weak mtCI inhibitors targeting early metabolic dysfunction as a disease-modifying therapeutic strategy for AD.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Neurology, Mayo Clinic, Rochester, MN, USA.",
-        "School of Health Sciences and Institute of Integrative Neuroscience, Purdue University, West Lafayette, IN, USA.",
-        "Departamento de Fisiología, Facultad de Ciencias Biológicas, Universidad de Concepción, Concepción, Chile.",
-        "Neuroscience, Mayo Clinic, Jacksonville, FL, USA.",
-        "Molecular Pharmacology and Experimental Therapeutics, Mayo Clinic, Rochester, MN, USA."
-      ],
-      "doi": "10.1002/alz71965_001550",
-      "date": "2026-12-01",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43137479/"
-    },
-    {
-      "pmid": "43137408",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "abstract": "Vascular and immune systems critically contribute to Alzheimer's disease (AD), especially sporadic AD. Animal models and 2D in vitro approaches inadequately reflect human neurovascular-immune interactions. AD research has focused on neuronal mechanisms; however, evidence shows that the innate immune system and neurovascular networks may impact early disease stages. Clinical evidence of vascular dysfunction, BBB disruption and elevated inflammatory markers suggest vascular and immunological changes occur early, not as later consequences. Stem cell-derived brain organoids enable neurovascular and neuroimmune models with endothelial cells, pericytes, astrocytes, microglia and neural networks. These systems are made via co-differentiation or fusion and exposed to inflammatory stressors and Alzheimer's mutations. Organoids receive brain extracts from AD patients to induce Alzheimer's pathology. BBB integrity, endothelial cell configuration, inflammatory marker expression, microglia activation and amyloid-β or tau-protein accumulation are assessed using advanced imaging, molecular and proteomic methods. Organoids recapitulated features of sporadic AD, including amyloid-β plaques, tau hyperphosphorylation and neuroinflammation. Activated microglia showed immune responses linked to synaptic remodeling and inflammation. Endothelial networks had compromised BBB properties, seen in increased permeability and altered vascular markers, reflecting AD-related vascular dysfunction. These insights contradict linear frameworks of progression and promote a more intricate understanding of the foundational biology underlying disease. These models improve relevance over conventional systems, but don't fully capture all genetic and environmental factors of AD. Nonetheless, this platform shows promise for advancing disease modeling and therapy targeting neurovascular-immune pathways in AD.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Maharishi Markandeshwar College of Pharmacy (MMCP), Maharishi Markandeshwar (Deemed to be University) (MMDU), Pharmacology, Mullana, Ambala, India.",
-        "University Institute of Pharmaceutical Sciences, UGC Centre of Advanced Study (UGC-CAS), Panjab University, Pharmacology, Chandigarh, India."
-      ],
-      "doi": "10.1002/alz71965_007091",
-      "date": "2026-12-01",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43137408/"
     },
     {
       "pmid": "43136895",
@@ -321,6 +373,81 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43132269/"
     },
     {
+      "pmid": "43138923",
+      "title": "Reciprocal kinase gene fusions in non-small cell lung cancer: Insights from large-scale circulating tumor DNA profiling.",
+      "abstract": "Oncogenic ALK, ROS1, and RET fusions define actionable subsets of non-small cell lung cancer. While diagnostic assays report canonical fusions, in which the kinase domain lies 3' of the partner gene, reciprocal rearrangements are rarely assessed, and their clinical significance remains unclear. We analyzed Guardant360 sequencing of plasma cell-free DNA from 2369 lung cancer patients harboring an ALK, RET, or ROS1 rearrangement, classified per patient as canonical-only (CF), reciprocal-only (RF), or both canonical and reciprocal (BCRF). Resistance mutations were compared across architectures by Fisher exact tests with Benjamini-Hochberg correction. Reciprocal fusions, alone or with canonical fusions, occurred in 39% of RET-, 28% of ROS1- and 25% of ALK-rearranged tumors. RET-rearranged tumors showed the greatest structural complexity, with 34.8% harboring both architectures, the highest co-alteration burden and the highest prevalence of EGFR exon 19 indels (7.6%, versus 2.6% in ALK- and 0.4% in ROS1-rearranged tumors). Within ALK-rearranged disease, EGFR exon 19 indels were enriched in reciprocal-only tumors (8.9%, versus 2.7% canonical-only and 0.7% BCRF; adj p = 0.002). In ROS1-rearranged disease, the resistance mutation G2032R was enriched in BCRF versus canonical-only tumors in a post hoc restricted analysis (21.6%vs 6.2%; adj p = 0.026). Fusion architecture changed between serial samples in 10.2% of patients tested more than once. Architectural subgroups did not differ by age, sex or tumor mutational burden. Of 110 kinase-partner combinations, 74 were absent from reference databases, 48 of them detected only as reciprocal events. Reciprocal ALK, ROS1, and RET fusions are common in plasma circulating tumor DNA and largely undetected by reporting limited to canonical fusions. EGFR exon 19 indels clustered in RET-rearranged and reciprocal-only ALK-rearranged tumors, ROS1 G2032R was enriched in BCRF, and fusion architecture changed between serial tests, although its relationship to treatment could not be assessed. Findings support systematic reporting of fusion orientation and identify fusion architecture as a candidate biomarker warranting prospective evaluation.",
+      "journal": "Translational oncology",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Institute for Cancer Research, Samson Assuta Ashdod University Hospital, 7 HaRefu'ah St., Ashdod, 7747629, Israel. Electronic address: dr.roisman@gmail.com.",
+        "Ben Gurion University, Beer Sheva, Israel; The Oncology Institute, Samson Assuta Ashdod University Hospital, Ashdod, 7747629, Israel.",
+        "The Helmsley Cancer Center, The Hebrew University of Jerusalem, Shaare Zedek Medical Center, Shmu'el Bait St 12, Jerusalem, 9103102, Israel.",
+        "Guardant Health Asia Middle East and Africa, Singapore, 138543, Singapore.",
+        "Rhenium Oncotest Ltd., Ha-Satat St. 20, Modi'in-Maccabim-Re'ut, 7177704, Israel.",
+        "The Helmsley Cancer Center, The Hebrew University of Jerusalem, Shaare Zedek Medical Center, Shmu'el Bait St 12, Jerusalem, 9103102, Israel. Electronic address: nirp@szmc.org.il."
+      ],
+      "doi": "10.1016/j.tranon.2026.103140",
+      "date": "2026-12-04",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138923/"
+    },
+    {
+      "pmid": "43138703",
+      "title": "Prognostic value of HPV circulating DNA in vulvar and vaginal cancer.",
+      "abstract": "The clinical value of circulating human papillomavirus DNA (HPV-ctDNA) in vulvar and vaginal cancers remains poorly defined. We evaluated its prognostic value for recurrence-free survival (RFS), overall survival (OS), and recurrence detection. We performed a retrospective single-center study including patients with primary vulvar or vaginal cancer and at least one HPV-ctDNA measurement between 2015 and 2024. Associations between HPV-ctDNA and survival outcomes were assessed using Kaplan-Meier and Cox regression analyses. Diagnostic performance for recurrence prediction was evaluated using sensitivity, specificity, positive predictive value (PPV), and negative predictive value (NPV). Fifty-nine patients were included (31 vulvar, 28 vaginal cancers). During a median follow-up of 41 months, 20 patients (33.9%) recurred and 11 (18.6%) died. A total of 167 HPV-ctDNA measurements were performed with a median of 2 evaluations per patient. Post-treatment HPV-ctDNA was positive in 4/40 patients (10%). Post-treatment HPV-ctDNA positivity independently predicted shorter RFS (HR 15.6, 95% CI 1.35-180, p = 0.02), but not OS. For recurrence prediction, post-treatment HPV-ctDNA showed 28.6% sensitivity, 93.9% specificity, 50.0% PPV, and 86.1% NPV. Among seven patients with available pre-recurrence samples, ctDNA positivity preceded histologically proven recurrence in four. Post-treatment HPV-ctDNA is associated with recurrence risk and may provide clinically useful surveillance information in vulvar and vaginal cancers.",
+      "journal": "Gynecologic oncology",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Institut Curie - Saint Cloud, Surgical Oncology Department, 35, rue Dailly, 92210 Saint-Cloud, France; Institut Curie, Institute of Women's Cancers (ANR-23-IAHU-0006), Paris, France. Electronic address: mathis.trotin@gmail.com.",
+        "Institut Curie, Institute of Women's Cancers (ANR-23-IAHU-0006), Paris, France; Institut Curie -Paris, Institut Curie Hospital, 26 Rue d'Ulm, 75005 Paris, France.",
+        "Institut Curie, Institute of Women's Cancers (ANR-23-IAHU-0006), Paris, France; Institut Curie -Paris, Institut Curie Hospital, 26 Rue d'Ulm, 75005 Paris, France; Circulating Tumor Biomarkers Laboratory, Inserm CIC2501, Institut Curie, Paris, France.",
+        "Institut Curie - Saint Cloud, Surgical Oncology Department, 35, rue Dailly, 92210 Saint-Cloud, France; Institut Curie, Institute of Women's Cancers (ANR-23-IAHU-0006), Paris, France; Versailles St-Quentin University, Paris-Saclay University, 78180 Montigny-le-Bretonneux, France; Inserm, U830, 26, Rue d'Ulm, F-75005 Paris, France.",
+        "Institut Curie - Saint Cloud, Surgical Oncology Department, 35, rue Dailly, 92210 Saint-Cloud, France; Institut Curie, Institute of Women's Cancers (ANR-23-IAHU-0006), Paris, France.",
+        "Institut Curie, Institute of Women's Cancers (ANR-23-IAHU-0006), Paris, France.",
+        "Institut Curie - Saint Cloud, Surgical Oncology Department, 35, rue Dailly, 92210 Saint-Cloud, France; Institut Curie, Institute of Women's Cancers (ANR-23-IAHU-0006), Paris, France; Versailles St-Quentin University, Paris-Saclay University, 78180 Montigny-le-Bretonneux, France. Electronic address: louise.benoit@gmail.com."
+      ],
+      "doi": "10.1016/j.ygyno.2026.11.016",
+      "date": "2026-12-04",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138703/"
+    },
+    {
+      "pmid": "43138488",
+      "title": "Detection of low-abundance urinary BRAF V588E mutation for early identification of subclinical urothelial carcinoma in dogs.",
+      "abstract": "Due to overlap between the clinical presentations of urothelial carcinoma (UC) in dogs and more common lower urinary tract disorders, diagnosis of UC can be delayed until tumors have reached an advanced or invasive stage. To investigate the efficacy of identifying a low-abundance (<10%) BRAF V588E mutation in free catch urine as a non-invasive indicator of early, subclinical UC in dogs. Free-catch urine samples from 956 healthy household dogs were submitted from which 30 dogs were enrolled. In this prospective study, urine specimens from 956 dogs were screened for the presence of a low-abundance of BRAF V588E mutation and enrolled dogs were monitored for up to 27 months to track clinical progression and assess additional molecular copy number signatures of UC. A low-abundance BRAF V588E mutation was detected in urine from 30 dogs, of which 29 (97%) progressed to a clinical diagnosis of UC within 24 months. The remaining dog did not develop clinically evident UC within 27 months and was subsequently lost to follow-up. Molecular detection identified the presence of UC several months (mean 7.8, median 4) before clinical signs or conventional diagnostic evidence were apparent. BRAF V588E mutation testing of free-catch urine is an effective method for detecting early-stage UC in dogs with subclinical disease. Implementation of this molecular diagnostic offers the potential to extend the window for medical intervention, potentially improving the quality and duration of life for affected dogs.",
+      "journal": "Journal of veterinary internal medicine",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Department of Molecular Biomedical Sciences, North Carolina State University, Raleigh, NC 27607, United States.",
+        "Comparative Medicine Institute, North Carolina State University, Raleigh, NC 27607, United States.",
+        "Center for Human Health and the Environment, North Carolina State University, Raleigh, NC 27695, United States.",
+        "Department of Clinical Sciences, North Carolina State University, Raleigh, NC 27607, United States."
+      ],
+      "doi": "10.1093/jvimsj/aalag308",
+      "date": "2026-11-02",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138488/"
+    },
+    {
+      "pmid": "43137999",
+      "title": "TROP2 immunohistochemistry shows widespread expression in breast carcinomas, benign breast lesions, and many non-breast carcinomas.",
+      "abstract": "Sacituzumab govitecan (SG), a trophoblast cell-surface antigen 2 (TROP2)-targeted antibody-drug conjugate, was initially approved for metastatic triple-negative breast cancer (TNBC) and later for hormone receptor-positive human epidermal growth factor receptor 2-negative breast cancer. The approval did not require a companion diagnostic assay for TROP2 expression. We aimed to establish TROP2 expression in a spectrum of benign and malignant breast lesions and in carcinomas at other body sites. We evaluated TROP2 immunohistochemical (IHC) expression in 6 cohorts of breast lesions: benign and noninvasive breast diagnoses (n = 60), luminal breast cancers (n = 44), TNBC (n = 245), TNBC with low proliferation (n = 50), invasive lobular carcinomas (n = 50), and a consecutive breast cancer cohort (n = 146). Tumors from the cervix (n = 62), endometrium (n= 34), ovary (n = 85), vulva (n = 95), pancreas (n = 19), stomach (n = 12), bladder (n = 58), lung (n = 28), colon (n = 29), and mesothelium (n = 43) were also evaluated. TROP2 was expressed in 528 of 535 (99%) breast carcinomas and all benign epithelial breast lesions, with nearly universal strong staining, except in metaplastic breast carcinomas (MBC), with only 38% showing diffuse strong staining. TROP2 was also expressed in most carcinomas from other body sites but was less frequent in colonic adenocarcinomas (71%) and malignant mesotheliomas (53%). Strong, diffuse TROP2 expression is observed in benign breast epithelium and across all major breast carcinomas, suggesting routine TROP2 IHC testing is unlikely to be informative before SG therapy, with further studies required for MBC. TROP2 is widely expressed in non-breast carcinomas, limiting its diagnostic utility. Variable TROP2 expression in colonic adenocarcinoma and mesothelioma also warrants further study.",
+      "journal": "American journal of clinical pathology",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Department of Pathology, University of Pittsburgh School of Medicine, Pittsburgh, PA, United States.",
+        "UPMC Magee-Womens Hospital, Pittsburgh, PA, United States."
+      ],
+      "doi": "10.1093/ajcp/aqag141",
+      "date": "2026-12-01",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43137999/"
+    },
+    {
       "pmid": "43137230",
       "title": "DBS-TARGET: Rapid and Sensitive Cancer Mutation Profiling from Dried Blood Spots to Expand Access to Precision Oncology.",
       "abstract": "Liquid biopsy profiling of circulating tumor DNA (ctDNA) informs precision oncology but depends on stringent pre-analytical handling and centralized processing. We developed DBS-TARGET, a finger-prick-compatible assay that detects clinically actionable mutations from two dried blood spots (∼100 μL whole blood) using optimized blocker displacement amplification (oBDA) for rare-allele enrichment. oBDA achieved an analytical limit of detection of 0.1% variant allele frequency (VAF) with 10 ng DNA input (0.01% with 100 ng). In ctDNA libraries from 94 patients, oBDA showed strong ΔCt-VAF concordance and, using droplet digital PCR-corrected reference calls across 141 variants, outperformed targeted sequencing (sensitivity 95.56% vs. 84.44%). DBS-derived libraries preserved cfDNA-relevant fragment characteristics and recovered 96.97% of predefined hotspot loci by downsampled whole-genome sequencing. In an independent paired cohort (n = 45), DBS-TARGET returned results within ∼8 h, matched sequencing-based sensitivity (91.89%), and achieved higher specificity (96.43% vs. 89.29%). DBS-TARGET enables rapid, decentralized tumor mutation testing.",
@@ -354,109 +481,190 @@
       "doi": "10.1002/alz71965_004729",
       "date": "2026-12-01",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43136862/"
-    },
-    {
-      "pmid": "43136522",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "abstract": "Alzheimer's disease (AD) is clinicopathologically heterogeneous. Approximately one quarter of AD patients present with an atypical, non-amnestic clinical syndrome. Neuropathologically, corticolimbic distribution of tangle pathology is associated with distinct differences in clinical presentation, disease duration, and age at cognitive symptom onset. This study sought to investigate the utility of adapting liquid biopsy technology in postmortem human brain to differentiate clinicopathologic forms of AD. The Mayo Clinic Alzheimer's Disease Research Center databases were queried for neuropathologically diagnosed AD cases. Cases were selected for inclusion based on availability of antemortem plasma and neuropathologic AD subtyping. A series of 13 cases were stratified by age at onset (young-onset [<65 years] n = 7, late-onset [≥65 years] n = 6), atypical clinical presentation (non-amnestic n = 6, amnestic n = 7), and AD neuropathologic subtype (hippocampal sparing n = 6, typical n = 4, limbic predominant n = 3) for three separate non-parametric statistical analysis. Frozen tissue samples were isolated from inferior parietal cortex and homogenized in RIPA buffer for analysis using Alamar Biosciences' NULISA platform (CNS disease 120 panel). NULISAseq detected 80 of 129 protein targets with a limit of detectability above 50%. Ubiquitin levels were higher in young-onset AD cases (age onset: R = -0.648, p-value = 0.019) and NPTX2 was lower in young-onset AD (R = 0.632, p = 0.024). Ubiquitin and YKL-40 were higher in non-amnestic compared to amnestic AD cases (p = 0.005, p = 0.048 respectively). Notably, non-amnestic AD cases had greater p-tau217/total tau (p = 0.008), and p-tau231/total tau (p = 0.035) compared to amnestic AD cases. Analysis of AD neuropathologic subtypes revealed greater p-tau217 and p-tau231 normalized to total tau in hippocampal sparing AD compared to limbic predominant AD (respectively: p = 0.023 and p = 0.028). Ubiquitin protein levels were also differed among AD neuropathologic subtype, revealing higher values in hippocampal sparing AD cases compared to limbic predominant AD (p = 0.039). Overall, the NULISAseq platform performs well on brain lysate. Here we demonstrate that protein level differences are differentially expressed across clinicopathologic forms of AD. Ongoing work will continue to evaluate these observed p-tau differences among clinicopathologic forms of AD using antemortem collected plasma.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Neuroscience, Mayo Clinic, Jacksonville, FL, USA.",
-        "Quantitative Health Sciences, Mayo Clinic, Jacksonville, FL, USA.",
-        "Neurology, Mayo Clinic, Jacksonville, FL, USA.",
-        "Department of Laboratory Medicine and Pathology, Mayo Clinic, Rochester, MN, USA.",
-        "Laboratory Medicine and Pathology, Mayo Clinic, Rochester, MN, USA.",
-        "Neurology, Mayo Clinic, Rochester, MN, USA.",
-        "Laboratory Medicine and Pathology, Mayo Clinic, Jacksonville, FL, USA.",
-        "Rochester, MN, USA.",
-        "Neuroscience, Mayo Clinic Jacksonville, JACKSONVILLE, FL, USA."
-      ],
-      "doi": "10.1002/alz71965_010342",
-      "date": "2026-12-01",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43136522/"
-    },
-    {
-      "pmid": "43135829",
-      "title": "Reconstructing General Medicine: Integrative Frameworks for Precision and Population Health.",
-      "abstract": "The convergence of precision medicine, population health, digital technologies, multi-omics, artificial intelligence (AI), and data-driven healthcare increasingly shapes general medicine. This review examines integrative frameworks that connect individualized clinical care with population-level prevention, surveillance, and health-system planning. The reviewed evidence highlights the expanding role of genomics, phenomics, multi-omics, predictive analytics, digital health, and AI in disease characterization, risk stratification, clinical decision-making, and personalized treatment. Population-health approaches complement these advances by incorporating environmental exposures, behavioral factors, social determinants, occupational health, community resilience, and public health preparedness. Big data and computational modeling further support the integration of heterogeneous clinical, molecular, environmental, and population datasets for predictive and preventive applications. The review also identifies challenges related to data interoperability, algorithmic bias, privacy, unequal digital infrastructure, limited external validation, and inconsistent implementation across healthcare settings. Emerging strategies such as explainable AI, digital twins, standardized data architectures, and multidisciplinary implementation models may improve clinical translation. This review reports that integrating precision-oriented approaches with population-health frameworks can support a more preventive, personalized, equitable, and resilient model of general medicine capable of addressing both individual biological variability and broader determinants of health.",
-      "journal": "Cureus",
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "affiliations": [
-        "Department of Hospital Administration, Post Graduate Institute of Medical Education and Research, Chandigarh, IND.",
-        "Department of Hospital Administration, Ispat General Hospital, Steel Authority of India Limited, Rourkela, IND.",
-        "Department of General Medicine, Dr. N. D. Desai Faculty of Medical Science and Research, Nadiad, IND.",
-        "Department of Healthcare and Scientific Strategy, Beyond Universe Software Technology (BusoftTech), Chennai, IND.",
-        "Department of Sports and Yogic Sciences, Kalinga Institute of Industrial Technology (KIIT) Deemed to be University, Bhubaneswar, IND."
-      ],
-      "doi": "10.7759/cureus.119026",
-      "date": "2026-11-02",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43135829/"
-    },
-    {
-      "pmid": "43135573",
-      "title": "Evidence-graded extracellular vesicle microRNA transfer in chemotherapy-resistant triple-negative breast cancer: Mechanisms, biomarker readiness and translational barriers (Review).",
-      "abstract": "Chemotherapy resistance limits disease control in triple-negative breast cancer (TNBC). The present narrative review examined how extracellular vesicle (EV)-associated microRNAs (miRNAs/miR) affect drug responses and how far the evidence supports clinical development of EV-miRNA biomarkers and EV-based therapeutic strategies. Across the selected studies, miRNAs promote resistance or increase sensitivity depending on the drug, delivery route and cellular model. The review-specific framework utilized in the present study distinguishes between a linked EV-miRNA causal sequence in TNBC donor and recipient models (Tier 1), incomplete mechanistic attribution or evidence extrapolated from other models, cargoes or treatments (Tier 2) and associative findings (Tier 3). Tier 1, the highest tier in this review-specific framework, requires EV-associated miRNA enrichment, uptake, target engagement, a resistance phenotype and miRNA-specific reversal or rescue. These categories are not validated measures of bias or clinical certainty. The accessible miR-423-5p evidence supports functional modulation but not a complete EV-specific causal chain, and therefore was categorized as Tier 2. Circulating EV-miRNA signatures remain exploratory biomarkers, and engineered miRNA or inhibitor delivery remains preclinical. RNA detection in an EV preparation alone does not establish intravesicular localization. Further development requires controls that attribute effects to transferred cargo, reproducible EV measurements and independent clinical validation.",
-      "journal": "Oncology letters",
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "affiliations": [
-        "School of Laboratory Medicine, Hubei University of Chinese Medicine, Wuhan, Hubei 430065, P.R. China.",
-        "Department of Medical Laboratory, The Central Hospital of Wuhan, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei 430014, P.R. China."
-      ],
-      "doi": "10.3892/ol.2026.15961",
-      "date": "2026-11-20",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43135573/"
-    },
-    {
-      "pmid": "43135546",
-      "title": "Artificial intelligence applications in hepatocellular carcinoma: current evidence, clinical implications, and future directions.",
-      "abstract": "Hepatocellular carcinoma (HCC) remains a leading cause of global cancer-related mortality, driven by an ongoing etiological shift toward metabolic dysfunction-associated steatotic liver disease (MASLD). While early detection is vital for curative intervention, traditional surveillance and diagnostic modalities offer limited sensitivity due to operator dependence and inter-observer variability. This narrative review provides a comprehensive synthesis of emerging and investigational artificial intelligence (AI) applications across different stages of HCC management, ranging from research-stage predictive models to AI-assisted clinical tools. AI-driven radiomics workflows convert complex, non-invasive imaging profiles into high-dimensional data, enhancing the preoperative prediction of microvascular invasion (MVI) and refining standardized Liver Imaging Reporting and Data System (LI-RADS) classifications. Complementing radiology, computational pathology leverages deep learning and emerging pathological foundation models to standardize oncological scoring, mitigate inter-observer variability, and automate histological tumor segmentation. Multimodal AI fusion networks further bridge macroscopic imaging phenotypes with microscopic pathomic signatures and molecular profiles. At the population level, machine learning algorithms optimize dynamic surveillance by integrating longitudinal clinical data with liquid biopsy biomarkers, with the aim of detecting molecular change before it becomes visible on imaging. This review additionally examines AI integration within prospective clinical trial frameworks, encompassing endpoint standardization, patient stratification, and treatment response prediction. While technical challenges including scanner variability and retrospective validation gaps persist, explainable AI (XAI) and federated learning represent the next critical frontier for establishing transportable, accountable digital oncology workflows. Most current applications remain at the technical-validation stage and come largely from single-center, retrospective cohorts. Externally validated models are fewer, and evidence that AI improves clinical decisions or patient outcomes is still very limited.",
-      "journal": "Frontiers in oncology",
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "affiliations": [
-        "College of Medicine, University of Baghdad, Baghdad, Iraq.",
-        "Faculty of Medicine, the University of Jordan, Amman, Jordan.",
-        "Houston Methodist Neal Cancer Center, Houston Methodist Hospital, Houston, TX, United States.",
-        "Faculty of Medicine, Delta University for Science and Technology, Gamasa, Egypt.",
-        "College of Medicine, Alfaisal University, Riyadh, Saudi Arabia.",
-        "Section of GI Oncology, Department of Medicine, Houston Methodist Neal Cancer Center, Houston Methodist Hospital, Houston, TX, United States.",
-        "Department of Medicine, Weill Cornell Medical College, New York, NY, United States."
-      ],
-      "doi": "10.3389/fonc.2026.1927815",
-      "date": "2026-11-19",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43135546/"
-    },
-    {
-      "pmid": "43136221",
-      "title": "Machine learning-based diagnosis of benign paroxysmal positional vertigo using objective eye-movements.",
-      "abstract": "Benign Paroxysmal Positional Vertigo (BPPV) is the most common peripheral vestibular disorder, with significant impact on quality of life and healthcare resources. Accurate diagnosis relies on interpreting nystagmus patterns during positional testing, a task requiring clinical expertise or advanced equipment, both often unavailable in frontline care. Evaluate the performance of binary classification models in diagnosing posterior canal BPPV using video-nystagmography (VNG) data from Dix-Hallpike maneuvers performed in a multi-axial chair. The dataset included 3,012 examinations from 1,491 patients, labelled by experienced clinicians. A neural network (NN) and a logistic regression (LR) model were trained and evaluated on twenty-four objective nystagmus features. The NN achieved an accuracy of 89%, sensitivity of 90%, and specificity of 88%, outperforming LR (accuracy 85%, sensitivity 80%, specificity 90%). The NN correctly classified 513 of 575 test cases, demonstrating robust performance across both positive and negative cases. This study demonstrates the feasibility of using artificial intelligence (AI) to automate BPPV diagnosis based on VNG-derived features, with the NN achieving higher accuracy. Moreover, this highlights the value of smaller, more specialised AI models trained on actual clinical data, which can be valuable in addressing specific diagnostic challenges.",
-      "journal": "Acta oto-laryngologica",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Copenhagen Hearing and Balance Center, Department of Otorhinolaryngology, Rigshospitalet, DK.",
-        "Hearing Systems Section, Department of Health Technology, Technical University of Denmark, Lyngby, DK.",
-        "Department of Clinical Medicine, Faculty of Health and Medical Sciences, University of Copenhagen, Copenhagen, DK.",
-        "Danish Defence Medical Command."
-      ],
-      "doi": "10.1080/00016489.2026.2751341",
-      "date": "2026-12-04",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43136221/"
     }
   ],
   "signals": [
+    {
+      "id": "pubmed-43139702",
+      "date": "2026-12-05",
+      "title": "Customizing functional feed through low-carbon biomanufacturing to promote animal health and growth.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43139702/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Trends in biotechnology，PMID 为 43139702。",
+      "report": "Rising demand for sustainable and functional feed is outpacing the capacity of conventional agriculture, which is constrained by resource inputs and productivity. We report a CO2-to-nutraceutical-rich microbial feed platform coupling electrocatalytic CO2 reduc...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43139121",
+      "date": "2026-12-04",
+      "title": "Targeting Cellular Pseudo-Senescence to Overcome PARP inhibitors Resistance in BRCA1-Mutated Breast Cancer.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43139121/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models",
+        "Longevity",
+        "Biomarkers",
+        "Precision Oncology",
+        "Drug Screening"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型",
+        "衰老",
+        "biomarker",
+        "longevity",
+        "肿瘤",
+        "药筛"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Cancer letters，PMID 为 43139121。",
+      "report": "Poly (ADP-ribose) polymerase (PARP) inhibitors (PARPi) are a mainstay therapy for homologous recombination (HR)-deficient cancers; however, resistance remains a major clinical challenge. Previously, through a genome wide CRISPR screen, we identified ZNF251 hap...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Aging Biology。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43138594",
+      "date": "2026-12-04",
+      "title": "[Organoids-on-chip: when microfluidics enhances organoids].",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138594/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Medecine sciences : M/S，PMID 为 43138594。",
+      "report": "Although organoid generation and organ-on-a-chip engineering are historically and scientifically separate approaches to 3D human tissue modeling, their convergence has led to the emergence of organoids-on-a-chip. This synergy overcomes the limitations of each...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43138336",
+      "date": "2026-12-04",
+      "title": "Reprogramming lipid stress generates TME-evasive CAR-γδT cells for cancer immunotherapy.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138336/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型",
+        "肿瘤"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Science immunology，PMID 为 43138336。",
+      "report": "Uniquely bridging innate and adaptive immunity, γδT cells hold potential for cancer immunotherapy but often struggle in vivo because of poorly understood mechanisms. Here, we identify a tumor microenvironment (TME)-driven axis of γδT cell dysfunction in gliobl...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43138923",
+      "date": "2026-12-04",
+      "title": "Reciprocal kinase gene fusions in non-small cell lung cancer: Insights from large-scale circulating tumor DNA profiling.",
+      "entity": "Biotech Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "General Biotech Research",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138923/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Biotech",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "biotech",
+        "肿瘤"
+      ],
+      "companyIds": [
+        "guardant-health"
+      ],
+      "fact": "PubMed 记录显示该文献收录于 Translational oncology，PMID 为 43138923。",
+      "report": "Oncogenic ALK, ROS1, and RET fusions define actionable subsets of non-small cell lung cancer. While diagnostic assays report canonical fusions, in which the kinase domain lies 3' of the partner gene, reciprocal rearrangements are rarely assessed, and their cli...",
+      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43138703",
+      "date": "2026-12-04",
+      "title": "Prognostic value of HPV circulating DNA in vulvar and vaginal cancer.",
+      "entity": "Biotech Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "General Biotech Research",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138703/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Biotech",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "biotech",
+        "肿瘤"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Gynecologic oncology，PMID 为 43138703。",
+      "report": "The clinical value of circulating human papillomavirus DNA (HPV-ctDNA) in vulvar and vaginal cancers remains poorly defined. We evaluated its prognostic value for recurrence-free survival (RFS), overall survival (OS), and recurrence detection. We performed a r...",
+      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
     {
       "id": "pubmed-43137230",
       "date": "2026-12-04",
@@ -488,29 +696,61 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "pubmed-43136221",
-      "date": "2026-12-04",
-      "title": "Machine learning-based diagnosis of benign paroxysmal positional vertigo using objective eye-movements.",
-      "entity": "Biotech Research",
+      "id": "pubmed-43138045",
+      "date": "2026-12-03",
+      "title": "Mutant Huntingtin disrupts global DNA methylation in human iPSC-derived cerebral organoids.",
+      "entity": "Organoid Research",
       "primaryCategory": "Biotech 技术平台",
-      "subCategory": "General Biotech Research",
+      "subCategory": "Organoids & Advanced Disease Models",
       "eventType": "Research",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43136221/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138045/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
       "themes": [
-        "Biotech"
+        "Organoids",
+        "Advanced Disease Models",
+        "Multi-omics"
       ],
       "tags": [
-        "biotech"
+        "类器官",
+        "疾病模型",
+        "多组学"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Acta oto-laryngologica，PMID 为 43136221。",
-      "report": "Benign Paroxysmal Positional Vertigo (BPPV) is the most common peripheral vestibular disorder, with significant impact on quality of life and healthcare resources. Accurate diagnosis relies on interpreting nystagmus patterns during positional testing, a task r...",
-      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "fact": "PubMed 记录显示该文献收录于 Cell reports，PMID 为 43138045。",
+      "report": "Huntington's disease (HD) is a neurodegenerative disorder caused by CAG repeat expansion (>39) in the HTT gene. Although typically late-onset, HD exhibits early neurodevelopmental alterations, with DNA methylation serving as a key epigenetic mechanism. Here, w...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43138044",
+      "date": "2026-12-03",
+      "title": "STAT3 regulates basal cell identity and morphogenesis during early esophageal development.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138044/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Cell reports，PMID 为 43138044。",
+      "report": "The transcription factor STAT3 plays broad roles in epithelial biology, yet its function in human esophageal development remains undefined. Using 2D and 3D human induced pluripotent stem cell (hiPSC)-derived platforms, we show that STAT3 is dispensable for def...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
@@ -676,146 +916,6 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "pubmed-43137556",
-      "date": "2026-12-01",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43137556/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Alzheimer's & dementia : the journal of the Alzheimer's Association，PMID 为 43137556。",
-      "report": "Alzheimer's disease and related dementias (ADRDs) encompass a spectrum of neurodegenerative disorders frequently united by tau pathology. Frontotemporal dementia with tau pathology (FTD-tau) is the most common dementia in individuals under 60, marked by behavi...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43137502",
-      "date": "2026-12-01",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43137502/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Alzheimer's & dementia : the journal of the Alzheimer's Association，PMID 为 43137502。",
-      "report": "Microglia play central roles in brain development and in neurodegenerative diseases such as Alzheimer's disease, yet their study in human-relevant experimental systems remains limited. Human induced pluripotent stem cell (iPSC)-derived cerebral organoids recap...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43137485",
-      "date": "2026-12-01",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43137485/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Alzheimer's & dementia : the journal of the Alzheimer's Association，PMID 为 43137485。",
-      "report": "Progressive supranuclear palsy (PSP) is a primary tauopathy characterized by abnormal tau accumulation in neurons and glia. Although the majority of PSP cases are sporadic, previous studies have identified several genetic risk associations. Human induced pluri...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43137479",
-      "date": "2026-12-01",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43137479/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Alzheimer's & dementia : the journal of the Alzheimer's Association，PMID 为 43137479。",
-      "report": "There is an urgent need for therapies that target early molecular mechanisms driving Alzheimer's disease (AD) progression. Synaptic loss, a pathology strongly correlated with cognitive decline in AD, is driven by early impairments in glucose uptake/utilization...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43137408",
-      "date": "2026-12-01",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43137408/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Alzheimer's & dementia : the journal of the Alzheimer's Association，PMID 为 43137408。",
-      "report": "Vascular and immune systems critically contribute to Alzheimer's disease (AD), especially sporadic AD. Animal models and 2D in vitro approaches inadequately reflect human neurovascular-immune interactions. AD research has focused on neuronal mechanisms; howeve...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
       "id": "pubmed-43136895",
       "date": "2026-12-01",
       "title": "Abstract Supplement: Basic Science and Pathogenesis.",
@@ -850,6 +950,40 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
+      "id": "pubmed-43137999",
+      "date": "2026-12-01",
+      "title": "TROP2 immunohistochemistry shows widespread expression in breast carcinomas, benign breast lesions, and many non-breast carcinomas.",
+      "entity": "Diagnostics Research",
+      "primaryCategory": "Diagnostics & Precision Medicine",
+      "subCategory": "Diagnostics & Precision Medicine",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43137999/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Diagnostics",
+        "Precision Medicine",
+        "Clinical Evidence",
+        "Regulatory Watch",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "诊断",
+        "精准医疗",
+        "临床",
+        "监管",
+        "肿瘤"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 American journal of clinical pathology，PMID 为 43137999。",
+      "report": "Sacituzumab govitecan (SG), a trophoblast cell-surface antigen 2 (TROP2)-targeted antibody-drug conjugate, was initially approved for metastatic triple-negative breast cancer (TNBC) and later for hormone receptor-positive human epidermal growth factor receptor...",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
       "id": "pubmed-43136862",
       "date": "2026-12-01",
       "title": "Abstract Supplement: Basic Science and Pathogenesis.",
@@ -876,34 +1010,6 @@
       ],
       "fact": "PubMed 记录显示该文献收录于 Alzheimer's & dementia : the journal of the Alzheimer's Association，PMID 为 43136862。",
       "report": "In recent years, DNA methylation variants associated with Alzheimer's disease (AD) have been reported in biologically relevant genes within human brain tissue. However, this AD-specific epigenetic information remains confined to the brain and inaccessible thro...",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43136522",
-      "date": "2026-12-01",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "entity": "Diagnostics Research",
-      "primaryCategory": "Diagnostics & Precision Medicine",
-      "subCategory": "Diagnostics & Precision Medicine",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43136522/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Diagnostics",
-        "Precision Medicine"
-      ],
-      "tags": [
-        "诊断",
-        "精准医疗"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Alzheimer's & dementia : the journal of the Alzheimer's Association，PMID 为 43136522。",
-      "report": "Alzheimer's disease (AD) is clinicopathologically heterogeneous. Approximately one quarter of AD patients present with an atypical, non-amnestic clinical syndrome. Neuropathologically, corticolimbic distribution of tangle pathology is associated with distinct...",
       "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
@@ -936,70 +1042,6 @@
       "fact": "PubMed 记录显示该文献收录于 bioRxiv : the preprint server for biology，PMID 为 43134394。",
       "report": "Targeted protein degradation is a powerful strategy for manipulating protein abundance and function, but developing protein-based degraders typically requires laborious screening and optimization of target-specific binders. Recent advances in de novo protein d...",
       "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43135573",
-      "date": "2026-11-20",
-      "title": "Evidence-graded extracellular vesicle microRNA transfer in chemotherapy-resistant triple-negative breast cancer: Mechanisms, biomarker readiness and translational barriers (Review).",
-      "entity": "Biotech Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "General Biotech Research",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43135573/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Biotech",
-        "Precision Oncology",
-        "Drug Screening"
-      ],
-      "tags": [
-        "biotech",
-        "肿瘤",
-        "药筛"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Oncology letters，PMID 为 43135573。",
-      "report": "Chemotherapy resistance limits disease control in triple-negative breast cancer (TNBC). The present narrative review examined how extracellular vesicle (EV)-associated microRNAs (miRNAs/miR) affect drug responses and how far the evidence supports clinical deve...",
-      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43135546",
-      "date": "2026-11-19",
-      "title": "Artificial intelligence applications in hepatocellular carcinoma: current evidence, clinical implications, and future directions.",
-      "entity": "Diagnostics Research",
-      "primaryCategory": "Diagnostics & Precision Medicine",
-      "subCategory": "Diagnostics & Precision Medicine",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43135546/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Diagnostics",
-        "Precision Medicine",
-        "Clinical Evidence",
-        "Regulatory Watch",
-        "Precision Oncology"
-      ],
-      "tags": [
-        "诊断",
-        "精准医疗",
-        "临床",
-        "监管",
-        "肿瘤"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Frontiers in oncology，PMID 为 43135546。",
-      "report": "Hepatocellular carcinoma (HCC) remains a leading cause of global cancer-related mortality, driven by an ongoing etiological shift toward metabolic dysfunction-associated steatotic liver disease (MASLD). While early detection is vital for curative intervention,...",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
@@ -1110,33 +1152,33 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "pubmed-43135829",
+      "id": "pubmed-43138488",
       "date": "2026-11-02",
-      "title": "Reconstructing General Medicine: Integrative Frameworks for Precision and Population Health.",
-      "entity": "Diagnostics Research",
-      "primaryCategory": "Diagnostics & Precision Medicine",
-      "subCategory": "Diagnostics & Precision Medicine",
-      "eventType": "Review",
+      "title": "Detection of low-abundance urinary BRAF V588E mutation for early identification of subclinical urothelial carcinoma in dogs.",
+      "entity": "Biotech Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "General Biotech Research",
+      "eventType": "Research",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43135829/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138488/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
       "themes": [
-        "Diagnostics",
-        "Precision Medicine",
-        "Multi-omics"
+        "Biotech",
+        "Precision Oncology",
+        "Drug Screening"
       ],
       "tags": [
-        "诊断",
-        "精准医疗",
-        "多组学"
+        "biotech",
+        "肿瘤",
+        "药筛"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Cureus，PMID 为 43135829。",
-      "report": "The convergence of precision medicine, population health, digital technologies, multi-omics, artificial intelligence (AI), and data-driven healthcare increasingly shapes general medicine. This review examines integrative frameworks that connect individualized...",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "fact": "PubMed 记录显示该文献收录于 Journal of veterinary internal medicine，PMID 为 43138488。",
+      "report": "Due to overlap between the clinical presentations of urothelial carcinoma (UC) in dogs and more common lower urinary tract disorders, diagnosis of UC can be delayed until tumors have reached an advanced or invasive stage. To investigate the efficacy of identif...",
+      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
