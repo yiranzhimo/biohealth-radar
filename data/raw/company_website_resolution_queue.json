@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_website_resolution_queue",
-  "capturedAt": "2026-12-04T04:22:18+00:00",
+  "capturedAt": "2026-12-05T12:02:34+00:00",
   "count": 592,
   "items": [
     {
@@ -3224,23 +3224,6 @@
       "status": "needs_official_domain"
     },
     {
-      "companyId": "candidate-bonestrong-therapeutics",
-      "name": "Bonestrong Therapeutics Inc.",
-      "marketPageUrl": "https://reporter.nih.gov/project-details/11314326",
-      "identifiers": {
-        "nihIpf": [
-          "10091062"
-        ],
-        "uei": [
-          "XUNHXKKMFJ63"
-        ]
-      },
-      "sourceTypes": [
-        "cell therapy"
-      ],
-      "status": "needs_official_domain"
-    },
-    {
       "companyId": "candidate-boundless-bio",
       "name": "Boundless Bio, Inc.",
       "marketPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001782303",
@@ -3683,6 +3666,26 @@
         "AI Drug Discovery",
         "Precision Diagnostics",
         "biotechnology"
+      ],
+      "status": "needs_official_domain"
+    },
+    {
+      "companyId": "candidate-capienda-biotech",
+      "name": "Capienda Biotech, LLC",
+      "marketPageUrl": "https://reporter.nih.gov/project-details/11254697",
+      "identifiers": {
+        "nihIpf": [
+          "10049147"
+        ],
+        "uei": [
+          "EGF7MDLBABC6"
+        ]
+      },
+      "sourceTypes": [
+        "AI Drug Discovery",
+        "Precision Diagnostics",
+        "biotechnology",
+        "drug discovery"
       ],
       "status": "needs_official_domain"
     },
@@ -7012,6 +7015,7 @@
         "AI Drug Discovery",
         "Organoids & Disease Models",
         "Precision Diagnostics",
+        "cell therapy",
         "drug discovery",
         "gene therapy"
       ],
