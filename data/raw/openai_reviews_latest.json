@@ -1,70 +1,30 @@
 {
-  "capturedAt": "2026-12-05T07:57:33.541943+00:00",
+  "capturedAt": "2026-12-05T20:37:50.320884+00:00",
   "model": "gpt-4o-mini",
   "policyVersion": "publication-quality-v2",
   "applyNeedsReview": true,
   "autoClearThreshold": 0.85,
   "reviews": [
     {
-      "signalId": "pubmed-43139702",
-      "responseId": "resp_029c6e9361293d62006b13c3eea57887d2a1c42398fb986faf",
-      "review": {
-        "status": "pass",
-        "confidence": 0.9,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "该信号在事实、报告、推论和未知方面分离明确，符合发布标准。",
-        "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": ""
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": true,
-          "notesCn": ""
-        },
-        "riskFlags": [
-          "weak_classification"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Biotech 技术平台",
-          "subCategory": "Organoids & Advanced Disease Models",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Organoids",
-            "Advanced Disease Models"
-          ],
-          "tags": [
-            "类器官",
-            "疾病模型"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Trends in biotechnology，PMID 为 43139702。",
-          "report": "Rising demand for sustainable and functional feed is outpacing the capacity of conventional agriculture, which is constrained by resource inputs and productivity.",
-          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "signalId": "pubmed-43139121",
-      "responseId": "resp_0d8aa2706f88cea6006b13c3f2d79087d291808ef4b3d63329",
+      "signalId": "pubmed-43139886",
+      "responseId": "resp_0ae496c871ee05fb006b14761fba5087d28f979b4d0262b773",
       "review": {
         "status": "needs_human",
-        "confidence": 0.75,
+        "confidence": 0.8,
         "humanReviewRequired": true,
-        "reviewSummaryCn": "缺乏重要的研究质量评估，可能影响临床结论的有效性和安全性。",
+        "reviewSummaryCn": "该信号中的报告包含了对研究效果的暗示，但缺乏足够证据支持这些结论。",
         "classificationAssessment": {
           "isSupported": false,
-          "notesCn": "所使用的分类可能未能完全反映研究的消息质量和临床意义。"
+          "notesCn": "分类不完全支持所引用的内容与研究的深度和质量。"
         },
         "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
+          "factReportInferenceSeparated": false,
           "evidenceLevelReasonable": false,
-          "notesCn": "虽然消息来源可靠，但证据水平为中等，缺乏充分的支持细节。"
+          "notesCn": "报告和推论之间的分离不清，有效性声明不够明确。"
         },
         "riskFlags": [
           "clinical_claim",
-          "weak_classification",
-          "insufficient_source"
+          "medical_advice_risk"
         ],
         "suggestedEdits": {
           "primaryCategory": "Biotech 技术平台",
@@ -73,51 +33,47 @@
           "themes": [
             "Organoids",
             "Advanced Disease Models",
-            "Longevity",
-            "Biomarkers",
             "Precision Oncology",
             "Drug Screening"
           ],
           "tags": [
             "类器官",
             "疾病模型",
-            "衰老",
-            "biomarker",
-            "longevity",
             "肿瘤",
             "药筛"
           ],
-          "fact": "PubMed 记录显示该文献收录于 Cancer letters，PMID 为 43139121。",
-          "report": "Poly (ADP-ribose) polymerase (PARP) inhibitors (PARPi) are a mainstay therapy for homologous recombination (HR)-deficient cancers; however, resistance remains a major clinical challenge. Previously, through a genome wide CRISPR screen, we identified ZNF251 hap...",
-          "inference": "该报告的分类仅用于情报分流，并不表示研究质量或临床结论。",
-          "unknown": "缺乏对研究质量、样本量、利益冲突、临床阶段或商业化状态的判断。"
+          "fact": "PubMed 记录显示该文献收录于 Nature cancer，PMID 为 43139886。",
+          "report": "Patient-derived xenografts (PDXs), organoids (PDOrgs) and cells (PDCs) are powerful tools for translational cancer research. The National Cancer Institute's Patient-Derived Models Repository is introduced as a unique public resource for preclinical models gene...",
+          "inference": "此信号仅用于情报分流，不能作为临床结论使用。",
+          "unknown": "应进一步评估研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
     },
     {
-      "signalId": "pubmed-43138594",
-      "responseId": "resp_0f1937b20ac844ae006b13c3f7846887d28778ba940e293b93",
+      "signalId": "pubmed-43139836",
+      "responseId": "resp_0d09c04e0f7c2bfa006b1476247e6087d2a1e9b8248fe43dd1",
       "review": {
-        "status": "pass",
-        "confidence": 0.85,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "该条记录内部一致，信息合理，没有临床建议或未支持的结论。",
+        "status": "needs_human",
+        "confidence": 0.75,
+        "humanReviewRequired": true,
+        "reviewSummaryCn": "文献的具体研究质量和临床结论缺乏信息，需要人工评审。",
         "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": "分类合理，符合源数据。"
+          "isSupported": false,
+          "notesCn": "文献提供的分类信息不足以支持结论。"
         },
         "sourceEvidenceAssessment": {
           "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": true,
-          "notesCn": "事实、报告和推论清晰分开。"
+          "evidenceLevelReasonable": false,
+          "notesCn": "证据水平评估为中等，与实际研究质量不符。"
         },
         "riskFlags": [
+          "medical_advice_risk",
           "weak_classification"
         ],
         "suggestedEdits": {
           "primaryCategory": "Biotech 技术平台",
           "subCategory": "Organoids & Advanced Disease Models",
-          "evidenceLevel": "Medium",
+          "evidenceLevel": "Low",
           "themes": [
             "Organoids",
             "Advanced Disease Models"
@@ -126,193 +82,29 @@
             "类器官",
             "疾病模型"
           ],
-          "fact": "PubMed 记录显示该文献收录于 Medecine sciences : M/S，PMID 为 43138594。",
-          "report": "Although organoid generation and organ-on-a-chip engineering are historically and scientifically separate approaches to 3D human tissue modeling, their convergence has led to the emergence of organoids-on-a-chip. This synergy overcomes the limitations of each...",
-          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+          "fact": "PubMed 记录显示该文献收录于 Gene therapy，PMID 为 43139836。",
+          "report": "Deoxyhypusine synthase (DHPS) deficiency is a rare autosomal recessive neurodevelopmental disorder caused by biallelic pathogenic variants in DHPS that impair the hypusination of eukaryotic translation initiation factor 5 A (eIF5A), a modification essential for...",
+          "inference": "该文献的分类为 Organoids & Advanced Disease Models，但研究质量和相关结论仍需进一步确认。",
+          "unknown": "缺乏对研究质量、样本量、利益冲突、临床阶段或商业化状态的判断。"
         }
       }
     },
     {
-      "signalId": "pubmed-43138336",
-      "responseId": "resp_076f86710d55243b006b13c3fdc8f087d28493dd949ad0b975",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.85,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "需要人工审查以确认研究的临床结论和支持质量。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类和证据水平需要更清晰的支持和细化。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "虽然事实和报告分离，但证据水平标记为中等，但支持不足。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Biotech 技术平台",
-          "subCategory": "Organoids & Advanced Disease Models",
-          "evidenceLevel": "Low",
-          "themes": [
-            "Organoids",
-            "Advanced Disease Models",
-            "Precision Oncology"
-          ],
-          "tags": [
-            "类器官",
-            "疾病模型",
-            "肿瘤"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Science immunology，PMID 为 43138336。",
-          "report": "Uniquely bridging innate and adaptive immunity, γδT cells hold potential for cancer immunotherapy but often struggle in vivo because of poorly understood mechanisms. Here, we identify a tumor microenvironment (TME)-driven axis of γδT cell dysfunction in gliobl...",
-          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "signalId": "pubmed-43138923",
-      "responseId": "resp_0991f9dc8e29f7f7006b13c4036b1887d2bd691c3a5903af45",
+      "signalId": "pubmed-43140228",
+      "responseId": "resp_0abeafd901b4121e006b147628b7c887d297d155f0e7cb96f0",
       "review": {
         "status": "needs_human",
         "confidence": 0.75,
         "humanReviewRequired": true,
-        "reviewSummaryCn": "该记录可能包含不支持的临床结论，需要人工审查以确认内容的准确性。",
+        "reviewSummaryCn": "该文献未全面评估研究质量和其他关键信息，需人工判断。",
         "classificationAssessment": {
           "isSupported": false,
-          "notesCn": "分类可能不准确，因为文献的实际内容和临床影响未明确界定。"
+          "notesCn": "分类支持性不足，需进一步验证与研究质量的相关性。"
         },
         "sourceEvidenceAssessment": {
           "factReportInferenceSeparated": true,
           "evidenceLevelReasonable": false,
-          "notesCn": "虽然事实和报告明确分开，但证据水平被评估为中等，可能不足以支持文献声称的临床相关性。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "weak_classification"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Biotech 技术平台",
-          "subCategory": "General Biotech Research",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Biotech",
-            "Precision Oncology"
-          ],
-          "tags": [
-            "biotech",
-            "肿瘤"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Translational oncology，PMID 为 43138923。",
-          "report": "Oncogenic ALK, ROS1, and RET fusions define actionable subsets of non-small cell lung cancer. While diagnostic assays report canonical fusions, in which the kinase domain lies 3' of the partner gene, reciprocal rearrangements are rarely assessed, and their cli...",
-          "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "signalId": "pubmed-43138703",
-      "responseId": "resp_0434160c15acf5c3006b13c407cf7487d28663f1c05f80e7a0",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.7,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "需人工审核，因临床结论不明确。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类与证据水平不够一致，需述明临床结论的合理性。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "提供的证据水平与文献内容存在差异，需进一步评估。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "weak_classification"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Biotech 技术平台",
-          "subCategory": "General Biotech Research",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Biotech",
-            "Precision Oncology"
-          ],
-          "tags": [
-            "biotech",
-            "肿瘤"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Gynecologic oncology，PMID 为 43138703。",
-          "report": "The clinical value of circulating human papillomavirus DNA (HPV-ctDNA) in vulvar and vaginal cancers remains poorly defined. We evaluated its prognostic value for recurrence-free survival (RFS), overall survival (OS), and recurrence detection.",
-          "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "signalId": "pubmed-43138045",
-      "responseId": "resp_053b250ef8ba1467006b13c40d250c87d2bff6f52cc49651e1",
-      "review": {
-        "status": "pass",
-        "confidence": 0.9,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "该记录的事实、报告和推断区分明确。未提供治疗建议或未支持的临床结论。",
-        "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": "分类合理，符合来源元数据。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": true,
-          "notesCn": "证据水平符合报告内容。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Biotech 技术平台",
-          "subCategory": "Organoids & Advanced Disease Models",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Organoids",
-            "Advanced Disease Models",
-            "Multi-omics"
-          ],
-          "tags": [
-            "类器官",
-            "疾病模型",
-            "多组学"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Cell reports，PMID 为 43138045。",
-          "report": "Huntington's disease (HD) is a neurodegenerative disorder caused by CAG repeat expansion (>39) in the HTT gene. Although typically late-onset, HD exhibits early neurodevelopmental alterations, with DNA methylation serving as a key epigenetic mechanism. Here, w...",
-          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "signalId": "pubmed-43138044",
-      "responseId": "resp_018b585b531ac016006b13c411f8d887d28e4b0031bdfc27bb",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.8,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "研究质量和潜在利害关系评估缺失，需人工审查。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类存在不合理性，未明确研究质量。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据水平应为高，但目前标注为中等。"
+          "notesCn": "中等证据水平不符合报告内容的广泛性质。"
         },
         "riskFlags": [
           "weak_classification",
@@ -321,7 +113,7 @@
         "suggestedEdits": {
           "primaryCategory": "Biotech 技术平台",
           "subCategory": "Organoids & Advanced Disease Models",
-          "evidenceLevel": "High",
+          "evidenceLevel": "Medium",
           "themes": [
             "Organoids",
             "Advanced Disease Models"
@@ -330,38 +122,38 @@
             "类器官",
             "疾病模型"
           ],
-          "fact": "PubMed 记录显示该文献收录于 Cell reports，PMID 为 43138044。",
-          "report": "The transcription factor STAT3 plays broad roles in epithelial biology, yet its function in human esophageal development remains undefined. Using 2D and 3D human induced pluripotent stem cell (hiPSC)-derived platforms, we show that STAT3 is dispensable for def...",
-          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+          "fact": "文献显示收录于Cancer medicine，PMID为43140228。",
+          "report": "Gestational choriocarcinoma (GCC) is exceptionally chemosensitive, yet resistance to first-line methotrexate (MTX) and actinomycin D (Act-D) persists with poorly elucidated mechanisms.",
+          "inference": "该分类仅作为情报分流，不代表研究质量或临床结论。",
+          "unknown": "未评估研究质量、样本量、利益冲突或商业化状态。"
         }
       }
     },
     {
-      "signalId": "pubmed-43137999",
-      "responseId": "resp_055b84804abe059d006b13c416debc87d2810dffa8ef692c54",
+      "signalId": "pubmed-43140348",
+      "responseId": "resp_08485512b0fb38b7006b14762dd23487d2b92ce543004a3d0a",
       "review": {
-        "status": "needs_human",
-        "confidence": 0.8,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "该文献涉及TROP2的表达及相关的抗体药物偶联物，但缺乏对研究质量及样本量的判断。",
+        "status": "pass",
+        "confidence": 0.9,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "该记录提供了有关放射治疗引起的脑损伤的基本信息，符合中立的情报记录要求。",
         "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类需要更清晰的依据来支持其准确性。"
+          "isSupported": true,
+          "notesCn": "分类合理，符合提供的元数据。"
         },
         "sourceEvidenceAssessment": {
           "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "文献的证据级别被标记为中等，但并未充分支持所述结论，需重新评估。"
+          "evidenceLevelReasonable": true,
+          "notesCn": "事实、报告和推论清晰分离，证据级别合理。"
         },
         "riskFlags": [
           "clinical_claim",
-          "insufficient_source"
+          "regulatory_claim"
         ],
         "suggestedEdits": {
           "primaryCategory": "Diagnostics & Precision Medicine",
           "subCategory": "Diagnostics & Precision Medicine",
-          "evidenceLevel": "Low",
+          "evidenceLevel": "Medium",
           "themes": [
             "Diagnostics",
             "Precision Medicine",
@@ -376,48 +168,9 @@
             "监管",
             "肿瘤"
           ],
-          "fact": "PubMed 记录显示该文献收录于 American journal of clinical pathology，PMID 为 43137999。",
-          "report": "Sacituzumab govitecan (SG), a trophoblast cell-surface antigen 2 (TROP2)-targeted antibody-drug conjugate, was initially approved for metastatic triple-negative breast cancer (TNBC) and later for hormone receptor-positive human epidermal growth factor receptor...",
+          "fact": "PubMed 记录显示该文献收录于 Cancer medicine，PMID 为 43140348。",
+          "report": "Radiotherapy is a crucial treatment modality for head and neck cancers and intracranial tumors. However, it can lead to radiation-induced brain injury (RIBI), which encompasses a spectrum of pathophysiological changes resulting from damage to neural cells and...",
           "inference": "自动分类命中规则：Diagnostics & Precision Medicine, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "signalId": "pubmed-43138488",
-      "responseId": "resp_011c83a97aea518d006b13c41c15cc87d28ae7ad8a8a6b6db9",
-      "review": {
-        "status": "pass",
-        "confidence": 0.9,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "该记录符合信息发布标准，信息分离明确，无临床建议。",
-        "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": "分类合理，与源信息一致。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": true,
-          "notesCn": "文献出处及效力等级合理，信息分离明确。"
-        },
-        "riskFlags": [],
-        "suggestedEdits": {
-          "primaryCategory": "Biotech 技术平台",
-          "subCategory": "General Biotech Research",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Biotech",
-            "Precision Oncology",
-            "Drug Screening"
-          ],
-          "tags": [
-            "biotech",
-            "肿瘤",
-            "药筛"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Journal of veterinary internal medicine，PMID 为 43138488。",
-          "report": "Due to overlap between the clinical presentations of urothelial carcinoma (UC) in dogs and more common lower urinary tract disorders, diagnosis of UC can be delayed until tumors have reached an advanced or invasive stage. To investigate the efficacy of identif...",
-          "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
           "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }

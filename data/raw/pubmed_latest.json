@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-05T07:57:24.783808+00:00",
+  "capturedAt": "2026-12-05T20:37:42.371775+00:00",
   "source": "PubMed",
   "queries": [
     "(\"organoid\"[Title/Abstract] OR \"organoids\"[Title/Abstract] OR \"assembloid\"[Title/Abstract] OR \"organ-on-a-chip\"[Title/Abstract])",
@@ -14,12 +14,12 @@
     "end": "2026-12-05"
   },
   "pmids": [
+    "43140228",
+    "43139886",
+    "43139836",
     "43139702",
     "43139121",
     "43138594",
-    "43138336",
-    "43138045",
-    "43138044",
     "43137590",
     "43136895",
     "43123298",
@@ -32,14 +32,71 @@
     "43133448",
     "43132515",
     "43132269",
+    "43140348",
     "43138923",
     "43138703",
     "43138488",
     "43137999",
-    "43137230",
-    "43136862"
+    "43137230"
   ],
   "records": [
+    {
+      "pmid": "43140228",
+      "title": "Unraveling Molecular Mechanism Underlying Chemo-Resistance of Gestational Choriocarcinoma: Current Evidence and Insufficiency.",
+      "abstract": "Gestational choriocarcinoma (GCC) is exceptionally chemosensitive, yet resistance to first-line methotrexate (MTX) and actinomycin D (Act-D) persists with poorly elucidated mechanisms. This review synthesizes two decades of fragmented research into a two-tier framework. Drug-specific mechanisms include DHFR upregulation via gene amplification/post-transcriptional regulation and ABC transporter-mediated efflux controlled by CLIC1, JWA/MAPK/JNK, and AhR. A stress-adaptive network of reprogrammed ROS homeostasis bifurcates into ATR-dependent DNA repair and p62-mediated protective autophagy that diverts ER stress from CHOP-driven apoptosis. These arms converge on an elevated apoptotic threshold reinforced by STAT3/NFIL3 pro-survival signaling and PUMA downregulation. Superimposed epigenetic layers comprise TET2-deficient hypermethylation silencing RASAL1, lncRNA H19/PI3K-AKT-mTOR axis, and a miR-497-5p/SALL4/DNMT loop sustaining stemness. Paradoxically, HLA-G is downregulated in resistant GCC despite interferon signaling, suggesting dedifferentiation toward a cytotrophoblast-like cancer stem cell state with immune evasion. Integrative analysis highlights a mutually reinforcing signaling hub of MAPK/JNK, STAT3, PI3K/AKT, and ABC transporters potentially underlying multidrug resistance. Critically, research relies on cell lines (JEG-3, JAR, BeWo) with minimal clinical validation, obscuring primary versus acquired resistance and neglecting Act-D and immune mechanisms. Archival FFPE specimens are underutilized. Future work should leverage consortium-based multi-omics with single-cell/spatial transcriptomics on retrospective FFPE and prospective paired samples, together with patient-derived organoid drug testing and proteomic/metabolomic profiling to discover actionable biomarkers.",
+      "journal": "Cancer medicine",
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "affiliations": [
+        "Department of Pathology, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing, China.",
+        "Department of Obstetrics and Gynecology, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing, China."
+      ],
+      "doi": "10.1002/cam4.72363",
+      "date": "2026-12-01",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140228/"
+    },
+    {
+      "pmid": "43139886",
+      "title": "Genomic landscape and preclinical therapeutic insights from the NCI's Patient-Derived Cancer Models Repository.",
+      "abstract": "Patient-derived xenografts (PDXs), organoids (PDOrgs) and cells (PDCs) are powerful tools for translational cancer research. The National Cancer Institute's Patient-Derived Models Repository is introduced as a unique public resource for preclinical models generated from a broad array of solid tumors, including treatment-naive, primary, metastatic, rare and pediatric cancers. Each model is annotated with genomic data and clinical information about the originating clinical tumor sample ( https://pdmr.cancer.gov ); matched sets of PDX, PDOrgs and PDCs from the same individual are available for many samples to facilitate basic through translational interrogation. To highlight the quality of these research tools, we demonstrate stable propagation of genomic aberrations over multiple passages, evaluate individual-specific tumor heterogeneity, explore model sensitivity to approved and investigational anticancer agents and show their utility for high-throughput screening.",
+      "journal": "Nature cancer",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Molecular Characterization Laboratory, Frederick National Laboratory for Cancer Research, Frederick, MD, USA. dasbiswa@mail.nih.gov.",
+        "Molecular Characterization Laboratory, Frederick National Laboratory for Cancer Research, Frederick, MD, USA.",
+        "Applied and Developmental Research Directorate, Frederick National Laboratory for Cancer Research, Frederick, MD, USA.",
+        "Biological Testing Branch, Developmental Therapeutics Program, National Cancer Institute at Frederick, Frederick, MD, USA.",
+        "National Cancer Institute, Division of Cancer Treatment and Diagnosis, Bethesda, MD, USA.",
+        "Division of Hematology/Medical Oncology, School of Medicine, Oregon Health and Science University, Portland, OR, USA.",
+        "National Cancer Institute, Division of Cancer Treatment and Diagnosis, Bethesda, MD, USA. doroshoj@mail.nih.gov."
+      ],
+      "doi": "10.1038/s43018-026-01248-6",
+      "date": "2026-12-04",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43139886/"
+    },
+    {
+      "pmid": "43139836",
+      "title": "A gene therapy strategy for deoxyhypusine synthase (DHPS) deficiency.",
+      "abstract": "Deoxyhypusine synthase (DHPS) deficiency is a rare autosomal recessive neurodevelopmental disorder caused by biallelic pathogenic variants in DHPS that impair the hypusination of eukaryotic translation initiation factor 5 A (eIF5A), a modification essential for protein synthesis, cell viability, and neuronal development. Affected individuals present with developmental delay, intellectual disability, speech and motor impairments, seizures, and dysmorphic features, and no disease-modifying therapy is currently available. Here, we established patient-derived cortical organoids and evaluated AAV9-mediated DHPS replacement in vitro and in a conditional brain-specific Dhps-deletion mouse model. DHPS-mutant organoids exhibited reduced growth, fewer Ki67-positive cells, increased accumulation in the Sub-G1 fraction, and disrupted organization of PAX6-positive neural rosettes. AAV9-DHPS restored DHPS expression and hypusination in mutant organoids and was accompanied by improved proliferative and neuroepithelial features. In vivo, neonatal AAV-mediated DHPS delivery produced broad brain expression and significantly extended survival in DHPSΔBRAIN mice. Together, these findings establish complementary human organoid and mouse models of DHPS deficiency and provide proof-of-concept for DHPS gene replacement as a potential therapeutic strategy.",
+      "journal": "Gene therapy",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Department of Pediatrics and Cellular & Molecular Medicine, School of Medicine, University of California San Diego, La Jolla, CA, USA.",
+        "Department of Biology, Indiana University Indianapolis, Indianapolis, IN, USA.",
+        "Department of Neurology, NYU Grossman School of Medicine, New York, NY, USA.",
+        "Department of Pediatrics and Cellular & Molecular Medicine, School of Medicine, University of California San Diego, La Jolla, CA, USA. muotri@ucsd.edu.",
+        "University of California San Diego, Sanford Stem Cell Education and Integrated Space Stem Cell Orbital Research (ISSCOR) Center, Kavli Institute for Brain and Mind, Center for Academic Research and Training in Anthropogeny (CARTA), Archealization Center (ArchC), La Jolla, CA, USA. muotri@ucsd.edu."
+      ],
+      "doi": "10.1038/s41434-026-00659-5",
+      "date": "2026-12-04",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43139836/"
+    },
     {
       "pmid": "43139702",
       "title": "Customizing functional feed through low-carbon biomanufacturing to promote animal health and growth.",
@@ -106,74 +163,6 @@
       "doi": "10.1051/medsci/2026180",
       "date": "2026-12-04",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138594/"
-    },
-    {
-      "pmid": "43138336",
-      "title": "Reprogramming lipid stress generates TME-evasive CAR-γδT cells for cancer immunotherapy.",
-      "abstract": "Uniquely bridging innate and adaptive immunity, γδT cells hold potential for cancer immunotherapy but often struggle in vivo because of poorly understood mechanisms. Here, we identify a tumor microenvironment (TME)-driven axis of γδT cell dysfunction in glioblastoma (GBM), orchestrated by myeloid lipid-induced, protein kinase RNA-like endoplasmic reticulum kinase (PERK)-driven integrated stress response (ISR) that reprograms a network of transcription factors including IRF4, NR4A2/3, and TBX21. Lipidomic analysis revealed macrophage-derived palmitoleic acid as a potent enhancer of PERK's affinity for its substrate eIF2α, triggering ISR and suppressing γδT cell function. Activating transcription factor 4 (ATF4) knockout suppresses αβT cells but activates γδT cells in vivo. PERK ablation enhances γδT cell infiltration and persistence, sensitizing glioblastoma to EGFRvIII chimeric antigen receptor (CAR)-γδT cell therapy in mouse models and patient-derived tumor organoids. Our findings uncover a T cell subtype-specific mechanism of ISR activation and highlight modulation of lipid-inducible, PERK-ATF4-mediated ISR as a promising strategy to engineer TME-evasive CAR-γδT cells for cancer immunotherapy.",
-      "journal": "Science immunology",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Department of Radiation Oncology, University of Pennsylvania, Philadelphia, PA, USA.",
-        "Department of Neuroscience, University of Pennsylvania, Philadelphia, PA, USA.",
-        "Department of Medicine, University of Pennsylvania, Philadelphia, PA, USA.",
-        "Metabolomics and Lipidomics Core, Wistar Institute, Philadelphia, PA, USA.",
-        "Molecular Screening and Protein Expression Core, Wistar Institute, Philadelphia, PA, USA.",
-        "Department of Obstetrics and Gynecology, University of Pennsylvania, Philadelphia, PA, USA.",
-        "Department of Pathology and Laboratory Medicine, University of Pennsylvania, Philadelphia, PA, USA.",
-        "Department of Neurosurgery, University of Pennsylvania, Philadelphia, PA, USA.",
-        "Center for Cellular Immunotherapies, University of Pennsylvania, Philadelphia, PA, USA.",
-        "Department of Biochemistry, Case Western Reserve University, Cleveland, OH, USA.",
-        "Department of Biomedical Sciences, University of Pennsylvania School of Veterinary Medicine, Philadelphia, PA, USA.",
-        "Cyprus Cancer Research Institute, Nicosia, Cyprus.",
-        "Institute for Regenerative Medicine, University of Pennsylvania, Philadelphia, PA, USA.",
-        "Department of Cell and Developmental Biology, University of Pennsylvania, Philadelphia, PA, USA."
-      ],
-      "doi": "10.1126/sciimmunol.aef8851",
-      "date": "2026-12-04",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138336/"
-    },
-    {
-      "pmid": "43138045",
-      "title": "Mutant Huntingtin disrupts global DNA methylation in human iPSC-derived cerebral organoids.",
-      "abstract": "Huntington's disease (HD) is a neurodegenerative disorder caused by CAG repeat expansion (>39) in the HTT gene. Although typically late-onset, HD exhibits early neurodevelopmental alterations, with DNA methylation serving as a key epigenetic mechanism. Here, we sought to explore neurodevelopmental changes in DNA methylation using cerebral organoids derived from juvenile (72Q and 180Q) isogenic HD pluripotent stem cells. HD organoids display extensive, CAG-length-dependent global DNA hypomethylation. This effect is absent in HTT-KO organoids, indicating a gain-of-function mechanism. Conversely, bulk and single-cell RNA-seq reveal neuronal differentiation-related pathways shared between the HTT-KO and HD systems, supporting a loss-of-function origin, along with pathways uniquely altered in 72Q iPSC-derived organoids. Hypomethylated positions are enriched for the DNMT3B motif, and FRET imaging, structural modeling, and co-IP support a direct association between DNMT3B and mutant HTT. Our findings uncover early neurodevelopmental and methylation defects in HD, highlighting disrupted DNA methylation as a core disease pathway.",
-      "journal": "Cell reports",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Department of Genetics, The Alexander Silberman Institute of Life Sciences, Edmond J. Safra Campus, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel.",
-        "Department of Biological Chemistry, The Alexander Silberman Institute of Life Sciences, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel.",
-        "Department of Biological Chemistry, The Alexander Silberman Institute of Life Sciences, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel; The Center for Nanoscience and Nanotechnology, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel.",
-        "Department of Genetics, The Alexander Silberman Institute of Life Sciences, Edmond J. Safra Campus, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel; The Edmond and Lily Center for Brain Sciences (ELSC), Edmond J. Safra Campus, The Hebrew University of Jerusalem, Jerusalem 9190401, Israel. Electronic address: eran.meshorer@mail.huji.ac.il."
-      ],
-      "doi": "10.1016/j.celrep.2026.118447",
-      "date": "2026-12-03",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138045/"
-    },
-    {
-      "pmid": "43138044",
-      "title": "STAT3 regulates basal cell identity and morphogenesis during early esophageal development.",
-      "abstract": "The transcription factor STAT3 plays broad roles in epithelial biology, yet its function in human esophageal development remains undefined. Using 2D and 3D human induced pluripotent stem cell (hiPSC)-derived platforms, we show that STAT3 is dispensable for definitive endoderm and anterior foregut endoderm specification but becomes essential during the transition to esophageal progenitor-like cells. Moreover, inhibition of STAT3 impairs key progenitor and differentiation marker expression, including TP63, and disrupts 3D organoid formation in both hiPSC-derived and primary human fetal organoids, accompanied by reduced proliferation, minimal apoptosis, and selective impairment of epithelial junctional maturation. Notably, STAT3 is highly expressed in human fetal esophageal tissue and hiPSC-derived organoids, while its deletion in the developing mouse esophagus does not affect epithelial architecture despite conserved STAT3 expression, suggesting species-specific differences. Together, these findings suggest that STAT3 contributes to basal cell identity and epithelial morphogenesis, revealing a developmental checkpoint in early human esophageal lineage commitment.",
-      "journal": "Cell reports",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Herbert Irving Comprehensive Cancer Center, Division of Digestive and Liver Diseases, Columbia University Irving Medical Center, New York, NY, USA.",
-        "Department of Biomedical Engineering, Columbia University, New York, NY, USA.",
-        "Division of Pediatric Gastroenterology, Hepatology and Nutrition, Department of Pediatrics, Columbia University Vagelos College of Physicians and Surgeons, New York, NY, USA; Columbia Center for Human Development and Division of Digestive and Liver Disease, Department of Medicine, Columbia University Irving Medical Center, New York, NY, USA.",
-        "College of Dental Medicine, Columbia University Irving Medical Center, New York, NY, USA.",
-        "Barnard College, Columbia University, New York, NY, USA.",
-        "Division of Developmental Biology, Cincinnati Children's Hospital Medical Center, Cincinnati, OH, USA; Center for Stem Cell and Organoids Medicine (CuSTOM), Cincinnati, OH, USA.",
-        "Herbert Irving Comprehensive Cancer Center, Division of Digestive and Liver Diseases, Columbia University Irving Medical Center, New York, NY, USA; Department of Medicine, Columbia University Irving Medical Center, New York, NY, USA.",
-        "Herbert Irving Comprehensive Cancer Center, Division of Digestive and Liver Diseases, Columbia University Irving Medical Center, New York, NY, USA; College of Dental Medicine, Columbia University Irving Medical Center, New York, NY, USA. Electronic address: rc3350@cumc.columbia.edu."
-      ],
-      "doi": "10.1016/j.celrep.2026.118449",
-      "date": "2026-12-03",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138044/"
     },
     {
       "pmid": "43137590",
@@ -373,6 +362,27 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43132269/"
     },
     {
+      "pmid": "43140348",
+      "title": "Radiation-Induced Brain Injury: A Narrative Review of Clinical Manifestations, Diagnosis, and Management.",
+      "abstract": "Radiotherapy is a crucial treatment modality for head and neck cancers and intracranial tumors. However, it can lead to radiation-induced brain injury (RIBI), which encompasses a spectrum of pathophysiological changes resulting from damage to neural cells and intracranial blood vessels. The purpose of this narrative review was to summarize recent advances in the diagnosis, prevention, and management of RIBI, including the diagnostic process, risk factors, preventive strategies, and therapeutic approaches. A literature search was conducted in multiple electronic databases and clinical trial registries between March and June 2026. Searches were performed using various combinations of keywords with the operators \"AND\" and \"OR.\" The keywords included radiation-induced brain injury, radiation necrosis, risk factors, diagnosis, magnetic resonance imaging, positron emission tomography, prevention strategy, and management strategy. The occurrence of RIBI is associated with multiple factors, including tumor-related factors, patient-specific genetic characteristics, and radiotherapy-related parameters. To reduce the incidence of RIBI, targeted preventive strategies should be developed based on identified high-risk factors. The diagnosis of RIBI remains challenging and uncertain. Magnetic resonance imaging (MRI), including both conventional and functional techniques, is the most commonly used and minimally invasive diagnostic modality, while pathological confirmation from biopsy remains a relatively reliable standard. Liquid biopsy is an emerging technique that has been explored for diagnosing and monitoring RIBI, as well as for evaluating treatment response, but currently lacks sufficient evidence for routine clinical application. Management strategies for RIBI include pharmacological therapy, hyperbaric oxygen therapy, surgical intervention, and laser interstitial thermal therapy (LITT). Bevacizumab, which targets vascular endothelial growth factor (VEGF) to inhibit key pathological processes, is an important treatment option for RIBI. Apatinib, thalidomide, and angiotensin blockade therapy (ABT), including angiotensin-converting enzyme inhibitors (ACE-Is) and angiotensin receptor blockers (ARBs), may be promising therapeutic agents for RIBI in the future.",
+      "journal": "Cancer medicine",
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "affiliations": [
+        "Department of Radiation Oncology, The Second Affiliated Hospital, National Ministry of Education Key Laboratory of Cancer Prevention and Intervention, Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Department of Conservative Dentistry and Endodontics, Saraswati Dental College, Lucknow, Uttar Pradesh, India.",
+        "Department of Medicine, Texila American University, Georgetown, Guyana.",
+        "Department of Radiology, The Second Affiliated Hospital, Zhejiang University School of Medicine, Hangzhou, Zhejiang, China.",
+        "Department of Radiation Oncology, Taizhou Cancer Hospital, Wenling, Taizhou, Zhejiang, China.",
+        "Oncology Internal Medicine Treatment Unit, Guangyuan Traditional Chinese Medicine Hospital Affiliated to Chengdu University of Traditional Chinese Medicine, Guangyuan, Sichuan, China."
+      ],
+      "doi": "10.1002/cam4.72567",
+      "date": "2026-12-01",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140348/"
+    },
+    {
       "pmid": "43138923",
       "title": "Reciprocal kinase gene fusions in non-small cell lung cancer: Insights from large-scale circulating tumor DNA profiling.",
       "abstract": "Oncogenic ALK, ROS1, and RET fusions define actionable subsets of non-small cell lung cancer. While diagnostic assays report canonical fusions, in which the kinase domain lies 3' of the partner gene, reciprocal rearrangements are rarely assessed, and their clinical significance remains unclear. We analyzed Guardant360 sequencing of plasma cell-free DNA from 2369 lung cancer patients harboring an ALK, RET, or ROS1 rearrangement, classified per patient as canonical-only (CF), reciprocal-only (RF), or both canonical and reciprocal (BCRF). Resistance mutations were compared across architectures by Fisher exact tests with Benjamini-Hochberg correction. Reciprocal fusions, alone or with canonical fusions, occurred in 39% of RET-, 28% of ROS1- and 25% of ALK-rearranged tumors. RET-rearranged tumors showed the greatest structural complexity, with 34.8% harboring both architectures, the highest co-alteration burden and the highest prevalence of EGFR exon 19 indels (7.6%, versus 2.6% in ALK- and 0.4% in ROS1-rearranged tumors). Within ALK-rearranged disease, EGFR exon 19 indels were enriched in reciprocal-only tumors (8.9%, versus 2.7% canonical-only and 0.7% BCRF; adj p = 0.002). In ROS1-rearranged disease, the resistance mutation G2032R was enriched in BCRF versus canonical-only tumors in a post hoc restricted analysis (21.6%vs 6.2%; adj p = 0.026). Fusion architecture changed between serial samples in 10.2% of patients tested more than once. Architectural subgroups did not differ by age, sex or tumor mutational burden. Of 110 kinase-partner combinations, 74 were absent from reference databases, 48 of them detected only as reciprocal events. Reciprocal ALK, ROS1, and RET fusions are common in plasma circulating tumor DNA and largely undetected by reporting limited to canonical fusions. EGFR exon 19 indels clustered in RET-rearranged and reciprocal-only ALK-rearranged tumors, ROS1 G2032R was enriched in BCRF, and fusion architecture changed between serial tests, although its relationship to treatment could not be assessed. Findings support systematic reporting of fusion orientation and identify fusion architecture as a candidate biomarker warranting prospective evaluation.",
@@ -466,21 +476,6 @@
       "doi": "10.1021/acs.analchem.6c04742",
       "date": "2026-12-04",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43137230/"
-    },
-    {
-      "pmid": "43136862",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "abstract": "In recent years, DNA methylation variants associated with Alzheimer's disease (AD) have been reported in biologically relevant genes within human brain tissue. However, this AD-specific epigenetic information remains confined to the brain and inaccessible through non-invasive means. Liquid biopsy provides access to organ-specific signatures by means of cell-freeDNA (cfDNA), reflecting both epigenetic states and nucleosomal fragmentation patterns of the tissues and offering a promising source of biomarkers. Here, we integrated differential DNA methylation analysis (DMA), fragmentomic profiling, and fragment-based deconvolution to investigate cfDNA alterations associated with AD. The study included 16 subjects, 8 AD patients and 8 age and sex-matched healthy controls. cfDNA was isolated from 2 mL plasma using QIAmp Circulating Nucleic Acid Kit (Qiagen). Subsequently, a genome-wide epigenetic analysis was executed using NEBNext Enzymatic Methyl-sequecing (EM-seq) (New England Biolabs) in the NovaSeq 6000 platform (Illumina). We performed DMA with DSS, extracted fragmentomic features using FinaleToolkit, and applied the UXM fragment-based framework to estimate tissue-of-origin contributions. DMA revealed 60,901 differential methylation loci (DMLs) and 270 differential methylation regions (DMRs) (FDR≤0.05; ∆beta 0.1), mostly of them hypomethylated in AD patients. Moreover, DMLs and DMRs were found to be enriched in exon and promoters and exon and 5'UTR regions, respectively. GO terms analysis revealed genes strongly associated with neurological biological processes. Fragment length profiling showed predominant peaks at ∼150 bp and ∼300 bp corresponding to mono- and dinucleosomes with no differences between groups. In contrast, end-motif diversity analysis showed a significant reduction in motif diversity score (MDS) in AD (p-value <0.05), indicating more uniform cfDNA cleavage patterns. Deconvolution further identified significant shifts in tissue-of-origin contributions, with altered neuronal-derived cfDNA. Interestingly, we also observed an increased contribution of intestinal-associated fragments, a finding that converges with accumulating evidence implicating gut-brain axis perturbations in AD. Together, these multimodal blood cfDNA analyses uncover coordinated epigenetic, structural, and tissue-of-origin alterations in AD. The convergence of differential methylation, reduced end-motif diversity, and shifts in cfDNA cellular contributions highlights the capacity of plasma cfDNA to capture central and peripheral biological processes underlying AD. These findings support liquid biopsy technique as a non-invasive approach to access AD-specific information.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Navarrabiomed, Pamplona, Spain."
-      ],
-      "doi": "10.1002/alz71965_004729",
-      "date": "2026-12-01",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43136862/"
     }
   ],
   "signals": [
@@ -509,6 +504,66 @@
       "companyIds": [],
       "fact": "PubMed 记录显示该文献收录于 Trends in biotechnology，PMID 为 43139702。",
       "report": "Rising demand for sustainable and functional feed is outpacing the capacity of conventional agriculture, which is constrained by resource inputs and productivity. We report a CO2-to-nutraceutical-rich microbial feed platform coupling electrocatalytic CO2 reduc...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43139886",
+      "date": "2026-12-04",
+      "title": "Genomic landscape and preclinical therapeutic insights from the NCI's Patient-Derived Cancer Models Repository.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43139886/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models",
+        "Precision Oncology",
+        "Drug Screening"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型",
+        "肿瘤",
+        "药筛"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Nature cancer，PMID 为 43139886。",
+      "report": "Patient-derived xenografts (PDXs), organoids (PDOrgs) and cells (PDCs) are powerful tools for translational cancer research. The National Cancer Institute's Patient-Derived Models Repository is introduced as a unique public resource for preclinical models gene...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43139836",
+      "date": "2026-12-04",
+      "title": "A gene therapy strategy for deoxyhypusine synthase (DHPS) deficiency.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43139836/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Gene therapy，PMID 为 43139836。",
+      "report": "Deoxyhypusine synthase (DHPS) deficiency is a rare autosomal recessive neurodevelopmental disorder caused by biallelic pathogenic variants in DHPS that impair the hypusination of eukaryotic translation initiation factor 5 A (eIF5A), a modification essential fo...",
       "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
@@ -574,36 +629,6 @@
       "companyIds": [],
       "fact": "PubMed 记录显示该文献收录于 Medecine sciences : M/S，PMID 为 43138594。",
       "report": "Although organoid generation and organ-on-a-chip engineering are historically and scientifically separate approaches to 3D human tissue modeling, their convergence has led to the emergence of organoids-on-a-chip. This synergy overcomes the limitations of each...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43138336",
-      "date": "2026-12-04",
-      "title": "Reprogramming lipid stress generates TME-evasive CAR-γδT cells for cancer immunotherapy.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138336/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models",
-        "Precision Oncology"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型",
-        "肿瘤"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Science immunology，PMID 为 43138336。",
-      "report": "Uniquely bridging innate and adaptive immunity, γδT cells hold potential for cancer immunotherapy but often struggle in vivo because of poorly understood mechanisms. Here, we identify a tumor microenvironment (TME)-driven axis of γδT cell dysfunction in gliobl...",
       "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
@@ -693,64 +718,6 @@
       "fact": "PubMed 记录显示该文献收录于 Analytical chemistry，PMID 为 43137230。",
       "report": "Liquid biopsy profiling of circulating tumor DNA (ctDNA) informs precision oncology but depends on stringent pre-analytical handling and centralized processing. We developed DBS-TARGET, a finger-prick-compatible assay that detects clinically actionable mutatio...",
       "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43138045",
-      "date": "2026-12-03",
-      "title": "Mutant Huntingtin disrupts global DNA methylation in human iPSC-derived cerebral organoids.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138045/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models",
-        "Multi-omics"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型",
-        "多组学"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Cell reports，PMID 为 43138045。",
-      "report": "Huntington's disease (HD) is a neurodegenerative disorder caused by CAG repeat expansion (>39) in the HTT gene. Although typically late-onset, HD exhibits early neurodevelopmental alterations, with DNA methylation serving as a key epigenetic mechanism. Here, w...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43138044",
-      "date": "2026-12-03",
-      "title": "STAT3 regulates basal cell identity and morphogenesis during early esophageal development.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138044/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Cell reports，PMID 为 43138044。",
-      "report": "The transcription factor STAT3 plays broad roles in epithelial biology, yet its function in human esophageal development remains undefined. Using 2D and 3D human induced pluripotent stem cell (hiPSC)-derived platforms, we show that STAT3 is dispensable for def...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
@@ -880,6 +847,38 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
+      "id": "pubmed-43140228",
+      "date": "2026-12-01",
+      "title": "Unraveling Molecular Mechanism Underlying Chemo-Resistance of Gestational Choriocarcinoma: Current Evidence and Insufficiency.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140228/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models",
+        "Precision Oncology",
+        "Multi-omics"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型",
+        "肿瘤",
+        "多组学"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Cancer medicine，PMID 为 43140228。",
+      "report": "Gestational choriocarcinoma (GCC) is exceptionally chemosensitive, yet resistance to first-line methotrexate (MTX) and actinomycin D (Act-D) persists with poorly elucidated mechanisms. This review synthesizes two decades of fragmented research into a two-tier...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
       "id": "pubmed-43137590",
       "date": "2026-12-01",
       "title": "Abstract Supplement: Basic Science and Pathogenesis.",
@@ -950,6 +949,40 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
+      "id": "pubmed-43140348",
+      "date": "2026-12-01",
+      "title": "Radiation-Induced Brain Injury: A Narrative Review of Clinical Manifestations, Diagnosis, and Management.",
+      "entity": "Diagnostics Research",
+      "primaryCategory": "Diagnostics & Precision Medicine",
+      "subCategory": "Diagnostics & Precision Medicine",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140348/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Diagnostics",
+        "Precision Medicine",
+        "Clinical Evidence",
+        "Regulatory Watch",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "诊断",
+        "精准医疗",
+        "临床",
+        "监管",
+        "肿瘤"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Cancer medicine，PMID 为 43140348。",
+      "report": "Radiotherapy is a crucial treatment modality for head and neck cancers and intracranial tumors. However, it can lead to radiation-induced brain injury (RIBI), which encompasses a spectrum of pathophysiological changes resulting from damage to neural cells and...",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
       "id": "pubmed-43137999",
       "date": "2026-12-01",
       "title": "TROP2 immunohistochemistry shows widespread expression in breast carcinomas, benign breast lesions, and many non-breast carcinomas.",
@@ -981,36 +1014,6 @@
       "fact": "PubMed 记录显示该文献收录于 American journal of clinical pathology，PMID 为 43137999。",
       "report": "Sacituzumab govitecan (SG), a trophoblast cell-surface antigen 2 (TROP2)-targeted antibody-drug conjugate, was initially approved for metastatic triple-negative breast cancer (TNBC) and later for hormone receptor-positive human epidermal growth factor receptor...",
       "inference": "自动分类命中规则：Diagnostics & Precision Medicine, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43136862",
-      "date": "2026-12-01",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "entity": "Diagnostics Research",
-      "primaryCategory": "Diagnostics & Precision Medicine",
-      "subCategory": "Diagnostics & Precision Medicine",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43136862/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Diagnostics",
-        "Precision Medicine"
-      ],
-      "tags": [
-        "诊断",
-        "精准医疗"
-      ],
-      "companyIds": [
-        "illumina"
-      ],
-      "fact": "PubMed 记录显示该文献收录于 Alzheimer's & dementia : the journal of the Alzheimer's Association，PMID 为 43136862。",
-      "report": "In recent years, DNA methylation variants associated with Alzheimer's disease (AD) have been reported in biologically relevant genes within human brain tissue. However, this AD-specific epigenetic information remains confined to the brain and inaccessible thro...",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
