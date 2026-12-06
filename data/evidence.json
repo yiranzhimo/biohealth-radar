@@ -51944,7 +51944,7 @@
       "publishedAt": "2026-12-03",
       "snapshotDate": "2026-12-03",
       "title": "Home - Nykode",
-      "eventType": "Official Source Update",
+      "eventType": "Official Source Snapshot",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Nykode Therapeutics — Official Website",
@@ -51974,8 +51974,8 @@
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "60322135905e12b2b030daed978d57cb902a34be723063a503e8f2faf836a952",
-      "changeType": "updated",
-      "lastCheckStatus": "failed",
+      "changeType": "unchanged",
+      "lastCheckStatus": "success",
       "excerpts": [
         "Nykode Therapeutics to Showcase APC-Targeted DNA Vaccine Platform at ...",
         "The Nykode Therapeutics platform is built around the Vaccibody molecule: An immunotherapy platform for the future of medicine.",
@@ -52051,15 +52051,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-oxford-nanopore-official-6664dba79912",
+      "id": "evidence-company-oxford-nanopore-official-9b42b9aaa47e",
       "signalId": null,
       "companyIds": [
         "oxford-nanopore"
       ],
-      "publishedAt": "2026-12-04",
-      "snapshotDate": "2026-12-04",
+      "publishedAt": "2026-12-06",
+      "snapshotDate": "2026-12-06",
       "title": "Welcome to Oxford Nanopore Technologies",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Oxford Nanopore Technologies — Official Website",
@@ -52075,7 +52075,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 6664dba79912a43bb6a54d9c4c99d81769c707f2005fe69cd65f5567ab73616b.",
+      "fact": "The official page was captured with normalized-content hash 9b42b9aaa47e8d39ee96597bb4b890554171113dc92ec24f501a889e97c6fbae.",
       "report": "公司官方页面表述：发现新一代分子感知技术，提供从短到超长的天然 DNA 和 RNA 测序。",
       "reportOriginal": "Discover a new generation of molecular sensing technology which offers short to ultra-long native DNA and RNA reads.",
       "reportCn": "发现新一代分子感知技术，提供从短到超长的天然 DNA 和 RNA 测序。",
@@ -52088,14 +52088,14 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "6664dba79912a43bb6a54d9c4c99d81769c707f2005fe69cd65f5567ab73616b",
-      "changeType": "unchanged",
+      "contentHash": "9b42b9aaa47e8d39ee96597bb4b890554171113dc92ec24f501a889e97c6fbae",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Oxford Nanopore Technologies products are RUO.",
         "Oxford Nanopore and National Initiative for RNA Biology and its Applications collaborate to advance large-scale direct RNA research",
-        "Oxford Nanopore marks a decade of sequencing in space",
-        "© 2008 - 2026 Oxford Nanopore Technologies plc."
+        "Search Oxford Nanopore Technologies Which site do you wish to search in?",
+        "Oxford Nanopore marks a decade of sequencing in space"
       ],
       "businessExcerpts": [
         "Appointment of Chief Business Development Officer"
