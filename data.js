@@ -965,6 +965,80 @@ window.BHR_DATA = {
       }
     },
     {
+      "id": "pubmed-43143533",
+      "date": "2026-12-05",
+      "title": "Liquid biopsy enables active surveillance without tissue biopsy for surgically complex localised neuroblastoma in infants up to 18 months: a prospective multicentre study.",
+      "entity": "Diagnostics Research",
+      "primaryCategory": "Diagnostics & Precision Medicine",
+      "subCategory": "Diagnostics & Precision Medicine",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43143533/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Diagnostics",
+        "Precision Medicine",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "诊断",
+        "精准医疗",
+        "肿瘤"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 British journal of cancer，PMID 为 43143533。",
+      "report": "Expectant observation is standard for small infantile neuroblastomas, but expanding it to larger, anatomically complex (International Neuroblastoma Risk Group [INRG] L2) tumours is restricted to avoid overlooking MYCN amplification (MNA). We investigated wheth...",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
+      "aiReview": {
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "policyVersion": "publication-quality-v2",
+        "responseId": "resp_07682d73614586bf006b15c7e5659887d1bf8315876552fe99",
+        "reviewedAt": "2026-12-06T20:39:00.549875+00:00",
+        "inputHash": "587670afae33df47b1a43ab6e6db04bdad1906888fc5ec697af6995a8ccbe890",
+        "status": "needs_human",
+        "confidence": 0.75,
+        "humanReviewRequired": true,
+        "reviewSummaryCn": "需要人工审核以确定临床结论和研究质量的支持情况。",
+        "classificationAssessment": {
+          "isSupported": false,
+          "notesCn": "提供的证据水平为中等，但研究质量、样本量等未阐明，可能影响分类的支持性。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": false,
+          "notesCn": "证据水平被评估为中等，但未提供足够的信息来判断研究质量和其他重要因素。"
+        },
+        "riskFlags": [
+          "clinical_claim",
+          "weak_classification"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "Diagnostics & Precision Medicine",
+          "subCategory": "Diagnostics & Precision Medicine",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Diagnostics",
+            "Precision Medicine",
+            "Precision Oncology"
+          ],
+          "tags": [
+            "诊断",
+            "精准医疗",
+            "肿瘤"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 British journal of cancer，PMID 为 43143533。",
+          "report": "Expectant observation is standard for small infantile neuroblastomas, but expanding it to larger, anatomically complex (International Neuroblastoma Risk Group [INRG] L2) tumours is restricted to avoid overlooking MYCN amplification (MNA). We investigated wheth...",
+          "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+        }
+      }
+    },
+    {
       "id": "clinicaltrials-NCT07796373",
       "date": "2026-12-04",
       "title": "Nemtabrutinib for Chronic Lymphocytic Leukemia (CLL)/Small Lymphocytic Leukemia (SLL) Refractory to Covalent Bruton Tyrosine Kinase Inhibitor or Pirtobrutinib and Previously Treated With a BCL2 Inhibitor",
@@ -2480,79 +2554,6 @@ window.BHR_DATA = {
       }
     },
     {
-      "id": "pubmed-43141530",
-      "date": "2026-11-26",
-      "title": "The Emerging Role of microRNAs in Glioblastoma: From Liquid Biopsy to Nanotechnological Targeted Therapies.",
-      "entity": "Diagnostics Research",
-      "primaryCategory": "Diagnostics & Precision Medicine",
-      "subCategory": "Diagnostics & Precision Medicine",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43141530/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": false,
-      "themes": [
-        "Diagnostics",
-        "Precision Medicine",
-        "Precision Oncology"
-      ],
-      "tags": [
-        "诊断",
-        "精准医疗",
-        "肿瘤"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Oncology research，PMID 为 43141530。",
-      "report": "Glioblastoma (GBM) is the most frequent and aggressive primary brain tumor, characterized by a highly dismal prognosis and significant clinical challenges. Currently, assessing treatment success and monitoring tumor response relies heavily on neuroimaging. How...",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
-      "aiReview": {
-        "provider": "openai",
-        "model": "gpt-4o-mini",
-        "policyVersion": "publication-quality-v2",
-        "responseId": "resp_007ec9035ac96314006b15124ddf7487d093878e38a4aa08e3",
-        "reviewedAt": "2026-12-06T07:43:46.777892+00:00",
-        "inputHash": "6f71410dc511766830aa98da57e19c1300e690e5977f361e938532d34409993d",
-        "status": "pass",
-        "confidence": 0.9,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "该信号卡内容清晰，满足发布标准，无需人工审核。",
-        "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": "分类合理，适用于提供的信息。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": true,
-          "notesCn": "文献来源及其内容合理，证据水平符合要求。"
-        },
-        "riskFlags": [
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Diagnostics & Precision Medicine",
-          "subCategory": "Diagnostics & Precision Medicine",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Diagnostics",
-            "Precision Medicine",
-            "Precision Oncology"
-          ],
-          "tags": [
-            "诊断",
-            "精准医疗",
-            "肿瘤"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Oncology research，PMID 为 43141530。",
-          "report": "Glioblastoma (GBM) is the most frequent and aggressive primary brain tumor, characterized by a highly dismal prognosis and significant clinical challenges. Currently, assessing treatment success and monitoring tumor response relies heavily on neuroimaging. How...",
-          "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
       "id": "pubmed-43134394",
       "date": "2026-11-25",
       "title": "Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders.",
@@ -2699,6 +2700,73 @@ window.BHR_DATA = {
           "report": "SEC metadata describes the primary document as: 8-K.",
           "inference": "The event was automatically routed as Corporate Update from the SEC form type only. No conclusion was drawn from the filing content.",
           "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
+        }
+      }
+    },
+    {
+      "id": "pubmed-43143712",
+      "date": "2026-11-24",
+      "title": "Hair follicle stem cell-loaded cryomicroneedles promote hair regrowth in a depilated mouse model.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43143712/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Materials today. Bio，PMID 为 43143712。",
+      "report": "Alopecia affects a large population worldwide. A key pathogenic mechanism involves impaired activation of hair follicle stem cells (HFSCs), which delays the telogen-anagen transition of hair follicles (HFs). Although existing cell-based therapeutic strategies...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
+      "aiReview": {
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "policyVersion": "publication-quality-v2",
+        "responseId": "resp_05a436b8929a07ee006b15c7ea81f087d1a40c91609d79c1c3",
+        "reviewedAt": "2026-12-06T20:39:00.549875+00:00",
+        "inputHash": "824a182152314326de88ffd0691cfae918c0a2bf836bd0b0560ae04256456264",
+        "status": "pass",
+        "confidence": 0.85,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "该文献记录提供了对研究的中立描述，信息清晰且不包含临床建议。",
+        "classificationAssessment": {
+          "isSupported": true,
+          "notesCn": "分类合理，符合提供的元数据。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": "证据水平在中等范围内，事实、报告与推断分离清晰。"
+        },
+        "riskFlags": [],
+        "suggestedEdits": {
+          "primaryCategory": "Biotech 技术平台",
+          "subCategory": "Organoids & Advanced Disease Models",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Organoids",
+            "Advanced Disease Models"
+          ],
+          "tags": [
+            "类器官",
+            "疾病模型"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 Materials today. Bio，PMID 为 43143712。",
+          "report": "Alopecia affects a large population worldwide. A key pathogenic mechanism involves impaired activation of hair follicle stem cells (HFSCs), which delays the telogen-anagen transition of hair follicles (HFs). Although existing cell-based therapeutic strategies...",
+          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
     },
@@ -2858,96 +2926,6 @@ window.BHR_DATA = {
       }
     },
     {
-      "id": "pubmed-43141624",
-      "date": "2026-11-20",
-      "title": "CRISPR-based functional oncology in colorectal cancer: from genome interrogation to precision therapeutic engineering.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43141624/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": false,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models",
-        "Clinical Evidence",
-        "Regulatory Watch",
-        "Precision Oncology",
-        "Drug Screening",
-        "Multi-omics"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型",
-        "临床",
-        "监管",
-        "肿瘤",
-        "药筛",
-        "多组学"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Frontiers in immunology，PMID 为 43141624。",
-      "report": "Colorectal cancer (CRC) remains a major cause of cancer-related morbidity and mortality, with therapeutic resistance, tumour heterogeneity, and the limited responsiveness of microsatellite-stable (MSS) disease to immunotherapy continuing to constrain precision...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
-      "aiReview": {
-        "provider": "openai",
-        "model": "gpt-4o-mini",
-        "policyVersion": "publication-quality-v2",
-        "responseId": "resp_08b3d14d8df00fcb006b151253a59487d0a0feb2202771ac2c",
-        "reviewedAt": "2026-12-06T07:43:46.777892+00:00",
-        "inputHash": "b53d73e923c174da5e05a5765c9cff097c55ef2e0811deb629ced6d33b2ca41c",
-        "status": "pass",
-        "confidence": 0.9,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "该文献记录准确分离了事实、报告、推论和未知信息，符合发布标准。",
-        "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": ""
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": true,
-          "notesCn": "文献证据级别合理，支持主题分类。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "regulatory_claim"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Biotech 技术平台",
-          "subCategory": "Organoids & Advanced Disease Models",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Organoids",
-            "Advanced Disease Models",
-            "Clinical Evidence",
-            "Regulatory Watch",
-            "Precision Oncology",
-            "Drug Screening",
-            "Multi-omics"
-          ],
-          "tags": [
-            "类器官",
-            "疾病模型",
-            "临床",
-            "监管",
-            "肿瘤",
-            "药筛",
-            "多组学"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Frontiers in immunology，PMID 为 43141624。",
-          "report": "Colorectal cancer (CRC) remains a major cause of cancer-related morbidity and mortality, with therapeutic resistance, tumour heterogeneity, and the limited responsiveness of microsatellite-stable (MSS) disease to immunotherapy continuing to constrain precision...",
-          "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
       "id": "pubmed-43141845",
       "date": "2026-11-20",
       "title": "Mitochondrial tRNA-derived small RNAs in metabolic disease: from biogenesis to clinical translation.",
@@ -3014,156 +2992,6 @@ window.BHR_DATA = {
           "report": "Mitochondrial tRNA-derived small RNAs (mt-tsRNAs), exemplified by mt-tRF-LeuTAA, have emerged as tissue-specific regulators of mitochondrial metabolism and glucose homeostasis. In pancreatic β-cells, mt-tRF-LeuTAA sustains oxidative phosphorylation to support...",
           "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
           "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "id": "pubmed-43141409",
-      "date": "2026-11-20",
-      "title": "Aptamers in cancer immunotherapy and diagnosis: engineering principles, biomedical applications, and translational challenges.",
-      "entity": "Clinical Evidence",
-      "primaryCategory": "Clinical & Regulatory",
-      "subCategory": "Clinical Evidence",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43141409/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": false,
-      "themes": [
-        "Clinical Evidence",
-        "Regulatory Watch",
-        "Precision Oncology"
-      ],
-      "tags": [
-        "临床",
-        "监管",
-        "肿瘤"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Frontiers in molecular biosciences，PMID 为 43141409。",
-      "report": "Aptamers are chemically synthesized single-stranded deoxyribonucleic acid (DNA) or ribonucleic acid (RNA) ligands that fold into defined three-dimensional structures and recognize proteins, glycans, metabolites, extracellular vesicles (EVs), and whole-cell phe...",
-      "inference": "自动分类命中规则：Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
-      "aiReview": {
-        "provider": "openai",
-        "model": "gpt-4o-mini",
-        "policyVersion": "publication-quality-v2",
-        "responseId": "resp_05c0a9fad408f13f006b15125fed5887d0a1606317f5d0ef0f",
-        "reviewedAt": "2026-12-06T07:43:46.777892+00:00",
-        "inputHash": "cb5812fdc5068b257567033adddfbab6263e3a1b1d524f8d241d3ffcb30f4a72",
-        "status": "pass",
-        "confidence": 0.95,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "该信号信息完整，且所有结论均基于来源材料，没有临床建议。",
-        "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": "临床和监管分类合理且一致。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": true,
-          "notesCn": "证明水平符合源素材和事件类型。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "regulatory_claim"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Evidence",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Clinical Evidence",
-            "Regulatory Watch",
-            "Precision Oncology"
-          ],
-          "tags": [
-            "临床",
-            "监管",
-            "肿瘤"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Frontiers in molecular biosciences，PMID 为 43141409。",
-          "report": "Aptamers are chemically synthesized single-stranded deoxyribonucleic acid (DNA) or ribonucleic acid (RNA) ligands that fold into defined three-dimensional structures and recognize proteins, glycans, metabolites, extracellular vesicles (EVs), and whole-cell phenomena.",
-          "inference": "自动分类命中规则：Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "id": "pubmed-43141214",
-      "date": "2026-11-20",
-      "title": "Upfront treatment strategies for advanced NSCLC with EGFR/TP53 co-mutations: evolving from EGFR-TKI monotherapy to combined intensification therapy.",
-      "entity": "Diagnostics Research",
-      "primaryCategory": "Diagnostics & Precision Medicine",
-      "subCategory": "Diagnostics & Precision Medicine",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43141214/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Diagnostics",
-        "Precision Medicine",
-        "Clinical Evidence",
-        "Regulatory Watch",
-        "Precision Oncology"
-      ],
-      "tags": [
-        "诊断",
-        "精准医疗",
-        "临床",
-        "监管",
-        "肿瘤"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Frontiers in pharmacology，PMID 为 43141214。",
-      "report": "In the treatment of advanced EGFR-mutant non-small cell lung cancer (NSCLC), third-generation EGFR tyrosine kinase inhibitors (TKIs) are established as the standard first-line therapy. However, the presence of TP53 co-mutations is prevalent and consistently co...",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
-      "aiReview": {
-        "provider": "openai",
-        "model": "gpt-4o-mini",
-        "policyVersion": "publication-quality-v2",
-        "responseId": "resp_0a0a2434f30f6a70006b151264466887d0ab442541733794db",
-        "reviewedAt": "2026-12-06T07:43:46.777892+00:00",
-        "inputHash": "510813f7bc941f596c8a278e1a3c9a9908249dc13bcab45c1de47e729e97ed61",
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "本文涉及复杂的治疗策略，没有提供明确的研究质量或临床结论判断，需要人工审核。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类不够明确，可能导致误解。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "文献质量和证据水平存在争议，尚需进一步验证。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "regulatory_claim"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Diagnostics & Precision Medicine",
-          "subCategory": "Clinical Strategy",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Oncology",
-            "Treatment Variation"
-          ],
-          "tags": [
-            "肿瘤",
-            "治疗策略"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Frontiers in pharmacology，PMID 为 43141214。",
-          "report": "In the treatment of advanced EGFR-mutant non-small cell lung cancer (NSCLC), third-generation EGFR tyrosine kinase inhibitors (TKIs) are established as the standard first-line therapy. However, the presence of TP53 co-mutations is prevalent...",
-          "inference": "该文献分析超越了传统治疗选项，但缺少系统性质量评估。",
-          "unknown": "需要更详细的信息以支持临床结论或治疗建议。"
         }
       }
     },
@@ -11933,6 +11761,83 @@ window.BHR_DATA = {
       }
     },
     {
+      "id": "pubmed-43143884",
+      "date": "2026-07-27",
+      "title": "Prostate Cancer Screening in the Era of Precision Medicine: A Narrative Review.",
+      "entity": "Diagnostics Research",
+      "primaryCategory": "Diagnostics & Precision Medicine",
+      "subCategory": "Diagnostics & Precision Medicine",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43143884/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "Diagnostics",
+        "Precision Medicine",
+        "Precision Oncology",
+        "Drug Screening"
+      ],
+      "tags": [
+        "诊断",
+        "精准医疗",
+        "肿瘤",
+        "药筛"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Indian journal of surgical oncology，PMID 为 43143884。",
+      "report": "Traditionally, serum prostate-specific antigen (PSA) has been the cornerstone of prostate cancer screening owing to its wide availability, feasibility, and cost-effectiveness. However, PSA centred screening is limited by poor specificity, resulting in overdiag...",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
+      "aiReview": {
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "policyVersion": "publication-quality-v2",
+        "responseId": "resp_0b883ae8b647c5a3006b15c7eecbac87d1936b5d520271f63d",
+        "reviewedAt": "2026-12-06T20:39:00.549875+00:00",
+        "inputHash": "7459ec51bbd2861cf7e589e9c9d3e83b4366e93ea64a19fb218c8dce95c50815",
+        "status": "pass",
+        "confidence": 0.9,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "该文献记录符合出版标准，已合理分类，无效性或安全性结论。",
+        "classificationAssessment": {
+          "isSupported": true,
+          "notesCn": "分类合理，符合文献主题。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": "事实、报告和推断之间区分明确，证据水平合理。"
+        },
+        "riskFlags": [
+          "commercial_claim"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "Diagnostics & Precision Medicine",
+          "subCategory": "Diagnostics & Precision Medicine",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Diagnostics",
+            "Precision Medicine",
+            "Precision Oncology",
+            "Drug Screening"
+          ],
+          "tags": [
+            "诊断",
+            "精准医疗",
+            "肿瘤",
+            "药筛"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 Indian journal of surgical oncology，PMID 为 43143884。",
+          "report": "Traditionally, serum prostate-specific antigen (PSA) has been the cornerstone of prostate cancer screening owing to its wide availability, feasibility, and cost-effectiveness. However, PSA centred screening is limited by poor specificity, resulting in overdiag...",
+          "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+        }
+      }
+    },
+    {
       "id": "clinicaltrials-NCT03687710",
       "date": "2026-03-30",
       "title": "The Comparative Effectiveness Dementia & Alzheimer's Registry",
@@ -12003,6 +11908,83 @@ window.BHR_DATA = {
           "report": "To evaluate the effectiveness of using clinical precision medicine to develop lifecourse interventions for Alzheimer's disease (AD) prevention and treatment. Anthropometrics, blood biomarkers (including genetics), and cognition will be measured longitudinally to...",
           "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
           "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
+        }
+      }
+    },
+    {
+      "id": "pubmed-43143767",
+      "date": "2026-02-03",
+      "title": "Liquid Biopsy Using CA 125 Salivary Biomarker for Diagnosis of Oral Potentially Malignant Disorders and Oral Squamous Cell Carcinoma.",
+      "entity": "Diagnostics Research",
+      "primaryCategory": "Diagnostics & Precision Medicine",
+      "subCategory": "Diagnostics & Precision Medicine",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43143767/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "Diagnostics",
+        "Precision Medicine",
+        "Precision Oncology",
+        "Drug Screening"
+      ],
+      "tags": [
+        "诊断",
+        "精准医疗",
+        "肿瘤",
+        "药筛"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Journal of maxillofacial and oral surgery，PMID 为 43143767。",
+      "report": "Histopathologic examination of biopsy specimen is the gold standard for diagnosis of oral malignancy. Non-invasive approaches, such as saliva-based biomarker assays, offer promise for screening and rapid on-site evaluation. Cancer Antigen 125 (CA125), a high m...",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
+      "aiReview": {
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "policyVersion": "publication-quality-v2",
+        "responseId": "resp_0274a08b719ea163006b15c7f47f9487d19360325b57f78660",
+        "reviewedAt": "2026-12-06T20:39:00.549875+00:00",
+        "inputHash": "8fac313d8b72d1c953dd22526438b026e350b7919a4f97889d2a64d08bee2490",
+        "status": "pass",
+        "confidence": 0.9,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "该信号记录的分类和证据水平合理，事实、报告、推断和未知部分清晰分离，没有支持的临床结论或治疗建议。适合发布。",
+        "classificationAssessment": {
+          "isSupported": true,
+          "notesCn": ""
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": ""
+        },
+        "riskFlags": [
+          "clinical_claim"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "Diagnostics & Precision Medicine",
+          "subCategory": "Diagnostics & Precision Medicine",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Diagnostics",
+            "Precision Medicine",
+            "Precision Oncology",
+            "Drug Screening"
+          ],
+          "tags": [
+            "诊断",
+            "精准医疗",
+            "肿瘤",
+            "药筛"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 Journal of maxillofacial and oral surgery，PMID 为 43143767。",
+          "report": "Histopathologic examination of biopsy specimen is the gold standard for diagnosis of oral malignancy. Non-invasive approaches, such as saliva-based biomarker assays, offer promise for screening and rapid on-site evaluation. Cancer Antigen 125 (CA125), a high m...",
+          "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
     },
