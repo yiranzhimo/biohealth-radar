@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_website_resolution_queue",
-  "capturedAt": "2026-12-05T12:02:34+00:00",
+  "capturedAt": "2026-12-06T12:00:27+00:00",
   "count": 592,
   "items": [
     {
@@ -3224,6 +3224,23 @@
       "status": "needs_official_domain"
     },
     {
+      "companyId": "candidate-bonestrong-therapeutics",
+      "name": "Bonestrong Therapeutics Inc.",
+      "marketPageUrl": "https://reporter.nih.gov/project-details/11314326",
+      "identifiers": {
+        "nihIpf": [
+          "10091062"
+        ],
+        "uei": [
+          "XUNHXKKMFJ63"
+        ]
+      },
+      "sourceTypes": [
+        "cell therapy"
+      ],
+      "status": "needs_official_domain"
+    },
+    {
       "companyId": "candidate-boundless-bio",
       "name": "Boundless Bio, Inc.",
       "marketPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001782303",
@@ -5201,7 +5218,8 @@
         "AI Drug Discovery",
         "Precision Diagnostics",
         "RNA Therapeutics",
-        "drug discovery"
+        "drug discovery",
+        "gene therapy"
       ],
       "status": "needs_official_domain"
     },
@@ -7015,9 +7033,7 @@
         "AI Drug Discovery",
         "Organoids & Disease Models",
         "Precision Diagnostics",
-        "cell therapy",
-        "drug discovery",
-        "gene therapy"
+        "drug discovery"
       ],
       "status": "needs_official_domain"
     },
@@ -7260,6 +7276,7 @@
       },
       "sourceTypes": [
         "Precision Diagnostics",
+        "gene therapy",
         "molecular diagnostics"
       ],
       "status": "needs_official_domain"
@@ -8784,23 +8801,6 @@
       },
       "sourceTypes": [
         "Biological Products, Except Diagnostic Substances"
-      ],
-      "status": "needs_official_domain"
-    },
-    {
-      "companyId": "candidate-twilight-bioscience",
-      "name": "Twilight Bioscience, Inc.",
-      "marketPageUrl": "https://reporter.nih.gov/project-details/11409448",
-      "identifiers": {
-        "nihIpf": [
-          "10089812"
-        ],
-        "uei": [
-          "YTMPKL72Y4H7"
-        ]
-      },
-      "sourceTypes": [
-        "gene therapy"
       ],
       "status": "needs_official_domain"
     },

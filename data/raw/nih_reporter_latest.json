@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "capturedAt": "2026-12-05T11:59:50+00:00",
+  "capturedAt": "2026-12-06T11:57:56+00:00",
   "source": {
     "name": "NIH RePORTER",
     "type": "Government Funding",
@@ -796,31 +796,6 @@
       "sourceUrl": "https://reporter.nih.gov/project-details/11409740"
     },
     {
-      "applId": 11409448,
-      "projectNum": "1R43NS149971-01",
-      "projectTitle": "Development of an Anti-Nerve Growth Factor Active Immunotherapy for Difficult-to-Manage Pain",
-      "fiscalYear": 2026,
-      "awardAmount": 350188,
-      "awardNoticeDate": "2026-09-17",
-      "projectStartDate": "2026-09-24",
-      "projectEndDate": "2028-08-31",
-      "organization": {
-        "name": "TWILIGHT BIOSCIENCE, INC.",
-        "city": "TOPSFIELD",
-        "state": "MA",
-        "country": "UNITED STATES",
-        "uei": "YTMPKL72Y4H7",
-        "ipf": "10089812",
-        "type": "Domestic For-Profits"
-      },
-      "matchedTerms": [
-        "gene therapy"
-      ],
-      "topicHints": [],
-      "projectSummaryExcerpt": "ABSTRACT Chronic pain affects over 100 million Americans at an annual cost of $560–635 billion. Current treatment options, consisting mostly of NSAIDs and opioids, have limited efficacy and considerable side effects. Nerve growth factor (NGF) is implicated in inflammatory and…",
-      "sourceUrl": "https://reporter.nih.gov/project-details/11409448"
-    },
-    {
       "applId": 11409312,
       "projectNum": "1R42CA314789-01",
       "projectTitle": "CellLogic: Deep Learning Identification and Characterization of Rare Events in Fluorescent Whole Slide Imaging",
@@ -867,6 +842,7 @@
         "type": "Domestic For-Profits"
       },
       "matchedTerms": [
+        "gene therapy",
         "molecular diagnostics"
       ],
       "topicHints": [
@@ -1142,14 +1118,12 @@
         "type": "Domestic For-Profits"
       },
       "matchedTerms": [
-        "cell therapy",
-        "drug discovery",
-        "gene therapy"
+        "drug discovery"
       ],
       "topicHints": [
+        "Precision Diagnostics",
         "AI Drug Discovery",
-        "Organoids & Disease Models",
-        "Precision Diagnostics"
+        "Organoids & Disease Models"
       ],
       "projectSummaryExcerpt": "Project Summary Alzheimer’s disease (AD) is a devastating progressive neurodegenerative disease. Until recently, patients had no consequential treatment options to abate AD progression. We have entered a new era in AD treatment with recent FDA approvals of anti-amyloid…",
       "sourceUrl": "https://reporter.nih.gov/project-details/11407120"
@@ -1481,15 +1455,41 @@
         "type": "Domestic For-Profits"
       },
       "matchedTerms": [
-        "drug discovery"
+        "drug discovery",
+        "gene therapy"
       ],
       "topicHints": [
-        "RNA Therapeutics",
+        "AI Drug Discovery",
         "Precision Diagnostics",
-        "AI Drug Discovery"
+        "RNA Therapeutics"
       ],
       "projectSummaryExcerpt": "Abstract Alzheimer’s Disease (AD) is the most common form of late-onset dementia, affecting 7 million Americans, with prevalence expected to double by 2050. AD is associated with accumulation of misfolded protein aggregates including β-amyloid and tau, with apolipoprotein E and…",
       "sourceUrl": "https://reporter.nih.gov/project-details/11315143"
+    },
+    {
+      "applId": 11314326,
+      "projectNum": "1R42CA310337-01",
+      "projectTitle": "Dual Acting Bone Defenders for Inhibiting Cancer Mediated Bone Destruction",
+      "fiscalYear": 2026,
+      "awardAmount": 400000,
+      "awardNoticeDate": "2026-09-17",
+      "projectStartDate": "2026-09-18",
+      "projectEndDate": "2027-08-31",
+      "organization": {
+        "name": "BONESTRONG THERAPEUTICS INC.",
+        "city": "PORTLAND",
+        "state": "OR",
+        "country": "UNITED STATES",
+        "uei": "XUNHXKKMFJ63",
+        "ipf": "10091062",
+        "type": "Domestic For-Profits"
+      },
+      "matchedTerms": [
+        "cell therapy"
+      ],
+      "topicHints": [],
+      "projectSummaryExcerpt": "BoneStrong Therapeutics Inc. seeks to develop a first-in-class therapeutic that inhibits bone destruction caused by cancer. Cancer-mediated bone destruction is a common, longstanding, unmet need costing the US economy $5.3B/year. Current therapy has limited efficacy and…",
+      "sourceUrl": "https://reporter.nih.gov/project-details/11314326"
     },
     {
       "applId": 11314303,
