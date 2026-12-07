@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-06T20:38:51.097787+00:00",
+  "capturedAt": "2026-12-07T08:26:38.599116+00:00",
   "source": "PubMed",
   "queries": [
     "(\"organoid\"[Title/Abstract] OR \"organoids\"[Title/Abstract] OR \"assembloid\"[Title/Abstract] OR \"organ-on-a-chip\"[Title/Abstract])",
@@ -10,16 +10,16 @@
     "(\"aging biomarker\"[Title/Abstract] OR \"longevity\"[Title/Abstract] OR \"geroscience\"[Title/Abstract])"
   ],
   "dateWindow": {
-    "start": "2025-12-06",
-    "end": "2026-12-06"
+    "start": "2025-12-07",
+    "end": "2026-12-07"
   },
   "pmids": [
+    "43145030",
     "43143712",
     "43143390",
     "43143347",
     "43143048",
     "43142855",
-    "43142638",
     "43137590",
     "43136895",
     "43123298",
@@ -32,14 +32,31 @@
     "43133448",
     "43132515",
     "43132269",
+    "43144742",
+    "43144741",
     "43143884",
     "43143767",
     "43143533",
-    "43142285",
-    "43141845",
-    "43141605"
+    "43142285"
   ],
   "records": [
+    {
+      "pmid": "43145030",
+      "title": "Advances in Application and Technique of the Next-Generation Cancer Organoids.",
+      "abstract": "Organoid technology has changed how cancer is studied, providing self-organizing three-dimensional models that recapitulate architectural and genetic features of native tissue. While traditional model systems have yielded biological insights, the field is now moving toward the next-generation cancer organoids to better support basic research and clinical translation of oncology. Here we propose a six-dimensional evaluation framework that defines next-generation cancer organoids. We outline their applications in tumorigenesis, evolution, metastasis, and therapeutic resistance, and summarize emerging organoid biobanks for disease modeling and precision medicine. Meanwhile, we discuss strategies to reconstruct the tumor ecosystem from biological, physical, chemical, and systemic perspectives. Finally, we review recent advances and innovations in bioengineering, materials science, and artificial intelligence, which collectively accelerate the clinical translation of next-generation cancer organoids.",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "affiliations": [
+        "Department of Colorectal Surgery, Fudan University Shanghai Cancer Center, Shanghai, China.",
+        "Department of Oncology, Shanghai Medical College, Fudan University, Shanghai, China."
+      ],
+      "doi": "10.1002/advs.79162",
+      "date": "2026-12-06",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145030/"
+    },
     {
       "pmid": "43143712",
       "title": "Hair follicle stem cell-loaded cryomicroneedles promote hair regrowth in a depilated mouse model.",
@@ -126,23 +143,6 @@
       "doi": "10.1016/j.diff.2026.101013",
       "date": "2026-12-03",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43142855/"
-    },
-    {
-      "pmid": "43142638",
-      "title": "Protocol for the fabrication, dynamic maintenance, and in vivo transplantation of biomimetic woven bone organoids with multifocal centers.",
-      "abstract": "Mimicking the multifocal ossification centers of woven bone development, we present a protocol to generate biomimetic mesenchymal stem cell-spheroid (B-MSC-S) organoids. We describe steps for fabricating B-MSC-S organoids by encapsulating multiple hMSC spheroids within one Matrigel droplet to drive their self-organization into a cohesive network. These organoids preserve stemness while supporting osteogenic differentiation in vitro and demonstrate enhanced regeneration capability for mouse calvarial defects. For complete details on the execution of this protocol, please refer to Zhou et al.1.",
-      "journal": "STAR protocols",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Department of Biomedical Engineering, Stony Brook University, Stony Brook, NY 11794, USA.",
-        "Department of Bioengineering, University of Louisville, Louisville, KY 40292, USA; Department of Orthopedic Surgery, University of Louisville, Louisville, KY 40202, USA. Electronic address: juncen.zhou@louisville.edu.",
-        "Department of Biomedical Engineering, Stony Brook University, Stony Brook, NY 11794, USA. Electronic address: donghui.zhu@stonybrook.edu."
-      ],
-      "doi": "10.1016/j.xpro.2026.105040",
-      "date": "2026-12-05",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43142638/"
     },
     {
       "pmid": "43137590",
@@ -342,6 +342,48 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43132269/"
     },
     {
+      "pmid": "43144742",
+      "title": "Cell-free DNA methylation in lung cancer: From molecular landscape to clinical decision.",
+      "abstract": "Precision diagnosis and treatment of lung cancer have long been limited by persistent clinical challenges, including low early detection rates, difficulty in distinguishing benign from malignant pulmonary nodules, delays in minimal residual disease (MRD) detection, and imprecise prognostic stratification. In recent years, the role of epigenetic alterations in the initiation and progression of lung cancer has attracted increasing attention. DNA methylation, as the most central epigenetic modification mechanism, profoundly influences lung cancer pathobiology by mediating tumor suppressor gene silencing, oncogene activation, and genomic instability. Cell-free DNA (cfDNA) methylation, a key component of liquid biopsy, demonstrates unique value in the precision diagnosis and treatment of lung cancer. This article aims to systematically review the biological basis, detection technologies, clinical application scenarios, and evidence levels in this field. The field is transitioning from 'biomarker discovery' toward 'clinical implementation science'; however, cfDNA methylation has yet to establish its value in clinical decision-making through prospective interventional trials, a gap this review explicitly addresses. Early screening and pulmonary nodule risk stratification have entered the multicenter validation phase, whereas immunotherapy guidance remains in the exploratory stage. Postoperative MRD monitoring currently has the strongest analytical evidence base among the three tiers. However, clinical translation is limited by the absence of standardization and insufficient validation of its clinical utility, individual heterogeneity, and the complex relationship between methylation abnormalities and chemotherapy/targeted drug resistance. This framework should promote multimodal integration and facilitate a critical transition from technical validation to value confirmation through large-scale, multicenter, and patient outcome-oriented prospective trials.",
+      "journal": "Critical reviews in oncology/hematology",
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "affiliations": [
+        "Department of Clinical Laboratory, The Second Affiliated Hospital of Xi'an Jiaotong University, Xi'an 710004, China. Electronic address: hgzhu2012@163.com.",
+        "Department of Clinical Laboratory, The Second Affiliated Hospital of Xi'an Jiaotong University, Xi'an 710004, China. Electronic address: liburong@163.com.",
+        "Department of Clinical Laboratory, The Second Affiliated Hospital of Xi'an Jiaotong University, Xi'an 710004, China. Electronic address: anzhe80@126.com.",
+        "Department of Clinical Laboratory, The Second Affiliated Hospital of Xi'an Jiaotong University, Xi'an 710004, China. Electronic address: 274014269@qq.com.",
+        "Department of Clinical Laboratory, The Second Affiliated Hospital of Xi'an Jiaotong University, Xi'an 710004, China. Electronic address: 407138574@qq.com."
+      ],
+      "doi": "10.1016/j.critrevonc.2026.105750",
+      "date": "2026-12-06",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43144742/"
+    },
+    {
+      "pmid": "43144741",
+      "title": "Liquid Biopsy for Minimal Residual Disease Assessment in Urological Cancers: Current Evidence, Emerging Biomarkers, and Future Perspectives.",
+      "abstract": "Liquid biopsy represents a promising minimally invasive approach for cancer detection, molecular characterization, and longitudinal monitoring. Among its emerging applications, molecular residual disease (MRD) assessment has gained increasing interest as a strategy to identify occult residual disease after curative-intent treatment and refine postoperative risk stratification. This review critically evaluates the current evidence supporting liquid biopsy-based MRD detection in major urological malignancies, including renal cell carcinoma, prostate cancer, bladder cancer, and upper tract urothelial carcinoma. The biological rationale, methodological challenges, and clinical applications of circulating biomarkers, including circulating tumor DNA (ctDNA), cell-free DNA, circulating tumor cells, extracellular vesicles, urinary tumor DNA, DNA methylation patterns, protein biomarkers, and fragmentomic signatures, are discussed. Particular emphasis is placed on tumor-informed approaches, multimodal biomarker integration, and longitudinal molecular surveillance. Current evidence indicates that postoperative ctDNA positivity is associated with an increased risk of recurrence and may provide clinically relevant information for postoperative risk assessment and treatment selection, with the strongest clinical evidence emerging in muscle-invasive bladder cancer. However, translation into routine practice remains limited in renal cell carcinoma, prostate cancer, and upper tract urothelial carcinoma due to low tumor shedding, assay heterogeneity, and the lack of prospective biomarker-driven clinical validation. Liquid biopsy-based MRD assessment is rapidly evolving from a prognostic marker toward a potential tool for precision management of urological cancers. Future implementation will require standardized methodologies, prospective clinical trials, and integration of plasma and urinary biomarkers with genomic, epigenomic, and multi-omics approaches to improve personalized surveillance and therapeutic strategies.",
+      "journal": "Critical reviews in oncology/hematology",
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "affiliations": [
+        "Department of Public Health, University of Naples Federico II, Naples, Italy.",
+        "Department of Neurosciences, Sciences of Reproduction and Odontostomatology, University of Naples Federico II, Naples, Italy. Electronic address: felice.crocetto@unina.it.",
+        "Department of Neurosciences, Sciences of Reproduction and Odontostomatology, University of Naples Federico II, Naples, Italy.",
+        "Department of Neurosciences, Sciences of Reproduction and Odontostomatology, University of Naples Federico II, Naples, Italy; Department of Urology, Ospedale del Mare, ASL Napoli 1 Centro, Naples, Italy; Department of Urology, Hôpital Pellegrin, Bordeaux University Hospital, Bordeaux, France.",
+        "Department of Urology, P.O. San Paolo, ASL Napoli 1 Centro, 80145 Naples, Italy.",
+        "Department of maternal infant and urological science, Sapienza University of Rome, Policlinico Umberto I Hospital.",
+        "Medical Oncology Department, Humanitas Istituto Clinico Catanese, Misterbianco, Catania, Italy; Department of Biomedical Sciences, Humanitas University, Pieve Emanuele, Milan, Italy."
+      ],
+      "doi": "10.1016/j.critrevonc.2026.105745",
+      "date": "2026-12-06",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43144741/"
+    },
+    {
       "pmid": "43143884",
       "title": "Prostate Cancer Screening in the Era of Precision Medicine: A Narrative Review.",
       "abstract": "Traditionally, serum prostate-specific antigen (PSA) has been the cornerstone of prostate cancer screening owing to its wide availability, feasibility, and cost-effectiveness. However, PSA centred screening is limited by poor specificity, resulting in overdiagnosis of clinically insignificant disease, and, conversely, underdiagnosis of clinically significant cancers. The role of digital rectal examination in contemporary screening is being questioned due to its limited sensitivity and interobserver variability. We conducted a structured narrative review of the literature on current trends in prostate cancer screening, recent updates and prospects through major databases. Recent advances in Multiparametric Magnetic Resonance Imaging (mpMRI), novel serum and urine biomarkers, liquid biopsy, genetic risk scores, and nomograms are shifting the paradigm towards precision-based prostate cancer screening. MRI-first and biomarker-enhanced strategies have demonstrated improved detection of clinically significant prostate cancer (CSPC) while reducing unnecessary biopsies and related morbidity. Risk-adapted screening models that integrate PSA levels, clinical risk factors, biomarkers, and selective use of mpMRI offer a pragmatic balance between diagnostic accuracy and feasibility, particularly in resource-limited healthcare settings. Prostate cancer screening is shifting toward risk-adapted strategies that combine PSA with selective biomarkers and mpMRI to improve detection of clinically significant disease and reduce unnecessary interventions. However, robust prospective validation and context-specific cost-effectiveness data are required before widespread implementation, particularly in resource-limited settings.",
@@ -416,49 +458,111 @@
       "doi": "10.4103/singaporemedj.SMJ-2025-274",
       "date": "2026-12-03",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43142285/"
-    },
-    {
-      "pmid": "43141845",
-      "title": "Mitochondrial tRNA-derived small RNAs in metabolic disease: from biogenesis to clinical translation.",
-      "abstract": "Mitochondrial tRNA-derived small RNAs (mt-tsRNAs), exemplified by mt-tRF-LeuTAA, have emerged as tissue-specific regulators of mitochondrial metabolism and glucose homeostasis. In pancreatic β-cells, mt-tRF-LeuTAA sustains oxidative phosphorylation to support glucose-stimulated insulin secretion; conversely, its downregulation in skeletal muscle enhances insulin sensitivity, indicating bidirectional metabolic control. A more provocative but mechanistically unresolved proposal is that sperm-borne mt-tsRNAs transmit paternal metabolic information across generations. Circulating mt-tsRNAs are also gaining attention as minimally invasive biomarkers, although direct clinical validation remains limited, and their dynamics in early-stage type 2 diabetes and non-alcoholic fatty liver disease are largely unexplored. Their clinical translation is further hindered by the fact that stress-induced cleavage enzymes remain unidentified, detection platforms lack standardized quantification protocols that would ensure cross-study reproducibility, and the electrostatic barrier of the inner mitochondrial membrane poses a substantial obstacle to therapeutic targeting. At present, mt-tsRNAs are best characterized as promising research tools whose value as liquid biopsy biomarkers will depend on rigorous validation in large-scale prospective cohorts with harmonized assay standards.",
-      "journal": "Frontiers in endocrinology",
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "affiliations": [
-        "Medical Laboratory Department, Affiliated Dongtai Hospital of Nantong University, Dongtai, Jiangsu, China."
-      ],
-      "doi": "10.3389/fendo.2026.1986192",
-      "date": "2026-11-20",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43141845/"
-    },
-    {
-      "pmid": "43141605",
-      "title": "Intracellular and Extracellular Vesicle-Associated miRNA Dynamics during Enzalutamide Resistance in 3D Prostate Cancer Spheroids.",
-      "abstract": "Background: Extracellular vesicle (EV)-associated microRNAs (miRNAs) are potential indicators of therapeutic adaptation in prostate cancer. This study aimed to characterize intracellular and EV-associated expression of six miRNAs implicated in enzalutamide (ENZ) resistance using stepwise ENZ-resistant LNCaP 3D spheroids and assess the effects of intracellular miR-20a-5p and miR-25-3p restoration. Methods: EV-enriched samples from spheroid media were characterized by nanoparticle tracking analysis, transmission electron microscopy, and cluster of differentiation 63 (CD63) quantification. Intracellular and EV-associated levels of hsa-miR-15b-5p, hsa-miR-19a-3p, hsa-miR-20a-5p, hsa-miR-20b-5p, hsa-miR-25-3p, and hsa-miR-93-5p, together with intracellular vascular endothelial growth factor A (VEGFA) and SMAD family member 7 (SMAD7) transcript levels, were assessed by RT-qPCR. In separate functional experiments, hsa-miR-20a-5p and hsa-miR-25-3p were restored using mimics, followed by assessment of VEGFA and SMAD7 expression, spheroid size, and metabolic activity. Results: Characterization revealed particles with morphology and size compatible with EVs and detectable CD63. RT-qPCR revealed distinct intracellular and EV-associated miRNA profiles across resistant models. Hsa-miR-20a-5p and hsa-miR-20b-5p showed the most recurrent reductions in EV-enriched samples, whereas EV-associated hsa-miR-25-3p was significantly reduced only in LNCaP cells chronically exposed to 2.5 μM ENZ. In silico analysis identified VEGFA and SMAD7 as putative targets of several selected miRNAs. Intracellular restoration of hsa-miR-20a-5p and hsa-miR-25-3p significantly increased corresponding miRNA levels and was associated with reduced spheroid size and metabolic activity. Neither VEGFA nor SMAD7 transcript levels changed significantly; therefore, the phenotypic effects cannot be attributed to modulation of these predicted targets. Conclusions: This study identifies altered EV-associated miRNA profiles in ENZ-resistant 3D spheroids and independently associates intracellular restoration of hsa-miR-20a-5p and hsa-miR-25-3p with changes in selected phenotypic features. These findings support further investigation of EV-associated hsa-miR-20a-5p and hsa-miR-20b-5p as candidate markers of ENZ resistance, while their clinical utility and the mechanisms underlying the observed phenotypic effects require validation.",
-      "journal": "Oncology research",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Molecular Oncology and Viral Pathology Group, IPO Porto Research Center (CI-IPO Porto), Portuguese Oncology Institute of Porto (IPO Porto), Porto, Portugal.",
-        "RISE-Associate Laboratory (Health Research Network), Porto, Portugal.",
-        "Porto Comprehensive Cancer Centre Raquel Seruca (Porto.CCC), Porto, Portugal.",
-        "Research Department, LPCC-Portuguese League Against Cancer (NRNorte), Porto, Portugal.",
-        "School of Medicine and Biomedical Sciences, University Fernando Pessoa, Porto, Portugal.",
-        "Bioengineered 3D Microenvironment Group, i3S-Instituto de Investigação e Inovação em Saúde, Universidade do Porto, Porto, Portugal.",
-        "INEB-Instituto de Engenharia Biomédica, Universidade do Porto, Porto, Portugal.",
-        "School of Medicine and Biomedical Sciences (ICBAS), University of Porto, Porto, Portugal.",
-        "Biomedical Research Center (CEBIMED), Faculty of Health Sciences, Fernando Pessoa University, Porto, Portugal.",
-        "Faculty of Medicine, University of Porto (FMUP), Porto, Portugal."
-      ],
-      "doi": "10.32604/or.2026.089489",
-      "date": "2026-11-26",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43141605/"
     }
   ],
   "signals": [
+    {
+      "id": "pubmed-43145030",
+      "date": "2026-12-06",
+      "title": "Advances in Application and Technique of the Next-Generation Cancer Organoids.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145030/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models",
+        "Diagnostics",
+        "Precision Medicine",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型",
+        "诊断",
+        "精准医疗",
+        "肿瘤"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Advanced science (Weinheim, Baden-Wurttemberg, Germany)，PMID 为 43145030。",
+      "report": "Organoid technology has changed how cancer is studied, providing self-organizing three-dimensional models that recapitulate architectural and genetic features of native tissue. While traditional model systems have yielded biological insights, the field is now...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43144742",
+      "date": "2026-12-06",
+      "title": "Cell-free DNA methylation in lung cancer: From molecular landscape to clinical decision.",
+      "entity": "Diagnostics Research",
+      "primaryCategory": "Diagnostics & Precision Medicine",
+      "subCategory": "Diagnostics & Precision Medicine",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43144742/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Diagnostics",
+        "Precision Medicine",
+        "Precision Oncology",
+        "Drug Screening"
+      ],
+      "tags": [
+        "诊断",
+        "精准医疗",
+        "肿瘤",
+        "药筛"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Critical reviews in oncology/hematology，PMID 为 43144742。",
+      "report": "Precision diagnosis and treatment of lung cancer have long been limited by persistent clinical challenges, including low early detection rates, difficulty in distinguishing benign from malignant pulmonary nodules, delays in minimal residual disease (MRD) detec...",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43144741",
+      "date": "2026-12-06",
+      "title": "Liquid Biopsy for Minimal Residual Disease Assessment in Urological Cancers: Current Evidence, Emerging Biomarkers, and Future Perspectives.",
+      "entity": "Diagnostics Research",
+      "primaryCategory": "Diagnostics & Precision Medicine",
+      "subCategory": "Diagnostics & Precision Medicine",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43144741/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Diagnostics",
+        "Precision Medicine",
+        "Clinical Evidence",
+        "Regulatory Watch",
+        "Precision Oncology",
+        "Multi-omics"
+      ],
+      "tags": [
+        "诊断",
+        "精准医疗",
+        "临床",
+        "监管",
+        "肿瘤",
+        "多组学"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Critical reviews in oncology/hematology，PMID 为 43144741。",
+      "report": "Liquid biopsy represents a promising minimally invasive approach for cancer detection, molecular characterization, and longitudinal monitoring. Among its emerging applications, molecular residual disease (MRD) assessment has gained increasing interest as a str...",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
     {
       "id": "pubmed-43143048",
       "date": "2026-12-05",
@@ -486,34 +590,6 @@
       "companyIds": [],
       "fact": "PubMed 记录显示该文献收录于 Biochemical and biophysical research communications，PMID 为 43143048。",
       "report": "LRIG1 promotes tumor suppression by driving the degradation of EGFR and other receptor tyrosine kinases. Because LRIG1 overexpression suppresses hypoxia-associated malignant phenotypes in experimental cancer models, enhancing LRIG1 expression has been proposed...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43142638",
-      "date": "2026-12-05",
-      "title": "Protocol for the fabrication, dynamic maintenance, and in vivo transplantation of biomimetic woven bone organoids with multifocal centers.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43142638/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 STAR protocols，PMID 为 43142638。",
-      "report": "Mimicking the multifocal ossification centers of woven bone development, we present a protocol to generate biomimetic mesenchymal stem cell-spheroid (B-MSC-S) organoids. We describe steps for fabricating B-MSC-S organoids by encapsulating multiple hMSC spheroi...",
       "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
@@ -806,34 +882,6 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "pubmed-43141605",
-      "date": "2026-11-26",
-      "title": "Intracellular and Extracellular Vesicle-Associated miRNA Dynamics during Enzalutamide Resistance in 3D Prostate Cancer Spheroids.",
-      "entity": "Biotech Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "General Biotech Research",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43141605/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Biotech",
-        "Precision Oncology"
-      ],
-      "tags": [
-        "biotech",
-        "肿瘤"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Oncology research，PMID 为 43141605。",
-      "report": "Background: Extracellular vesicle (EV)-associated microRNAs (miRNAs) are potential indicators of therapeutic adaptation in prostate cancer. This study aimed to characterize intracellular and EV-associated expression of six miRNAs implicated in enzalutamide (EN...",
-      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
       "id": "pubmed-43134394",
       "date": "2026-11-25",
       "title": "Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders.",
@@ -890,34 +938,6 @@
       "fact": "PubMed 记录显示该文献收录于 Materials today. Bio，PMID 为 43143712。",
       "report": "Alopecia affects a large population worldwide. A key pathogenic mechanism involves impaired activation of hair follicle stem cells (HFSCs), which delays the telogen-anagen transition of hair follicles (HFs). Although existing cell-based therapeutic strategies...",
       "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43141845",
-      "date": "2026-11-20",
-      "title": "Mitochondrial tRNA-derived small RNAs in metabolic disease: from biogenesis to clinical translation.",
-      "entity": "Diagnostics Research",
-      "primaryCategory": "Diagnostics & Precision Medicine",
-      "subCategory": "Diagnostics & Precision Medicine",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43141845/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Diagnostics",
-        "Precision Medicine"
-      ],
-      "tags": [
-        "诊断",
-        "精准医疗"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Frontiers in endocrinology，PMID 为 43141845。",
-      "report": "Mitochondrial tRNA-derived small RNAs (mt-tsRNAs), exemplified by mt-tRF-LeuTAA, have emerged as tissue-specific regulators of mitochondrial metabolism and glucose homeostasis. In pancreatic β-cells, mt-tRF-LeuTAA sustains oxidative phosphorylation to support...",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
