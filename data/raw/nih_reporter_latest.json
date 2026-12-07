@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "capturedAt": "2026-12-06T11:57:56+00:00",
+  "capturedAt": "2026-12-07T13:31:17+00:00",
   "source": {
     "name": "NIH RePORTER",
     "type": "Government Funding",
@@ -796,6 +796,31 @@
       "sourceUrl": "https://reporter.nih.gov/project-details/11409740"
     },
     {
+      "applId": 11409448,
+      "projectNum": "1R43NS149971-01",
+      "projectTitle": "Development of an Anti-Nerve Growth Factor Active Immunotherapy for Difficult-to-Manage Pain",
+      "fiscalYear": 2026,
+      "awardAmount": 350188,
+      "awardNoticeDate": "2026-09-17",
+      "projectStartDate": "2026-09-24",
+      "projectEndDate": "2028-08-31",
+      "organization": {
+        "name": "TWILIGHT BIOSCIENCE, INC.",
+        "city": "TOPSFIELD",
+        "state": "MA",
+        "country": "UNITED STATES",
+        "uei": "YTMPKL72Y4H7",
+        "ipf": "10089812",
+        "type": "Domestic For-Profits"
+      },
+      "matchedTerms": [
+        "gene therapy"
+      ],
+      "topicHints": [],
+      "projectSummaryExcerpt": "ABSTRACT Chronic pain affects over 100 million Americans at an annual cost of $560–635 billion. Current treatment options, consisting mostly of NSAIDs and opioids, have limited efficacy and considerable side effects. Nerve growth factor (NGF) is implicated in inflammatory and…",
+      "sourceUrl": "https://reporter.nih.gov/project-details/11409448"
+    },
+    {
       "applId": 11409312,
       "projectNum": "1R42CA314789-01",
       "projectTitle": "CellLogic: Deep Learning Identification and Characterization of Rare Events in Fluorescent Whole Slide Imaging",
@@ -842,7 +867,6 @@
         "type": "Domestic For-Profits"
       },
       "matchedTerms": [
-        "gene therapy",
         "molecular diagnostics"
       ],
       "topicHints": [
@@ -1243,6 +1267,33 @@
       "sourceUrl": "https://reporter.nih.gov/project-details/11405775"
     },
     {
+      "applId": 11405594,
+      "projectNum": "1R44AG102216-01",
+      "projectTitle": "Cardiovascular Safety and Scalable Manufacturing for Investigational New Drug Filing of a Novel Oral Drug to Accelerate Musculoskeletal Recovery in Older Adults",
+      "fiscalYear": 2026,
+      "awardAmount": 2117233,
+      "awardNoticeDate": "2026-09-17",
+      "projectStartDate": "2026-09-23",
+      "projectEndDate": "2028-05-31",
+      "organization": {
+        "name": "RIDGELINE THERAPEUTICS, INC.",
+        "city": "Houston",
+        "state": "TX",
+        "country": "UNITED STATES",
+        "uei": "KM9RHDLMHTN5",
+        "ipf": "10031519",
+        "type": "Domestic For-Profits"
+      },
+      "matchedTerms": [
+        "gene therapy"
+      ],
+      "topicHints": [
+        "Cell Therapy"
+      ],
+      "projectSummaryExcerpt": "Age-related loss of skeletal muscle mass, strength, and function begins by the mid-30s and accelerates rapidly after age 60, leading to a high risk for falls, trauma-related injuries, reduced mobility, and loss of independence in older adults6-9. Given the rapidly expanding…",
+      "sourceUrl": "https://reporter.nih.gov/project-details/11405594"
+    },
+    {
       "applId": 11402931,
       "projectNum": "1R43AG097098-01A1",
       "projectTitle": "Non-Invasive Diagnostic Assays for Neurodegenerative Diseases",
@@ -1455,13 +1506,12 @@
         "type": "Domestic For-Profits"
       },
       "matchedTerms": [
-        "drug discovery",
-        "gene therapy"
+        "drug discovery"
       ],
       "topicHints": [
-        "AI Drug Discovery",
+        "RNA Therapeutics",
         "Precision Diagnostics",
-        "RNA Therapeutics"
+        "AI Drug Discovery"
       ],
       "projectSummaryExcerpt": "Abstract Alzheimer’s Disease (AD) is the most common form of late-onset dementia, affecting 7 million Americans, with prevalence expected to double by 2050. AD is associated with accumulation of misfolded protein aggregates including β-amyloid and tau, with apolipoprotein E and…",
       "sourceUrl": "https://reporter.nih.gov/project-details/11315143"
@@ -1627,60 +1677,6 @@
       "topicHints": [],
       "projectSummaryExcerpt": "Abstract T-cell acute lymphoblastic leukemia (T-ALL) accounts for ~15% of newly diagnosed acute lymphoblastic leukemia (ALL) cases and have been associated with poor prognosis. Patients with T-ALL are typically treated with risk-based multiagent chemotherapy regimens with or…",
       "sourceUrl": "https://reporter.nih.gov/project-details/11310680"
-    },
-    {
-      "applId": 11292808,
-      "projectNum": "2R44HL167349-03",
-      "projectTitle": "CRI-103 gene therapy as Investigational New Drug for Dilated Cardiomyopathy",
-      "fiscalYear": 2026,
-      "awardAmount": 1159408,
-      "awardNoticeDate": "2026-09-17",
-      "projectStartDate": "2023-09-14",
-      "projectEndDate": "2029-08-31",
-      "organization": {
-        "name": "CRI BIOTECH, INC",
-        "city": "LOS ALTOS",
-        "state": "CA",
-        "country": "UNITED STATES",
-        "uei": "D38ER7T7B8L8",
-        "ipf": "10039821",
-        "type": "Domestic For-Profits"
-      },
-      "matchedTerms": [
-        "biotechnology"
-      ],
-      "topicHints": [],
-      "projectSummaryExcerpt": "CRI Biotech, Inc. is a company founded by Dr. Michael Kapiloff at Stanford University which is developing the novel etiology-independent therapy CRI-103 targeting downstream regulatory pathways common to Dilated Cardiomyopathy (DCM) regardless of etiology. DCM is a significant…",
-      "sourceUrl": "https://reporter.nih.gov/project-details/11292808"
-    },
-    {
-      "applId": 11254697,
-      "projectNum": "2R44TR005335-02A1",
-      "projectTitle": "High-throughput kinetic system for small-molecule drug discovery",
-      "fiscalYear": 2026,
-      "awardAmount": 1401698,
-      "awardNoticeDate": "2026-09-17",
-      "projectStartDate": "2026-09-15",
-      "projectEndDate": "2028-08-31",
-      "organization": {
-        "name": "CAPIENDA BIOTECH, LLC",
-        "city": "San Diego",
-        "state": "CA",
-        "country": "UNITED STATES",
-        "uei": "EGF7MDLBABC6",
-        "ipf": "10049147",
-        "type": "Domestic For-Profits"
-      },
-      "matchedTerms": [
-        "biotechnology",
-        "drug discovery"
-      ],
-      "topicHints": [
-        "AI Drug Discovery",
-        "Precision Diagnostics"
-      ],
-      "projectSummaryExcerpt": "Abstract Evidence is accumulating for higher efficacy of small molecule drugs that have off-rates slower than the pharmacokinetic clearance rate. Despite the importance of kinetics, the standard approach is low throughput Biacore testing in de novo drug discovery/screening. But…",
-      "sourceUrl": "https://reporter.nih.gov/project-details/11254697"
     }
   ]
 }
