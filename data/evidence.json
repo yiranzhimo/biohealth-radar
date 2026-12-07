@@ -43126,6 +43126,52 @@
       "planExcerpts": []
     },
     {
+      "id": "evidence-company-candidate-ridgeline-therapeutics-official-6701336049be",
+      "signalId": null,
+      "companyIds": [
+        "candidate-ridgeline-therapeutics"
+      ],
+      "publishedAt": "2026-12-07",
+      "snapshotDate": "2026-12-07",
+      "title": "RePORT ⟩ RePORTER",
+      "eventType": "Official Source Snapshot",
+      "evidenceKind": "Official Company Source",
+      "sourceType": "Company",
+      "sourceName": "Ridgeline Therapeutics, Inc. — Official Website",
+      "sourceRole": "official",
+      "sourceUrl": "https://reporter.nih.gov/project-details/11405594",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Company Intelligence"
+      ],
+      "tags": [
+        "Official Source",
+        "Official Website"
+      ],
+      "fact": "The official page was captured with normalized-content hash 6701336049be81a05aaf8214813e3337b3d203ef4d679cb6f0c0cc2f9e20e25c.",
+      "report": "公司官方页面表述：RePORT ⟩ RePORTER",
+      "reportOriginal": "RePORT ⟩ RePORTER",
+      "reportCn": "RePORT ⟩ RePORTER",
+      "translation": {
+        "status": "translated",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "translatedAt": "2026-08-17T05:18:23+00:00",
+        "sourceTextHash": "6701336049be81a05aaf8214813e3337b3d203ef4d679cb6f0c0cc2f9e20e25c"
+      },
+      "inference": "",
+      "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
+      "contentHash": "6701336049be81a05aaf8214813e3337b3d203ef4d679cb6f0c0cc2f9e20e25c",
+      "changeType": "new",
+      "lastCheckStatus": "success",
+      "excerpts": [],
+      "businessExcerpts": [],
+      "productExcerpts": [],
+      "planExcerpts": []
+    },
+    {
       "id": "evidence-company-candidate-rise-therapeutics-official-6701336049be",
       "signalId": null,
       "companyIds": [
@@ -49922,15 +49968,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-crispr-therapeutics-official-0792c878cc6b",
+      "id": "evidence-company-crispr-therapeutics-official-5dbfa8dcbab7",
       "signalId": null,
       "companyIds": [
         "crispr-therapeutics"
       ],
-      "publishedAt": "2026-12-03",
-      "snapshotDate": "2026-12-03",
+      "publishedAt": "2026-12-07",
+      "snapshotDate": "2026-12-07",
       "title": "Home | CRISPR Therapeutics",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "CRISPR Therapeutics — Official Website",
@@ -49946,7 +49992,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 0792c878cc6b6eeb01e1cec355618f046bf62c08433d34bc30ccf5b80830f45b.",
+      "fact": "The official page was captured with normalized-content hash 5dbfa8dcbab7ab4bb5101c38921d5c74db53e5ba096f51d431dff1f7980a6f2c.",
       "report": "公司官方页面表述：我们正在推动一个涵盖下一代基因编辑、siRNA和细胞疗法的广泛平台",
       "reportOriginal": "We are advancing a broad platform spanning next-generation gene editing, siRNA, and cell therapy",
       "reportCn": "我们正在推动一个涵盖下一代基因编辑、siRNA和细胞疗法的广泛平台",
@@ -49959,8 +50005,8 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "0792c878cc6b6eeb01e1cec355618f046bf62c08433d34bc30ccf5b80830f45b",
-      "changeType": "unchanged",
+      "contentHash": "5dbfa8dcbab7ab4bb5101c38921d5c74db53e5ba096f51d431dff1f7980a6f2c",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "We are advancing a broad platform spanning next-generation gene editing, siRNA, and cell therapy",
@@ -52067,7 +52113,7 @@
       "publishedAt": "2026-12-06",
       "snapshotDate": "2026-12-06",
       "title": "Welcome to Oxford Nanopore Technologies",
-      "eventType": "Official Source Update",
+      "eventType": "Official Source Snapshot",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Oxford Nanopore Technologies — Official Website",
@@ -52097,7 +52143,7 @@
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "9b42b9aaa47e8d39ee96597bb4b890554171113dc92ec24f501a889e97c6fbae",
-      "changeType": "updated",
+      "changeType": "unchanged",
       "lastCheckStatus": "success",
       "excerpts": [
         "Oxford Nanopore Technologies products are RUO.",

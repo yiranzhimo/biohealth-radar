@@ -3,7 +3,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
   "asOfDate": "2026-12-07",
   "summary": {
     "profileCount": 624,
-    "evidenceCount": 1064,
+    "evidenceCount": 1065,
     "programCandidateCount": 0,
     "companyCandidateCount": 596,
     "companyMentionCount": 665,
@@ -37,8 +37,8 @@ window.BHR_COMPANY_INTELLIGENCE = {
   },
   "profileCoverage": {
     "profileCount": 624,
-    "companyReportedCount": 623,
-    "withEvidenceCount": 623,
+    "companyReportedCount": 624,
+    "withEvidenceCount": 624,
     "withProductClaimsCount": 517,
     "withFuturePlansCount": 3,
     "failedSourceCount": 53,
@@ -35850,7 +35850,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "We are advancing a broad platform spanning next-generation gene editing, siRNA, and cell therapy",
             "text": "我们正在推动一个涵盖下一代基因编辑、siRNA和细胞疗法的广泛平台",
-            "evidenceId": "evidence-company-crispr-therapeutics-official-0792c878cc6b",
+            "evidenceId": "evidence-company-crispr-therapeutics-official-5dbfa8dcbab7",
             "sourceUrl": "https://crisprtx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -35858,7 +35858,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "CASGEVY™ (exagamglogene autotemcel), a CRISPR/Cas9 gene-edited therapy arising out of our collaboration with Vertex Pharmaceuticals Incorporated, is approved in some countries for certain eligible patients with sickle cell disease or transfusion-dependent beta thalassemia.",
             "text": "CASGEVY™（exagamglogene autotemcel）是一种源于公司与 Vertex Pharmaceuticals Incorporated 合作的 CRISPR/Cas9 基因编辑疗法；该疗法已在部分国家获批，用于某些符合条件的镰状细胞病或输血依赖型 β 地中海贫血患者。",
-            "evidenceId": "evidence-company-crispr-therapeutics-official-0792c878cc6b",
+            "evidenceId": "evidence-company-crispr-therapeutics-official-5dbfa8dcbab7",
             "sourceUrl": "https://crisprtx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -35866,7 +35866,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "First approved gene-edited therapy for eligible patients with sickle cell disease (SCD) or transfusion-dependent beta thalassemia (TDT)",
             "text": "First approved gene-edited therapy for eligible patients with sickle cell disease (SCD) or transfusion-dependent beta thalassemia (TDT)",
-            "evidenceId": "evidence-company-crispr-therapeutics-official-0792c878cc6b",
+            "evidenceId": "evidence-company-crispr-therapeutics-official-5dbfa8dcbab7",
             "sourceUrl": "https://crisprtx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -35874,7 +35874,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Precise gene correction for rare diseases with our SyNTase™ editing platform",
             "text": "Precise gene correction for rare diseases with our SyNTase™ editing platform",
-            "evidenceId": "evidence-company-crispr-therapeutics-official-0792c878cc6b",
+            "evidenceId": "evidence-company-crispr-therapeutics-official-5dbfa8dcbab7",
             "sourceUrl": "https://crisprtx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -35882,7 +35882,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "CRISPR Therapeutics Corporate Presentation",
             "text": "CRISPR Therapeutics Corporate Presentation",
-            "evidenceId": "evidence-company-crispr-therapeutics-official-0792c878cc6b",
+            "evidenceId": "evidence-company-crispr-therapeutics-official-5dbfa8dcbab7",
             "sourceUrl": "https://crisprtx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -35898,7 +35898,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-crispr-therapeutics-official-0792c878cc6b",
+          "evidence-company-crispr-therapeutics-official-5dbfa8dcbab7",
           "evidence-company-crispr-therapeutics-investor_relations-aa53cee949d8",
           "evidence-sec-0001674416-000119312526443665",
           "evidence-sec-0001674416-000119312526443644",
@@ -35910,14 +35910,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "reportedPlans": [],
         "observedMoves": [
           {
-            "id": "event-evidence-company-crispr-therapeutics-official-0792c878cc6b",
-            "date": "2026-12-03",
+            "id": "event-evidence-company-crispr-therapeutics-official-5dbfa8dcbab7",
+            "date": "2026-12-07",
             "title": "Home | CRISPR Therapeutics",
-            "eventType": "Official Source Snapshot",
+            "eventType": "Official Source Update",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
-            "evidenceId": "evidence-company-crispr-therapeutics-official-0792c878cc6b",
+            "evidenceId": "evidence-company-crispr-therapeutics-official-5dbfa8dcbab7",
             "sourceUrl": "https://crisprtx.com/"
           },
           {
@@ -35978,7 +35978,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "Company": 3,
           "Filing": 3
         },
-        "lastEvidenceDate": "2026-12-03",
+        "lastEvidenceDate": "2026-12-07",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -35988,14 +35988,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
       },
       "recentEvents": [
         {
-          "id": "event-evidence-company-crispr-therapeutics-official-0792c878cc6b",
-          "date": "2026-12-03",
+          "id": "event-evidence-company-crispr-therapeutics-official-5dbfa8dcbab7",
+          "date": "2026-12-07",
           "title": "Home | CRISPR Therapeutics",
-          "eventType": "Official Source Snapshot",
+          "eventType": "Official Source Update",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-company-crispr-therapeutics-official-0792c878cc6b",
+          "evidenceId": "evidence-company-crispr-therapeutics-official-5dbfa8dcbab7",
           "sourceUrl": "https://crisprtx.com/"
         },
         {
@@ -61281,7 +61281,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
             "id": "event-evidence-company-oxford-nanopore-official-9b42b9aaa47e",
             "date": "2026-12-06",
             "title": "Welcome to Oxford Nanopore Technologies",
-            "eventType": "Official Source Update",
+            "eventType": "Official Source Snapshot",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
@@ -61323,7 +61323,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "id": "event-evidence-company-oxford-nanopore-official-9b42b9aaa47e",
           "date": "2026-12-06",
           "title": "Welcome to Oxford Nanopore Technologies",
-          "eventType": "Official Source Update",
+          "eventType": "Official Source Snapshot",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
@@ -65537,7 +65537,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
       "companyId": "candidate-ridgeline-therapeutics",
       "name": "Ridgeline Therapeutics, Inc.",
       "asOfDate": "2026-12-07",
-      "profileStatus": "seed_only",
+      "profileStatus": "partial",
       "identity": {
         "ownership": null,
         "ticker": null,
@@ -65569,40 +65569,64 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "watchTier": "Discovery"
       },
       "currentBusiness": {
-        "status": "provisional",
-        "summaryType": "Unknown",
-        "summary": "NIH RePORTER biotech 相关营利机构记录，Cell Therapy, gene therapy；当前记录的技术或产品模态包括 Unknown。这只能说明进入雷达的来源依据，不能替代主营业务核验。",
-        "summaryOriginal": null,
-        "translationStatus": "not_applicable",
+        "status": "company_reported",
+        "summaryType": "Report",
+        "summary": "公司官方页面表述：RePORT ⟩ RePORTER",
+        "summaryOriginal": "RePORT ⟩ RePORTER",
+        "translationStatus": "translated",
         "businessModel": [],
         "commercialProducts": [],
         "programCandidateIds": [],
-        "evidenceIds": []
+        "evidenceIds": [
+          "evidence-company-candidate-ridgeline-therapeutics-official-6701336049be"
+        ]
       },
       "futureDirection": {
         "reportedPlans": [],
-        "observedMoves": [],
+        "observedMoves": [
+          {
+            "id": "event-evidence-company-candidate-ridgeline-therapeutics-official-6701336049be",
+            "date": "2026-12-07",
+            "title": "RePORT ⟩ RePORTER",
+            "eventType": "Official Source Snapshot",
+            "sourceType": "Company",
+            "evidenceLevel": "Medium",
+            "needsReview": true,
+            "evidenceId": "evidence-company-candidate-ridgeline-therapeutics-official-6701336049be",
+            "sourceUrl": "https://reporter.nih.gov/project-details/11405594"
+          }
+        ],
         "inferences": [],
         "unknowns": [
-          "已记录NIH RePORTER biotech 相关营利机构记录链接，但尚未抓取官网、年报或公司披露正文。",
           "尚未建立经过验证的结构化产品或管线记录。",
-          "尚未从官网形成有出处的公司自述型主营业务摘要。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
       "coverage": {
-        "evidenceCount": 0,
-        "evidenceBySourceType": {},
-        "lastEvidenceDate": null,
+        "evidenceCount": 1,
+        "evidenceBySourceType": {
+          "Company": 1
+        },
+        "lastEvidenceDate": "2026-12-07",
         "programCandidateCount": 0,
         "gaps": [
-          "已记录NIH RePORTER biotech 相关营利机构记录链接，但尚未抓取官网、年报或公司披露正文。",
           "尚未建立经过验证的结构化产品或管线记录。",
-          "尚未从官网形成有出处的公司自述型主营业务摘要。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
-      "recentEvents": []
+      "recentEvents": [
+        {
+          "id": "event-evidence-company-candidate-ridgeline-therapeutics-official-6701336049be",
+          "date": "2026-12-07",
+          "title": "RePORT ⟩ RePORTER",
+          "eventType": "Official Source Snapshot",
+          "sourceType": "Company",
+          "evidenceLevel": "Medium",
+          "needsReview": true,
+          "evidenceId": "evidence-company-candidate-ridgeline-therapeutics-official-6701336049be",
+          "sourceUrl": "https://reporter.nih.gov/project-details/11405594"
+        }
+      ]
     },
     {
       "companyId": "candidate-rock-immune",
