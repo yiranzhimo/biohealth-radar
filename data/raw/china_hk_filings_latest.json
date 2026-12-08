@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "capturedAt": "2026-12-07T13:36:17.371741+00:00",
+  "capturedAt": "2026-12-08T14:32:30.693303+00:00",
   "source": "HKEXnews/CNINFO",
   "records": [
     {
@@ -942,13 +942,6 @@
       "status": "portal_reachable_no_report_links"
     },
     {
-      "companyId": "candidate-37878f99d02b",
-      "companyName": "百利天恒",
-      "source": "CNINFO",
-      "portalUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=688506",
-      "status": "portal_reachable_no_report_links"
-    },
-    {
       "companyId": "candidate-8f5ffb670e2a",
       "companyName": "百奥泰",
       "source": "CNINFO",
@@ -988,6 +981,13 @@
       "companyName": "禾元生物",
       "source": "CNINFO",
       "portalUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=688765",
+      "status": "portal_reachable_no_report_links"
+    },
+    {
+      "companyId": "candidate-06f3336fa2e3",
+      "companyName": "美迪西",
+      "source": "CNINFO",
+      "portalUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=688202",
       "status": "portal_reachable_no_report_links"
     },
     {
@@ -1063,10 +1063,10 @@
   ],
   "failures": [
     {
-      "companyId": "candidate-06f3336fa2e3",
-      "companyName": "美迪西",
+      "companyId": "candidate-37878f99d02b",
+      "companyName": "百利天恒",
       "source": "CNINFO",
-      "portalUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=688202",
+      "portalUrl": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=688506",
       "status": "failed",
       "error": "TimeoutError"
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "capturedAt": "2026-12-07T13:31:17+00:00",
+  "capturedAt": "2026-12-08T14:29:38+00:00",
   "source": {
     "name": "NIH RePORTER",
     "type": "Government Funding",
@@ -1430,6 +1430,34 @@
       "sourceUrl": "https://reporter.nih.gov/project-details/11321353"
     },
     {
+      "applId": 11316725,
+      "projectNum": "1R43HL184749-01",
+      "projectTitle": "A Non-invasive Wearable Device for Monitoring and Predicting the Development of Venous Clots",
+      "fiscalYear": 2026,
+      "awardAmount": 390966,
+      "awardNoticeDate": "2026-09-17",
+      "projectStartDate": "2026-09-20",
+      "projectEndDate": "2027-09-19",
+      "organization": {
+        "name": "POPCHECK TECHNOLOGIES INC",
+        "city": "MEMPHIS",
+        "state": "TN",
+        "country": "UNITED STATES",
+        "uei": "HLJJEHKB9WM8",
+        "ipf": "10081399",
+        "type": "Domestic For-Profits"
+      },
+      "matchedTerms": [
+        "cell therapy"
+      ],
+      "topicHints": [
+        "Precision Diagnostics",
+        "AI Drug Discovery"
+      ],
+      "projectSummaryExcerpt": "PROJECT SUMMARY Venous thromboembolism (VTE), comprising deep vein thrombosis (DVT) and pulmonary embolism (PE), affects over 1 million Americans annually and is a leading cause of preventable hospital deaths. Postoperative patients account for approximately 20% of DVT cases…",
+      "sourceUrl": "https://reporter.nih.gov/project-details/11316725"
+    },
+    {
       "applId": 11316421,
       "projectNum": "1R43AG099614-01",
       "projectTitle": "SMART-HRT: Smartwatch-Based Monitoring and Real-Time Tracking for Optimizing Hormone Replacement Therapy Efficacy in Menopause.",
@@ -1515,31 +1543,6 @@
       ],
       "projectSummaryExcerpt": "Abstract Alzheimer’s Disease (AD) is the most common form of late-onset dementia, affecting 7 million Americans, with prevalence expected to double by 2050. AD is associated with accumulation of misfolded protein aggregates including β-amyloid and tau, with apolipoprotein E and…",
       "sourceUrl": "https://reporter.nih.gov/project-details/11315143"
-    },
-    {
-      "applId": 11314326,
-      "projectNum": "1R42CA310337-01",
-      "projectTitle": "Dual Acting Bone Defenders for Inhibiting Cancer Mediated Bone Destruction",
-      "fiscalYear": 2026,
-      "awardAmount": 400000,
-      "awardNoticeDate": "2026-09-17",
-      "projectStartDate": "2026-09-18",
-      "projectEndDate": "2027-08-31",
-      "organization": {
-        "name": "BONESTRONG THERAPEUTICS INC.",
-        "city": "PORTLAND",
-        "state": "OR",
-        "country": "UNITED STATES",
-        "uei": "XUNHXKKMFJ63",
-        "ipf": "10091062",
-        "type": "Domestic For-Profits"
-      },
-      "matchedTerms": [
-        "cell therapy"
-      ],
-      "topicHints": [],
-      "projectSummaryExcerpt": "BoneStrong Therapeutics Inc. seeks to develop a first-in-class therapeutic that inhibits bone destruction caused by cancer. Cancer-mediated bone destruction is a common, longstanding, unmet need costing the US economy $5.3B/year. Current therapy has limited efficacy and…",
-      "sourceUrl": "https://reporter.nih.gov/project-details/11314326"
     },
     {
       "applId": 11314303,
