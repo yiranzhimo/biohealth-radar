@@ -4,219 +4,15 @@
   "asOfDate": "2026-12-08",
   "mentions": [
     {
-      "id": "mention-clinicaltrials-16d82c92d2e95455",
-      "observedName": "Bioray Laboratories",
-      "normalizedName": "bioray laboratories",
+      "id": "mention-clinicaltrials-367d1d6264e4452e",
+      "observedName": "Interleukin Genetics, Inc.",
+      "normalizedName": "interleukin genetics",
       "sourceType": "ClinicalTrials",
       "sourceName": "ClinicalTrials.gov",
       "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT06287086",
-      "sourceDate": "2024-06-03",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06287086",
-      "knownCompanyIds": [],
-      "identifiers": {},
-      "biotechHints": [
-        "Cell Therapy",
-        "Clinical Trials",
-        "Gene Therapy",
-        "Genetic Medicine",
-        "Oncology",
-        "临床试验",
-        "基因治疗",
-        "基因编辑",
-        "细胞治疗",
-        "肿瘤"
-      ],
-      "activitySignals": [
-        "trial_intervention"
-      ],
-      "contextTitle": "Clinical Study on the Safety and Efficacy of BRL-101 in the Treatment of Sickle Cell Disease"
-    },
-    {
-      "id": "mention-clinicaltrials-233be21de5f76618",
-      "observedName": "Astellas Pharma Inc",
-      "normalizedName": "astellas pharma",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "collaborator",
-      "sourceRecordId": "NCT05885009",
-      "sourceDate": "2025-08-06",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05885009",
-      "knownCompanyIds": [],
-      "identifiers": {},
-      "biotechHints": [
-        "Clinical Trials",
-        "Diagnostics",
-        "Oncology",
-        "Precision Medicine",
-        "Precision Oncology",
-        "Recruiting",
-        "临床试验",
-        "精准医疗",
-        "肿瘤",
-        "诊断"
-      ],
-      "activitySignals": [
-        "active_trial",
-        "trial_intervention"
-      ],
-      "contextTitle": "Feasibility and Impact of Liquid Biopsy Genomic Profiling on Treatment Patients With Metastatic Prostate Cancer in Spain (SOLTI-2102)"
-    },
-    {
-      "id": "mention-clinicaltrials-3b71cd8ef08b75b5",
-      "observedName": "Singula Health, Inc.",
-      "normalizedName": "singula health",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT07834684",
-      "sourceDate": "2026-09-22",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07834684",
-      "knownCompanyIds": [],
-      "identifiers": {},
-      "biotechHints": [
-        "Clinical Trials",
-        "Healthcare AI",
-        "Medical AI",
-        "Recruiting",
-        "临床决策支持",
-        "临床试验",
-        "医疗 AI"
-      ],
-      "activitySignals": [
-        "active_trial"
-      ],
-      "contextTitle": "Singula Phase 0.1 Primary Care Pilot"
-    },
-    {
-      "id": "mention-clinicaltrials-4cada4a187724443",
-      "observedName": "Guardant Health, Inc.",
-      "normalizedName": "guardant health",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "collaborator",
-      "sourceRecordId": "NCT03774758",
-      "sourceDate": "2026-10-14",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT03774758",
-      "knownCompanyIds": [
-        "guardant-health"
-      ],
-      "identifiers": {},
-      "biotechHints": [
-        "Biomarkers",
-        "Clinical Trials",
-        "Diagnostics",
-        "Longevity",
-        "Oncology",
-        "Precision Medicine",
-        "Precision Oncology",
-        "Recruiting",
-        "biomarker",
-        "临床试验",
-        "精准医疗",
-        "肿瘤",
-        "衰老",
-        "诊断"
-      ],
-      "activitySignals": [
-        "active_trial",
-        "trial_intervention"
-      ],
-      "contextTitle": "Biomarkers for Risk Stratification in Lung Cancer"
-    },
-    {
-      "id": "mention-clinicaltrials-72c59d9b70777d52",
-      "observedName": "Guardant Health, Inc.",
-      "normalizedName": "guardant health",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "collaborator",
-      "sourceRecordId": "NCT05885009",
-      "sourceDate": "2025-08-06",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05885009",
-      "knownCompanyIds": [
-        "guardant-health"
-      ],
-      "identifiers": {},
-      "biotechHints": [
-        "Clinical Trials",
-        "Diagnostics",
-        "Oncology",
-        "Precision Medicine",
-        "Precision Oncology",
-        "Recruiting",
-        "临床试验",
-        "精准医疗",
-        "肿瘤",
-        "诊断"
-      ],
-      "activitySignals": [
-        "active_trial",
-        "trial_intervention"
-      ],
-      "contextTitle": "Feasibility and Impact of Liquid Biopsy Genomic Profiling on Treatment Patients With Metastatic Prostate Cancer in Spain (SOLTI-2102)"
-    },
-    {
-      "id": "mention-clinicaltrials-75b9730e0cd9447f",
-      "observedName": "Columbia Care Inc.",
-      "normalizedName": "columbia care",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT04083261",
-      "sourceDate": "2020-07-10",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04083261",
-      "knownCompanyIds": [],
-      "identifiers": {},
-      "biotechHints": [
-        "Clinical Trials",
-        "临床试验"
-      ],
-      "activitySignals": [
-        "trial_intervention"
-      ],
-      "contextTitle": "Pharmacogenetic Variation: Factors That May Affect the Efficacy and Safety of Medical Marijuana"
-    },
-    {
-      "id": "mention-clinicaltrials-c4de15a6d3350685",
-      "observedName": "Merck Sharp & Dohme LLC",
-      "normalizedName": "merck sharp and dohme",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "collaborator",
-      "sourceRecordId": "NCT05885009",
-      "sourceDate": "2025-08-06",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05885009",
-      "knownCompanyIds": [],
-      "identifiers": {},
-      "biotechHints": [
-        "Clinical Trials",
-        "Diagnostics",
-        "Oncology",
-        "Precision Medicine",
-        "Precision Oncology",
-        "Recruiting",
-        "临床试验",
-        "精准医疗",
-        "肿瘤",
-        "诊断"
-      ],
-      "activitySignals": [
-        "active_trial",
-        "trial_intervention"
-      ],
-      "contextTitle": "Feasibility and Impact of Liquid Biopsy Genomic Profiling on Treatment Patients With Metastatic Prostate Cancer in Spain (SOLTI-2102)"
-    },
-    {
-      "id": "mention-clinicaltrials-c5c12c65790f6692",
-      "observedName": "G3 Pharmaceuticals",
-      "normalizedName": "g3 pharmaceuticals",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "collaborator",
-      "sourceRecordId": "NCT06398821",
-      "sourceDate": "2024-08-09",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06398821",
+      "sourceRecordId": "NCT00884936",
+      "sourceDate": "2015-03-31",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT00884936",
       "knownCompanyIds": [],
       "identifiers": {},
       "biotechHints": [
@@ -227,11 +23,86 @@
         "临床试验",
         "衰老"
       ],
+      "activitySignals": [],
+      "contextTitle": "Identification of Gene Biomarkers in Aging Skin"
+    },
+    {
+      "id": "mention-clinicaltrials-994af98ca4b8554f",
+      "observedName": "Shandong New Time Pharmaceutical Co., LTD",
+      "normalizedName": "shandong new time pharmaceutical",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT05178836",
+      "sourceDate": "2022-01-05",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05178836",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "Oncology",
+        "Precision Oncology",
+        "临床试验",
+        "肿瘤"
+      ],
       "activitySignals": [
         "phased_trial",
         "trial_intervention"
       ],
-      "contextTitle": "G3P-01 in Volunteers With Elevated Galectin-3"
+      "contextTitle": "A Phase II Study to Evaluate the Efficacy and Safety of F520 Combined With F007 in Patients With RR DLBCL"
+    },
+    {
+      "id": "mention-clinicaltrials-a9ea22d13ae53366",
+      "observedName": "Rexahn Pharmaceuticals, Inc.",
+      "normalizedName": "rexahn pharmaceuticals",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT02089334",
+      "sourceDate": "2020-06-30",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02089334",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "Oncology",
+        "Precision Oncology",
+        "临床试验",
+        "肿瘤"
+      ],
+      "activitySignals": [
+        "phased_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "Dose-Finding, Safety and Efficacy Study of RX-0201 Plus Everolimus in Metastatic Renal Cell Cancer"
+    },
+    {
+      "id": "mention-clinicaltrials-b3d1213345424941",
+      "observedName": "Innopeutics Corporation",
+      "normalizedName": "innopeutics",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT07371338",
+      "sourceDate": "2026-11-05",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07371338",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "Gene Therapy",
+        "Genetic Medicine",
+        "Recruiting",
+        "临床试验",
+        "基因治疗",
+        "基因编辑"
+      ],
+      "activitySignals": [
+        "active_trial",
+        "phased_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "Phase 1 Clinical Trial to Evaluate the Safety, Efficacy, and Pharmacokinetics of IPS101A in Parkinson's Disease Patients"
     },
     {
       "id": "mention-csi-08169a02bbcfe599",

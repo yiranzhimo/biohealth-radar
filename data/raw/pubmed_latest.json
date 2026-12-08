@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-08T02:13:09.317670+00:00",
+  "capturedAt": "2026-12-08T18:40:27.800594+00:00",
   "source": "PubMed",
   "queries": [
     "(\"organoid\"[Title/Abstract] OR \"organoids\"[Title/Abstract] OR \"assembloid\"[Title/Abstract] OR \"organ-on-a-chip\"[Title/Abstract])",
@@ -14,155 +14,152 @@
     "end": "2026-12-08"
   },
   "pmids": [
-    "43147652",
-    "43147004",
-    "43146642",
-    "43146328",
-    "43145599",
-    "43145418",
+    "43152607",
+    "43152377",
+    "43151518",
+    "43151180",
+    "43151174",
+    "43150998",
     "43146796",
     "43137590",
     "43136895",
     "43123298",
     "43122122",
     "43115049",
+    "43149754",
+    "43149525",
     "43145113",
     "43135301",
     "43134394",
     "43133536",
-    "43133448",
-    "43132515",
+    "43149283",
+    "43148560",
     "43147103",
     "43147084",
     "43146213",
-    "43146141",
-    "43145919",
-    "43145810"
+    "43146141"
   ],
   "records": [
     {
-      "pmid": "43147652",
-      "title": "Guidelines for Rigor and Reproducibility in Human Placental Research: From Tissue Collection to Emerging Technologies.",
-      "abstract": "The human placenta is a transient yet highly complex organ essential for fetal development and maternal adaptation to pregnancy. Despite rapid advances in placental biology over the past decade, variability in tissue collection, processing, storage, and clinical data capture continues to limit reproducibility, cross-study comparisons, and collaborative potential. Concurrently, emerging technologies including human trophoblast stem cells, organoids, single-cell, spatial 'omics, advanced imaging, and microphysiological systems have transformed the field, creating an urgent need to update best practice recommendations established more than a decade ago. These guidelines bring together a diverse, interdisciplinary group of experts to synthesize current knowledge and establish consensus-driven recommendations for placental research. We outline best practices for placental and matched biospecimen collection, biobanking, clinical data integration, and model selection, while highlighting opportunities enabled by emerging experimental platforms. By promoting standardized, collaborative approaches and maximizing the use of this information-rich tissue, this work aims to accelerate discovery and enhance rigor and translational impact in placental research.",
-      "journal": "American journal of physiology. Cell physiology",
+      "pmid": "43152607",
+      "title": "Akkermansia muciniphila modulates age-associated T-cell homeostasis through taurine-associated metabolic and trafficking pathways.",
+      "abstract": "Age-associated immune remodeling involves progressive disruption of T-cell homeostasis, yet the role of Akkermansia muciniphila (A. muciniphila) in this process remains unclear. Here, we investigated its potential contribution by integrating 16 Asian human metagenomic cohorts (2,230 individuals), lifespan-scale quantitative metagenomics in mice, microbial interventions, single-cell RNA sequencing, multi-omics analyzes, hepatic organoids, and functional experiments. Cross-species analyzes revealed age-associated patterns of A. muciniphila abundance, with relatively higher levels in selected older populations. Exploratory single-cell analysis of pooled samples suggested alterations in naïve CD4⁺ T cells and KLF2-S1PR1-associated transcriptional programs. Independent flow cytometry further demonstrated higher circulating naïve CD4⁺ T-cell proportions following A. muciniphila administration in aging mice. Metabolomic analyzes identified increased circulating taurine following A. muciniphila administration. Its extracellular vesicles (EVs) were associated with N-acetylcysteine (NAC), while NAC treatment increased CDO1 protein abundance and intracellular taurine levels in hepatic organoids, suggesting a potential link between EV-associated metabolites and host taurine regulation. In Jurkat cells, taurine reduced FOXO1 acetylation, promoted nuclear FOXO1 accumulation, and enhanced KLF2-S1PR1-associated signaling. Taurine also enhanced S1P-directed migration, which was attenuated by KLF2 knockdown or SIRT1/FOXO1 inhibition. Primary naïve CD4⁺ T cells from aged mice further supported taurine-associated changes in FOXO1 nuclear localization and KLF2-S1PR1 signaling. Importantly, β-alanine treatment in aged mice reduced circulating taurine and attenuated the increases in naïve CD4⁺ T-cell proportions associated with A. muciniphila and EV administration. Together, these findings support a potential microbiota-metabolite-immune regulatory relationship linking A. muciniphila-associated taurine remodeling to FOXO1-KLF2-S1PR1-associated signaling and circulating naïve CD4⁺ T-cell homeostasis during aging.",
+      "journal": "Gut microbes",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "School of Life Sciences, Beijing University of Chinese Medicine, Beijing, China.",
+        "Academy of Military Medical Sciences, Beijing, China.",
+        "Department of Traditional Chinese Medicine, Qinghai University, Xining, China.",
+        "Tianjin Key Laboratory of Translational Research of TCM Prescription and Syndrome, First Teaching Hospital of Tianjin University of Traditional Chinese Medicine, Tianjin, China.",
+        "School of Public Health, China Medical University, Shenyang, China.",
+        "Gynecology Department of Traditional Chinese Medicine, The First Affiliated Hospital of Naval Medical University, Shanghai, China.",
+        "Xinjiang Key Laboratory of High-Altitude Diseases and Characteristic Preparations, Urumqi, China.",
+        "State Key Laboratory of Kidney Diseases, Chinese PLA General Hospital, Beijing, China."
+      ],
+      "doi": "10.1080/19490976.2026.2773899",
+      "date": "2026-12-08",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152607/"
+    },
+    {
+      "pmid": "43152377",
+      "title": "JAK1 signaling-dependent regulation of BATF+CSF2+CD8+ T cells is a therapeutic target to attenuate intestinal GvHD.",
+      "abstract": "Intestinal graft-versus-host disease (GvHD) is a dreaded complication in patients undergoing allogeneic hematopoietic stem cell transplantation (allo-HSCT). Previously, murine donor-derived colony-stimulating factor 2+ (CSF2+) basic leucine zipper transcription factor ATF-like-dependent (BATF-dependent) Th cells were described to mediate GvHD-induced colitis, but detailed knowledge on prevalence, developmental cues, and functionality of human counterparts remains sparse. Here, we identified intestinal CSF2+CD8+ T cells to be characteristically upregulated in severe gut GvHD. Functional studies in murine allo-HSCT confirmed GvHD-promoting functions of CSF2-expressing CD8+ T cells. Mechanistically, IL-7 promoted the de novo differentiation of allogeneic CSF2+IFN-γ+CD8+ T cells in a BATF-dependent manner ex vivo and intestinal BATF+CD8+ T cells were highly prevalent in high-grade intestinal GvHD in situ. Targeted janus kinase (JAK) inhibition by the JAK1/JAK2-inhibitor ruxolitinib abrogated naive CD8+ T cell differentiation into CSF2+IFN-γ+CD8+ donor T cell subsets. Specifically, selective JAK1 signaling blockade via upadacitinib was sufficient to recapitulate the ruxolitinib-mediated effects. Importantly, studies employing allo-T cell/organoid cocultures unraveled that JAK1 inhibition prevents the intestinal stem cell niche from allogeneic CD8+ T cell-mediated cell death induction. Collectively, IL-7-driven, BATF-dependent CSF2+CD8+ donor T cells are a hallmark of intestinal GvHD. JAK1 inhibition interferes with their formation and T effector cell-mediated destruction of the gut barrier and may hence represent a novel therapeutic option to limit intestinal GvHD.",
+      "journal": "JCI insight",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Department of Medicine 1, Kussmaul Campus for Medical Research, Universitätsklinikum Erlangen, University of Erlangen-Nuremberg, Erlangen, Germany.",
+        "Deutsches Zentrum Immuntherapie (DZI), and.",
+        "Department of Internal Medicine 5, Hematology and Oncology, Universitätsklinikum Erlangen, Erlangen, Germany.",
+        "Bavarian Cancer Research Center (BZKF), Erlangen, Germany.",
+        "Department of Nephropathology, Institute of Pathology, Friedrich-Alexander-Universität Erlangen-Nuremberg (FAU) and Universitätsklinikum, Erlangen, Germany.",
+        "Department of Hematology, Oncology, and Cell Therapy Otto-von-Guericke University, Magdeburg, Germany.",
+        "Division of Immunology, Leibniz Institute for Immunotherapy, Regensburg, Germany.",
+        "Institute for Pathology, University of Regensburg, Regensburg, Germany.",
+        "Department of Internal Medicine 3, University Hospital of Regensburg, Regensburg, Germany."
+      ],
+      "doi": "10.1172/jci.insight.196477",
+      "date": "2026-12-08",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152377/"
+    },
+    {
+      "pmid": "43151518",
+      "title": "Harnessing CRISPR-Cas9 for oncology: from gene editing to clinical potential.",
+      "abstract": "CRISPR-based technologies have become central to functional cancer genomics, tumor modeling, and immune-cell engineering, yet delivery, tumor heterogeneity, and safety still constrain their therapeutic impact. We integrate seven connected themes: advanced CRISPR platforms; biological and translational delivery barriers; viral, nonviral and responsive delivery systems; CRISPR-generated tumor models; functional screening; immunotherapy and clinical development; and realistic future applications. we aimed in our review to use a decision-oriented framework linking the biological question to the editor, cargo, delivery route, model, and validation standard. Base and prime editors reduce dependence on double-strand breaks but introduce editing window, bystander, and payload constraints. CRISPRi/a, epigenome editing and Cas13 provide reversible or non-mutational control, whereas CRISPR-associated transposases offer large cargo insertion but remain preclinical. For in vivo oncology, the dominant bottleneck is not nuclease activity but adequate, cell-specific cytosolic delivery across vascular, stromal, and endosomal barriers. Transient lipid nanoparticle or ribonucleoprotein systems currently offer the most favorable safety-persistence balance, although extrahepatic targeting and tumor penetration remain unresolved. CRISPR models and screens provide causal resolution unavailable from sequencing alone, but require physiological microenvironments and prospective clinical validation. In immunotherapy, multiplex editing enables more uniform, exhaustion-resistant, and potentially allogeneic products, while increasing genomic and manufacturing complexity. Over the next five to ten years, focused functional precision oncology, improved ex vivo immune-cell products and tissue-targeted transient editing are more realistic than autonomous systemic tumor editing. Progress will depend on integrated delivery engineering, orthogonal genomic safety testing, standardized manufacturing and outcome-linked validation.",
+      "journal": "Frontiers in oncology",
       "publicationTypes": [
         "Journal Article",
         "Review"
       ],
       "affiliations": [
-        "Fetal Health Center, Children's Mercy, Kansas City, MO 64108, USA.",
-        "Department of Pediatrics & Interdisciplinary Stem Cell Institute, University of Miami Miller School of Medicine, FL 33182, USA.",
-        "Department of Obstetrics & Gynecology, Department of Immunology, Mayo Clinic, Rochester, MN 55905, USA.",
-        "Olson Center for Women's Health, Department of Obstetrics and Gynecology, University of Nebraska Medical Center, Omaha, NE, 68198, USA.",
-        "Woman, Mother + Baby Research Institute, Tufts Medicine, Boston, MA, 02111, USA.",
-        "Department of Obstetrics & Gynecology, University of Iowa Health Care, Iowa City, IA 52242, USA.",
-        "Department of Pharmacology & Toxicology, Department of Emergency Medicine, University of Mississippi Medical Center, Jackson, MS 39110, USA.",
-        "Department of Physiology, Department of Obstetrics and Gynecology, Medical College of Georgia at Augusta University, Augusta, GA, 30912 USA.",
-        "Division of Maternal-Fetal Medicine & Center for Reproductive Sciences, Department of Obstetrics, Gynecology & Reproductive Sciences, University of California, San Francisco, San Francisco, CA 94143, USA.",
-        "Department of Obstetrics, Gynaecology and Reproductive Sciences, Faculty of Medical and Health Sciences, University of Auckland, Auckland, New Zealand 1023.",
-        "Department of Chemical and Biological Engineering, University of New Mexico, Albuquerque, NM, 87106, USA.",
-        "Department of Obstetrics, Gynecology and Reproductive Sciences, Yale School of Medicine, New Haven, CT 06510, USA.",
-        "Department of Surgery/Hypertension and Vascular Research Center, Wake Forest University School of Medicine, Winston-Salem, NC, 27101, USA.",
-        "Lawrence D. Longo, M.D, Center for Perinatal Biology, Departments of Basic Sciences and Gynecology and Obstetrics, Loma Linda University, Loma Linda, CA 92350, USA."
+        "Department of Basic Medical Sciences, College of Medicine, Taibah University, Madinah, Saudi Arabia.",
+        "Internal Medicine Department, Prince Mohammed Bin Abdulaziz Hospital, Madinah, Saudi Arabia.",
+        "Department of Surgery, Faculty of Medicine, King Abdulaziz University, Jeddah, Saudi Arabia.",
+        "College of Medicine, Taibah University, Madinah, Saudi Arabia.",
+        "Internal Medicine Department, King Faisal Specialist Hospital, Madinah, Saudi Arabia."
       ],
-      "doi": "10.1152/ajpcell.90022.2026",
-      "date": "2026-12-07",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43147652/"
+      "doi": "10.3389/fonc.2026.1905881",
+      "date": "2026-11-23",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43151518/"
     },
     {
-      "pmid": "43147004",
-      "title": "Zika virus disrupts lipid droplet-mitochondrial metabolism and impairs cardiomyocyte contractile function.",
-      "abstract": "Zika virus (ZIKV) is best known for causing congenital neurodevelopmental abnormalities, but severe and fatal outcomes in neonatal infection suggest that non-neural organs may also contribute to disease severity. Our previous studies showed that ZIKV infection causes cardiac dysfunction and high mortality in neonatal mice. Here, we investigated the mechanisms by which ZIKV impairs cardiomyocyte metabolism and function using human AC16 cardiomyocytes, mouse HL-1 cardiomyocytes, and human cardiac organoids (hCOs). ZIKV infection caused progressive lipid droplet (LD) depletion in cardiomyocytes and hCOs. Subcellular fractionation and fatty acid (FA) assays showed increased FA accumulation in mitochondrial fractions during infection. Seahorse metabolic flux analysis revealed increased oxygen consumption and extracellular acidification rates in infected AC16 and HL-1 cells, indicating enhanced mitochondrial respiration and glycolytic activity. Inhibition of ATGL-mediated lipolysis, lysosomal lipid hydrolysis, or CPT1-dependent mitochondrial FA transport reduced mitochondrial FA accumulation and attenuated ZIKV-induced bioenergetic activation. Functionally, ZIKV infection disrupted calcium signaling and spontaneous contraction in HL-1 cells. In hCOs, both PRVABC59 and MR766 productively replicated, depleted LDs, induced cytopathic changes, and progressively impaired spontaneous beating. Oleic acid supplementation partially restored LD signal and attenuated ZIKV-induced contractile dysfunction. ZIKV infection also increased cardiac troponin T, cardiac troponin I, and caspase-1 levels while reducing connexin 43 expression. Together, these findings identify LD-mitochondrial metabolic remodeling as a mechanism of ZIKV-induced cardiomyocyte dysfunction and suggest that preserving lipid homeostasis may mitigate virus-associated cardiac injury. Zika virus (ZIKV) is best known for causing congenital neurodevelopmental disorders, yet its effects on the heart remain poorly understood. Emerging clinical and experimental evidence suggests that cardiac dysfunction may contribute to severe disease and mortality, but the underlying mechanisms have not been clearly defined. Our study identifies lipid metabolic reprogramming as a previously underappreciated driver of ZIKV-induced cardiac injury. Using complementary two-dimensional cardiomyocyte cultures and three-dimensional human cardiac organoids, we show that ZIKV infection depletes lipid droplets, redistributes fatty acids to mitochondria, and induces bioenergetic imbalance and inefficient oxidative metabolism. These metabolic changes are accompanied by impaired calcium signaling and reduced contractile activity, linking organelle-level disruption to functional cardiac decline. By revealing how ZIKV perturbs lipid homeostasis and mitochondrial energetics to compromise cardiomyocyte function, this work broadens the understanding of ZIKV pathogenesis beyond the nervous system and highlights host metabolic pathways as potential targets for therapeutic intervention in virus-associated cardiac disease.",
-      "journal": "Journal of virology",
+      "pmid": "43151180",
+      "title": "Human umbilical cord platelet-rich plasma modulates endometrial epithelial cell plasticity: implications for regenerative therapies.",
+      "abstract": "Human umbilical cord platelet-rich plasma (hUC-PRP) has emerged as a promising regenerative therapy for endometrial disorders due to a high content of growth factors and bioactive molecules; however, the cellular mechanisms underlying the regenerative effects of hUC-PRP on the human endometrium remain poorly understood. This study investigated the molecular effects of hUC-PRP on human endometrial organoids (hEOs), with a particular emphasis on the epithelial-to-mesenchymal transition (EMT) and the modulatory role of progesterone. hEOs derived from healthy donors were cultured under conditions that maintained an undifferentiated state before being treated with progesterone/15% hUC-PRP. hUC-PRP samples were characterized by SomaScan proteomics. Cell viability, immunocytochemistry, EMT-related gene expression, and RT-qPCR analyses were performed to evaluate cellular responses. hUC-PRP supplementation preserved cell viability while inducing morphological and molecular alterations consistent with EMT in undifferentiated hEOs. hUC-PRP-treated hEOs exhibited loss of epithelial features, acquisition of mesenchymal-like morphology, and significantly upregulated expression of EMT-associated genes (including COL1A2, FN1, and MAP1B). Proteomic profiling revealed that hUC-PRP samples contained numerous proteins apparently involved in wound healing processes, and EMT. In contrast, progesterone-treated hEOs largely maintained their epithelial phenotype and functional marker expression (Progesterone-associated endometrial protein; PAEP), while hUC-PRP failed to induce significant EMT-associated transcriptional changes, indicating that progesterone attenuated the EMT-promoting effects of hUC-PRP. hUC-PRP supplementation promoted a physiological EMT-like program associated with endometrial regeneration in undifferentiated hEOs, whereas progesterone preserved epithelial identity and mitigated this response. These findings provide mechanistic insight into the regenerative effects of hUC-PRP and establish hEOs as a valuable platform for studying endometrial remodeling and developing regenerative therapies.",
+      "journal": "Frontiers in endocrinology",
       "publicationTypes": [
         "Journal Article"
       ],
       "affiliations": [
-        "Department of Microbiology, Howard University College of Medicine, Washington, DC, USA."
+        "IVI Institute Research Alliance, IVI Institute Foundation, Instituto de Investigación Sanitaria La Fe (IIS La Fe), Valencia, Spain.",
+        "Departament de Bioquímica i Biologia Molecular, Facultat de Biologia, Universitat de València, Valencia, Spain.",
+        "Unidad de Reproducción Asistida, Hospital Universitario y Poltécnico La Fe, Valencia, Spain.",
+        "Faculty of Health Sciences, Department of Bioscience, Universidad Europea de Valencia, Valencia, Spain."
       ],
-      "doi": "10.1128/jvi.00847-26",
-      "date": "2026-12-07",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43147004/"
+      "doi": "10.3389/fendo.2026.1940567",
+      "date": "2026-11-23",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43151180/"
     },
     {
-      "pmid": "43146642",
-      "title": "Characterization of Human Induced Pluripotent Stem Cell (hiPSC)-Derived Kidney Organoids as a Platform to Assess Drug-Induced Nephrotoxicity.",
-      "abstract": "Drug-induced nephrotoxicity is a major cause of withdrawal of Food and Drug Administration (FDA) approved drugs. Animal models and 2D cell culture approaches do not faithfully replicate the three-dimensional architecture, cellular complexity, and drug response associated with human renal tissues. Therefore, the goal of this study was to develop and characterize a multicellular 3D organoid-based models of the kidney to provide a physiologically relevant platform to screen drugs for potential nephrotoxicity. In this study, kidney organoids were created using a process that involves mesodermal induction, organoid formation, and kidney differentiation. Immunofluorescence imaging was used to profile and quantitatively assess the presence of cells associated with the kidney including endothelial cells and renal tubular cells. Multicellular kidney organoids were then exposed to increasing concentrations (25-800 µm) of 4 drugs with differing nephrotoxic profiles: cisplatin, gentamicin, dexamethasone, and probenecid. This comparative drug panel was used to evaluate the ability of the organoid platform to detect differential cellular responses across compounds with varying nephrotoxic potential. Cellular injury was assessed via evaluation of cell death. Our results show that drug-treated organoids exhibit dose-dependent increases in cell death with significant cell death associated with cisplatin and gentamicin compared with dexamethasone and probenecid. By combining cellular characterization with comparative testing of drugs with differing nephrotoxic profiles, this study evaluates the utility of hiPSC-derived kidney organoids as an in vitro platform for assessing drug-induced nephrotoxicity. These findings provide preliminary support for kidney organoids as valuable platforms to study nephrotoxic injury. Further optimization of both organoid maturation and toxicity assays can potentially enhance the reliability and physiological relevance of kidney organoid-based in vitro platforms for nephrotoxicity testing.",
-      "journal": "Cells, tissues, organs",
+      "pmid": "43151174",
+      "title": "A novel human iPSC-derived liver model for in vitro assessment of AAV gene therapies.",
+      "abstract": "Development of adeno-associated virus (AAV) gene therapy is limited by the lack of human-relevant preclinical models that can accurately predict vector performance and immune responses. A multi-cell type, human-relevant in vitro liver organoid model derived from induced pluripotent stem cells (iPSCs) is presented that overcomes important limitations. This platform incorporates key hepatic cell lineages: hepatocytic, stellate, endothelial, and myeloid lineages as well as an autologous immune component from the same donor's peripheral blood mononuclear cells (PBMCs). The platform was thoroughly characterized by immunofluorescence, ribonucleic acid sequencing, and spatial transcriptomics, demonstrating its functional maturation toward liver-specific features and ability to accurately model inflammatory responses. Using this model, the transduction efficiencies of various AAV serotypes and an engineered capsid were successfully distinguished. Furthermore, in a more stringent co-culture setting, the system revealed a donor-specific, immune-mediated cytotoxic response to AAV9. While this finding highlights the model's potential for safety assessment, it suggests the system could serve as a supportive platform for investigating human-relevant AAV transduction and screening next-generation capsids.",
+      "journal": "Molecular therapy. Advances",
       "publicationTypes": [
         "Journal Article"
       ],
       "affiliations": [
-        "Department of Biomedical Engineering, School of Engineering, University of Alabama Birmingham, Birmingham, AL, United States.",
-        "Division of Cardiovascular Disease, Department of Medicine, School of Medicine, University of Alabama Birmingham, Birmingham, AL, United States.",
-        "KURE Program, University of Alabama Birmingham, Birmingham, AL, United States."
+        "Roche Pharma Research and Early Development, Roche Innovation Center Basel, 4070 Basel, Switzerland.",
+        "Institute of Human Biology, Roche Innovation Center Basel, 4070 Basel, Switzerland.",
+        "Strategy, Portfolio and Operations Organisation, 360 Labs, Roche Innovation Center Basel, 4070 Basel, Switzerland.",
+        "Precision Safety, Pharma Product Development, Roche Innovation Center Basel, 4070 Basel, Switzerland."
       ],
-      "doi": "10.1159/cto/acbag010",
-      "date": "2026-10-23",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43146642/"
+      "doi": "10.1016/j.omta.2026.201899",
+      "date": "2026-11-12",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43151174/"
     },
     {
-      "pmid": "43146328",
-      "title": "Relevance advances translation science: Models, methods, and context in preclinical neuroscience.",
-      "abstract": "Preclinical neuroscience has produced major advances in understanding brain function and disease mechanisms, yet translation to effective clinical interventions remains limited. Efforts to improve translation have appropriately emphasized rigor, reproducibility, transparency, and experimental control. However, experiments can be rigorous and mechanistically precise while still failing to capture the biological, environmental, physiological, or clinical context in which human disease occurs. This commentary argues that relevance should be treated as a core feature of preclinical research, alongside rigor and mechanistic precision. Relevance is defined here as the extent to which a model or method captures the conditions that shape the human phenotype of interest and the translational claims being made. Using examples from preclinical rodent neuroscience research, this commentary examines how variables such as sex, age, genetic background, immune experience, diet, and comorbid disease state influence experimental outcomes and interpretation. It also considers how advanced technical approaches, including chemogenetics, optogenetics, and organoids should be evaluated in relation to the physiological context they preserve, distort, or replace. No model can incorporate every dimension of human disease, nor should that be the goal. Instead, preclinical studies should explicitly define which aspects of disease or physiology they are intended to represent, justify the contextual features included or omitted, and align conclusions with the level of relevance supported by the experimental design. Making relevance intentional, rather than incidental, may strengthen the translational impact of preclinical neuroscience.",
-      "journal": "Brain, behavior, & immunity - health",
+      "pmid": "43150998",
+      "title": "Mechanobiological co-design of hydrogel carriers for organoid transplantation and functional restoration.",
+      "abstract": "Organoid technology offers a powerful platform for disease modeling, drug screening, and regenerative medicine by enabling cells to self-organize into three-dimensional multicellular aggregates that faithfully recapitulate the microarchitecture and physiological functions of their tissue of origin. However, a critical bottleneck to translating organoids from in vitro culture to in vivo functional reconstruction is the need to efficiently deliver these constructs to target tissues and achieve stable engraftment via delivery routes that minimize tissue trauma, while preserving their three-dimensional structural integrity and cellular viability. Direct injection frequently results in structural dissociation and loss of viability owing to the intrinsic fragility of organoids. To address this challenge, this review organizes current evidence into a four-stage mechanobiological trajectory spanning mechanical protection during minimally invasive delivery, structural encapsulation and spatial organization, matrix-mediated signal transduction after implantation, and degradation matching with host remodeling. Unlike reviews centered primarily on hydrogel composition or in vitro organoid culture, we focus on the transplantation trajectory and the coupling among delivery mechanics, carrier architecture, mechanotransduction, degradation, and host remodeling. Microcapsules, hydrogel microspheres, and continuous injectable hydrogels are compared as alternative structural implementations, while material and fabrication strategies are treated as a cross-stage engineering toolbox. We also align in vitro and in vivo evaluation with the four stages to identify design trade-offs, evidence gaps, and translational criteria. This framework organizes current evidence by transplantation requirements and highlights design trade-offs, evidence gaps, and validation needs for hydrogel-assisted organoid transplantation.",
+      "journal": "Bioactive materials",
       "publicationTypes": [
         "Journal Article",
         "Review"
       ],
       "affiliations": [
-        "University of Cincinnati, College of Medicine, Department of Pharmacology, Physiology and Neurobiology, Cincinnati, OH, USA."
+        "Institute for Smart Biomedical Materials, School of Materials Science and Engineering, Zhejiang Sci-Tech University, Hangzhou, 310018, China.",
+        "Zhejiang-Mauritius Joint Research Center for Biomaterials and Tissue Engineering, Zhejiang Sci-Tech University, Hangzhou, 310018, China.",
+        "State Key Laboratory of Bio-based Fiber Materials, Zhejiang Sci-Tech University, Hangzhou, 310018, China.",
+        "Zhejiang Institute of Medical Device Supervision and Testing, Hangzhou, 310018, China.",
+        "Hangzhou Center of Medical Device Supervision and Testing, Hangzhou, 310018, China."
       ],
-      "doi": "10.1016/j.bbih.2026.101415",
-      "date": "2026-11-24",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43146328/"
-    },
-    {
-      "pmid": "43145599",
-      "title": "Assessment of Zoonotic Virus-Host and Tissue Susceptibility Using Comparative Airway Organoids.",
-      "abstract": "The emergence of new pandemic zoonotic diseases is accelerating. However, current control strategies, which begin after an outbreak, often fail to prevent epidemic or pandemic spread, as exemplified by COVID-19. Prediction of host and tissue susceptibility to an emerging zoonotic virus could help minimize such outbreaks and subsequent socioeconomic damage. Here, we report the establishment of comparative airway organoids from a panel of mammalian species using highly efficient, minimal-component conditions that support long-term culture and passaging, and validate their utility for assessing comparative virus-host and tissue susceptibility to zoonotic pathogens. Organoids from each species recapitulate airway histology, contain the major airway cell types, and reproduce the known tropism of their host species and tissues to diverse viruses. Transcriptomic analysis shows that, upon exposure to a given virus, organoids from susceptible species consistently induce antiviral immune-response genes, even though each species displays a distinct overall transcriptomic profile. Also, organoids of a single species mount distinct responses to different viruses yet consistently induce the same antiviral immune genes. Our work provides a roadmap for comprehensive species- and tissue-level organoid panels that enable rapid, reproducible surveillance of uncharacterized, emerging pathogens to predict and prevent the next pandemic.",
-      "journal": "Advanced healthcare materials",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Department of New Biology, DGIST, Daegu, South Korea.",
-        "New Biology Research Center, DGIST, Daegu, South Korea.",
-        "Department of Brain Sciences, DGIST, Daegu, South Korea.",
-        "Department of Life Science, Dongguk University, Seoul, South Korea.",
-        "Department of Internal Medicine, Seoul St. Mary's Hospital, Seoul, South Korea.",
-        "Postech-Catholic Biomedical Engineering Institute, College of Medicine, The Catholic University of Korea, Seoul, South Korea.",
-        "Department of Otorhinolaryngology, Seoul St. Mary's Hospital, Seoul, South Korea.",
-        "Department of Biomedicine and Health Sciences, The Catholic University of Korea, Seoul, South Korea.",
-        "BK21 Graduate Program, Department of Biomedical Sciences, College of Medicine, Korea University Guro Hospital, Seoul, South Korea.",
-        "Department of Anatomy and Cell Biology, Seoul National University College of Medicine, Seoul, South Korea."
-      ],
-      "doi": "10.1002/adhm.72058",
-      "date": "2026-12-06",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145599/"
-    },
-    {
-      "pmid": "43145418",
-      "title": "Prenatal BPA exposure is associated with a sex-stratified TF-RBP-Ccar1 splicing regulatory network, purkinje cell layer alterations, and transcriptomic concordance with PTEN I135L cerebellar organoid models.",
-      "abstract": "Autism spectrum disorder (ASD) is a pervasive neurodevelopmental condition characterized by social communication deficits and restricted, repetitive behaviors, exhibiting a consistent male bias in prevalence. Emerging evidence suggests that prenatal exposure to bisphenol A (BPA), a ubiquitous endocrine-disrupting chemical, may perturb neurodevelopmental processes relevant to ASD. The cerebellum is increasingly recognized as an important brain region in ASD pathophysiology and is among the regions in which postmortem neuropathological abnormalities have been repeatedly reported. However, the effects of prenatal BPA exposure on cerebellar alternative splicing and its candidate upstream regulatory mechanisms remain incompletely understood. To investigate candidate upstream regulatory mechanisms for previously identified differentially alternatively spliced (DAS) genes, we integrated cross-dataset overlap analyses using Harmonizome TF-target resources, RBPDB, and oRNAment with molecular docking and RT-qPCR assessment of BPA-responsive RNA-binding protein (RBP) expression. Transcription factor occupancy at selected RBP gene promoters was assessed by chromatin immunoprecipitation followed by quantitative PCR (ChIP-qPCR). Purkinje cell layer cellular dynamics at PND1 were assessed using late-gestation BrdU labeling together with NeuN and Calb1 immunofluorescent staining; cross-species transcriptomic concordance was explored using a published single-cell RNA-seq dataset of isogenic PTEN I135L and PTEN WT cerebellar organoids from the Chap and Apex genetic backgrounds (GSE310490). Cross-dataset overlap analysis prioritized candidate TF-RBP relationships involving ASD-associated transcription factors, including AR, YY1, ESR1, and CUX1, and RBPs predicted to target Ccar1 pre-mRNA. ChIP-qPCR showed BPA-associated, sex-stratified differences in ERα and YY1 occupancy at selected RBP promoters, including Sart3, Tia1, and Tardbp. In parallel, Sart3, Tia1, Tardbp, and Hnrnpc were upregulated in the male cerebellum and occurred alongside previously observed Ccar1 exon-skipping and motor/gait phenotypes in male offspring. Prenatal BPA exposure was associated with sex-stratified Purkinje cell layer alterations, including reduced total cell density in males and altered neuronal marker-defined cellular composition in females. Finally, exploratory cross-species comparison identified significant transcriptomic overlap between BPA-responsive rat cerebellar DEGs and PTEN I135L-associated DEGs within the Chap isogenic organoid background; global concordance was not observed in the Apex background. Male BPA-downregulated DEGs showed cell-type-specific concordance in mature neuronal and Purkinje cell populations, and SART3 was the only examined BPA-responsive RBP gene whose peak expression fell within the predefined progenitor-to-neuron pseudotime interval. Together, these findings support a candidate, sex-stratified regulatory model linking BPA-associated changes in TF promoter occupancy and RBP expression with Ccar1 splicing in the neonatal rat cerebellum. Cross-species analyses identified shared transcriptomic patterns in selected cell populations of PTEN I135L cerebellar organoid models, providing contextual evidence for convergent developmental vulnerability without establishing causal or ASD-specific equivalence between the models.",
-      "journal": "Biology direct",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "The Ph.D. Program in Clinical Biochemistry and Molecular Medicine, Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand.",
-        "Chulalongkorn Autism Research and Innovation Center of Excellence (ChulaACE), Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand.",
-        "Excellence Center for Genomics and Precision Medicine, King Chulalongkorn Memorial Hospital, The Thai Red Cross Society, Bangkok, 10330, Thailand.",
-        "The M.Sc. Program in Clinical Biochemistry and Molecular Medicine, Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand.",
-        "Research Unit of Immunomodulation of Natural Products, Department of Transfusion Medicine and Clinical Microbiology, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand.",
-        "Faculty of Medical Technology, Dhurakij Pundit University, Bangkok, 10210, Thailand.",
-        "Department of Biotechnology and Biomedicine (DTU Bioengineering), Technical University of Denmark, Kongens Lyngby, 2800, Denmark.",
-        "Department of Anatomy, Faculty of Medicine, Chulalongkorn University, Bangkok, 10330, Thailand.",
-        "Chulalongkorn Autism Research and Innovation Center of Excellence (ChulaACE), Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand. tewarit.sa@chula.ac.th."
-      ],
-      "doi": "10.1186/s13062-026-00980-4",
-      "date": "2026-09-16",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145418/"
+      "doi": "10.1016/j.bioactmat.2026.11.017",
+      "date": "2026-11-28",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43150998/"
     },
     {
       "pmid": "43146796",
@@ -264,6 +261,47 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115049/"
     },
     {
+      "pmid": "43149754",
+      "title": "De novo design of RNA and nucleoprotein complexes.",
+      "abstract": "Nucleic acids fold into sequence-dependent tertiary structures and carry out diverse biological functions, much like proteins. However, although considerable advances have been made in the de novo design of protein structure and function, the same has not yet been achieved for RNA tertiary structures of similar intricacy. Here we describe a generative diffusion framework, RoseTTAFold diffusion-polymer (RFDpoly), for generalized de novo biopolymer (RNA, DNA and protein) design and use it to create diverse and designable RNA structures. We design RNA structures with new folds and experimentally validate them using a combination of chemical footprinting (SHAPE-seq) and electron microscopy. We further use this approach to design protein-nucleic acid assemblies; the crystal structure of one such design is nearly identical to the design model. This work demonstrates that principles of structure-based de novo protein design can be extended to nucleic acids, providing a route toward the structural design of RNA architectures and protein-nucleic acid complexes.",
+      "journal": "Nature methods",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "affiliations": [
+        "Graduate Program in Molecular Engineering, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Faculty of Biosciences, Heidelberg University, Heidelberg, Germany.",
+        "Division of Basic Sciences, Fred Hutchinson Cancer Center, Seattle, WA, USA.",
+        "Department of Physics, University of Washington, Seattle, WA, USA.",
+        "Department of BioSciences, Rice University, Houston, TX, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA. dabaker@u.washington.edu.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA. dabaker@u.washington.edu.",
+        "Howard Hughes Medical Institute, University of Washington, Seattle, WA, USA. dabaker@u.washington.edu."
+      ],
+      "doi": "10.1038/s41592-026-03340-2",
+      "date": "2026-12-07",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43149754/"
+    },
+    {
+      "pmid": "43149525",
+      "title": "Computational biology for plant immunity: from structure prediction and protein-protein interactions to bioengineered disease resistance.",
+      "abstract": "Plant immunity relies on pattern recognition receptors (PRRs) and intracellular nucleotide-binding leucine-rich repeat receptors (NLRs) that detect pathogen-derived molecules and effectors to trigger disease resistance. Transferring these receptors into crops is effective but constrained by a limited receptor repertoire, rapid pathogen evolution and incomplete knowledge of required ancillary components. Engineering synthetic receptors with novel recognition specificities offers an alternative, yet progress has been hampered by insufficient structural insight into activation mechanisms. Advances in artificial intelligence (AI), particularly protein structure-prediction tools, are transforming how we understand and manipulate plant immunity. These tools enable rapid in silico modelling of immune receptors, effectors and their complexes, generating structural hypotheses that guide rational protein design. This Tansley review synthesises progress in three interconnected areas: AI-driven structure prediction, protein-protein interaction modelling and computational protein design for plant immunity. We discuss how these approaches enable discovery of cognate receptor-effector pairs, inference of activation mechanisms and rational bioengineering of receptors and their targets. Beyond mutagenesis of existing recognition surfaces, we discuss emerging strategies, including de novo synthetic binders for NLR integrated domains, molecular decoys as effector traps and PROTAC-inspired effector degradation. Finally, we outline community reporting standards and open-source tools to ensure reproducibility.",
+      "journal": "The New phytologist",
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "affiliations": [
+        "Department of Life Sciences, Imperial College London, London, SW7 2AZ, UK.",
+        "Department of Biosciences, Centre for Programmable Biological Matter, Durham University, Durham, DH1 3LE, UK."
+      ],
+      "doi": "10.1111/nph.71772",
+      "date": "2026-12-07",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43149525/"
+    },
+    {
       "pmid": "43145113",
       "title": "Powering next-generation synthetic biology by de novo protein design.",
       "abstract": "Synthetic biology is moving beyond the repurposing and reconfiguration of natural components toward the design and construction of programmable biological systems from first principles. De novo protein design supports this transition by enabling proteins with defined structures and functions. Here, we propose a hierarchical framework in which designed proteins function across input, processing, actuator, and infrastructure layers, mediating molecular recognition, signal processing, cellular control, and spatial organization. This framework organizes designed proteins by system-level role and connectivity, clarifying their integration into cellular information processing and architecture. We review advances, design principles, and challenges in reliability, validation, and system-level integration.",
@@ -338,38 +376,49 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43133536/"
     },
     {
-      "pmid": "43133448",
-      "title": "RATAN-PBind: Retrieval-Augmented, Target-Aware Nomination of de novo protein binders within a characterized applicability domain.",
-      "abstract": "De novo binder design produces thousands of candidate sequences per campaign and experimental success stays low, so a campaign on a target that already has labelled candidates needs an inexpensive way to decide which to test. We present RATAN-PBind (Retrieval-Augmented, Target-Aware Nomination for Protein Binding), a gradient-boosted model that ranks candidate binders from composition and physicochemical descriptors, design-method priors, structure-derived scores and a target-conditioned prototype-similarity feature from ESM-2 embeddings, fitted on 1,846 of 2,630 labelled protein-target pairs across 24 targets. The central result is a measured applicability domain, with the regime reported for each candidate. In distribution the model reaches a held-out area under the receiver operating characteristic curve (AUROC) of 0.946 (95% confidence interval 0.920-0.969); a fresh campaign on a known target gives 0.70-0.76, and the leakage-free nested cross-validated estimate is 0.895. The top-ranked 10% is enriched 4.65-fold over the 17.1% test-set binding rate in distribution, and 1.7 to 3.6-fold when a design method or author is held out. Performance falls to near chance for a target held out of training and to chance for an independent external collection of binders. The new-target case is partly recoverable: over 100 support draws, adding two labelled binders and two non-binders to the prototype database raises mean AUROC from 0.574 to 0.685 without retraining, with draws from 0.302 to 0.994. The model classifies binding rather than ranking affinity, and its nominations have not been tested prospectively.Scientific contribution We give a quantitative applicability domain for de novo binder prioritization, mapping performance across four generalization axes with negative controls, leakage audits and grouped prospective splits, so a practitioner knows which predictions to act on. We introduce a target-conditioned prototype-similarity feature from protein language model embeddings, which contributes more to the discriminative signal than any other feature block on a random split and lets a new target be added without retraining. Scope: AUROC 0.946 in distribution, 0.70-0.76 for a fresh campaign on a known target, and near chance for an unseen target until a few labels are supplied.",
-      "journal": "Journal of cheminformatics",
+      "pmid": "43149283",
+      "title": "Cardiomyocyte-Derived Extracellular Vesicles Reveal Conserved Injury Signatures and Distinguish Acute Coronary Syndrome Sub-Phenotypes in Patients.",
+      "abstract": "Despite recent reductions in acute coronary syndrome (ACS) mortality, ischaemic heart disease (IHD) remains a major global health burden. Cardiomyocyte-derived extracellular vesicles (cardiovesicles) mediate intercellular communication relevant to IHD pathogenesis and represent a potential liquid biopsy for myocardial pathology, yet their dynamic secretion and content/morphology changes during IHD remain poorly defined. Using the transgenic Exomap1 mouse model, we characterised cardiovesicles from plasma and heart tissue in a murine ischaemia-reperfusion-injury (IRI) model via single-vesicle imaging, surface marker profiling and RNA cargo sequencing. For human context, using single-EV imaging complemented with machine learning and RNA sequencing, we assessed plasma cardiovesicles in healthy human subjects and ACS patients (troponin T+). In mice, cardiovesicles were dynamically regulated after IRI, exhibiting distinct RNA cargo changes and increased circulating EV abundance. Transcripts dysregulated in murine cardiovesicles after IRI overlapped with those altered in circulating cardiovesicles from patients with myocardial infarction, converging on shared pathways. Furthermore, in a pilot cohort, single EV imaging of circulating cardiovesicles showed discrimination between ACS patients with or without coronary obstruction. These findings suggest circulating cardiovesicle characteristics, reflecting composition and biophysical properties, can potentially serve as liquid biopsy biomarkers for distinguishing cardiac pathology subtypes within IHD.",
+      "journal": "Journal of extracellular vesicles",
       "publicationTypes": [
         "Journal Article"
       ],
       "affiliations": [
-        "Department of Life Sciences, Gachon University, Seongnam, Gyeonggido, 13120, Republic of Korea.",
-        "Department of Life Sciences, Gachon University, Seongnam, Gyeonggido, 13120, Republic of Korea. tspark@gachon.ac.kr.",
-        "Lipidomia Inc., Seongnam, Gyeonggido, 13120, Republic of Korea. tspark@gachon.ac.kr."
+        "Department of Cancer Biology and Molecular Medicine, Beckman Research Institute, City of Hope Comprehensive Cancer Center, Duarte, California, USA.",
+        "Cardiovascular Research Center, Massachusetts General Hospital, Harvard Medical School, Boston, Massachusetts, USA.",
+        "Department of Biostatistics, Vanderbilt University Medical Center, Nashville, Tennessee, USA.",
+        "Neurogenomics Division, Translational Genomics Research Institute, Phoenix, Arizona, USA.",
+        "Nanometrix Ltd, Oxford, UK.",
+        "Department of Anesthesiology and Critical Care Medicine, Johns Hopkins University, Baltimore, Maryland, USA.",
+        "Baim Institute for Clinical Research, Boston, Massachusetts, USA.",
+        "Cardiology Division, Massachusetts General Hospital, Boston, Massachusetts, USA.",
+        "Harvard Medical School, Boston, Massachusetts, USA.",
+        "Department of Molecular and Cellular Endocrinology, Arthur Riggs Diabetes and Metabolism Research Institute, Beckman Research Institute, City of Hope, Duarte, California, USA.",
+        "Department of Cardiovascular Medicine, Vanderbilt University Medical Center, Nashville, Tennessee, USA."
       ],
-      "doi": "10.1186/s13321-026-01345-9",
-      "date": "2026-12-03",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43133448/"
+      "doi": "10.1002/jev2.70420",
+      "date": "2026-12-01",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43149283/"
     },
     {
-      "pmid": "43132515",
-      "title": "HER2-Targeted Radiopharmaceutical Development by De Novo Protein Design.",
-      "abstract": "Radiopharmaceutical therapies have become central to precision oncology but remain limited by the size, pharmacokinetics, and development timelines of traditional molecular scaffolds. Recent advances in de novo protein design offer a potential strategy to rapidly generate customizable protein binders optimized for imaging and therapeutic applications. However, the feasibility of translating such designs into functional in vivo theranostics remains largely untested. Methods: We used a protein design platform to create small de novo binders (50-75 amino acids) targeting a clinically relevant tumor-associated antigen (human epidermal growth factor receptor 2). Candidate binders were screened using enzyme-linked immunosorbent assay and biolayer interferometry, followed by biophysical characterization, radiolabeling with 64Cu, and evaluation in cell-based assays and murine xenograft models using PET imaging. Results: From an initial design campaign, 3 binders demonstrated target-specific binding in vitro, with 1 candidate, V4n0, selected for further study. V4n0 is a 6.4-kDa de novo-designed protein exhibiting nanomolar affinity, high thermal stability, and efficient recombinant expression. When conjugated to NOTA and radiolabeled with 64Cu, V4n0 demonstrated specific binding to target-positive cells and rapid tumor accumulation in vivo, with favorable tumor-to-blood contrast relative to negative controls. Conclusion: These findings establish the feasibility of de novo protein design as a viable and rapid approach for generating functional radiopharmaceuticals. Although further development will be required for clinical translation, this study demonstrates that computationally designed proteins can be translated from computer-generated models to in vivo imaging agents within weeks, highlighting the potential of generative protein design for next-generation radiopharmaceuticals.",
-      "journal": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+      "pmid": "43148560",
+      "title": "Multi-omic cfDNA profiling to inform molecular classification and immunotherapy outcomes in dMMR advanced endometrial cancer.",
+      "abstract": "Immune checkpoint inhibitors have transformed treatment for advanced endometrial cancer (EC) patients with deficient mismatch repair (dMMR), yet responses remain heterogeneous. Here, we perform cell-free DNA (cfDNA) multi-omic profiling of genomic, epigenomic, and transcriptomic features to identify MMR molecular subtypes and immunotherapy response biomarkers in the PHAEDRA trial of single-agent durvalumab. We show that cfDNA analysis resolves MMR subtypes and the etiology of dMMR, with participants harboring hereditary or sporadic MMR mutations achieving 100% response, relative to 39% in those with methylated MLH1 (mMLH1). Baseline circulating tumor DNA detection is associated with inferior progression-free survival, while early on-treatment dynamics reflect long-term benefit. Among mMLH1 tumors, improved outcomes correlate with cfDNA-derived inferred transcriptional immune programs, with IFN-γ activity emerging as a candidate pathway associated with favorable outcomes. These findings highlight how tumor-intrinsic and immune features influence immunotherapy efficacy and the potential of cfDNA profiling to resolve these features. This study was registered at Australian Clinical Trials Registry (ACTRN12617000106336).",
+      "journal": "Cell reports. Medicine",
       "publicationTypes": [
         "Journal Article"
       ],
       "affiliations": [
-        "Department of Radiology, University of Alabama at Birmingham, Birmingham, Alabama; and.",
-        "Department of Radiology, Stanford University, Stanford, California.",
-        "Department of Radiology, University of Alabama at Birmingham, Birmingham, Alabama; and blarimer@uab.edu."
+        "Peter MacCallum Cancer Centre, Melbourne, VIC 3000, Australia; Collaborative Centre for Genomic Cancer Medicine, University of Melbourne, Melbourne, VIC 3000, Australia; Sir Peter MacCallum Department of Oncology, University of Melbourne, Melbourne, VIC 3000, Australia.",
+        "Sydney Clinical Trials Centre, University of Sydney, Sydney, NSW, 2050, Australia.",
+        "Collaborative Centre for Genomic Cancer Medicine, University of Melbourne, Melbourne, VIC 3000, Australia; Department of Clinical Pathology, University of Melbourne, Melbourne, VIC 3050, Australia.",
+        "Peter MacCallum Cancer Centre, Melbourne, VIC 3000, Australia; Collaborative Centre for Genomic Cancer Medicine, University of Melbourne, Melbourne, VIC 3000, Australia.",
+        "Department of Medical Oncology, Cabrini Health, Melbourne, VIC 3144, Australia; Faculty of Medicine, Nursing and Health Sciences, Monash University, Melbourne, VIC, 3168, Australia.",
+        "Peter MacCallum Cancer Centre, Melbourne, VIC 3000, Australia; Collaborative Centre for Genomic Cancer Medicine, University of Melbourne, Melbourne, VIC 3000, Australia; Sir Peter MacCallum Department of Oncology, University of Melbourne, Melbourne, VIC 3000, Australia. Electronic address: sarah-jane.dawson@petermac.org."
       ],
-      "doi": "10.2967/jnumed.126.273422",
-      "date": "2026-12-03",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43132515/"
+      "doi": "10.1016/j.xcrm.2026.103200",
+      "date": "2026-12-07",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43148560/"
     },
     {
       "pmid": "43147103",
@@ -470,87 +519,54 @@
       "doi": "10.1002/mco2.71182",
       "date": "2026-12-05",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43146141/"
-    },
-    {
-      "pmid": "43145919",
-      "title": "Exosome-Based Nanotherapeutics: Advances, Challenges, and Clinical Translation.",
-      "abstract": "Exosomes, nanoscale extracellular vesicles measuring 30 to 150 nm, have emerged as transformative platforms in drug delivery and disease diagnosis due to their inherent biocompatibility, low immunogenicity, and capacity to traverse biological barriers. This review critically examines the latest advances in Exosome-based Drug Delivery Systems (EDDS), emphasizing their biogenesis, isolation, and innovative cargo loading techniques that enable efficient transport of proteins, nucleic acids, and metabolites. We highlight cutting-edge surface engineering and scalable manufacturing strategies that address intrinsic limitations such as targeting specificity, cargo stability, and production scalability, thereby enhancing therapeutic potential and clinical applicability. Integrating insights from preclinical and early clinical studies, we explore the broad therapeutic scope of exosomes across oncology, neurodegenerative, infectious, and regenerative diseases. Special attention is given to novel isolation and characterization methodologies, with evaluation of their efficacy, purity, and adaptability across diverse biological samples. Furthermore, we discuss the promising role of exosomes in biomarker discovery for minimally invasive liquid biopsies, facilitating early diagnosis and treatment monitoring. Despite significant progress, challenges such as standardization, regulatory frameworks, and clinical protocol optimization persist. Future directions prioritize the development of high-throughput, cost-effective isolation methods, advanced engineering approaches, and robust analytical tools to rigorously assess exosome safety and efficacy, propelling their translation from bench to bedside.",
-      "journal": "Recent advances in drug delivery and formulation",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Department of Pharmaceutics, Vivekanand Education Society's College of Pharmacy, Chembur, Mumbai, India."
-      ],
-      "doi": "10.2174/0126673878511987261116113636",
-      "date": "2026-11-30",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145919/"
-    },
-    {
-      "pmid": "43145810",
-      "title": "Multi-Stage Dean Flow Fractionation for Simultaneous Cell Isolation and Concentration From Large-Volume Biological Samples.",
-      "abstract": "Efficient sample preparation including isolation and concentration of rare cell populations from large-volume biological fluids or complex cellular backgrounds is critical for downstream molecular analysis and disease diagnostics. Conventional centrifugation- and affinity-based methods are often time-consuming and involve multiple processing steps, resulting in target cells loss or phenotypic alterations. Herein, we report a novel inertial microfluidics platform, termed Multi-stage Dean Flow Fractionation (mDFF), for high-throughput, label-free cell separation and simultaneous cellular enrichment. The membrane-free device integrates a spiral channel and three sequential curved-channel stages to progressively remove smaller non-target populations while siphoning excess fluid, thereby selectively enriching larger target cells into a ∼4% of the inlet volume (25-fold volumetric concentration). Size-dependent focusing and separation behavior were first characterized using microbeads, followed by validation across diverse clinically-relevant applications, including enrichment of bladder cancer cells from urine, tumor cells from gastric cancer peritoneal lavage fluids, leukocytes from diluted whole blood, and monocytes from peripheral blood mononuclear cells. Across these applications, mDFF enables continuous processing of 10-50 mL biological samples at a flow rate of 2 mL/min (∼5-25 min), collecting target-cell-enriched fractions for downstream analysis and providing a simple platform for front-end clinical sample preparation, cell-based diagnostics, and precision oncology.",
-      "journal": "Small methods",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "affiliations": [
-        "Lee Kong Chian School of Medicine, Nanyang Technological University, Singapore.",
-        "School of Mechanical and Aerospace Engineering, Nanyang Technological University, Singapore.",
-        "Cancer Discovery and Regenerative Medicine Programme, Lee Kong Chian School of Medicine, Nanyang Technological University, Singapore.",
-        "Cancer Science Institute of Singapore, Singapore.",
-        "Department of Surgery, National University Hospital, Singapore.",
-        "Endocrinology Department, Tan Tock Seng Hospital, Singapore.",
-        "National University Cancer Institute, National University Health System, Singapore.",
-        "Institute for Digital Molecular Analytics and Science (IDMxS), Nanyang Technological University, Singapore."
-      ],
-      "doi": "10.1002/smtd.71287",
-      "date": "2026-12-06",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145810/"
     }
   ],
   "signals": [
     {
-      "id": "pubmed-43147652",
-      "date": "2026-12-07",
-      "title": "Guidelines for Rigor and Reproducibility in Human Placental Research: From Tissue Collection to Emerging Technologies.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43147652/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models",
-        "Multi-omics"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型",
-        "多组学"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 American journal of physiology. Cell physiology，PMID 为 43147652。",
-      "report": "The human placenta is a transient yet highly complex organ essential for fetal development and maternal adaptation to pregnancy. Despite rapid advances in placental biology over the past decade, variability in tissue collection, processing, storage, and clinic...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43147004",
-      "date": "2026-12-07",
-      "title": "Zika virus disrupts lipid droplet-mitochondrial metabolism and impairs cardiomyocyte contractile function.",
+      "id": "pubmed-43152607",
+      "date": "2026-12-08",
+      "title": "Akkermansia muciniphila modulates age-associated T-cell homeostasis through taurine-associated metabolic and trafficking pathways.",
       "entity": "Organoid Research",
       "primaryCategory": "Biotech 技术平台",
       "subCategory": "Organoids & Advanced Disease Models",
       "eventType": "Research",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43147004/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152607/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models",
+        "Clinical Evidence",
+        "Regulatory Watch",
+        "Multi-omics"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型",
+        "临床",
+        "监管",
+        "多组学"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Gut microbes，PMID 为 43152607。",
+      "report": "Age-associated immune remodeling involves progressive disruption of T-cell homeostasis, yet the role of Akkermansia muciniphila (A. muciniphila) in this process remains unclear. Here, we investigated its potential contribution by integrating 16 Asian human met...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43152377",
+      "date": "2026-12-08",
+      "title": "JAK1 signaling-dependent regulation of BATF+CSF2+CD8+ T cells is a therapeutic target to attenuate intestinal GvHD.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152377/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
@@ -563,8 +579,8 @@
         "疾病模型"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Journal of virology，PMID 为 43147004。",
-      "report": "Zika virus (ZIKV) is best known for causing congenital neurodevelopmental abnormalities, but severe and fatal outcomes in neonatal infection suggest that non-neural organs may also contribute to disease severity. Our previous studies showed that ZIKV infection...",
+      "fact": "PubMed 记录显示该文献收录于 JCI insight，PMID 为 43152377。",
+      "report": "Intestinal graft-versus-host disease (GvHD) is a dreaded complication in patients undergoing allogeneic hematopoietic stem cell transplantation (allo-HSCT). Previously, murine donor-derived colony-stimulating factor 2+ (CSF2+) basic leucine zipper transcriptio...",
       "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
@@ -598,6 +614,96 @@
       "fact": "PubMed 记录显示该文献收录于 Bioinformatics (Oxford, England)，PMID 为 43146796。",
       "report": "Multimodal single-cell perturbation screens offer a scalable approach for characterizing the effects of genetic and chemical interventions on cellular state. However, most existing representation-learning methods are tailored to a single perturbation modality...",
       "inference": "自动分类命中规则：Virtual Cell / Cell Foundation Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43149754",
+      "date": "2026-12-07",
+      "title": "De novo design of RNA and nucleoprotein complexes.",
+      "entity": "AI Drug Discovery Research",
+      "primaryCategory": "AI Drug Discovery",
+      "subCategory": "AI-enabled Discovery",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43149754/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "AI for Biology",
+        "Drug Discovery"
+      ],
+      "tags": [
+        "AI 制药",
+        "蛋白设计",
+        "分子生成"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Nature methods，PMID 为 43149754。",
+      "report": "Nucleic acids fold into sequence-dependent tertiary structures and carry out diverse biological functions, much like proteins. However, although considerable advances have been made in the de novo design of protein structure and function, the same has not yet...",
+      "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43149525",
+      "date": "2026-12-07",
+      "title": "Computational biology for plant immunity: from structure prediction and protein-protein interactions to bioengineered disease resistance.",
+      "entity": "AI Drug Discovery Research",
+      "primaryCategory": "AI Drug Discovery",
+      "subCategory": "AI-enabled Discovery",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43149525/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "AI for Biology",
+        "Drug Discovery"
+      ],
+      "tags": [
+        "AI 制药",
+        "蛋白设计",
+        "分子生成"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 The New phytologist，PMID 为 43149525。",
+      "report": "Plant immunity relies on pattern recognition receptors (PRRs) and intracellular nucleotide-binding leucine-rich repeat receptors (NLRs) that detect pathogen-derived molecules and effectors to trigger disease resistance. Transferring these receptors into crops...",
+      "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43148560",
+      "date": "2026-12-07",
+      "title": "Multi-omic cfDNA profiling to inform molecular classification and immunotherapy outcomes in dMMR advanced endometrial cancer.",
+      "entity": "Clinical Evidence",
+      "primaryCategory": "Clinical & Regulatory",
+      "subCategory": "Clinical Evidence",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43148560/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Clinical Evidence",
+        "Regulatory Watch",
+        "Precision Oncology",
+        "Multi-omics"
+      ],
+      "tags": [
+        "临床",
+        "监管",
+        "肿瘤",
+        "多组学"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Cell reports. Medicine，PMID 为 43148560。",
+      "report": "Immune checkpoint inhibitors have transformed treatment for advanced endometrial cancer (EC) patients with deficient mismatch repair (dMMR), yet responses remain heterogeneous. Here, we perform cell-free DNA (cfDNA) multi-omic profiling of genomic, epigenomic,...",
+      "inference": "自动分类命中规则：Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
@@ -661,36 +767,6 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "pubmed-43145599",
-      "date": "2026-12-06",
-      "title": "Assessment of Zoonotic Virus-Host and Tissue Susceptibility Using Comparative Airway Organoids.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145599/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models",
-        "Multi-omics"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型",
-        "多组学"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Advanced healthcare materials，PMID 为 43145599。",
-      "report": "The emergence of new pandemic zoonotic diseases is accelerating. However, current control strategies, which begin after an outbreak, often fail to prevent epidemic or pandemic spread, as exemplified by COVID-19. Prediction of host and tissue susceptibility to...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
       "id": "pubmed-43145113",
       "date": "2026-12-06",
       "title": "Powering next-generation synthetic biology by de novo protein design.",
@@ -719,34 +795,6 @@
       "fact": "PubMed 记录显示该文献收录于 Nature communications，PMID 为 43145113。",
       "report": "Synthetic biology is moving beyond the repurposing and reconfiguration of natural components toward the design and construction of programmable biological systems from first principles. De novo protein design supports this transition by enabling proteins with...",
       "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43145810",
-      "date": "2026-12-06",
-      "title": "Multi-Stage Dean Flow Fractionation for Simultaneous Cell Isolation and Concentration From Large-Volume Biological Samples.",
-      "entity": "Biotech Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "General Biotech Research",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145810/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Biotech",
-        "Precision Oncology"
-      ],
-      "tags": [
-        "biotech",
-        "肿瘤"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Small methods，PMID 为 43145810。",
-      "report": "Efficient sample preparation including isolation and concentration of rare cell populations from large-volume biological fluids or complex cellular backgrounds is critical for downstream molecular analysis and disease diagnostics. Conventional centrifugation-...",
-      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
@@ -805,68 +853,6 @@
       "companyIds": [],
       "fact": "PubMed 记录显示该文献收录于 Computational and structural biotechnology journal，PMID 为 43135301。",
       "report": "Fixed-backbone protein sequence design aims to generate amino acid sequences that can fold into a target conformation, a key task in protein engineering, functional protein design, and drug development. Existing deep learning methods largely rely on natural-se...",
-      "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43133448",
-      "date": "2026-12-03",
-      "title": "RATAN-PBind: Retrieval-Augmented, Target-Aware Nomination of de novo protein binders within a characterized applicability domain.",
-      "entity": "AI Drug Discovery Research",
-      "primaryCategory": "AI Drug Discovery",
-      "subCategory": "AI-enabled Discovery",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43133448/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "AI for Biology",
-        "Drug Discovery"
-      ],
-      "tags": [
-        "AI 制药",
-        "蛋白设计",
-        "分子生成"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Journal of cheminformatics，PMID 为 43133448。",
-      "report": "De novo binder design produces thousands of candidate sequences per campaign and experimental success stays low, so a campaign on a target that already has labelled candidates needs an inexpensive way to decide which to test. We present RATAN-PBind (Retrieval-...",
-      "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43132515",
-      "date": "2026-12-03",
-      "title": "HER2-Targeted Radiopharmaceutical Development by De Novo Protein Design.",
-      "entity": "AI Drug Discovery Research",
-      "primaryCategory": "AI Drug Discovery",
-      "subCategory": "AI-enabled Discovery",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43132515/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "AI for Biology",
-        "Drug Discovery",
-        "Precision Oncology",
-        "Drug Screening"
-      ],
-      "tags": [
-        "AI 制药",
-        "蛋白设计",
-        "分子生成",
-        "肿瘤",
-        "药筛"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Journal of nuclear medicine : official publication, Society of Nuclear Medicine，PMID 为 43132515。",
-      "report": "Radiopharmaceutical therapies have become central to precision oncology but remain limited by the size, pharmacokinetics, and development timelines of traditional molecular scaffolds. Recent advances in de novo protein design offer a potential strategy to rapi...",
       "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
@@ -973,33 +959,63 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "pubmed-43145919",
-      "date": "2026-11-30",
-      "title": "Exosome-Based Nanotherapeutics: Advances, Challenges, and Clinical Translation.",
-      "entity": "Clinical Evidence",
-      "primaryCategory": "Clinical & Regulatory",
-      "subCategory": "Clinical Evidence",
+      "id": "pubmed-43149283",
+      "date": "2026-12-01",
+      "title": "Cardiomyocyte-Derived Extracellular Vesicles Reveal Conserved Injury Signatures and Distinguish Acute Coronary Syndrome Sub-Phenotypes in Patients.",
+      "entity": "Diagnostics Research",
+      "primaryCategory": "Diagnostics & Precision Medicine",
+      "subCategory": "Diagnostics & Precision Medicine",
       "eventType": "Research",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145919/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43149283/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
       "themes": [
-        "Clinical Evidence",
-        "Regulatory Watch",
-        "Precision Oncology"
+        "Diagnostics",
+        "Precision Medicine"
       ],
       "tags": [
-        "临床",
-        "监管",
-        "肿瘤"
+        "诊断",
+        "精准医疗"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Recent advances in drug delivery and formulation，PMID 为 43145919。",
-      "report": "Exosomes, nanoscale extracellular vesicles measuring 30 to 150 nm, have emerged as transformative platforms in drug delivery and disease diagnosis due to their inherent biocompatibility, low immunogenicity, and capacity to traverse biological barriers. This re...",
-      "inference": "自动分类命中规则：Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "fact": "PubMed 记录显示该文献收录于 Journal of extracellular vesicles，PMID 为 43149283。",
+      "report": "Despite recent reductions in acute coronary syndrome (ACS) mortality, ischaemic heart disease (IHD) remains a major global health burden. Cardiomyocyte-derived extracellular vesicles (cardiovesicles) mediate intercellular communication relevant to IHD pathogen...",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43150998",
+      "date": "2026-11-28",
+      "title": "Mechanobiological co-design of hydrogel carriers for organoid transplantation and functional restoration.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43150998/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models",
+        "Drug Screening",
+        "Multi-omics"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型",
+        "药筛",
+        "多组学"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Bioactive materials，PMID 为 43150998。",
+      "report": "Organoid technology offers a powerful platform for disease modeling, drug screening, and regenerative medicine by enabling cells to self-organize into three-dimensional multicellular aggregates that faithfully recapitulate the microarchitecture and physiologic...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
@@ -1034,16 +1050,48 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "pubmed-43146328",
-      "date": "2026-11-24",
-      "title": "Relevance advances translation science: Models, methods, and context in preclinical neuroscience.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
+      "id": "pubmed-43151518",
+      "date": "2026-11-23",
+      "title": "Harnessing CRISPR-Cas9 for oncology: from gene editing to clinical potential.",
+      "entity": "Clinical Evidence",
+      "primaryCategory": "Clinical & Regulatory",
+      "subCategory": "Clinical Evidence",
       "eventType": "Review",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43146328/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43151518/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Clinical Evidence",
+        "Regulatory Watch",
+        "Precision Oncology",
+        "Drug Screening"
+      ],
+      "tags": [
+        "临床",
+        "监管",
+        "肿瘤",
+        "药筛"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Frontiers in oncology，PMID 为 43151518。",
+      "report": "CRISPR-based technologies have become central to functional cancer genomics, tumor modeling, and immune-cell engineering, yet delivery, tumor heterogeneity, and safety still constrain their therapeutic impact. We integrate seven connected themes: advanced CRIS...",
+      "inference": "自动分类命中规则：Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
+      "id": "pubmed-43151180",
+      "date": "2026-11-23",
+      "title": "Human umbilical cord platelet-rich plasma modulates endometrial epithelial cell plasticity: implications for regenerative therapies.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43151180/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
@@ -1056,8 +1104,8 @@
         "疾病模型"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Brain, behavior, & immunity - health，PMID 为 43146328。",
-      "report": "Preclinical neuroscience has produced major advances in understanding brain function and disease mechanisms, yet translation to effective clinical interventions remains limited. Efforts to improve translation have appropriately emphasized rigor, reproducibilit...",
+      "fact": "PubMed 记录显示该文献收录于 Frontiers in endocrinology，PMID 为 43151180。",
+      "report": "Human umbilical cord platelet-rich plasma (hUC-PRP) has emerged as a promising regenerative therapy for endometrial disorders due to a high content of growth factors and bioactive molecules; however, the cellular mechanisms underlying the regenerative effects...",
       "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
@@ -1108,6 +1156,42 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
+      "id": "pubmed-43151174",
+      "date": "2026-11-12",
+      "title": "A novel human iPSC-derived liver model for in vitro assessment of AAV gene therapies.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43151174/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models",
+        "Clinical Evidence",
+        "Regulatory Watch",
+        "Drug Screening",
+        "Multi-omics"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型",
+        "临床",
+        "监管",
+        "药筛",
+        "多组学"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Molecular therapy. Advances，PMID 为 43151174。",
+      "report": "Development of adeno-associated virus (AAV) gene therapy is limited by the lack of human-relevant preclinical models that can accurately predict vector performance and immune responses. A multi-cell type, human-relevant in vitro liver organoid model derived fr...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+    },
+    {
       "id": "pubmed-43115049",
       "date": "2026-11-02",
       "title": "Toward immune virtual cells: an immune-aware benchmark of perturbation-prediction generalization.",
@@ -1138,36 +1222,6 @@
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {
-      "id": "pubmed-43146642",
-      "date": "2026-10-23",
-      "title": "Characterization of Human Induced Pluripotent Stem Cell (hiPSC)-Derived Kidney Organoids as a Platform to Assess Drug-Induced Nephrotoxicity.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43146642/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models",
-        "Drug Screening"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型",
-        "药筛"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Cells, tissues, organs，PMID 为 43146642。",
-      "report": "Drug-induced nephrotoxicity is a major cause of withdrawal of Food and Drug Administration (FDA) approved drugs. Animal models and 2D cell culture approaches do not faithfully replicate the three-dimensional architecture, cellular complexity, and drug response...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
       "id": "pubmed-43133536",
       "date": "2026-10-06",
       "title": "The NERDD microservices platform for deploying machine learning models in drug discovery.",
@@ -1194,40 +1248,6 @@
       "fact": "PubMed 记录显示该文献收录于 Journal of cheminformatics，PMID 为 43133536。",
       "report": "Machine learning models are transforming data-driven research across scientific disciplines, yet their deployment as accessible and reliable web services remains a significant challenge. We introduce the NERDD microservices platform, a scalable, maintainable,...",
       "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-    },
-    {
-      "id": "pubmed-43145418",
-      "date": "2026-09-16",
-      "title": "Prenatal BPA exposure is associated with a sex-stratified TF-RBP-Ccar1 splicing regulatory network, purkinje cell layer alterations, and transcriptomic concordance with PTEN I135L cerebellar organoid models.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145418/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models",
-        "Clinical Evidence",
-        "Regulatory Watch",
-        "Multi-omics"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型",
-        "临床",
-        "监管",
-        "多组学"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Biology direct，PMID 为 43145418。",
-      "report": "Autism spectrum disorder (ASD) is a pervasive neurodevelopmental condition characterized by social communication deficits and restricted, repetitive behaviors, exhibiting a consistent male bias in prevalence. Emerging evidence suggests that prenatal exposure t...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
     },
     {

@@ -43171,11 +43171,7 @@
             "claimType": "Report"
           }
         ],
-        "programCandidateIds": [
-          "program-candidate-guardant-health-archival-tumor-dna-sequencing",
-          "program-candidate-guardant-health-guardant-health-ct-dna-lunar-assay",
-          "program-candidate-guardant-health-liquid-biopsy"
-        ],
+        "programCandidateIds": [],
         "evidenceIds": [
           "evidence-company-guardant-health-official-e8bc20b25cae",
           "evidence-company-guardant-health-investor_relations-90c972567e3e",
@@ -43184,9 +43180,7 @@
           "evidence-sec-0001576280-000157628026000043",
           "evidence-sec-0001576280-000119312526445514",
           "evidence-sec-0001576280-000119312526444416",
-          "evidence-clinicaltrials-NCT03774758",
-          "evidence-company-guardant-health-pipeline-a2e78138ba78",
-          "evidence-clinicaltrials-NCT05885009"
+          "evidence-company-guardant-health-pipeline-a2e78138ba78"
         ]
       },
       "futureDirection": {
@@ -43250,19 +43244,20 @@
         ],
         "inferences": [],
         "unknowns": [
+          "尚未建立经过验证的结构化产品或管线记录。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
       "coverage": {
-        "evidenceCount": 10,
+        "evidenceCount": 8,
         "evidenceBySourceType": {
           "Company": 3,
-          "Filing": 5,
-          "Registry": 2
+          "Filing": 5
         },
         "lastEvidenceDate": "2026-11-21",
-        "programCandidateCount": 3,
+        "programCandidateCount": 0,
         "gaps": [
+          "尚未建立经过验证的结构化产品或管线记录。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
@@ -43345,15 +43340,15 @@
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1576280/000119312526444416/d457424d8k.htm"
         },
         {
-          "id": "event-clinicaltrials-NCT03774758",
-          "date": "2026-10-14",
-          "title": "Biomarkers for Risk Stratification in Lung Cancer",
-          "eventType": "Clinical Trial",
-          "sourceType": "Registry",
+          "id": "event-evidence-company-guardant-health-pipeline-a2e78138ba78",
+          "date": "2026-08-10",
+          "title": "Guardant Complete® for Early and Advanced Stage Cancer | Guardant Health",
+          "eventType": "Official Source Snapshot",
+          "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-clinicaltrials-NCT03774758",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT03774758"
+          "evidenceId": "evidence-company-guardant-health-pipeline-a2e78138ba78",
+          "sourceUrl": "https://guardanthealth.com/products/tests-for-patients-with-early-and-advanced-stage-cancer/"
         }
       ]
     },

@@ -4,23 +4,23 @@ window.BHR_COMPANY_INTELLIGENCE = {
   "summary": {
     "profileCount": 624,
     "evidenceCount": 1066,
-    "programCandidateCount": 3,
-    "companyCandidateCount": 598,
-    "companyMentionCount": 669,
+    "programCandidateCount": 0,
+    "companyCandidateCount": 596,
+    "companyMentionCount": 665,
     "companyUniverseCount": 624,
     "autoAcceptedCandidateCount": 592,
-    "humanReviewCandidateCount": 6
+    "humanReviewCandidateCount": 4
   },
   "discoverySummary": {
-    "mentionCount": 669,
-    "candidateCount": 598,
+    "mentionCount": 665,
+    "candidateCount": 596,
     "corroboratedCount": 3,
     "identifiedCount": 589,
-    "needsReviewCount": 6,
-    "knownCompanyMentionCount": 17,
+    "needsReviewCount": 4,
+    "knownCompanyMentionCount": 15,
     "mentionsBySource": {
       "CSI": 100,
-      "ClinicalTrials": 8,
+      "ClinicalTrials": 4,
       "HKEX": 77,
       "HSI": 30,
       "NIH": 60,
@@ -28,10 +28,10 @@ window.BHR_COMPANY_INTELLIGENCE = {
     }
   },
   "candidateReviewSummary": {
-    "reviewCount": 598,
-    "automaticCount": 598,
+    "reviewCount": 596,
+    "automaticCount": 596,
     "acceptedCount": 592,
-    "needsHumanCount": 6,
+    "needsHumanCount": 4,
     "rejectedCount": 0,
     "mergedCount": 0
   },
@@ -43213,11 +43213,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
             "claimType": "Report"
           }
         ],
-        "programCandidateIds": [
-          "program-candidate-guardant-health-archival-tumor-dna-sequencing",
-          "program-candidate-guardant-health-guardant-health-ct-dna-lunar-assay",
-          "program-candidate-guardant-health-liquid-biopsy"
-        ],
+        "programCandidateIds": [],
         "evidenceIds": [
           "evidence-company-guardant-health-official-e8bc20b25cae",
           "evidence-company-guardant-health-investor_relations-90c972567e3e",
@@ -43226,9 +43222,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "evidence-sec-0001576280-000157628026000043",
           "evidence-sec-0001576280-000119312526445514",
           "evidence-sec-0001576280-000119312526444416",
-          "evidence-clinicaltrials-NCT03774758",
-          "evidence-company-guardant-health-pipeline-a2e78138ba78",
-          "evidence-clinicaltrials-NCT05885009"
+          "evidence-company-guardant-health-pipeline-a2e78138ba78"
         ]
       },
       "futureDirection": {
@@ -43292,19 +43286,20 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "inferences": [],
         "unknowns": [
+          "尚未建立经过验证的结构化产品或管线记录。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
       "coverage": {
-        "evidenceCount": 10,
+        "evidenceCount": 8,
         "evidenceBySourceType": {
           "Company": 3,
-          "Filing": 5,
-          "Registry": 2
+          "Filing": 5
         },
         "lastEvidenceDate": "2026-11-21",
-        "programCandidateCount": 3,
+        "programCandidateCount": 0,
         "gaps": [
+          "尚未建立经过验证的结构化产品或管线记录。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
@@ -43387,15 +43382,15 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1576280/000119312526444416/d457424d8k.htm"
         },
         {
-          "id": "event-clinicaltrials-NCT03774758",
-          "date": "2026-10-14",
-          "title": "Biomarkers for Risk Stratification in Lung Cancer",
-          "eventType": "Clinical Trial",
-          "sourceType": "Registry",
+          "id": "event-evidence-company-guardant-health-pipeline-a2e78138ba78",
+          "date": "2026-08-10",
+          "title": "Guardant Complete® for Early and Advanced Stage Cancer | Guardant Health",
+          "eventType": "Official Source Snapshot",
+          "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-clinicaltrials-NCT03774758",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT03774758"
+          "evidenceId": "evidence-company-guardant-health-pipeline-a2e78138ba78",
+          "sourceUrl": "https://guardanthealth.com/products/tests-for-patients-with-early-and-advanced-stage-cancer/"
         }
       ]
     },
@@ -81746,110 +81741,120 @@ window.BHR_COMPANY_INTELLIGENCE = {
       ]
     }
   ],
-  "programs": [
-    {
-      "id": "program-candidate-guardant-health-archival-tumor-dna-sequencing",
-      "companyId": "guardant-health",
-      "name": "Archival Tumor DNA sequencing",
-      "verificationStatus": "candidate",
-      "relationship": "trial_intervention",
-      "ownershipVerified": false,
-      "trialIds": [
-        "NCT05885009"
-      ],
-      "indications": [
-        "Metastatic Prostate Cancer"
-      ],
-      "phases": [],
-      "trialStatuses": [
-        "RECRUITING"
-      ],
-      "evidenceUrls": [
-        "https://clinicaltrials.gov/study/NCT05885009"
-      ]
-    },
-    {
-      "id": "program-candidate-guardant-health-guardant-health-ct-dna-lunar-assay",
-      "companyId": "guardant-health",
-      "name": "Guardant Health ct-DNA LUNAR assay",
-      "verificationStatus": "candidate",
-      "relationship": "trial_intervention",
-      "ownershipVerified": false,
-      "trialIds": [
-        "NCT03774758"
-      ],
-      "indications": [
-        "Nodule Solitary Pulmonary",
-        "Non-small Cell Lung Cancer"
-      ],
-      "phases": [],
-      "trialStatuses": [
-        "RECRUITING"
-      ],
-      "evidenceUrls": [
-        "https://clinicaltrials.gov/study/NCT03774758"
-      ]
-    },
-    {
-      "id": "program-candidate-guardant-health-liquid-biopsy",
-      "companyId": "guardant-health",
-      "name": "Liquid Biopsy",
-      "verificationStatus": "candidate",
-      "relationship": "trial_intervention",
-      "ownershipVerified": false,
-      "trialIds": [
-        "NCT05885009"
-      ],
-      "indications": [
-        "Metastatic Prostate Cancer"
-      ],
-      "phases": [],
-      "trialStatuses": [
-        "RECRUITING"
-      ],
-      "evidenceUrls": [
-        "https://clinicaltrials.gov/study/NCT05885009"
-      ]
-    }
-  ],
+  "programs": [],
   "candidates": [
     {
-      "id": "candidate-bioray-laboratories",
-      "name": "Bioray Laboratories",
+      "id": "candidate-innopeutics",
+      "name": "Innopeutics Corporation",
       "aliases": [
-        "Bioray Laboratories"
+        "Innopeutics Corporation"
       ],
-      "normalizedName": "bioray laboratories",
+      "normalizedName": "innopeutics",
       "status": "needs_review",
       "candidateType": "Biotech Company",
       "discoveryScore": 0.86,
       "autoPromotionEligible": false,
-      "firstSeenAt": "2024-06-03",
-      "lastSeenAt": "2024-06-03",
+      "firstSeenAt": "2026-11-05",
+      "lastSeenAt": "2026-11-05",
       "identifiers": {},
       "classificationHints": {
         "directions": [
-          "Cell Therapy",
           "Clinical Trials",
           "Gene Therapy",
           "Genetic Medicine",
-          "Oncology",
+          "Recruiting",
           "临床试验",
           "基因治疗",
-          "基因编辑",
-          "细胞治疗",
-          "肿瘤"
+          "基因编辑"
         ],
         "themes": [
-          "Cell Therapy",
           "Clinical Trials",
           "Gene Therapy",
           "Genetic Medicine",
-          "Oncology",
+          "Recruiting",
           "临床试验",
           "基因治疗",
-          "基因编辑",
-          "细胞治疗",
+          "基因编辑"
+        ],
+        "tags": []
+      },
+      "discoveryReasons": [
+        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
+      ],
+      "sourceTypes": [
+        "ClinicalTrials"
+      ],
+      "sourceCount": 1,
+      "mentionCount": 1,
+      "mentionIds": [
+        "mention-clinicaltrials-b3d1213345424941"
+      ],
+      "sources": [
+        {
+          "sourceType": "ClinicalTrials",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceRole": "lead_sponsor",
+          "sourceDate": "2026-11-05",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07371338",
+          "externalId": "NCT07371338",
+          "contextTitle": "Phase 1 Clinical Trial to Evaluate the Safety, Efficacy, and Pharmacokinetics of IPS101A in Parkinson's Disease Patients"
+        }
+      ],
+      "intakeReview": {
+        "candidateId": "candidate-innopeutics",
+        "candidateInputHash": "f65a1b8c14f079942bae89a16823b5070bf5e776d508e0fd1c68530d12f210cd",
+        "decision": "needs_human",
+        "decisionMode": "automatic",
+        "humanReviewRequired": true,
+        "universeEligible": false,
+        "identityStatus": "unverified",
+        "biotechStatus": "provisional",
+        "profileStatus": "not_started",
+        "reviewScore": 0.79,
+        "reviewReasons": [
+          "当前缺少可唯一确认法律实体的稳定标识符或足够的官方来源支持。"
+        ],
+        "flags": [
+          "insufficient_identity_evidence"
+        ],
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
+        "policyVersion": "company-intake-v3",
+        "sourceTypes": [
+          "ClinicalTrials"
+        ],
+        "stableIdentifiers": {},
+        "evidenceMentionIds": [
+          "mention-clinicaltrials-b3d1213345424941"
+        ]
+      }
+    },
+    {
+      "id": "candidate-rexahn-pharmaceuticals",
+      "name": "Rexahn Pharmaceuticals, Inc.",
+      "aliases": [
+        "Rexahn Pharmaceuticals, Inc."
+      ],
+      "normalizedName": "rexahn pharmaceuticals",
+      "status": "needs_review",
+      "candidateType": "Biotech Company",
+      "discoveryScore": 0.86,
+      "autoPromotionEligible": false,
+      "firstSeenAt": "2020-06-30",
+      "lastSeenAt": "2020-06-30",
+      "identifiers": {},
+      "classificationHints": {
+        "directions": [
+          "Clinical Trials",
+          "Oncology",
+          "Precision Oncology",
+          "临床试验",
+          "肿瘤"
+        ],
+        "themes": [
+          "Clinical Trials",
+          "Oncology",
+          "Precision Oncology",
+          "临床试验",
           "肿瘤"
         ],
         "tags": []
@@ -81863,22 +81868,22 @@ window.BHR_COMPANY_INTELLIGENCE = {
       "sourceCount": 1,
       "mentionCount": 1,
       "mentionIds": [
-        "mention-clinicaltrials-16d82c92d2e95455"
+        "mention-clinicaltrials-a9ea22d13ae53366"
       ],
       "sources": [
         {
           "sourceType": "ClinicalTrials",
           "sourceName": "ClinicalTrials.gov",
           "sourceRole": "lead_sponsor",
-          "sourceDate": "2024-06-03",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT06287086",
-          "externalId": "NCT06287086",
-          "contextTitle": "Clinical Study on the Safety and Efficacy of BRL-101 in the Treatment of Sickle Cell Disease"
+          "sourceDate": "2020-06-30",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT02089334",
+          "externalId": "NCT02089334",
+          "contextTitle": "Dose-Finding, Safety and Efficacy Study of RX-0201 Plus Everolimus in Metastatic Renal Cell Cancer"
         }
       ],
       "intakeReview": {
-        "candidateId": "candidate-bioray-laboratories",
-        "candidateInputHash": "e699bf9aa4aa3d2ab276d273ce099b18c682680e00e0122d2bc56e28d5a07a0f",
+        "candidateId": "candidate-rexahn-pharmaceuticals",
+        "candidateInputHash": "64e00fb0b7a222612b76498758e2b9cabe1d568d01027e09e110a0f776b0d7bf",
         "decision": "needs_human",
         "decisionMode": "automatic",
         "humanReviewRequired": true,
@@ -81893,39 +81898,45 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "insufficient_identity_evidence"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "ClinicalTrials"
         ],
         "stableIdentifiers": {},
         "evidenceMentionIds": [
-          "mention-clinicaltrials-16d82c92d2e95455"
+          "mention-clinicaltrials-a9ea22d13ae53366"
         ]
       }
     },
     {
-      "id": "candidate-columbia-care",
-      "name": "Columbia Care Inc.",
+      "id": "candidate-shandong-new-time-pharmaceutical",
+      "name": "Shandong New Time Pharmaceutical Co., LTD",
       "aliases": [
-        "Columbia Care Inc."
+        "Shandong New Time Pharmaceutical Co., LTD"
       ],
-      "normalizedName": "columbia care",
+      "normalizedName": "shandong new time pharmaceutical",
       "status": "needs_review",
       "candidateType": "Biotech Company",
       "discoveryScore": 0.86,
       "autoPromotionEligible": false,
-      "firstSeenAt": "2020-07-10",
-      "lastSeenAt": "2020-07-10",
+      "firstSeenAt": "2022-01-05",
+      "lastSeenAt": "2022-01-05",
       "identifiers": {},
       "classificationHints": {
         "directions": [
           "Clinical Trials",
-          "临床试验"
+          "Oncology",
+          "Precision Oncology",
+          "临床试验",
+          "肿瘤"
         ],
         "themes": [
           "Clinical Trials",
-          "临床试验"
+          "Oncology",
+          "Precision Oncology",
+          "临床试验",
+          "肿瘤"
         ],
         "tags": []
       },
@@ -81938,22 +81949,22 @@ window.BHR_COMPANY_INTELLIGENCE = {
       "sourceCount": 1,
       "mentionCount": 1,
       "mentionIds": [
-        "mention-clinicaltrials-75b9730e0cd9447f"
+        "mention-clinicaltrials-994af98ca4b8554f"
       ],
       "sources": [
         {
           "sourceType": "ClinicalTrials",
           "sourceName": "ClinicalTrials.gov",
           "sourceRole": "lead_sponsor",
-          "sourceDate": "2020-07-10",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT04083261",
-          "externalId": "NCT04083261",
-          "contextTitle": "Pharmacogenetic Variation: Factors That May Affect the Efficacy and Safety of Medical Marijuana"
+          "sourceDate": "2022-01-05",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT05178836",
+          "externalId": "NCT05178836",
+          "contextTitle": "A Phase II Study to Evaluate the Efficacy and Safety of F520 Combined With F007 in Patients With RR DLBCL"
         }
       ],
       "intakeReview": {
-        "candidateId": "candidate-columbia-care",
-        "candidateInputHash": "cbb96a47c1639f204c5b13c2d8c4d237525080a600592ddc5539ba4ae39b26a0",
+        "candidateId": "candidate-shandong-new-time-pharmaceutical",
+        "candidateInputHash": "75b2264add1c271136834b0de7c71db10f8ccc4e7538e85e0b4e8d30803eec7c",
         "decision": "needs_human",
         "decisionMode": "automatic",
         "humanReviewRequired": true,
@@ -81968,206 +81979,30 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "insufficient_identity_evidence"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "ClinicalTrials"
         ],
         "stableIdentifiers": {},
         "evidenceMentionIds": [
-          "mention-clinicaltrials-75b9730e0cd9447f"
+          "mention-clinicaltrials-994af98ca4b8554f"
         ]
       }
     },
     {
-      "id": "candidate-singula-health",
-      "name": "Singula Health, Inc.",
+      "id": "candidate-interleukin-genetics",
+      "name": "Interleukin Genetics, Inc.",
       "aliases": [
-        "Singula Health, Inc."
+        "Interleukin Genetics, Inc."
       ],
-      "normalizedName": "singula health",
+      "normalizedName": "interleukin genetics",
       "status": "needs_review",
       "candidateType": "Biotech Company",
-      "discoveryScore": 0.86,
+      "discoveryScore": 0.78,
       "autoPromotionEligible": false,
-      "firstSeenAt": "2026-09-22",
-      "lastSeenAt": "2026-09-22",
-      "identifiers": {},
-      "classificationHints": {
-        "directions": [
-          "Clinical Trials",
-          "Healthcare AI",
-          "Medical AI",
-          "Recruiting",
-          "临床决策支持",
-          "临床试验",
-          "医疗 AI"
-        ],
-        "themes": [
-          "Clinical Trials",
-          "Healthcare AI",
-          "Medical AI",
-          "Recruiting",
-          "临床决策支持",
-          "临床试验",
-          "医疗 AI"
-        ],
-        "tags": []
-      },
-      "discoveryReasons": [
-        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
-      ],
-      "sourceTypes": [
-        "ClinicalTrials"
-      ],
-      "sourceCount": 1,
-      "mentionCount": 1,
-      "mentionIds": [
-        "mention-clinicaltrials-3b71cd8ef08b75b5"
-      ],
-      "sources": [
-        {
-          "sourceType": "ClinicalTrials",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceRole": "lead_sponsor",
-          "sourceDate": "2026-09-22",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT07834684",
-          "externalId": "NCT07834684",
-          "contextTitle": "Singula Phase 0.1 Primary Care Pilot"
-        }
-      ],
-      "intakeReview": {
-        "candidateId": "candidate-singula-health",
-        "candidateInputHash": "3705461b3ceab065cdb64c3a3d1f939a058a13612ce784dd3f67549167b33bd0",
-        "decision": "needs_human",
-        "decisionMode": "automatic",
-        "humanReviewRequired": true,
-        "universeEligible": false,
-        "identityStatus": "unverified",
-        "biotechStatus": "provisional",
-        "profileStatus": "not_started",
-        "reviewScore": 0.79,
-        "reviewReasons": [
-          "当前缺少可唯一确认法律实体的稳定标识符或足够的官方来源支持。"
-        ],
-        "flags": [
-          "insufficient_identity_evidence"
-        ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
-        "policyVersion": "company-intake-v3",
-        "sourceTypes": [
-          "ClinicalTrials"
-        ],
-        "stableIdentifiers": {},
-        "evidenceMentionIds": [
-          "mention-clinicaltrials-3b71cd8ef08b75b5"
-        ]
-      }
-    },
-    {
-      "id": "candidate-astellas-pharma",
-      "name": "Astellas Pharma Inc",
-      "aliases": [
-        "Astellas Pharma Inc"
-      ],
-      "normalizedName": "astellas pharma",
-      "status": "needs_review",
-      "candidateType": "Biotech Company",
-      "discoveryScore": 0.66,
-      "autoPromotionEligible": false,
-      "firstSeenAt": "2025-08-06",
-      "lastSeenAt": "2025-08-06",
-      "identifiers": {},
-      "classificationHints": {
-        "directions": [
-          "Clinical Trials",
-          "Diagnostics",
-          "Oncology",
-          "Precision Medicine",
-          "Precision Oncology",
-          "Recruiting",
-          "临床试验",
-          "精准医疗",
-          "肿瘤",
-          "诊断"
-        ],
-        "themes": [
-          "Clinical Trials",
-          "Diagnostics",
-          "Oncology",
-          "Precision Medicine",
-          "Precision Oncology",
-          "Recruiting",
-          "临床试验",
-          "精准医疗",
-          "肿瘤",
-          "诊断"
-        ],
-        "tags": []
-      },
-      "discoveryReasons": [
-        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
-      ],
-      "sourceTypes": [
-        "ClinicalTrials"
-      ],
-      "sourceCount": 1,
-      "mentionCount": 1,
-      "mentionIds": [
-        "mention-clinicaltrials-233be21de5f76618"
-      ],
-      "sources": [
-        {
-          "sourceType": "ClinicalTrials",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceRole": "collaborator",
-          "sourceDate": "2025-08-06",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT05885009",
-          "externalId": "NCT05885009",
-          "contextTitle": "Feasibility and Impact of Liquid Biopsy Genomic Profiling on Treatment Patients With Metastatic Prostate Cancer in Spain (SOLTI-2102)"
-        }
-      ],
-      "intakeReview": {
-        "candidateId": "candidate-astellas-pharma",
-        "candidateInputHash": "dfed47cdad0588db3f6f78ba13496602017bbe6f5dc3e3dbb7e66eeb69e46ecd",
-        "decision": "needs_human",
-        "decisionMode": "automatic",
-        "humanReviewRequired": true,
-        "universeEligible": false,
-        "identityStatus": "unverified",
-        "biotechStatus": "provisional",
-        "profileStatus": "not_started",
-        "reviewScore": 0.66,
-        "reviewReasons": [
-          "当前缺少可唯一确认法律实体的稳定标识符或足够的官方来源支持。"
-        ],
-        "flags": [
-          "insufficient_identity_evidence"
-        ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
-        "policyVersion": "company-intake-v3",
-        "sourceTypes": [
-          "ClinicalTrials"
-        ],
-        "stableIdentifiers": {},
-        "evidenceMentionIds": [
-          "mention-clinicaltrials-233be21de5f76618"
-        ]
-      }
-    },
-    {
-      "id": "candidate-g3-pharmaceuticals",
-      "name": "G3 Pharmaceuticals",
-      "aliases": [
-        "G3 Pharmaceuticals"
-      ],
-      "normalizedName": "g3 pharmaceuticals",
-      "status": "needs_review",
-      "candidateType": "Biotech Company",
-      "discoveryScore": 0.66,
-      "autoPromotionEligible": false,
-      "firstSeenAt": "2024-08-09",
-      "lastSeenAt": "2024-08-09",
+      "firstSeenAt": "2015-03-31",
+      "lastSeenAt": "2015-03-31",
       "identifiers": {},
       "classificationHints": {
         "directions": [
@@ -82197,22 +82032,22 @@ window.BHR_COMPANY_INTELLIGENCE = {
       "sourceCount": 1,
       "mentionCount": 1,
       "mentionIds": [
-        "mention-clinicaltrials-c5c12c65790f6692"
+        "mention-clinicaltrials-367d1d6264e4452e"
       ],
       "sources": [
         {
           "sourceType": "ClinicalTrials",
           "sourceName": "ClinicalTrials.gov",
-          "sourceRole": "collaborator",
-          "sourceDate": "2024-08-09",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT06398821",
-          "externalId": "NCT06398821",
-          "contextTitle": "G3P-01 in Volunteers With Elevated Galectin-3"
+          "sourceRole": "lead_sponsor",
+          "sourceDate": "2015-03-31",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT00884936",
+          "externalId": "NCT00884936",
+          "contextTitle": "Identification of Gene Biomarkers in Aging Skin"
         }
       ],
       "intakeReview": {
-        "candidateId": "candidate-g3-pharmaceuticals",
-        "candidateInputHash": "1b86732b43fefb3de77f1d1997b5f798e9d030a6b8ae8fe17b25993a4f812f20",
+        "candidateId": "candidate-interleukin-genetics",
+        "candidateInputHash": "3b14e5627ceb26b2febfc28b005f835310c9b57e7df5264d0c5ee9ab24543b59",
         "decision": "needs_human",
         "decisionMode": "automatic",
         "humanReviewRequired": true,
@@ -82220,112 +82055,21 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "identityStatus": "unverified",
         "biotechStatus": "provisional",
         "profileStatus": "not_started",
-        "reviewScore": 0.66,
+        "reviewScore": 0.78,
         "reviewReasons": [
           "当前缺少可唯一确认法律实体的稳定标识符或足够的官方来源支持。"
         ],
         "flags": [
           "insufficient_identity_evidence"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "ClinicalTrials"
         ],
         "stableIdentifiers": {},
         "evidenceMentionIds": [
-          "mention-clinicaltrials-c5c12c65790f6692"
-        ]
-      }
-    },
-    {
-      "id": "candidate-merck-sharp-and-dohme",
-      "name": "Merck Sharp & Dohme LLC",
-      "aliases": [
-        "Merck Sharp & Dohme LLC"
-      ],
-      "normalizedName": "merck sharp and dohme",
-      "status": "needs_review",
-      "candidateType": "Biotech Company",
-      "discoveryScore": 0.66,
-      "autoPromotionEligible": false,
-      "firstSeenAt": "2024-11-07",
-      "lastSeenAt": "2025-08-06",
-      "identifiers": {},
-      "classificationHints": {
-        "directions": [
-          "Clinical Trials",
-          "Diagnostics",
-          "Oncology",
-          "Precision Medicine",
-          "Precision Oncology",
-          "Recruiting",
-          "临床试验",
-          "精准医疗",
-          "肿瘤",
-          "诊断"
-        ],
-        "themes": [
-          "Clinical Trials",
-          "Diagnostics",
-          "Oncology",
-          "Precision Medicine",
-          "Precision Oncology",
-          "Recruiting",
-          "临床试验",
-          "精准医疗",
-          "肿瘤",
-          "诊断"
-        ],
-        "tags": []
-      },
-      "discoveryReasons": [
-        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
-      ],
-      "sourceTypes": [
-        "ClinicalTrials"
-      ],
-      "sourceCount": 1,
-      "mentionCount": 1,
-      "mentionIds": [
-        "mention-clinicaltrials-c4de15a6d3350685"
-      ],
-      "sources": [
-        {
-          "sourceType": "ClinicalTrials",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceRole": "collaborator",
-          "sourceDate": "2025-08-06",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT05885009",
-          "externalId": "NCT05885009",
-          "contextTitle": "Feasibility and Impact of Liquid Biopsy Genomic Profiling on Treatment Patients With Metastatic Prostate Cancer in Spain (SOLTI-2102)"
-        }
-      ],
-      "intakeReview": {
-        "candidateId": "candidate-merck-sharp-and-dohme",
-        "candidateInputHash": "6ce21eee2a30ab1ebd83d9e878c1ed0c5afebef4c2fd3bdeb572e9c10987dd5c",
-        "decision": "needs_human",
-        "decisionMode": "automatic",
-        "humanReviewRequired": true,
-        "universeEligible": false,
-        "identityStatus": "unverified",
-        "biotechStatus": "provisional",
-        "profileStatus": "not_started",
-        "reviewScore": 0.66,
-        "reviewReasons": [
-          "当前缺少可唯一确认法律实体的稳定标识符或足够的官方来源支持。"
-        ],
-        "flags": [
-          "insufficient_identity_evidence"
-        ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
-        "policyVersion": "company-intake-v3",
-        "sourceTypes": [
-          "ClinicalTrials"
-        ],
-        "stableIdentifiers": {},
-        "evidenceMentionIds": [
-          "mention-clinicaltrials-c4de15a6d3350685"
+          "mention-clinicaltrials-367d1d6264e4452e"
         ]
       }
     },
@@ -82399,7 +82143,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -82484,7 +82228,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -82569,7 +82313,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -82654,7 +82398,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -82739,7 +82483,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -82824,7 +82568,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -82909,7 +82653,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -82994,7 +82738,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -83079,7 +82823,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -83164,7 +82908,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -83249,7 +82993,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -83334,7 +83078,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -83419,7 +83163,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -83504,7 +83248,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -83589,7 +83333,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -83674,7 +83418,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -83759,7 +83503,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -83844,7 +83588,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -83929,7 +83673,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -84014,7 +83758,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -84099,7 +83843,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -84184,7 +83928,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -84269,7 +84013,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -84354,7 +84098,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -84439,7 +84183,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -84524,7 +84268,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -84609,7 +84353,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -84694,7 +84438,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -84779,7 +84523,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -84864,7 +84608,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -84949,7 +84693,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -85034,7 +84778,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -85119,7 +84863,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -85204,7 +84948,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -85289,7 +85033,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -85374,7 +85118,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -85459,7 +85203,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -85544,7 +85288,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -85629,7 +85373,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -85714,7 +85458,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -85799,7 +85543,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -85884,7 +85628,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -85969,7 +85713,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -86054,7 +85798,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -86139,7 +85883,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -86224,7 +85968,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -86309,7 +86053,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -86394,7 +86138,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -86479,7 +86223,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -86564,7 +86308,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -86649,7 +86393,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -86734,7 +86478,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -86819,7 +86563,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -86904,7 +86648,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -86989,7 +86733,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -87074,7 +86818,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -87159,7 +86903,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -87244,7 +86988,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -87329,7 +87073,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -87414,7 +87158,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -87499,7 +87243,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -87584,7 +87328,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -87669,7 +87413,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -87754,7 +87498,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -87839,7 +87583,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -87924,7 +87668,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -88009,7 +87753,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -88094,7 +87838,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -88179,7 +87923,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -88264,7 +88008,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -88349,7 +88093,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -88434,7 +88178,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -88519,7 +88263,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -88604,7 +88348,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -88689,7 +88433,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -88774,7 +88518,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -88859,7 +88603,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -88944,7 +88688,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -89029,7 +88773,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -89114,7 +88858,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -89199,7 +88943,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -89284,7 +89028,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -89369,7 +89113,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -89454,7 +89198,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -89539,7 +89283,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -89624,7 +89368,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -89709,7 +89453,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -89794,7 +89538,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -89879,7 +89623,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -89964,7 +89708,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -90049,7 +89793,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -90134,7 +89878,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -90219,7 +89963,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -90304,7 +90048,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -90389,7 +90133,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -90474,7 +90218,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -90559,7 +90303,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -90644,7 +90388,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -90729,7 +90473,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -90814,7 +90558,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -90899,7 +90643,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -90984,7 +90728,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -91069,7 +90813,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -91154,7 +90898,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -91239,7 +90983,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -91324,7 +91068,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -91409,7 +91153,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -91494,7 +91238,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -91579,7 +91323,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -91664,7 +91408,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -91749,7 +91493,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -91834,7 +91578,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -91919,7 +91663,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -92004,7 +91748,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -92089,7 +91833,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -92174,7 +91918,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -92259,7 +92003,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -92344,7 +92088,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -92429,7 +92173,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -92514,7 +92258,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -92599,7 +92343,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -92684,7 +92428,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -92769,7 +92513,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -92854,7 +92598,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -92939,7 +92683,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -93024,7 +92768,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -93109,7 +92853,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -93194,7 +92938,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -93279,7 +93023,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -93364,7 +93108,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -93449,7 +93193,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -93534,7 +93278,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -93619,7 +93363,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -93704,7 +93448,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -93789,7 +93533,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -93874,7 +93618,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -93959,7 +93703,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -94044,7 +93788,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -94129,7 +93873,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -94214,7 +93958,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -94299,7 +94043,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -94384,7 +94128,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -94469,7 +94213,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -94554,7 +94298,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -94639,7 +94383,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -94724,7 +94468,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -94809,7 +94553,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -94894,7 +94638,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -94979,7 +94723,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -95064,7 +94808,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -95149,7 +94893,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -95234,7 +94978,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -95319,7 +95063,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -95404,7 +95148,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -95489,7 +95233,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -95574,7 +95318,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -95659,7 +95403,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -95744,7 +95488,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -95829,7 +95573,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -95914,7 +95658,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -95999,7 +95743,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -96084,7 +95828,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -96169,7 +95913,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -96254,7 +95998,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -96339,7 +96083,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -96424,7 +96168,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -96509,7 +96253,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -96594,7 +96338,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -96679,7 +96423,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -96764,7 +96508,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -96849,7 +96593,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -96934,7 +96678,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -97019,7 +96763,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -97104,7 +96848,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -97189,7 +96933,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -97274,7 +97018,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -97359,7 +97103,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -97444,7 +97188,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -97529,7 +97273,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -97614,7 +97358,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -97699,7 +97443,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -97784,7 +97528,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -97869,7 +97613,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -97954,7 +97698,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -98039,7 +97783,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -98124,7 +97868,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -98209,7 +97953,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -98294,7 +98038,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -98379,7 +98123,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -98464,7 +98208,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -98549,7 +98293,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -98634,7 +98378,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -98719,7 +98463,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -98804,7 +98548,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -98889,7 +98633,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -98974,7 +98718,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -99059,7 +98803,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -99144,7 +98888,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -99229,7 +98973,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -99314,7 +99058,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -99399,7 +99143,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -99484,7 +99228,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -99569,7 +99313,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -99654,7 +99398,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -99739,7 +99483,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -99824,7 +99568,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -99909,7 +99653,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -99994,7 +99738,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -100079,7 +99823,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -100164,7 +99908,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -100249,7 +99993,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -100334,7 +100078,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -100419,7 +100163,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -100504,7 +100248,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -100589,7 +100333,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -100674,7 +100418,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -100759,7 +100503,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -100844,7 +100588,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -100929,7 +100673,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -101014,7 +100758,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -101099,7 +100843,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -101184,7 +100928,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -101269,7 +101013,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -101354,7 +101098,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -101439,7 +101183,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -101524,7 +101268,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -101609,7 +101353,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -101694,7 +101438,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -101779,7 +101523,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -101864,7 +101608,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -101949,7 +101693,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -102034,7 +101778,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -102119,7 +101863,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -102204,7 +101948,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -102289,7 +102033,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -102374,7 +102118,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -102459,7 +102203,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -102544,7 +102288,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -102629,7 +102373,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -102714,7 +102458,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -102799,7 +102543,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -102884,7 +102628,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -102969,7 +102713,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -103054,7 +102798,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -103139,7 +102883,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -103224,7 +102968,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -103309,7 +103053,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -103394,7 +103138,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -103479,7 +103223,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -103564,7 +103308,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -103649,7 +103393,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -103734,7 +103478,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -103819,7 +103563,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -103904,7 +103648,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -103989,7 +103733,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -104074,7 +103818,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -104159,7 +103903,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -104244,7 +103988,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -104329,7 +104073,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -104414,7 +104158,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -104499,7 +104243,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -104584,7 +104328,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -104669,7 +104413,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -104754,7 +104498,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -104839,7 +104583,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -104924,7 +104668,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -105009,7 +104753,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -105094,7 +104838,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -105179,7 +104923,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -105264,7 +105008,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -105349,7 +105093,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -105434,7 +105178,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -105519,7 +105263,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -105604,7 +105348,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -105689,7 +105433,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -105774,7 +105518,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -105859,7 +105603,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -105944,7 +105688,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -106029,7 +105773,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -106114,7 +105858,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -106199,7 +105943,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -106284,7 +106028,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -106369,7 +106113,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -106454,7 +106198,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -106539,7 +106283,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -106624,7 +106368,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -106709,7 +106453,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -106794,7 +106538,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -106879,7 +106623,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -106964,7 +106708,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -107049,7 +106793,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -107134,7 +106878,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -107219,7 +106963,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -107304,7 +107048,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -107389,7 +107133,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -107474,7 +107218,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -107559,7 +107303,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -107644,7 +107388,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -107729,7 +107473,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -107814,7 +107558,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -107899,7 +107643,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -107984,7 +107728,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -108069,7 +107813,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -108154,7 +107898,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -108239,7 +107983,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -108324,7 +108068,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -108409,7 +108153,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -108494,7 +108238,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -108579,7 +108323,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -108664,7 +108408,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -108749,7 +108493,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -108834,7 +108578,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -108919,7 +108663,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -109004,7 +108748,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -109089,7 +108833,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -109174,7 +108918,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -109259,7 +109003,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -109344,7 +109088,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -109429,7 +109173,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -109514,7 +109258,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -109599,7 +109343,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -109684,7 +109428,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -109769,7 +109513,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -109854,7 +109598,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -109939,7 +109683,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -110024,7 +109768,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -110109,7 +109853,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -110194,7 +109938,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -110279,7 +110023,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -110364,7 +110108,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -110449,7 +110193,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -110534,7 +110278,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -110619,7 +110363,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -110704,7 +110448,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -110789,7 +110533,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -110874,7 +110618,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -110959,7 +110703,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -111044,7 +110788,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -111129,7 +110873,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -111214,7 +110958,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -111299,7 +111043,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -111384,7 +111128,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -111469,7 +111213,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -111554,7 +111298,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -111639,7 +111383,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -111724,7 +111468,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -111809,7 +111553,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -111894,7 +111638,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -111979,7 +111723,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -112064,7 +111808,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -112149,7 +111893,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -112234,7 +111978,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -112319,7 +112063,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -112404,7 +112148,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -112489,7 +112233,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -112574,7 +112318,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -112659,7 +112403,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -112744,7 +112488,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -112829,7 +112573,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -112914,7 +112658,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -112999,7 +112743,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -113084,7 +112828,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -113169,7 +112913,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -113254,7 +112998,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -113339,7 +113083,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -113424,7 +113168,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -113509,7 +113253,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -113594,7 +113338,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -113679,7 +113423,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -113764,7 +113508,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -113849,7 +113593,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -113934,7 +113678,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -114019,7 +113763,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -114104,7 +113848,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -114189,7 +113933,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -114274,7 +114018,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -114359,7 +114103,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -114444,7 +114188,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -114529,7 +114273,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -114614,7 +114358,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -114699,7 +114443,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -114784,7 +114528,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -114869,7 +114613,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -114954,7 +114698,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "SEC"
@@ -115039,7 +114783,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -115127,7 +114871,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -115215,7 +114959,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -115303,7 +115047,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -115391,7 +115135,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -115479,7 +115223,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -115567,7 +115311,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -115655,7 +115399,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -115743,7 +115487,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -115831,7 +115575,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -115919,7 +115663,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -116007,7 +115751,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -116095,7 +115839,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -116183,7 +115927,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -116271,7 +116015,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -116359,7 +116103,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -116447,7 +116191,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -116535,7 +116279,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -116623,7 +116367,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -116711,7 +116455,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -116799,7 +116543,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -116887,7 +116631,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -116975,7 +116719,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -117063,7 +116807,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -117151,7 +116895,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -117254,7 +116998,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX",
@@ -117359,7 +117103,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX",
@@ -117449,7 +117193,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -117537,7 +117281,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -117625,7 +117369,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -117713,7 +117457,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -117801,7 +117545,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -117889,7 +117633,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -117977,7 +117721,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -118065,7 +117809,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -118153,7 +117897,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -118241,7 +117985,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -118329,7 +118073,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -118417,7 +118161,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -118505,7 +118249,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -118593,7 +118337,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -118681,7 +118425,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -118769,7 +118513,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -118857,7 +118601,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -118945,7 +118689,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -119033,7 +118777,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -119121,7 +118865,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -119209,7 +118953,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -119297,7 +119041,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -119385,7 +119129,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -119488,7 +119232,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX",
@@ -119578,7 +119322,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -119666,7 +119410,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -119754,7 +119498,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -119842,7 +119586,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -119930,7 +119674,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -120018,7 +119762,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -120106,7 +119850,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -120194,7 +119938,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -120282,7 +120026,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -120370,7 +120114,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -120458,7 +120202,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -120546,7 +120290,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -120634,7 +120378,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -120722,7 +120466,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -120810,7 +120554,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -120898,7 +120642,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -120986,7 +120730,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -121074,7 +120818,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -121162,7 +120906,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -121250,7 +120994,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -121338,7 +121082,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -121426,7 +121170,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -121514,7 +121258,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -121602,7 +121346,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -121690,7 +121434,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -121778,7 +121522,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HKEX"
@@ -121866,7 +121610,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -121954,7 +121698,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -122042,7 +121786,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -122130,7 +121874,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -122218,7 +121962,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -122306,7 +122050,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -122394,7 +122138,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -122482,7 +122226,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -122570,7 +122314,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -122658,7 +122402,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -122746,7 +122490,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -122834,7 +122578,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -122922,7 +122666,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -123010,7 +122754,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -123098,7 +122842,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -123186,7 +122930,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -123274,7 +123018,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -123362,7 +123106,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -123450,7 +123194,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -123538,7 +123282,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -123626,7 +123370,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -123714,7 +123458,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -123802,7 +123546,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -123890,7 +123634,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "HSI"
@@ -123986,7 +123730,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -124080,7 +123824,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -124174,7 +123918,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -124268,7 +124012,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -124362,7 +124106,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -124456,7 +124200,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -124550,7 +124294,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -124644,7 +124388,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -124738,7 +124482,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -124832,7 +124576,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -124926,7 +124670,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -125020,7 +124764,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -125114,7 +124858,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -125208,7 +124952,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -125302,7 +125046,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -125396,7 +125140,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -125490,7 +125234,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -125584,7 +125328,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -125678,7 +125422,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -125772,7 +125516,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -125866,7 +125610,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -125960,7 +125704,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -126054,7 +125798,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -126148,7 +125892,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -126242,7 +125986,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -126336,7 +126080,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -126430,7 +126174,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -126524,7 +126268,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -126618,7 +126362,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -126712,7 +126456,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -126806,7 +126550,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -126900,7 +126644,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -126994,7 +126738,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -127088,7 +126832,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -127182,7 +126926,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -127276,7 +127020,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -127370,7 +127114,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -127464,7 +127208,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -127558,7 +127302,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -127652,7 +127396,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -127746,7 +127490,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -127840,7 +127584,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -127934,7 +127678,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -128028,7 +127772,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -128122,7 +127866,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -128216,7 +127960,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -128310,7 +128054,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -128404,7 +128148,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -128498,7 +128242,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "CSI"
@@ -128586,7 +128330,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -128676,7 +128420,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -128770,7 +128514,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -128858,7 +128602,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -128948,7 +128692,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -129040,7 +128784,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -129132,7 +128876,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -129222,7 +128966,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -129312,7 +129056,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -129422,7 +129166,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -129513,7 +129257,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -129609,7 +129353,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -129701,7 +129445,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -129793,7 +129537,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -129881,7 +129625,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -129973,7 +129717,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -130071,7 +129815,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -130165,7 +129909,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -130257,7 +130001,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -130347,7 +130091,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -130437,7 +130181,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -130525,7 +130269,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -130615,7 +130359,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -130709,7 +130453,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -130805,7 +130549,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -130895,7 +130639,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -130985,7 +130729,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -131077,7 +130821,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -131171,7 +130915,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -131267,7 +131011,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -131359,7 +131103,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -131451,7 +131195,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -131539,7 +131283,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -131627,7 +131371,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -131717,7 +131461,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -131805,7 +131549,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -131903,7 +131647,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -131997,7 +131741,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -132085,7 +131829,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -132181,7 +131925,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -132271,7 +132015,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -132361,7 +132105,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -132463,7 +132207,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -132556,7 +132300,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -132648,7 +132392,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -132740,7 +132484,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -132834,7 +132578,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -132924,7 +132668,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -133012,7 +132756,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -133104,7 +132848,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -133196,7 +132940,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -133288,7 +133032,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -133384,7 +133128,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -133476,7 +133220,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -133572,7 +133316,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -133662,7 +133406,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -133750,7 +133494,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
@@ -133840,7 +133584,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "flags": [
           "official_business_profile_pending"
         ],
-        "reviewedAt": "2026-12-08T14:30:03+00:00",
+        "reviewedAt": "2026-12-08T18:40:31.161615+00:00",
         "policyVersion": "company-intake-v3",
         "sourceTypes": [
           "NIH"
