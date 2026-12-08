@@ -1,43 +1,171 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_mentions",
-  "asOfDate": "2026-12-07",
+  "asOfDate": "2026-12-08",
   "mentions": [
     {
-      "id": "mention-clinicaltrials-066392be0912a20e",
-      "observedName": "Genentech, Inc.",
-      "normalizedName": "genentech",
+      "id": "mention-clinicaltrials-16d82c92d2e95455",
+      "observedName": "Bioray Laboratories",
+      "normalizedName": "bioray laboratories",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT06287086",
+      "sourceDate": "2024-06-03",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06287086",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Cell Therapy",
+        "Clinical Trials",
+        "Gene Therapy",
+        "Genetic Medicine",
+        "Oncology",
+        "临床试验",
+        "基因治疗",
+        "基因编辑",
+        "细胞治疗",
+        "肿瘤"
+      ],
+      "activitySignals": [
+        "trial_intervention"
+      ],
+      "contextTitle": "Clinical Study on the Safety and Efficacy of BRL-101 in the Treatment of Sickle Cell Disease"
+    },
+    {
+      "id": "mention-clinicaltrials-233be21de5f76618",
+      "observedName": "Astellas Pharma Inc",
+      "normalizedName": "astellas pharma",
       "sourceType": "ClinicalTrials",
       "sourceName": "ClinicalTrials.gov",
       "sourceRole": "collaborator",
-      "sourceRecordId": "NCT00890786",
-      "sourceDate": "2018-05-02",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT00890786",
+      "sourceRecordId": "NCT05885009",
+      "sourceDate": "2025-08-06",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05885009",
       "knownCompanyIds": [],
       "identifiers": {},
       "biotechHints": [
         "Clinical Trials",
+        "Diagnostics",
         "Oncology",
+        "Precision Medicine",
         "Precision Oncology",
+        "Recruiting",
         "临床试验",
-        "肿瘤"
+        "精准医疗",
+        "肿瘤",
+        "诊断"
       ],
       "activitySignals": [
-        "phased_trial",
+        "active_trial",
         "trial_intervention"
       ],
-      "contextTitle": "A Study of Bevacizumab Therapy in Patients With Newly Diagnosed High-Grade Gliomas and Diffuse Intrinsic Pontine Gliomas"
+      "contextTitle": "Feasibility and Impact of Liquid Biopsy Genomic Profiling on Treatment Patients With Metastatic Prostate Cancer in Spain (SOLTI-2102)"
     },
     {
-      "id": "mention-clinicaltrials-2719eace2b629976",
-      "observedName": "Merck Sharp & Dohme LLC",
-      "normalizedName": "merck sharp and dohme",
+      "id": "mention-clinicaltrials-3b71cd8ef08b75b5",
+      "observedName": "Singula Health, Inc.",
+      "normalizedName": "singula health",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT07834684",
+      "sourceDate": "2026-09-22",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07834684",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "Healthcare AI",
+        "Medical AI",
+        "Recruiting",
+        "临床决策支持",
+        "临床试验",
+        "医疗 AI"
+      ],
+      "activitySignals": [
+        "active_trial"
+      ],
+      "contextTitle": "Singula Phase 0.1 Primary Care Pilot"
+    },
+    {
+      "id": "mention-clinicaltrials-4cada4a187724443",
+      "observedName": "Guardant Health, Inc.",
+      "normalizedName": "guardant health",
       "sourceType": "ClinicalTrials",
       "sourceName": "ClinicalTrials.gov",
       "sourceRole": "collaborator",
-      "sourceRecordId": "NCT03630042",
-      "sourceDate": "2024-11-07",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT03630042",
+      "sourceRecordId": "NCT03774758",
+      "sourceDate": "2026-10-14",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03774758",
+      "knownCompanyIds": [
+        "guardant-health"
+      ],
+      "identifiers": {},
+      "biotechHints": [
+        "Biomarkers",
+        "Clinical Trials",
+        "Diagnostics",
+        "Longevity",
+        "Oncology",
+        "Precision Medicine",
+        "Precision Oncology",
+        "Recruiting",
+        "biomarker",
+        "临床试验",
+        "精准医疗",
+        "肿瘤",
+        "衰老",
+        "诊断"
+      ],
+      "activitySignals": [
+        "active_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "Biomarkers for Risk Stratification in Lung Cancer"
+    },
+    {
+      "id": "mention-clinicaltrials-72c59d9b70777d52",
+      "observedName": "Guardant Health, Inc.",
+      "normalizedName": "guardant health",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "collaborator",
+      "sourceRecordId": "NCT05885009",
+      "sourceDate": "2025-08-06",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05885009",
+      "knownCompanyIds": [
+        "guardant-health"
+      ],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "Diagnostics",
+        "Oncology",
+        "Precision Medicine",
+        "Precision Oncology",
+        "Recruiting",
+        "临床试验",
+        "精准医疗",
+        "肿瘤",
+        "诊断"
+      ],
+      "activitySignals": [
+        "active_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "Feasibility and Impact of Liquid Biopsy Genomic Profiling on Treatment Patients With Metastatic Prostate Cancer in Spain (SOLTI-2102)"
+    },
+    {
+      "id": "mention-clinicaltrials-75b9730e0cd9447f",
+      "observedName": "Columbia Care Inc.",
+      "normalizedName": "columbia care",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT04083261",
+      "sourceDate": "2020-07-10",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04083261",
       "knownCompanyIds": [],
       "identifiers": {},
       "biotechHints": [
@@ -45,64 +173,65 @@
         "临床试验"
       ],
       "activitySignals": [
-        "phased_trial",
         "trial_intervention"
       ],
-      "contextTitle": "Investigating the Safety and Efficacy of Rituximab and Pembrolizumab in Relapsed/Refractory Waldenström's Macroglobulinaemia"
+      "contextTitle": "Pharmacogenetic Variation: Factors That May Affect the Efficacy and Safety of Medical Marijuana"
     },
     {
-      "id": "mention-clinicaltrials-44675223d1112262",
-      "observedName": "Celgene Corporation",
-      "normalizedName": "celgene",
+      "id": "mention-clinicaltrials-c4de15a6d3350685",
+      "observedName": "Merck Sharp & Dohme LLC",
+      "normalizedName": "merck sharp and dohme",
       "sourceType": "ClinicalTrials",
       "sourceName": "ClinicalTrials.gov",
       "sourceRole": "collaborator",
-      "sourceRecordId": "NCT02358161",
-      "sourceDate": "2020-01-09",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02358161",
+      "sourceRecordId": "NCT05885009",
+      "sourceDate": "2025-08-06",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05885009",
       "knownCompanyIds": [],
       "identifiers": {},
       "biotechHints": [
         "Clinical Trials",
+        "Diagnostics",
         "Oncology",
+        "Precision Medicine",
         "Precision Oncology",
+        "Recruiting",
         "临床试验",
-        "肿瘤"
+        "精准医疗",
+        "肿瘤",
+        "诊断"
       ],
       "activitySignals": [
-        "phased_trial",
+        "active_trial",
         "trial_intervention"
       ],
-      "contextTitle": "Phase I/II Study of LDE225 With Gemcitabine and Nab-paclitaxel in Patients With Pancreatic Cancer"
+      "contextTitle": "Feasibility and Impact of Liquid Biopsy Genomic Profiling on Treatment Patients With Metastatic Prostate Cancer in Spain (SOLTI-2102)"
     },
     {
-      "id": "mention-clinicaltrials-65b60f84049f378e",
-      "observedName": "Faeth Therapeutics",
-      "normalizedName": "faeth therapeutics",
+      "id": "mention-clinicaltrials-c5c12c65790f6692",
+      "observedName": "G3 Pharmaceuticals",
+      "normalizedName": "g3 pharmaceuticals",
       "sourceType": "ClinicalTrials",
       "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT05275673",
-      "sourceDate": "2025-04-24",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05275673",
+      "sourceRole": "collaborator",
+      "sourceRecordId": "NCT06398821",
+      "sourceDate": "2024-08-09",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06398821",
       "knownCompanyIds": [],
       "identifiers": {},
       "biotechHints": [
         "Biomarkers",
         "Clinical Trials",
         "Longevity",
-        "Oncology",
-        "Precision Oncology",
         "biomarker",
         "临床试验",
-        "肿瘤",
         "衰老"
       ],
       "activitySignals": [
         "phased_trial",
         "trial_intervention"
       ],
-      "contextTitle": "A Study of Sapanisertib in Relapsed/Refractory NFE2L2-Mutated and Wild-Type Squamous Non-Small Cell Lung Cancer"
+      "contextTitle": "G3P-01 in Volunteers With Elevated Galectin-3"
     },
     {
       "id": "mention-csi-08169a02bbcfe599",
