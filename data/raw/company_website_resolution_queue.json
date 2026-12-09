@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_website_resolution_queue",
-  "capturedAt": "2026-12-08T14:32:31+00:00",
-  "count": 592,
+  "capturedAt": "2026-12-09T16:51:29+00:00",
+  "count": 591,
   "items": [
     {
       "companyId": "candidate-3sbio",
@@ -526,23 +526,6 @@
         ],
         "ticker": [
           "ADRX"
-        ]
-      },
-      "sourceTypes": [
-        "Pharmaceutical Preparations"
-      ],
-      "status": "needs_official_domain"
-    },
-    {
-      "companyId": "candidate-adastra-holdings",
-      "name": "Adastra Holdings Ltd.",
-      "marketPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001891512",
-      "identifiers": {
-        "cik": [
-          "0001891512"
-        ],
-        "ticker": [
-          "XTXXF"
         ]
       },
       "sourceTypes": [
@@ -3670,6 +3653,26 @@
       "status": "needs_official_domain"
     },
     {
+      "companyId": "candidate-capienda-biotech",
+      "name": "Capienda Biotech, LLC",
+      "marketPageUrl": "https://reporter.nih.gov/project-details/11254697",
+      "identifiers": {
+        "nihIpf": [
+          "10049147"
+        ],
+        "uei": [
+          "EGF7MDLBABC6"
+        ]
+      },
+      "sourceTypes": [
+        "AI Drug Discovery",
+        "Precision Diagnostics",
+        "biotechnology",
+        "drug discovery"
+      ],
+      "status": "needs_official_domain"
+    },
+    {
       "companyId": "candidate-capricor-therapeutics",
       "name": "Capricor Therapeutics, Inc.",
       "marketPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001133869",
@@ -4471,6 +4474,23 @@
       "status": "needs_official_domain"
     },
     {
+      "companyId": "candidate-cri-biotech",
+      "name": "Cri Biotech, Inc",
+      "marketPageUrl": "https://reporter.nih.gov/project-details/11292808",
+      "identifiers": {
+        "nihIpf": [
+          "10039821"
+        ],
+        "uei": [
+          "D38ER7T7B8L8"
+        ]
+      },
+      "sourceTypes": [
+        "biotechnology"
+      ],
+      "status": "needs_official_domain"
+    },
+    {
       "companyId": "candidate-cronos-group",
       "name": "Cronos Group Inc.",
       "marketPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001656472",
@@ -5164,7 +5184,8 @@
         "AI Drug Discovery",
         "Precision Diagnostics",
         "RNA Therapeutics",
-        "drug discovery"
+        "drug discovery",
+        "gene therapy"
       ],
       "status": "needs_official_domain"
     },
@@ -7221,6 +7242,7 @@
       },
       "sourceTypes": [
         "Precision Diagnostics",
+        "gene therapy",
         "molecular diagnostics"
       ],
       "status": "needs_official_domain"
@@ -7931,24 +7953,6 @@
       },
       "sourceTypes": [
         "HKEX Chapter 18A biotech marker"
-      ],
-      "status": "needs_official_domain"
-    },
-    {
-      "companyId": "candidate-ridgeline-therapeutics",
-      "name": "Ridgeline Therapeutics, Inc.",
-      "marketPageUrl": "https://reporter.nih.gov/project-details/11405594",
-      "identifiers": {
-        "nihIpf": [
-          "10031519"
-        ],
-        "uei": [
-          "KM9RHDLMHTN5"
-        ]
-      },
-      "sourceTypes": [
-        "Cell Therapy",
-        "gene therapy"
       ],
       "status": "needs_official_domain"
     },
@@ -8782,23 +8786,6 @@
       },
       "sourceTypes": [
         "Biological Products, Except Diagnostic Substances"
-      ],
-      "status": "needs_official_domain"
-    },
-    {
-      "companyId": "candidate-twilight-bioscience",
-      "name": "Twilight Bioscience, Inc.",
-      "marketPageUrl": "https://reporter.nih.gov/project-details/11409448",
-      "identifiers": {
-        "nihIpf": [
-          "10089812"
-        ],
-        "uei": [
-          "YTMPKL72Y4H7"
-        ]
-      },
-      "sourceTypes": [
-        "gene therapy"
       ],
       "status": "needs_official_domain"
     },
