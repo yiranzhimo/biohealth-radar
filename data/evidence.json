@@ -17215,7 +17215,7 @@
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "c644ef5800889c16ce5a108d1d3410762d0b2b5e9b236f74a57b56b8bab3ff56",
-      "changeType": "new",
+      "changeType": "unchanged",
       "lastCheckStatus": "success",
       "excerpts": [
         "This company's Exchange Act registration has been revoked",
@@ -42681,7 +42681,7 @@
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "c644ef5800889c16ce5a108d1d3410762d0b2b5e9b236f74a57b56b8bab3ff56",
-      "changeType": "new",
+      "changeType": "unchanged",
       "lastCheckStatus": "success",
       "excerpts": [
         "This company's Exchange Act registration has been revoked",
@@ -49953,13 +49953,13 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-crispr-therapeutics-official-5dbfa8dcbab7",
+      "id": "evidence-company-crispr-therapeutics-official-8754ec35378b",
       "signalId": null,
       "companyIds": [
         "crispr-therapeutics"
       ],
-      "publishedAt": "2026-12-07",
-      "snapshotDate": "2026-12-07",
+      "publishedAt": "2026-12-09",
+      "snapshotDate": "2026-12-09",
       "title": "Home | CRISPR Therapeutics",
       "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
@@ -49977,7 +49977,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 5dbfa8dcbab7ab4bb5101c38921d5c74db53e5ba096f51d431dff1f7980a6f2c.",
+      "fact": "The official page was captured with normalized-content hash 8754ec35378bd1dd1cf7c06226e9f19bf56435eb034b82d0df53be0dd002081f.",
       "report": "公司官方页面表述：我们正在推动一个涵盖下一代基因编辑、siRNA和细胞疗法的广泛平台",
       "reportOriginal": "We are advancing a broad platform spanning next-generation gene editing, siRNA, and cell therapy",
       "reportCn": "我们正在推动一个涵盖下一代基因编辑、siRNA和细胞疗法的广泛平台",
@@ -49990,14 +49990,14 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "5dbfa8dcbab7ab4bb5101c38921d5c74db53e5ba096f51d431dff1f7980a6f2c",
+      "contentHash": "8754ec35378bd1dd1cf7c06226e9f19bf56435eb034b82d0df53be0dd002081f",
       "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "We are advancing a broad platform spanning next-generation gene editing, siRNA, and cell therapy",
         "CASGEVY™ (exagamglogene autotemcel), a CRISPR/Cas9 gene-edited therapy arising out of our collaboration with Vertex Pharmaceuticals Incorporated, is approved in some countries for certain eligible patients with sickle cell disease or transfusion-dependent beta thalassemia.",
         "CRISPR Therapeutics Corporate Presentation",
-        "First approved gene-edited therapy for eligible patients with sickle cell disease (SCD) or transfusion-dependent beta thalassemia (TDT)"
+        "Precise gene correction for rare diseases with our SyNTase™ editing platform"
       ],
       "businessExcerpts": [
         "We are advancing a broad platform spanning next-generation gene editing, siRNA, and cell therapy",
@@ -50006,8 +50006,8 @@
       "productExcerpts": [
         "We are advancing a broad platform spanning next-generation gene editing, siRNA, and cell therapy",
         "CASGEVY™ (exagamglogene autotemcel), a CRISPR/Cas9 gene-edited therapy arising out of our collaboration with Vertex Pharmaceuticals Incorporated, is approved in some countries for certain eligible patients with sickle cell disease or transfusion-dependent beta thalassemia.",
-        "First approved gene-edited therapy for eligible patients with sickle cell disease (SCD) or transfusion-dependent beta thalassemia (TDT)",
-        "Precise gene correction for rare diseases with our SyNTase™ editing platform"
+        "Precise gene correction for rare diseases with our SyNTase™ editing platform",
+        "First-Ever Approved CRISPR-Based Therapy"
       ],
       "planExcerpts": []
     },
@@ -51016,15 +51016,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-ionis-official-936c74977b3a",
+      "id": "evidence-company-ionis-official-9e80a1cf8c23",
       "signalId": null,
       "companyIds": [
         "ionis"
       ],
-      "publishedAt": "2026-11-19",
-      "snapshotDate": "2026-11-19",
+      "publishedAt": "2026-12-09",
+      "snapshotDate": "2026-12-09",
       "title": "Innovating to Change the Course of Human Health | IONIS",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Ionis Pharmaceuticals — Official Website",
@@ -51040,7 +51040,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 936c74977b3ace8b4ac87d2b10d2f4192badc04b33e290da80eb95c6f34c6e80.",
+      "fact": "The official page was captured with normalized-content hash 9e80a1cf8c239cf9daf68010c6cb263a33677a752745a787f95ed05dd01233ca.",
       "report": "公司官方页面表述：探索我们如何通过突破性创新为生活在严重疾病中的人们开启更美好的未来。了解我们的使命。",
       "reportOriginal": "Discover how we are enabling better futures for people living with serious disease through groundbreaking innovations. Learn about our mission here.",
       "reportCn": "探索我们如何通过突破性创新为生活在严重疾病中的人们开启更美好的未来。了解我们的使命。",
@@ -51053,14 +51053,14 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "936c74977b3ace8b4ac87d2b10d2f4192badc04b33e290da80eb95c6f34c6e80",
-      "changeType": "unchanged",
+      "contentHash": "9e80a1cf8c239cf9daf68010c6cb263a33677a752745a787f95ed05dd01233ca",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Ionis Pharmaceuticals: Pioneering the Future of Medicine",
         "Ionis is unlocking the rapidly expanding potential of RNA- and DNA-targeted medicines to enable better futures for people living with serious diseases.",
         "For the latest on Ionis news and developments",
-        "Click here to read an important notice about a cybersecurity incident relating to services provided to WEX Health (an Ionis employee benefits plan administrator)."
+        "Ionis presents positive Phase 3 data for ulefnersen in FUS-ALS at the International Symposium on ALS/MND"
       ],
       "businessExcerpts": [
         "Click here to read an important notice about a cybersecurity incident relating to services provided to WEX Health (an Ionis employee benefits plan administrator).",
@@ -51472,15 +51472,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-moderna-official-11dfe5836589",
+      "id": "evidence-company-moderna-official-d5ad406cc0d8",
       "signalId": null,
       "companyIds": [
         "moderna"
       ],
-      "publishedAt": "2026-12-03",
-      "snapshotDate": "2026-12-03",
+      "publishedAt": "2026-12-09",
+      "snapshotDate": "2026-12-09",
       "title": "Pioneering mRNA technology - Moderna",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Moderna — Official Website",
@@ -51496,7 +51496,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 11dfe583658904780b1ab1f9e24479e34862737048b7e6f857bf3367b558e000.",
+      "fact": "The official page was captured with normalized-content hash d5ad406cc0d8ca6b276e439003e27f3f7bb34a9337e3c621103188deb6de909e.",
       "report": "公司官方页面表述：了解 Moderna 如何改变医学世界。查看职业机会、产品管线和媒体资料，并进一步认识 Moderna。",
       "reportOriginal": "Learn how we’re changing the world of medicine. Discover career opportunities, our product pipeline, and browse media resources. Meet Moderna.",
       "reportCn": "了解 Moderna 如何改变医学世界。查看职业机会、产品管线和媒体资料，并进一步认识 Moderna。",
@@ -51509,21 +51509,23 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "11dfe583658904780b1ab1f9e24479e34862737048b7e6f857bf3367b558e000",
-      "changeType": "unchanged",
+      "contentHash": "d5ad406cc0d8ca6b276e439003e27f3f7bb34a9337e3c621103188deb6de909e",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Moderna's mission is to deliver the greatest possible impact to people through mRNA medicines.",
         "Our platform enables rapid design, research and testing of multiple mRNAs, within days.",
-        "mRNA medicine contains no animal products or preservatives, making medicine accessible for as many people as possible.",
-        "Discover career opportunities, our product pipeline, and browse media resources."
+        "Building Moderna's Next Decade of Growth: Executing on Our Commercial Opportunities Today While Inventing New Modalities for Tomorrow",
+        "/content/moderna-corp-aem/en-us/media-center/blogs/world-cancer-research-day"
       ],
       "businessExcerpts": [
         "Moderna's mission is to deliver the greatest possible impact to people through mRNA medicines.",
-        "It's about seeing each person as more than just a number.\""
+        "You are about to be re-directed to Moderna’s career site hosted by Workday",
+        "It's about seeing each person as more than just a number\" Meet More Team Members"
       ],
       "productExcerpts": [
         "Our platform enables rapid design, research and testing of multiple mRNAs, within days.",
+        "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Sr-Technical-Program-Manager--Cybersecurity-Remediation_R19428",
         "Discover career opportunities, our product pipeline, and browse media resources.",
         "Technical Program Manager, Cybersecurity Remediation"
       ],
@@ -51805,15 +51807,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-nurix-official-8dad784506cf",
+      "id": "evidence-company-nurix-official-8d6bf5f2d226",
       "signalId": null,
       "companyIds": [
         "nurix"
       ],
-      "publishedAt": "2026-11-12",
-      "snapshotDate": "2026-11-12",
+      "publishedAt": "2026-12-09",
+      "snapshotDate": "2026-12-09",
       "title": "Nurix | Medicines to Outmatch Disease",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Nurix Therapeutics — Official Website",
@@ -51829,7 +51831,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 8dad784506cffa5febb50ca37843a7503523edcd6f981c5da90da1aca65e559b.",
+      "fact": "The official page was captured with normalized-content hash 8d6bf5f2d2269215095fafa3ebda4ac4a192f804505233737b8e88b61a6e81fa.",
       "report": "公司官方页面表述：探索 Nurix Therapeutic 的靶向蛋白降解平台，结合降解剂和 DACs 来改变癌症和自身免疫病的治疗。",
       "reportOriginal": "Discover Nurix Therapeutic's targeted protein degradation platform, combining degraders and DACs to transform cancer and autoimmune disease treatment.",
       "reportCn": "探索 Nurix Therapeutic 的靶向蛋白降解平台，结合降解剂和 DACs 来改变癌症和自身免疫病的治疗。",
@@ -51842,23 +51844,23 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "8dad784506cffa5febb50ca37843a7503523edcd6f981c5da90da1aca65e559b",
-      "changeType": "unchanged",
+      "contentHash": "8d6bf5f2d2269215095fafa3ebda4ac4a192f804505233737b8e88b61a6e81fa",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Discover Nurix Therapeutic's targeted protein degradation platform, combining degraders and DACs to transform cancer and autoimmune disease treatment.",
+        "Nurix Therapeutics to Regain Global Rights to STAT6 Program and STAT6 Target from Sanofi",
         "Nurix is writing medicine’s next chapter using targeted protein degradation as a new script to outmatch disease.",
-        "Our degraders are designed to eliminate disease-causing proteins by harnessing the cell’s natural protein degradation machinery.",
-        "Nurix Therapeutics to Participate in Upcoming Investor Conferences"
+        "Our degraders are designed to eliminate disease-causing proteins by harnessing the cell’s natural protein degradation machinery."
       ],
       "businessExcerpts": [
         "We are translating the science of degradation into clinical progress, advancing a multi-modal pipeline that targets a broad range of diseases in oncology, immunology, and neurology."
       ],
       "productExcerpts": [
         "Discover Nurix Therapeutic's targeted protein degradation platform, combining degraders and DACs to transform cancer and autoimmune disease treatment.",
+        "Nurix Therapeutics to Regain Global Rights to STAT6 Program and STAT6 Target from Sanofi",
         "We are translating the science of degradation into clinical progress, advancing a multi-modal pipeline that targets a broad range of diseases in oncology, immunology, and neurology.",
-        "Degraders Degrader-Antibody Conjugates (DACs) The DEL-AI Advantage Our Pipeline Degraders",
-        "Our innovative and prolific DEL-AI drug discovery engine is powering the protein degradation revolution."
+        "Degraders Degrader-Antibody Conjugates (DACs) The DEL-AI Advantage Our Pipeline Degraders"
       ],
       "planExcerpts": []
     },
@@ -52014,7 +52016,7 @@
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "60322135905e12b2b030daed978d57cb902a34be723063a503e8f2faf836a952",
       "changeType": "unchanged",
-      "lastCheckStatus": "success",
+      "lastCheckStatus": "failed",
       "excerpts": [
         "Nykode Therapeutics to Showcase APC-Targeted DNA Vaccine Platform at ...",
         "The Nykode Therapeutics platform is built around the Vaccibody molecule: An immunotherapy platform for the future of medicine.",
@@ -52378,15 +52380,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-retro-biosciences-official-c3611e884f05",
+      "id": "evidence-company-retro-biosciences-official-bbfe48370cac",
       "signalId": null,
       "companyIds": [
         "retro-biosciences"
       ],
-      "publishedAt": "2026-11-14",
-      "snapshotDate": "2026-11-14",
+      "publishedAt": "2026-12-09",
+      "snapshotDate": "2026-12-09",
       "title": "Retro Biosciences",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Retro Biosciences — Official Website",
@@ -52402,7 +52404,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash c3611e884f05d927738718a8c606d33a0bec8987ad73414d99ce9043598f98c0.",
+      "fact": "The official page was captured with normalized-content hash bbfe48370cac45be708cf82fb6ef6848caa2ca968ec5f4d50904e7f8c06ab2e4.",
       "report": "公司官方页面表述：Retro Biosciences开发针对衰老生物学的疗法，旨在延长健康的人类寿命10年。",
       "reportOriginal": "Retro Biosciences develops therapies that target aging biology to extend healthy human lifespan by 10 years.",
       "reportCn": "Retro Biosciences开发针对衰老生物学的疗法，旨在延长健康的人类寿命10年。",
@@ -52415,8 +52417,8 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "c3611e884f05d927738718a8c606d33a0bec8987ad73414d99ce9043598f98c0",
-      "changeType": "unchanged",
+      "contentHash": "bbfe48370cac45be708cf82fb6ef6848caa2ca968ec5f4d50904e7f8c06ab2e4",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Retro Biosciences develops therapies that target aging biology to extend healthy human lifespan by 10 years.",
