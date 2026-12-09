@@ -1,9 +1,9 @@
 {
-  "capturedAt": "2026-12-08T18:40:36.020738+00:00",
+  "capturedAt": "2026-12-09T11:36:11.581242+00:00",
   "source": "SEC EDGAR",
   "dateWindow": {
-    "start": "2026-11-24",
-    "end": "2026-12-08"
+    "start": "2026-11-25",
+    "end": "2026-12-09"
   },
   "forms": [
     "10-K",
@@ -139,6 +139,31 @@
     "arcellx"
   ],
   "records": [
+    {
+      "filingDate": "2026-12-08",
+      "reportDate": "2026-12-02",
+      "acceptanceDateTime": "2026-12-08T21:03:20.000Z",
+      "act": "34",
+      "form": "8-K",
+      "fileNumber": "001-39398",
+      "filmNumber": "261633335",
+      "items": "8.01,9.01",
+      "size": 152239,
+      "isXBRL": 1,
+      "isInlineXBRL": 1,
+      "primaryDocument": "nrix-20261202.htm",
+      "primaryDocDescription": "8-K",
+      "accessionNumber": "0001549595-26-000058",
+      "companyId": "nurix",
+      "companyName": "Nurix Therapeutics",
+      "companyDirections": [
+        "Targeted Protein Degradation"
+      ],
+      "secTicker": "NRIX",
+      "cik": "0001549595",
+      "secName": "Nurix Therapeutics, Inc.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000058/nrix-20261202.htm"
+    },
     {
       "filingDate": "2026-12-04",
       "reportDate": "2026-12-04",
@@ -390,34 +415,40 @@
       "cik": "0001717115",
       "secName": "Tempus AI, Inc.",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526478564/d51820d8k.htm"
-    },
-    {
-      "filingDate": "2026-11-24",
-      "reportDate": "2026-11-24",
-      "acceptanceDateTime": "2026-11-24T16:00:16.000Z",
-      "act": "34",
-      "form": "6-K",
-      "fileNumber": "001-38976",
-      "filmNumber": "261587873",
-      "items": "",
-      "size": 252555,
-      "isXBRL": 0,
-      "isInlineXBRL": 0,
-      "primaryDocument": "gmab_20261124x6k.htm",
-      "primaryDocDescription": "6-K",
-      "accessionNumber": "0001434265-26-000162",
-      "companyId": "genmab",
-      "companyName": "Genmab",
-      "companyDirections": [
-        "Antibody / ADC"
-      ],
-      "secTicker": "GMAB",
-      "cik": "0001434265",
-      "secName": "GENMAB A/S",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000162/gmab_20261124x6k.htm"
     }
   ],
   "signals": [
+    {
+      "id": "sec-0001549595-000154959526000058",
+      "date": "2026-12-08",
+      "title": "Nurix Therapeutics filed Form 8-K",
+      "entity": "Nurix Therapeutics",
+      "primaryCategory": "Company & Market",
+      "subCategory": "Current Report",
+      "eventType": "Corporate Update",
+      "sourceType": "Filing",
+      "sourceName": "SEC EDGAR",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000058/nrix-20261202.htm",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Corporate Filings",
+        "Targeted Protein Degradation"
+      ],
+      "tags": [
+        "SEC",
+        "8-K",
+        "NRIX"
+      ],
+      "companyIds": [
+        "nurix"
+      ],
+      "fact": "SEC EDGAR lists accession 0001549595-26-000058 for Nurix Therapeutics, Form 8-K, filed on 2026-12-08.",
+      "report": "SEC metadata describes the primary document as: 8-K.",
+      "inference": "The event was automatically routed as Corporate Update from the SEC form type only. No conclusion was drawn from the filing content.",
+      "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
+    },
     {
       "id": "sec-0001434265-000143426526000177",
       "date": "2026-12-04",
@@ -727,37 +758,6 @@
       ],
       "fact": "SEC EDGAR lists accession 0001193125-26-478564 for Tempus AI, Form 8-K, filed on 2026-11-25.",
       "report": "SEC metadata describes the primary document as: 8-K.",
-      "inference": "The event was automatically routed as Corporate Update from the SEC form type only. No conclusion was drawn from the filing content.",
-      "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
-    },
-    {
-      "id": "sec-0001434265-000143426526000162",
-      "date": "2026-11-24",
-      "title": "Genmab filed Form 6-K",
-      "entity": "Genmab",
-      "primaryCategory": "Company & Market",
-      "subCategory": "Current Report",
-      "eventType": "Corporate Update",
-      "sourceType": "Filing",
-      "sourceName": "SEC EDGAR",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000162/gmab_20261124x6k.htm",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Corporate Filings",
-        "Antibody / ADC"
-      ],
-      "tags": [
-        "SEC",
-        "6-K",
-        "GMAB"
-      ],
-      "companyIds": [
-        "genmab"
-      ],
-      "fact": "SEC EDGAR lists accession 0001434265-26-000162 for Genmab, Form 6-K, filed on 2026-11-24.",
-      "report": "SEC metadata describes the primary document as: 6-K.",
       "inference": "The event was automatically routed as Corporate Update from the SEC form type only. No conclusion was drawn from the filing content.",
       "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
     }

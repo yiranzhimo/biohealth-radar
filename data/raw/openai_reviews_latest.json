@@ -1,30 +1,29 @@
 {
-  "capturedAt": "2026-12-08T18:40:36.217818+00:00",
+  "capturedAt": "2026-12-09T11:36:11.761795+00:00",
   "model": "gpt-4o-mini",
   "policyVersion": "publication-quality-v2",
   "applyNeedsReview": true,
   "autoClearThreshold": 0.85,
   "reviews": [
     {
-      "signalId": "pubmed-43152607",
-      "responseId": "resp_0bf1ccdf0b6c1978006b184f25d9ec87d2a7b1f9dd9c343988",
+      "signalId": "pubmed-43154825",
+      "responseId": "resp_024cecf163a5b5da006b193d2c9bac87d18e2b62ad5624e1d6",
       "review": {
-        "status": "pass",
-        "confidence": 0.9,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "该文献记录清晰，分类合理，无不当临床结论或推荐，符合发布标准。",
+        "status": "needs_human",
+        "confidence": 0.8,
+        "humanReviewRequired": true,
+        "reviewSummaryCn": "存在对研究质量和临床结论的判定不明确。",
         "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": "分类符合文献主题，不存在不当推论。"
+          "isSupported": false,
+          "notesCn": "分类虽然符合主题，但未明确支持的研究质量或者临床结论。"
         },
         "sourceEvidenceAssessment": {
           "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": true,
-          "notesCn": "事实、报告和推论均已分离，证据水平合理。"
+          "evidenceLevelReasonable": false,
+          "notesCn": "文献的证据水平被标记为中等，但缺乏充分的支持信息。"
         },
         "riskFlags": [
-          "clinical_claim",
-          "regulatory_claim"
+          "weak_classification"
         ],
         "suggestedEdits": {
           "primaryCategory": "Biotech 技术平台",
@@ -33,44 +32,83 @@
           "themes": [
             "Organoids",
             "Advanced Disease Models",
-            "Clinical Evidence",
-            "Regulatory Watch",
+            "Precision Oncology",
             "Multi-omics"
           ],
           "tags": [
             "类器官",
             "疾病模型",
-            "临床",
-            "监管",
+            "肿瘤",
             "多组学"
           ],
-          "fact": "PubMed 记录显示该文献收录于 Gut microbes，PMID 为 43152607。",
-          "report": "Age-associated immune remodeling involves progressive disruption of T-cell homeostasis, yet the role of Akkermansia muciniphila (A. muciniphila) in this process remains unclear. Here, we investigated its potential contribution by integrating 16 Asian human met...",
-          "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "fact": "PubMed 记录显示该文献收录于 Head & neck，PMID 为 43154825。",
+          "report": "We established MTSCC, a C57BL/6-compatible syngeneic murine oral squamous cell carcinoma cell line that preserves tumor-host features.",
+          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
           "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
     },
     {
-      "signalId": "pubmed-43152377",
-      "responseId": "resp_070e6afac8a8d2bb006b184f2ee43887d2a5d99e272db97176",
+      "signalId": "pubmed-43154223",
+      "responseId": "resp_03946efc2812876b006b193d326c8087d1bb7e710dcc3ef837",
       "review": {
         "status": "needs_human",
         "confidence": 0.75,
         "humanReviewRequired": true,
-        "reviewSummaryCn": "该文献虽然有助于生物技术领域，但未提供足够的支持以确保分类和推论的准确性，尤其在研究质量方面。",
+        "reviewSummaryCn": "需要人类审核以确保没有未支持的临床结论。",
         "classificationAssessment": {
           "isSupported": false,
-          "notesCn": "分类依据不够明确，需要更多信息以验证研究质量和后续影响。"
+          "notesCn": "证据级别为中等，但研究质量和临床阶段未说明，可能影响分类的有效性。"
         },
         "sourceEvidenceAssessment": {
           "factReportInferenceSeparated": true,
           "evidenceLevelReasonable": false,
-          "notesCn": "尽管信息分开，但证据水平评估为中等，缺乏足够支持以确保合理性。"
+          "notesCn": "证据水平不够强，未能确认研究的适用性和可靠性。"
         },
         "riskFlags": [
-          "clinical_claim",
-          "weak_classification"
+          "weak_classification",
+          "insufficient_source"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "Biotech 技术平台",
+          "subCategory": "Organoids & Advanced Disease Models",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Organoids",
+            "Advanced Disease Models",
+            "Drug Screening"
+          ],
+          "tags": [
+            "类器官",
+            "疾病模型",
+            "药筛"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 Chemico-biological interactions，PMID 为 43154223。",
+          "report": "An intestinal injury-response signature is most informative when its direction can be tested beyond the models used to define it. We evaluated a fixed 46-gene panel derived from human and mouse 5-fluorouracil (5-FU) organoids and doxorubicin (DOX)-exposed mous...",
+          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+        }
+      }
+    },
+    {
+      "signalId": "pubmed-43154146",
+      "responseId": "resp_0c926d7f34cfee10006b193d38516887d19023528c2f00bbfb",
+      "review": {
+        "status": "pass",
+        "confidence": 0.95,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "文献记录与事实报告清晰区分，无不当临床结论。适合发表。",
+        "classificationAssessment": {
+          "isSupported": true,
+          "notesCn": "主要类别和子类别合理，符合来源元数据。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": "证据水平符合来源信息，事实与报告清晰分开。"
+        },
+        "riskFlags": [
+          "insufficient_source"
         ],
         "suggestedEdits": {
           "primaryCategory": "Biotech 技术平台",
@@ -84,154 +122,201 @@
             "类器官",
             "疾病模型"
           ],
-          "fact": "PubMed 记录显示该文献收录于 JCI insight，PMID 为 43152377。",
-          "report": "Intestinal graft-versus-host disease (GvHD) is a dreaded complication in patients undergoing allogeneic hematopoietic stem cell transplantation (allo-HSCT). Previously, murine donor-derived colony-stimulating factor 2+ (CSF2+) basic leucine zipper transcriptio...",
+          "fact": "PubMed 记录显示该文献收录于 Cell stem cell，PMID 为 43154146。",
+          "report": "The fallopian tube (FT) serves as a sperm reservoir, and it is the site of fertilization. We describe development of an organ-on-a-chip microfluidic model of the FT (FT chip) lined by primary human epithelial cells and stromal fibroblasts derived from the FT a...",
           "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
           "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
     },
     {
-      "signalId": "pubmed-43149754",
-      "responseId": "resp_00362b85e8c18864006b184f35f10c87d2973166d8bb671529",
-      "review": {
-        "status": "pass",
-        "confidence": 0.95,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "该文献由PubMed收录，信息清晰并符合发布标准。",
-        "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": "分类合理，符合提供的元数据。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": true,
-          "notesCn": "事实、报告和推断之间的区分清晰，证据水平合理。"
-        },
-        "riskFlags": [
-          "weak_classification"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "AI Drug Discovery",
-          "subCategory": "AI-enabled Discovery",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "AI for Biology",
-            "Drug Discovery"
-          ],
-          "tags": [
-            "AI 制药",
-            "蛋白设计",
-            "分子生成"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Nature methods，PMID 为 43149754。",
-          "report": "Nucleic acids fold into sequence-dependent tertiary structures and carry out diverse biological functions, much like proteins. However, although considerable advances have been made in the de novo design of protein structure and function, the same has not yet...",
-          "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "signalId": "pubmed-43149525",
-      "responseId": "resp_020b64dfcf6a6f0d006b184f3cbbc487d293a3eca4dbb3c757",
+      "signalId": "pubmed-43154406",
+      "responseId": "resp_0855fbd1f58db14c006b193d3edebc87d1bef757b261e2eeb7",
       "review": {
         "status": "needs_human",
-        "confidence": 0.75,
+        "confidence": 0.85,
         "humanReviewRequired": true,
-        "reviewSummaryCn": "文献中关于植物免疫的描述可能含有未经验证的效果和建议，需人工判断。",
+        "reviewSummaryCn": "存在分类不当及缺乏关键信息，需要人工审查。",
         "classificationAssessment": {
           "isSupported": false,
-          "notesCn": "文献总结未充分支持 AI Drug Discovery 分类。"
+          "notesCn": "主题分类可能导致误解，需明确研究的质量和临床结论。"
         },
         "sourceEvidenceAssessment": {
           "factReportInferenceSeparated": true,
           "evidenceLevelReasonable": false,
-          "notesCn": "尽管有明确的 fact、report 和 inference 分隔，但私有实体与所报告的机制之间的关联性不够强，证据水平中等可能较不充分。"
+          "notesCn": "证据等级较低，未能充分支持声明的可靠性。"
         },
         "riskFlags": [
           "weak_classification",
-          "clinical_claim"
+          "insufficient_source"
         ],
         "suggestedEdits": {
           "primaryCategory": "AI Drug Discovery",
           "subCategory": "AI-enabled Discovery",
-          "evidenceLevel": "Medium",
+          "evidenceLevel": "Low",
           "themes": [
             "AI for Biology",
             "Drug Discovery"
           ],
-          "tags": [
-            "AI 制药",
-            "蛋白设计",
-            "分子生成"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 The New phytologist，PMID 为 43149525。",
-          "report": "Plant immunity relies on pattern recognition receptors (PRRs) and intracellular nucleotide-binding leucine-rich repeat receptors (NLRs) that detect pathogen-derived molecules and effectors to trigger disease resistance. Transferring these receptors into crops...",
-          "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+          "tags": [],
+          "fact": "PubMed 记录显示该文献收录于 Microbial pathogenesis，PMID 为 43154406。",
+          "report": "Reverse vaccinology shifted vaccine discovery from empirical pathogen screening to genome-informed identification of candidate antigens, exemplified by serogroup B meningococcal vaccines.",
+          "inference": "该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "需增加研究质量、样本量、利益冲突、临床阶段的具体信息。"
         }
       }
     },
     {
-      "signalId": "pubmed-43148560",
-      "responseId": "resp_0dedf3ee76bb2449006b184f435e6487d29998bc2cbe9c172e",
+      "signalId": "pubmed-43154243",
+      "responseId": "resp_0528942397991f05006b193d43ca3887d1808c7dda69a65601",
       "review": {
         "status": "pass",
-        "confidence": 0.85,
+        "confidence": 0.9,
         "humanReviewRequired": false,
-        "reviewSummaryCn": "记录符合中立情报标准，无需人工审查。",
+        "reviewSummaryCn": "该文献的分类和证据水平合理，信息分离清晰，无临床建议。",
         "classificationAssessment": {
           "isSupported": true,
-          "notesCn": ""
+          "notesCn": "主要类别和子类别适当。"
         },
         "sourceEvidenceAssessment": {
           "factReportInferenceSeparated": true,
           "evidenceLevelReasonable": true,
-          "notesCn": "来源可靠性高，证据水平适中。"
+          "notesCn": "证据水平为中等，与主题一致。"
         },
         "riskFlags": [
           "clinical_claim",
           "regulatory_claim"
         ],
         "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Evidence",
+          "primaryCategory": "Diagnostics & Precision Medicine",
+          "subCategory": "Diagnostics & Precision Medicine",
           "evidenceLevel": "Medium",
           "themes": [
-            "Clinical Evidence",
-            "Regulatory Watch",
-            "Precision Oncology",
-            "Multi-omics"
+            "Diagnostics",
+            "Precision Medicine",
+            "Precision Oncology"
           ],
           "tags": [
-            "临床",
-            "监管",
-            "肿瘤",
-            "多组学"
+            "诊断",
+            "精准医疗",
+            "肿瘤"
           ],
-          "fact": "PubMed 记录显示该文献收录于 Cell reports. Medicine，PMID 为 43148560。",
-          "report": "Immune checkpoint inhibitors have transformed treatment for advanced endometrial cancer (EC) patients with deficient mismatch repair (dMMR), yet responses remain heterogeneous. Here, we perform cell-free DNA (cfDNA) multi-omic profiling of genomic, epigenomic,...",
-          "inference": "自动分类命中规则：Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "fact": "PubMed 记录显示该文献收录于 Acta biomaterialia，PMID 为 43154243。",
+          "report": "The detection of tumor biomarkers plays a critical role in early diagnosis, treatment evaluation, and prognostic monitoring of cancer. However, tumor biomarkers are often present at low abundance, and conventional detection methods such as ELISA and PCR suffer...",
+          "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
           "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
     },
     {
-      "signalId": "pubmed-43149283",
-      "responseId": "resp_00419da8aac64962006b184f494c0887d2a7b9c66664c2ed83",
+      "signalId": "pubmed-43154026",
+      "responseId": "resp_067f2acf069930e0006b193d48f43c87d18ce84aa8e6fd8d64",
       "review": {
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "该文献未提供足够的研究质量和样本量信息，且可能含有临床推论。",
+        "status": "pass",
+        "confidence": 0.9,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "该文献记录遵循了元数据要求，未包含不当临床结论或治疗建议。",
         "classificationAssessment": {
           "isSupported": true,
-          "notesCn": "分类合理，但缺乏具体研究质量指标。"
+          "notesCn": "分类合理，并符合提供的元数据。"
         },
         "sourceEvidenceAssessment": {
           "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据水平标注为中等，但实际支持不足。"
+          "evidenceLevelReasonable": true,
+          "notesCn": "报导、事实和推理分离清晰，证据水平合理。"
+        },
+        "riskFlags": [
+          "clinical_claim",
+          "medical_advice_risk"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "Diagnostics & Precision Medicine",
+          "subCategory": "Diagnostics & Precision Medicine",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Diagnostics",
+            "Precision Medicine",
+            "Precision Oncology"
+          ],
+          "tags": [
+            "诊断",
+            "精准医疗",
+            "肿瘤"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 Respiratory investigation，PMID 为 43154026。",
+          "report": "Malignant pleural effusion (MPE) is a minimally invasive, repeatable specimen for genomic testing in advanced lung cancer, but a standardized workflow for next-generation sequencing using pleural fluid has not been established. We evaluated the clinical feasibility...",
+          "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+        }
+      }
+    },
+    {
+      "signalId": "pubmed-43153978",
+      "responseId": "resp_0fd3d5df34bbd688006b193d4ee5b487d1b0811ba3005b0e38",
+      "review": {
+        "status": "pass",
+        "confidence": 0.9,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "该文献能够安全发布，所有信息均良好分离，没有支持的疗效或安全性结论。",
+        "classificationAssessment": {
+          "isSupported": true,
+          "notesCn": "分类合理，符合文献主题。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": "事实、报告和推断分开清晰，提供合理的证据水平。"
+        },
+        "riskFlags": [
+          "clinical_claim",
+          "regulatory_claim"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "Diagnostics & Precision Medicine",
+          "subCategory": "Diagnostics & Precision Medicine",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Diagnostics",
+            "Precision Medicine",
+            "Clinical Evidence",
+            "Regulatory Watch",
+            "Longevity",
+            "Biomarkers",
+            "Precision Oncology"
+          ],
+          "tags": [
+            "诊断",
+            "精准医疗",
+            "临床",
+            "监管",
+            "衰老",
+            "biomarker",
+            "longevity",
+            "肿瘤"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 Seminars in radiation oncology，PMID 为 43153978。",
+          "report": "Oligometastatic and oligoprogressive prostate cancer represent clinically actionable but biologically heterogeneous disease states in which lesion count alone does not fully capture metastatic potential or treatment sensitivity. As metastasis-directed therapy...",
+          "inference": "自动分类命中规则：Diagnostics & Precision Medicine, Clinical Evidence, Aging Biology。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+        }
+      }
+    },
+    {
+      "signalId": "pubmed-43153741",
+      "responseId": "resp_038c3867f92aa3af006b193d54705087d184832ce4de75385a",
+      "review": {
+        "status": "pass",
+        "confidence": 0.9,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "发布状态通过，信息分隔清晰且无临床结论。",
+        "classificationAssessment": {
+          "isSupported": true,
+          "notesCn": "主要分类和证据水平合理。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": "事实、报告和推断清晰分开。"
         },
         "riskFlags": [
           "clinical_claim",
@@ -240,38 +325,162 @@
         "suggestedEdits": {
           "primaryCategory": "Diagnostics & Precision Medicine",
           "subCategory": "Diagnostics & Precision Medicine",
-          "evidenceLevel": "Low",
+          "evidenceLevel": "Medium",
           "themes": [
             "Diagnostics",
-            "Precision Medicine"
+            "Precision Medicine",
+            "Precision Oncology"
           ],
           "tags": [
             "诊断",
-            "精准医疗"
+            "精准医疗",
+            "肿瘤"
           ],
-          "fact": "PubMed 记录显示该文献收录于 Journal of extracellular vesicles，PMID 为 43149283。",
-          "report": "Despite recent reductions in acute coronary syndrome (ACS) mortality, ischaemic heart disease (IHD) remains a major global health burden. Cardiomyocyte-derived extracellular vesicles (cardiovesicles) mediate intercellular communication relevant to IHD pathogen...",
+          "fact": "PubMed 记录显示该文献收录于 ESMO open，PMID 为 43153741。",
+          "report": "The genomic landscape, evolutionary dynamics of resistance, and predictive biomarkers in patients with BRAF V600E-mutant metastatic colorectal cancer (mCRC) treated with anti-BRAF combinations remain incompletely characterized. We addressed this using longitud...",
           "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
           "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
     },
     {
-      "signalId": "pubmed-43150998",
-      "responseId": "resp_0dce9c63cb478922006b184f4eb4d887d2ba6daa04975e31f2",
+      "signalId": "sec-0001549595-000154959526000058",
+      "responseId": "resp_017b112f9fa60a7e006b193d5a93a887d1a4a05954f30ec288",
+      "review": {
+        "status": "pass",
+        "confidence": 0.9,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "信息清晰，符合发布标准。",
+        "classificationAssessment": {
+          "isSupported": true,
+          "notesCn": "分类合理，符合公司和市场的信息发布标准。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": "事实、报告和推论分离明确，证据级别合理。"
+        },
+        "riskFlags": [
+          "corporate_claim"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "Company & Market",
+          "subCategory": "Current Report",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Corporate Filings",
+            "Targeted Protein Degradation"
+          ],
+          "tags": [
+            "SEC",
+            "8-K",
+            "NRIX"
+          ],
+          "fact": "SEC EDGAR lists accession 0001549595-26-000058 for Nurix Therapeutics, Form 8-K, filed on 2026-12-08.",
+          "report": "SEC metadata describes the primary document as: 8-K.",
+          "inference": "The event was automatically routed as Corporate Update from the SEC form type only. No conclusion was drawn from the filing content.",
+          "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
+        }
+      }
+    },
+    {
+      "signalId": "pubmed-43153752",
+      "responseId": "resp_036190426a6a53ad006b193d5f9bb887d18835d651e053ff56",
+      "review": {
+        "status": "needs_human",
+        "confidence": 0.85,
+        "humanReviewRequired": true,
+        "reviewSummaryCn": "研究结论未充分支持，需人工审核以确认是否有未声明的临床推断。",
+        "classificationAssessment": {
+          "isSupported": false,
+          "notesCn": "分类依据不足，未充分支持研究质量或有效性。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": "虽然证据水平中等，研究质量和临床影响未明确。"
+        },
+        "riskFlags": [
+          "clinical_claim",
+          "insufficient_source",
+          "weak_classification"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "Biotech 技术平台",
+          "subCategory": "Organoids & Advanced Disease Models",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Organoids",
+            "Advanced Disease Models",
+            "Multi-omics"
+          ],
+          "tags": [
+            "类器官",
+            "疾病模型",
+            "多组学"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 Environment international，PMID 为 43153752。",
+          "report": "Liquid crystal monomers are emerging environmental contaminants widely used in liquid crystal display manufacturing, yet their potential effects on human retinal development remain unknown. In this study, human induced pluripotent stem cell-derived retinal org...",
+          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+        }
+      }
+    },
+    {
+      "signalId": "pubmed-43155589",
+      "responseId": "resp_005e42a86db035bb006b193d657af887d1ac9c565070fb3f01",
+      "review": {
+        "status": "pass",
+        "confidence": 0.85,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "该记录准确地引用了来源，且未得出支持的临床结论。",
+        "classificationAssessment": {
+          "isSupported": true,
+          "notesCn": "类别和证据水平合理，符合提供的元数据。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": "事实、报告和推论明确分离，无不合理结论。"
+        },
+        "riskFlags": [
+          "insufficient_source"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "Biotech 技术平台",
+          "subCategory": "General Biotech Research",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Biotech",
+            "Precision Oncology"
+          ],
+          "tags": [
+            "biotech",
+            "肿瘤"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 BMC cancer，PMID 为 43155589。",
+          "report": "Esophageal adenocarcinoma (EAC) and gastric cancer (GC) are common upper gastrointestinal malignancies with poor clinical outcomes. The aim of this study was to evaluate potential predictive biomarkers for treatment response by analyzing the relative expression...",
+          "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+        }
+      }
+    },
+    {
+      "signalId": "pubmed-43154862",
+      "responseId": "resp_037953a8df478835006b193d6c21a087d187ccc6e8f83269bf",
       "review": {
         "status": "needs_human",
         "confidence": 0.75,
         "humanReviewRequired": true,
-        "reviewSummaryCn": "文献探讨了类器官技术的潜力，但未提供足够的研究质量和临床适用性的依据。",
+        "reviewSummaryCn": "需要对结论和报告进行判断或修正。",
         "classificationAssessment": {
           "isSupported": false,
-          "notesCn": "分类可能不够准确，未考虑研究的具体情况。"
+          "notesCn": "分类基于文献主题，不足以支持临床结论。"
         },
         "sourceEvidenceAssessment": {
           "factReportInferenceSeparated": true,
           "evidenceLevelReasonable": false,
-          "notesCn": "中等证据水平可能不足以支持所报告的结论。"
+          "notesCn": "文献的中等证据水平与报告内容不匹配。"
         },
         "riskFlags": [
           "weak_classification",
@@ -280,130 +489,93 @@
         "suggestedEdits": {
           "primaryCategory": "Biotech 技术平台",
           "subCategory": "Organoids & Advanced Disease Models",
-          "evidenceLevel": "Low",
+          "evidenceLevel": "Medium",
           "themes": [
             "Organoids",
             "Advanced Disease Models",
-            "Drug Screening",
-            "Multi-omics"
-          ],
-          "tags": [
-            "类器官",
-            "疾病模型",
-            "药筛",
-            "多组学"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Bioactive materials，PMID 为 43150998。",
-          "report": "Organoid technology offers a powerful platform for disease modeling, drug screening, and regenerative medicine by enabling cells to self-organize into three-dimensional multicellular aggregates that faithfully recapitulate the microarchitecture and physiologic...",
-          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "signalId": "pubmed-43151518",
-      "responseId": "resp_04b8fadfa1d29f49006b184f564e7087d2a0144ccba9e003aa",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.78,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "文献的结论未明确标记，可能存在质量和相关性的问题。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类不支持现有证据水平。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "文献报告的安全性和效果未得到充分支持。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "weak_classification"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Evidence",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Clinical Evidence",
-            "Regulatory Watch",
+            "AI for Biology",
+            "Drug Discovery",
             "Precision Oncology",
             "Drug Screening"
           ],
           "tags": [
-            "临床",
-            "监管",
+            "类器官",
+            "疾病模型",
+            "AI 制药",
+            "蛋白设计",
+            "分子生成",
             "肿瘤",
             "药筛"
           ],
-          "fact": "PubMed 记录显示该文献收录于 Frontiers in oncology，PMID 为 43151518。",
-          "report": "CRISPR-based technologies have become central to functional cancer genomics, tumor modeling, and immune-cell engineering, yet delivery, tumor heterogeneity, and safety still constrain their therapeutic impact. We integrate seven connected themes: advanced CRIS...",
-          "inference": "自动分类命中规则：Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "fact": "PubMed 记录显示该文献收录于 Science bulletin，PMID 为 43154862。",
+          "report": "Although platinum (Pt)-based drugs are widely used, their efficacy is often limited by drug resistance. Therefore, new Pt agents capable of overcoming this barrier are needed. Conventional preclinical models, including cell lines and xenografts, fail to capture the complexity of tumors.",
+          "inference": "自动分类命中规则：Organoids & Advanced Disease Models, AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
           "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
     },
     {
-      "signalId": "pubmed-43151180",
-      "responseId": "resp_06c76e61a7c8bfbe006b184f5b009887d2918976a4d21d3b60",
+      "signalId": "pubmed-43156493",
+      "responseId": "resp_0d7a93504af908be006b193d71c24887d19751127be2c1b3dd",
       "review": {
         "status": "needs_human",
-        "confidence": 0.75,
+        "confidence": 0.8,
         "humanReviewRequired": true,
-        "reviewSummaryCn": "研究质量、样本量、利益冲突、临床阶段或商业化状态不明确，需要人工审查。",
+        "reviewSummaryCn": "需人工审查，存在研究质量评估不足和潜在的实质性数据推断问题。",
         "classificationAssessment": {
           "isSupported": false,
-          "notesCn": "初步分类合理，但缺乏支撑研究质量的证据。"
+          "notesCn": "分类及证据水平需要明确支持文献内容，当前支持不充分。"
         },
         "sourceEvidenceAssessment": {
           "factReportInferenceSeparated": true,
           "evidenceLevelReasonable": false,
-          "notesCn": "证据水平标记为中等，但没有足够的研究质量信息。"
+          "notesCn": "证据水平过于主观，需要明确根据文献内容支持。"
         },
         "riskFlags": [
-          "clinical_claim",
+          "weak_classification",
           "insufficient_source"
         ],
         "suggestedEdits": {
-          "primaryCategory": "Biotech 技术平台",
-          "subCategory": "Organoids & Advanced Disease Models",
+          "primaryCategory": "Diagnostics & Precision Medicine",
+          "subCategory": "Diagnostics & Precision Medicine",
           "evidenceLevel": "Medium",
           "themes": [
-            "Organoids",
-            "Advanced Disease Models"
+            "Diagnostics",
+            "Precision Medicine",
+            "Precision Oncology"
           ],
           "tags": [
-            "类器官",
-            "疾病模型"
+            "诊断",
+            "精准医疗",
+            "肿瘤"
           ],
-          "fact": "PubMed 记录显示该文献收录于 Frontiers in endocrinology，PMID 为 43151180。",
-          "report": "Human umbilical cord platelet-rich plasma (hUC-PRP) has emerged as a promising regenerative therapy for endometrial disorders due to a high content of growth factors and bioactive molecules; however, the cellular mechanisms underlying the regenerative effects...",
-          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "fact": "PubMed 记录显示该文献收录于 The journal of liquid biopsy，PMID 为 43156493。",
+          "report": "Despite complete response (CR) radiologically, early detection of systemic residual disease remains a major challenge in breast cancer. The limit of detection (LOD) for a Positron Emission Tomography (PET)/Computed Tomography (CT) scan is around 5 to 8 mm with...",
+          "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
           "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
     },
     {
-      "signalId": "pubmed-43151174",
-      "responseId": "resp_0d50f1234f939e79006b184f61a97087d2a363c0f0f52a7dc0",
+      "signalId": "pubmed-43155770",
+      "responseId": "resp_0d061167164a1c22006b193d779b8887d1aeeca9f2e519d66f",
       "review": {
-        "status": "pass",
-        "confidence": 0.9,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "该信号符合发布要求，信息分类清晰且中性。",
+        "status": "needs_human",
+        "confidence": 0.75,
+        "humanReviewRequired": true,
+        "reviewSummaryCn": "需要人类审查以确认研究质量和利益冲突。",
         "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": "分类及证据水平合理。"
+          "isSupported": false,
+          "notesCn": "分类没有充分支持，因为研究质量和样本量未被评估。"
         },
         "sourceEvidenceAssessment": {
           "factReportInferenceSeparated": true,
           "evidenceLevelReasonable": true,
-          "notesCn": "事实、报告和推断清晰分离，均有合理依据。"
+          "notesCn": "虽然来源可靠，但缺乏临床阶段和商业化状态的明确说明。"
         },
         "riskFlags": [
           "clinical_claim",
-          "regulatory_claim"
+          "insufficient_source"
         ],
         "suggestedEdits": {
           "primaryCategory": "Biotech 技术平台",
@@ -412,1049 +584,17 @@
           "themes": [
             "Organoids",
             "Advanced Disease Models",
-            "Clinical Evidence",
-            "Regulatory Watch",
-            "Drug Screening",
-            "Multi-omics"
+            "Precision Oncology"
           ],
           "tags": [
             "类器官",
             "疾病模型",
-            "临床",
-            "监管",
-            "药筛",
-            "多组学"
+            "肿瘤"
           ],
-          "fact": "PubMed 记录显示该文献收录于 Molecular therapy. Advances，PMID 为 43151174。",
-          "report": "Development of adeno-associated virus (AAV) gene therapy is limited by the lack of human-relevant preclinical models that can accurately predict vector performance and immune responses. A multi-cell type, human-relevant in vitro liver organoid model derived fr...",
-          "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "fact": "PubMed 记录显示该文献收录于 Nutrition & metabolism，PMID 为 43155770。",
+          "report": "Pancreatic ductal adenocarcinoma (PDAC) is a highly aggressive and lethal form of cancer. Recent research has uncovered the role of the gut microbiota in influencing PDAC progression and treatment outcomes. Dysbiosis of gut microbiota in PDAC patients has been...",
+          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
           "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT07371338",
-      "responseId": "resp_06e16ebefdbc70ce006b184f67cd9c87d2bd5bc8b2d86c523b",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "需要人工审查，存在未确认的疗效和安全性声明。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "证据级别中等，但分类准确性存疑。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "信息来源未能完全支持所声明的疗效和安全性。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "medical_advice_risk"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Clinical Trials",
-            "Gene Therapy",
-            "Genetic Medicine",
-            "Recruiting"
-          ],
-          "tags": [
-            "临床试验",
-            "基因治疗",
-            "基因编辑"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT07371338 with status RECRUITING, phase PHASE1, enrollment 6, lead sponsor Innopeutics Corporation, countries South Korea.",
-          "report": "The purpose of this study is to evaluate the dose-related safety and tolerability of IPS101A, an adeno-associated virus (AAV) gene therapy, in patients with Parkinson's disease who exhibit severe functional impairment corresponding to Hoehn \\& Yahr stages 4-5...",
-          "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Gene Therapy, Genetic Medicine。登记状态和设计字段不能直接证明疗效或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT05116904",
-      "responseId": "resp_0cc6978a069a9f5b006b184f71042887d2b731c0a2a6d75a13",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "需要人为审查以验证内容和结果的有效性。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类不支持，因为证据水平不与项目一致。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据水平标记为中等，与临床试验的性质不一致。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Low",
-          "themes": [
-            "Clinical Trials",
-            "Recruiting"
-          ],
-          "tags": [
-            "临床试验"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT05116904 with status RECRUITING, phase NA, enrollment 40, lead sponsor Hospices Civils de Lyon, countries France.",
-          "report": "Autism Spectrum Disorders (ASD) are a neurodevelopmental disorder. Their prevalence is estimated at around 0.4% of the general population worldwide. Their early onset and chronic nature make them a disabling disorder, all the more so as there is a high prevalence.",
-          "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：clinical registry。登记状态和设计字段不能直接证明疗效或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT05748171",
-      "responseId": "resp_0dd0d682cf408987006b184f7774a487d2b76efc784b2ff91d",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "需要人工审核以确保合规性和准确性。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类支持的证据水平不足以确保发表质量。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据水平标记为中等，但与登记信息不符。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "medical_advice_risk"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Clinical Trials",
-            "Oncology",
-            "Precision Oncology",
-            "Recruiting"
-          ],
-          "tags": [
-            "临床试验",
-            "肿瘤"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT05748171 with status RECRUITING, phase PHASE2, enrollment 100, lead sponsor Pfizer, countries Austria, Belgium, Czechia, Denmark, Finland, France, Germany, Israel, Italy, Netherlands, Norway, Slovakia, Spain, Sweden, Switzerland.",
-          "report": "This prospective, randomized, multicenter, open-label Phase 2 study is designed to evaluate the superiority of InO monotherapy vs ALLR3 after 1 cycle of induction treatment in paediatric participants (between 1 and <18 years) with High Risk (HR) or very high...",
-          "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：clinical registry。登记状态和设计字段不能直接证明疗效或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT07780799",
-      "responseId": "resp_01e40a57099c3d69006b184f7d945087d28d6c51e759ba0fa1",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "该注册记录需要人类判断，特别是关于疗效和安全性的部分。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "证据水平中等，但缺乏足够的信息来支持分类。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "缺乏充分的证据来支持疗效和安全性的声称。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Clinical Trials",
-            "Longevity",
-            "Biomarkers",
-            "Recruiting"
-          ],
-          "tags": [
-            "临床试验",
-            "衰老",
-            "biomarker",
-            "中国"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT07780799 with status ACTIVE_NOT_RECRUITING, phase NA, enrollment 66, lead sponsor L'Oreal, countries China.",
-          "report": "This is a single-center, double-blinded, placebo-controlled, split-face, prospective clinical study to evaluate the anti-ageing efficacy and safety of a topical cosmetic formulation containing a botanical extract.",
-          "inference": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。",
-          "unknown": "当前登记记录未验证的相关因素"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT06628115",
-      "responseId": "resp_01ab11e2cf242dc1006b184f83326887d28593e79608de233b",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.7,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "需要人类审查以确保没有未支持的临床结论。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "临床和监管类目与提供的元数据不完全一致。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据水平标记为中等，但缺乏支持声明的来源，需进一步审查。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "regulatory_claim"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Low",
-          "themes": [
-            "Clinical Trials"
-          ],
-          "tags": [
-            "临床试验"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT06628115 with status COMPLETED, phase NA, enrollment 25, lead sponsor Mid and South Essex NHS Foundation Trust, countries United Kingdom.",
-          "report": "The goal of this clinical trial is to look at the outcomes of patients who have had bone infection of their feet treated with a licensed antibiotic paste. The main question it aims to answer is: • How does the bone infection heal in response to the antibiotic...",
-          "inference": "当前信息不能用于判断疗效或安全性，且可能需要进行额外审查以验证这些结果的影响。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT07732504",
-      "responseId": "resp_0f8103b100026481006b184f89238487d2b06fd1d4c024e27a",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.7,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "登记记录在疗效和安全性方面缺乏支持，需人工审核。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类与证据水平不匹配，需人工判断。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据水平偏低，信息不足以得出合理结论。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Low",
-          "themes": [
-            "Clinical Trials",
-            "Diagnostics",
-            "Precision Medicine",
-            "Healthcare AI",
-            "Medical AI",
-            "Longevity",
-            "Biomarkers",
-            "Oncology",
-            "Precision Oncology",
-            "Recruiting"
-          ],
-          "tags": [
-            "临床试验",
-            "诊断",
-            "精准医疗",
-            "医疗 AI",
-            "临床决策支持",
-            "衰老",
-            "biomarker",
-            "肿瘤",
-            "中国"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT07732504 with status NOT_YET_RECRUITING, phase NA, enrollment 2000, lead sponsor Tongji Hospital, countries China.",
-          "report": "Hepatocellular carcinoma, the most common type of primary liver cancer, can recur after liver resection or thermal ablation performed with curative intent. Follow-up imaging is commonly scheduled at fixed intervals, although the risk of recurrence differs among patients.",
-          "inference": "登记的状态和设计字段不能直接证明疗效或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT07597499",
-      "responseId": "resp_0bf3922ca669c5ee006b184f910d6087d297df6c44117d128e",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "出版需要人类判断，登记记录未覆盖方案变化核验和结果质量。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "证据水平被标记为中等，但缺乏详细支持。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据水平不合理，未充分支持临床有效性或安全性。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Clinical Trials",
-            "Healthcare AI",
-            "Medical AI"
-          ],
-          "tags": [
-            "临床试验",
-            "医疗 AI",
-            "临床决策支持"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT07597499 with status COMPLETED, phase NA, enrollment 240, lead sponsor Waymark, countries United States.",
-          "report": "This pre-registered, pragmatic, three-arm (1:1:1) patient-level randomized controlled trial with mixed-effects analysis at the encounter level tests two questions in real high-risk multidisciplinary clinical encounters at the Waymark clinically integrated network.",
-          "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Healthcare AI, Medical AI。登记状态和设计字段不能直接证明疗效或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT07220239",
-      "responseId": "resp_0cdb34b1b5c024e4006b184f98122c87d2904401bc580441a2",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "该研究涉及早期内膜癌检测的临床试验，但未提供足够的支持以证明疗效或安全性。需要人类审查以确认申请的质量和适当性。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "临床试验分类不够明确，特别是在临床有效性或安全性方面。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "尽管事实、报告和推论分开，但证据水平不足以支持疗效或监管建议。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "regulatory_claim"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Low",
-          "themes": [
-            "Clinical Trials",
-            "Diagnostics"
-          ],
-          "tags": [
-            "临床试验",
-            "诊断"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT07220239 with status RECRUITING, phase NA, enrollment 25, lead sponsor Jessica D. St. Laurent, MD, countries United States.",
-          "report": "Study Goal: This pilot study wants to find out if using a menstrual cup can be a good, non-invasive way to collect samples from the lining of the uterus (called the endometrium) to help screen for endometrial cancer. This is especially important for women who...",
-          "inference": "当前研究未能证明疗效或安全性，需额外审查。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT03655015",
-      "responseId": "resp_0eb45cf8aee6736a006b184f9ed79887d28797a43dbe720ab8",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.8,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "该登记记录需要人类判断和修正，存在疗效和安全性支持不足的情况。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "证据水平与主题不匹配，需进一步评估临床和监管分类的合理性。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据水平被评估为中等，但未能支持具体的临床结论，需进一步详细信息。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Low",
-          "themes": [
-            "Clinical Trials",
-            "Organoids",
-            "Advanced Disease Models",
-            "Oncology",
-            "Precision Oncology",
-            "Recruiting"
-          ],
-          "tags": [
-            "临床试验",
-            "类器官",
-            "疾病模型",
-            "肿瘤"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT03655015 with status RECRUITING, phase N/A, enrollment 150, lead sponsor The University of Texas Health Science Center at San Antonio, countries United States.",
-          "report": "Create a living biobank of PDOs from Stage I-III lung cancer patients.",
-          "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Organoids, Advanced Disease Models。登记状态和设计字段不能直接证明疗效或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT03611816",
-      "responseId": "resp_08d493398865a8e9006b184fa7df2087d28fb4e043cf914922",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.85,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "需人工审查以确认是否包含未经支持的疗效或安全性结论。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "证据等级合理性不足，可能需要高于中等证据的支持。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "登记信息未充分支持疗效声明，未覆盖方案变化和结果质量判断。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "High",
-          "themes": [
-            "Clinical Trials",
-            "Recruiting"
-          ],
-          "tags": [
-            "临床试验"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT03611816 with status RECRUITING, phase N/A, enrollment 1000, lead sponsor Hospices Civils de Lyon, countries France.",
-          "report": "Atrial fibrillation (AF) is the most common cardiac arrhythmia encountered in clinical practice. This arrhythmia is responsible for 15% of strokes and more than 30% of strokes on people over 65 years. According to studies, 30 to 40% of isolated atrial fibrilla...",
-          "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：clinical registry。登记状态和设计字段不能直接证明疗效或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT07130578",
-      "responseId": "resp_02309b8b39c15f67006b184fae44f487d2984470408359b4b6",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.8,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "登记记录未包含足够的结果质量及监管影响信息，需要人工审查以评估疗效与安全性。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类支持不足，特别是在临床结论方面。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据水平未能支持潜在疗效或安全性推断。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Low",
-          "themes": [
-            "Clinical Trials",
-            "Diagnostics"
-          ],
-          "tags": [
-            "临床试验",
-            "诊断"
-          ],
-          "fact": "临床试验当前处于招募状态，主要赞助商为天津医科大学第二医院。",
-          "report": "高风险非肌肉侵袭性膀胱癌在首次经尿道膀胱肿瘤切除术后存在显著的残留病灶风险。当前指南建议在2至6周内为患者进行第二次经尿道膀胱肿瘤切除术。",
-          "inference": "登记状态和设计字段不直接支持疗效或安全性声明。",
-          "unknown": "未提供方案变化、结果质量、样本大小及监管影响的评估。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT04865315",
-      "responseId": "resp_04796a21e1501023006b184fbac93c87d2a9a50f78f75644ce",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "需要人工审核以验证临床试验报告中的潜在不准确性和未覆盖的细节。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "类别与证据水平未能完全支持报告内容的真实性。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据水平被认为是中等，但未能显示足够的信息以支持临床有效性的结论。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Clinical Trials",
-            "Organoids",
-            "Advanced Disease Models",
-            "Oncology",
-            "Precision Oncology",
-            "Recruiting"
-          ],
-          "tags": [
-            "临床试验",
-            "类器官",
-            "疾病模型",
-            "肿瘤"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT04865315 with status RECRUITING, phase N/A, enrollment 50, lead sponsor Maastricht Radiation Oncology, countries Netherlands.",
-          "report": "There is a high medical need to improve treatment outcome for high-grade and low-grade glioma since no curative treatment is available. To achieve this goal, a broader understanding is needed of the causes of inter-and intratumoral heterogeneity; glioma dediff...",
-          "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Organoids, Advanced Disease Models。登记状态和设计字段不能直接证明疗效或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT01536808",
-      "responseId": "resp_004084b62251ce8a006b184fc2f0f087d28d62a60f2ff6e153",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.7,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "当前登记记录存在未覆盖的信息，需人工审查以评估临床影响。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "证据水平为中等，分类支持不足。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "尽管事实与报告分开，但缺乏足够证据支持治愈或疗效的声明。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Clinical Trials",
-            "Longevity",
-            "Biomarkers"
-          ],
-          "tags": [
-            "临床试验",
-            "衰老",
-            "biomarker"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT01536808 with status COMPLETED, phase NA, enrollment 150, lead sponsor Hospices Civils de Lyon, countries France.",
-          "report": "The potential clinical implications of this study are to optimise the selection of a population at risk for developing a diabetic cardiomyopathy among diabetic patients in order to develop early therapeutic strategies to prevent the left ventricular remodellin...",
-          "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT06658600",
-      "responseId": "resp_0db71078ffb32f33006b184fcd968487d2b9fd5afcafbb1551",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "需要人工审核，未包含疗效或安全性的明确声明，并存在评估结果质量及样本量充分性的未知情况。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类未明确支持疗效或安全性，质量判断和样本量充分性未知。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据水平标记为中等，但未清楚展示支持疗效或安全性的依据。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Clinical Trials",
-            "Diagnostics",
-            "Precision Medicine",
-            "Healthcare AI",
-            "Medical AI",
-            "Recruiting"
-          ],
-          "tags": [
-            "临床试验",
-            "诊断",
-            "精准医疗",
-            "医疗 AI",
-            "临床决策支持",
-            "中国"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT06658600 with status ACTIVE_NOT_RECRUITING, phase NA, enrollment 900, lead sponsor Tsinghua University, countries China.",
-          "report": "To determine whether an integrated AI decision support can save time and improve accuracy of assessment of obstructive coronary heart disease (CHD), the investigators are conducting a randomized controlled study of AI guided measurements of obstructive CHD pro...",
-          "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Diagnostics, Precision Medicine, Healthcare AI, Medical AI。登记状态和设计字段不能直接证明疗效或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT06751693",
-      "responseId": "resp_05ed21c8cb897605006b184fd5f97887d29556280669e251e4",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "该临床试验记录需要评估以确定是否有不支持的疗效或安全性结论。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类不支持，因为证据水平仅为中等，并且需要更多的背景信息和判断。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据水平中等，不足以支持潜在的临床建议。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "weak_classification"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Clinical Trials",
-            "Healthcare AI",
-            "Medical AI"
-          ],
-          "tags": [
-            "临床试验",
-            "医疗 AI",
-            "临床决策支持"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT06751693 with status COMPLETED, phase N/A, enrollment 25000, lead sponsor Bakirkoy Dr. Sadi Konuk Research and Training Hospital, countries Turkey (Türkiye).",
-          "report": "This study aims to develop an AI-supported scoring model to optimize the weaning processes of ARDS patients from mechanical ventilation. Retrospective analysis will be conducted on the data of 25,000 patients, focusing on ventilator parameters and hemodynamic...",
-          "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Healthcare AI, Medical AI。登记状态和设计字段不能直接证明疗效或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT05400239",
-      "responseId": "resp_081505144114d2f8006b184fde858887d298c82c2bdc64922d",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "临床试验信息记录，但未覆盖疗效或安全性支持，需人工审核。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "证据级别与提供的元数据不完全匹配，需更详细的研究设计信息。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "缺乏关于样本量和终点质量的详细信息，证据级别不合理。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Low",
-          "themes": [
-            "Clinical Trials",
-            "Organoids",
-            "Advanced Disease Models",
-            "Oncology",
-            "Precision Oncology"
-          ],
-          "tags": [
-            "临床试验",
-            "类器官",
-            "疾病模型",
-            "肿瘤"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT05400239 with status UNKNOWN, phase N/A, enrollment 60, lead sponsor Guy's and St Thomas' NHS Foundation Trust, countries United Kingdom.",
-          "report": "In this study, we aim to assess whether Patient Derived Organoids can be used to predict treatment sensitivity in HNSCC patients.",
-          "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Organoids, Advanced Disease Models。登记状态和设计字段不能直接证明疗效或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT04608448",
-      "responseId": "resp_050dd5516e4b4b5d006b184fe34aec87d283aace51bf0cd1d5",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "有必要对疗效及安全性进行人工审核，登记记录缺少详细结果判断信息。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类支持不足，需额外信息来验证安全性和疗效。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据水平只有登记记录，缺少相关结果数据以支撑临床有效性假设。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Clinical Trials",
-            "Longevity",
-            "Biomarkers"
-          ],
-          "tags": [
-            "临床试验",
-            "衰老",
-            "biomarker"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT04608448 with status COMPLETED, phase EARLY_PHASE1, enrollment 22, lead sponsor The University of Texas Health Science Center at San Antonio, countries United States.",
-          "report": "Topical Rapamycin ointment will be applied to participant forearms to test whether epigenetic changes in the skin are elicited.",
-          "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT05178836",
-      "responseId": "resp_084de0a605c84de4006b184fe9b55087d2983a21acfcf063bb",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.8,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "该临床试验的信息需进一步审查以确认结果质量与临床有效性。当前状态和描述未能支持具体的效果或安全性声明。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "初步分类不够稳固，尚需进一步确认与支持。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "现有的证据级别偏低，未能提供有效性或安全性方面的有效数据支持。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "medical_advice_risk",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Low",
-          "themes": [
-            "Clinical Trials",
-            "Oncology",
-            "Precision Oncology"
-          ],
-          "tags": [
-            "临床试验",
-            "肿瘤"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT05178836 with status UNKNOWN, phase PHASE2, enrollment 62, lead sponsor Shandong New Time Pharmaceutical Co., LTD, countries N/A.",
-          "report": "This is an open-label, single-arm, and multicenter phase Ⅱ study designed to evaluate the efficacy and safety of F520 (PD-1) combined with F007(rituximab biosimilar) in patients with Relapsed/Refractory diffuse large B-cell lymphoma.",
-          "inference": "该研究的设计与目标尚未提供足够的信息来证明有效性或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT03500614",
-      "responseId": "resp_0e51f20386950e28006b184fefa62c87d28a88f293c6f3f497",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "登记信息虽然可靠，但疗效、安全性和结果质量的评价需要人类判断。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "临床试验的细节不足以支持分类。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据水平不准确，尚未提供足够的支持。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Low",
-          "themes": [
-            "Clinical Trials",
-            "Longevity",
-            "Biomarkers"
-          ],
-          "tags": [
-            "临床试验",
-            "衰老",
-            "biomarker",
-            "中国"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT03500614 with status COMPLETED, phase NA, enrollment 57, lead sponsor Peking University, countries China.",
-          "report": "This study aims to evaluate whether a short-term intervention strategy using air cleaner reduces indoor exposure to airborne particles (particulate matter with an aerodynamic diameter ≤2.5μm, PM2.5) and phthalates and improves cardiopulmonary health among Chin...",
-          "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT02089334",
-      "responseId": "resp_0473af5f9c0f54c4006b184ff7a56087d2b3f86e88020ef1df",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "需要人工审核，因疗效和安全性结论待验证。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类支持不足，证据水平与报告内容不符。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "虽然事实、报告和推断分开，但缺乏足够证据支持报告的疗效和安全性。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "medical_advice_risk",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Clinical Trials",
-            "Oncology",
-            "Precision Oncology"
-          ],
-          "tags": [
-            "临床试验",
-            "肿瘤"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT02089334 with status TERMINATED, phase PHASE1, PHASE2, enrollment 24, lead sponsor Rexahn Pharmaceuticals, Inc., countries United States.",
-          "report": "The purpose of this study is to determine the maximum tolerated dose of RX-0201, up to a target dose of 250 mg/m\\^2/day, when given in combination with everolimus (Stage 1), and to assess the safety and efficacy of RX-0201 plus everolimus, in subjects with metastatic renal cell carcinoma.",
-          "inference": "研究目的明确，但对疗效和安全性的评估需待进一步验证。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT03851211",
-      "responseId": "resp_0cadab644a67bd70006b184fff8ad487d2bd6659b2454dde63",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "需要人工审核，报告内容缺乏支持性证据，对疗效和安全性的声称不明确。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类支持性不足。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": false,
-          "evidenceLevelReasonable": false,
-          "notesCn": "报告和推断之间未清晰分开。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Clinical Trials",
-            "Oncology",
-            "Precision Oncology"
-          ],
-          "tags": [
-            "临床试验",
-            "肿瘤"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT03851211 with status UNKNOWN, phase N/A, enrollment 100, lead sponsor The Leeds Teaching Hospitals NHS Trust, countries United Kingdom.",
-          "report": "One in 8 men will be diagnosed with prostate cancer during their lifetime. The majority of men diagnosed with prostate cancer have early stage disease, which can be managed in a variety of ways, ranging from monitoring to international treatment. However is it...",
-          "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：clinical registry。登记状态和设计字段不能直接证明疗效或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT00923247",
-      "responseId": "resp_02369c6c711113ee006b18500711b887d2aca7fd41c673f770",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.8,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "该临床试验记录的治疗建议和安全性结论不明确，需要人类审查。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "证据水平和分类不够充分，具体疗效和安全性结果未明确。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "登记记录中缺少关键的评估信息，不能验证治疗的有效性和安全性。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Clinical Trials",
-            "Longevity",
-            "Biomarkers",
-            "Oncology",
-            "Precision Oncology"
-          ],
-          "tags": [
-            "临床试验",
-            "衰老",
-            "biomarker",
-            "肿瘤"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT00923247 with status TERMINATED, phase PHASE1, PHASE2, enrollment 22, lead sponsor National Cancer Institute (NCI), countries United States.",
-          "report": "Background: * The combination of anti-cancer drugs vandetanib (given orally) and bortezomib (given intravenously) has not been used in humans. However, both drugs have been studied separately. Bortezomib has been approved by the U.S. Food and Drug Administration...",
-          "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT00884936",
-      "responseId": "resp_08c16aa3e57e447e006b18500d065087d2b4df9dccb332fcb0",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "该研究设计表述不充分，未能明确疗效或安全性，需要人类评审。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类支持度不足，需人类评审确认。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据水平评估为中等，但不足以支持所有结论。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Low",
-          "themes": [
-            "Clinical Trials",
-            "Longevity",
-            "Biomarkers"
-          ],
-          "tags": [
-            "临床试验",
-            "衰老",
-            "biomarker"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT00884936 with status COMPLETED, phase N/A, enrollment 121, lead sponsor Interleukin Genetics, Inc., countries Japan.",
-          "report": "This study is a blinded, prospective, single-center, clinical study conducted in Japanese female subjects between the ages of 20-75 years.",
-          "inference": "当前登记状态和设计无法直接支持疗效或安全性结论。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "signalId": "clinicaltrials-NCT01446484",
-      "responseId": "resp_02986de365b2c943006b1850122ac087d285fe51dc11f4001c",
-      "review": {
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "该记录缺乏关于方案变化、结果质量和样本量充分性的验证，可能需要人类审查。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "临床试验的分类支持不足，尤其是中等证据水平的定义需要进一步明确。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据水平被评估为中等，但登记的质量和内容不支持此评估。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Trials",
-          "evidenceLevel": "Low",
-          "themes": [
-            "Clinical Trials"
-          ],
-          "tags": [
-            "临床试验"
-          ],
-          "fact": "ClinicalTrials.gov lists NCT01446484 with status UNKNOWN, phase PHASE1, PHASE2, enrollment 30, lead sponsor Pirogov Russian National Research Medical University, countries Russia.",
-          "report": "T regulatory cells (T regs) are responsible for immune tolerance in solid organ transplant patients. This study will evaluate the treatment of children with kidney transplants either with Campath and other immune system suppressing medications alone or in combination with T regulatory cells.",
-          "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：clinical registry。登记状态和设计字段不能直接证明疗效或安全性。",
-          "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
         }
       }
     }
