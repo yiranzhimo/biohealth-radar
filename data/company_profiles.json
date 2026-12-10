@@ -35935,7 +35935,7 @@
             "id": "event-evidence-company-crispr-therapeutics-official-8754ec35378b",
             "date": "2026-12-09",
             "title": "Home | CRISPR Therapeutics",
-            "eventType": "Official Source Update",
+            "eventType": "Official Source Snapshot",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
@@ -36013,7 +36013,7 @@
           "id": "event-evidence-company-crispr-therapeutics-official-8754ec35378b",
           "date": "2026-12-09",
           "title": "Home | CRISPR Therapeutics",
-          "eventType": "Official Source Update",
+          "eventType": "Official Source Snapshot",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
@@ -49558,7 +49558,7 @@
             "id": "event-evidence-company-ionis-official-9e80a1cf8c23",
             "date": "2026-12-09",
             "title": "Innovating to Change the Course of Human Health | IONIS",
-            "eventType": "Official Source Update",
+            "eventType": "Official Source Snapshot",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
@@ -49636,7 +49636,7 @@
           "id": "event-evidence-company-ionis-official-9e80a1cf8c23",
           "date": "2026-12-09",
           "title": "Innovating to Change the Course of Human Health | IONIS",
-          "eventType": "Official Source Update",
+          "eventType": "Official Source Snapshot",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
@@ -56833,7 +56833,7 @@
             "id": "event-evidence-company-moderna-official-d5ad406cc0d8",
             "date": "2026-12-09",
             "title": "Pioneering mRNA technology - Moderna",
-            "eventType": "Official Source Update",
+            "eventType": "Official Source Snapshot",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
@@ -56909,7 +56909,7 @@
           "id": "event-evidence-company-moderna-official-d5ad406cc0d8",
           "date": "2026-12-09",
           "title": "Pioneering mRNA technology - Moderna",
-          "eventType": "Official Source Update",
+          "eventType": "Official Source Snapshot",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
@@ -58119,6 +58119,7 @@
         "inferences": [],
         "unknowns": [
           "尚未建立经过验证的结构化产品或管线记录。",
+          "1 个官方页面最近一次采集失败，当前快照可能已陈旧。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
@@ -58132,6 +58133,7 @@
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
+          "1 个官方页面最近一次采集失败，当前快照可能已陈旧。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
@@ -59529,7 +59531,7 @@
             "id": "event-evidence-company-nurix-official-8d6bf5f2d226",
             "date": "2026-12-09",
             "title": "Nurix | Medicines to Outmatch Disease",
-            "eventType": "Official Source Update",
+            "eventType": "Official Source Snapshot",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
@@ -59607,7 +59609,7 @@
           "id": "event-evidence-company-nurix-official-8d6bf5f2d226",
           "date": "2026-12-09",
           "title": "Nurix | Medicines to Outmatch Disease",
-          "eventType": "Official Source Update",
+          "eventType": "Official Source Snapshot",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
@@ -59850,7 +59852,7 @@
           {
             "textOriginal": "Nykode Therapeutics to Showcase APC-Targeted DNA Vaccine Platform at ...",
             "text": "Nykode Therapeutics to Showcase APC-Targeted DNA Vaccine Platform at ...",
-            "evidenceId": "evidence-company-nykode-therapeutics-official-60322135905e",
+            "evidenceId": "evidence-company-nykode-therapeutics-official-02ca374cb4a3",
             "sourceUrl": "https://nykode.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59858,7 +59860,7 @@
           {
             "textOriginal": "The Nykode Therapeutics platform is built around the Vaccibody molecule: An immunotherapy platform for the future of medicine.",
             "text": "Nykode Therapeutics平台围绕Vaccibody分子构建：一种面向医学未来的免疫治疗平台。",
-            "evidenceId": "evidence-company-nykode-therapeutics-official-60322135905e",
+            "evidenceId": "evidence-company-nykode-therapeutics-official-02ca374cb4a3",
             "sourceUrl": "https://nykode.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59866,7 +59868,7 @@
           {
             "textOriginal": "The Nykode Therapeutics platform is built around the Vaccibody molecule.",
             "text": "The Nykode Therapeutics platform is built around the Vaccibody molecule.",
-            "evidenceId": "evidence-company-nykode-therapeutics-official-60322135905e",
+            "evidenceId": "evidence-company-nykode-therapeutics-official-02ca374cb4a3",
             "sourceUrl": "https://nykode.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59874,15 +59876,15 @@
           {
             "textOriginal": "An immunotherapy platform that unlocks unlimited possibilities for the future of medicine",
             "text": "An immunotherapy platform that unlocks unlimited possibilities for the future of medicine",
-            "evidenceId": "evidence-company-nykode-therapeutics-official-60322135905e",
+            "evidenceId": "evidence-company-nykode-therapeutics-official-02ca374cb4a3",
             "sourceUrl": "https://nykode.com/",
             "needsReview": true,
             "claimType": "Report"
           },
           {
-            "textOriginal": "Nykode Therapeutics – update on tax case",
-            "text": "Nykode Therapeutics – update on tax case",
-            "evidenceId": "evidence-company-nykode-therapeutics-official-60322135905e",
+            "textOriginal": "Nykode Therapeutics Establishes Scientific Advisory Board to Advance Development ...",
+            "text": "Nykode Therapeutics Establishes Scientific Advisory Board to Advance Development ...",
+            "evidenceId": "evidence-company-nykode-therapeutics-official-02ca374cb4a3",
             "sourceUrl": "https://nykode.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59898,7 +59900,7 @@
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-nykode-therapeutics-official-60322135905e",
+          "evidence-company-nykode-therapeutics-official-02ca374cb4a3",
           "evidence-company-nykode-therapeutics-pipeline-d5568715734e",
           "evidence-company-nykode-therapeutics-investor_relations-d8d12c464eb4"
         ]
@@ -59907,14 +59909,14 @@
         "reportedPlans": [],
         "observedMoves": [
           {
-            "id": "event-evidence-company-nykode-therapeutics-official-60322135905e",
-            "date": "2026-12-03",
+            "id": "event-evidence-company-nykode-therapeutics-official-02ca374cb4a3",
+            "date": "2026-12-10",
             "title": "Home - Nykode",
-            "eventType": "Official Source Snapshot",
+            "eventType": "Official Source Update",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
-            "evidenceId": "evidence-company-nykode-therapeutics-official-60322135905e",
+            "evidenceId": "evidence-company-nykode-therapeutics-official-02ca374cb4a3",
             "sourceUrl": "https://nykode.com/"
           },
           {
@@ -59943,7 +59945,6 @@
         "inferences": [],
         "unknowns": [
           "尚未建立经过验证的结构化产品或管线记录。",
-          "1 个官方页面最近一次采集失败，当前快照可能已陈旧。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
@@ -59952,24 +59953,23 @@
         "evidenceBySourceType": {
           "Company": 3
         },
-        "lastEvidenceDate": "2026-12-03",
+        "lastEvidenceDate": "2026-12-10",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
-          "1 个官方页面最近一次采集失败，当前快照可能已陈旧。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
       "recentEvents": [
         {
-          "id": "event-evidence-company-nykode-therapeutics-official-60322135905e",
-          "date": "2026-12-03",
+          "id": "event-evidence-company-nykode-therapeutics-official-02ca374cb4a3",
+          "date": "2026-12-10",
           "title": "Home - Nykode",
-          "eventType": "Official Source Snapshot",
+          "eventType": "Official Source Update",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-company-nykode-therapeutics-official-60322135905e",
+          "evidenceId": "evidence-company-nykode-therapeutics-official-02ca374cb4a3",
           "sourceUrl": "https://nykode.com/"
         },
         {
@@ -65158,7 +65158,7 @@
             "textOriginal": "Our furthest along, a drug designed to improve autophagy (cellular recycling), is in a Phase 1 trial .",
             "text": "Our furthest along, a drug designed to improve autophagy (cellular recycling), is in a Phase 1 trial .",
             "evidenceId": "evidence-company-retro-biosciences-official-bbfe48370cac",
-            "sourceUrl": "https://www.retro.bio/",
+            "sourceUrl": "https://retro.bio/",
             "needsReview": true,
             "claimType": "Report"
           },
@@ -65166,7 +65166,7 @@
             "textOriginal": "Most cells can’t be swapped, so we treat them where they are, with small molecules, gene therapy, and AI-designed proteins aimed at the hallmarks of cellular aging.",
             "text": "Most cells can’t be swapped, so we treat them where they are, with small molecules, gene therapy, and AI-designed proteins aimed at the hallmarks of cellular aging.",
             "evidenceId": "evidence-company-retro-biosciences-official-bbfe48370cac",
-            "sourceUrl": "https://www.retro.bio/",
+            "sourceUrl": "https://retro.bio/",
             "needsReview": true,
             "claimType": "Report"
           },
@@ -65174,7 +65174,7 @@
             "textOriginal": "Retro Biosciences develops therapies that target aging biology to extend healthy human lifespan by 10 years.",
             "text": "Retro Biosciences开发针对衰老生物学的疗法，旨在延长健康的人类寿命10年。",
             "evidenceId": "evidence-company-retro-biosciences-official-bbfe48370cac",
-            "sourceUrl": "https://www.retro.bio/",
+            "sourceUrl": "https://retro.bio/",
             "needsReview": true,
             "claimType": "Report"
           },
@@ -65182,7 +65182,7 @@
             "textOriginal": "In cells, the new versions gave over 50x higher expression of stem cell reprogramming markers than the originals.",
             "text": "In cells, the new versions gave over 50x higher expression of stem cell reprogramming markers than the originals.",
             "evidenceId": "evidence-company-retro-biosciences-official-bbfe48370cac",
-            "sourceUrl": "https://www.retro.bio/",
+            "sourceUrl": "https://retro.bio/",
             "needsReview": true,
             "claimType": "Report"
           },
@@ -65190,7 +65190,7 @@
             "textOriginal": "Curing every cancer would add about three years to US life expectancy, because the other curves keep climbing.",
             "text": "Curing every cancer would add about three years to US life expectancy, because the other curves keep climbing.",
             "evidenceId": "evidence-company-retro-biosciences-official-bbfe48370cac",
-            "sourceUrl": "https://www.retro.bio/",
+            "sourceUrl": "https://retro.bio/",
             "needsReview": true,
             "claimType": "Report"
           }
@@ -65208,12 +65208,12 @@
             "id": "event-evidence-company-retro-biosciences-official-bbfe48370cac",
             "date": "2026-12-09",
             "title": "Retro Biosciences",
-            "eventType": "Official Source Update",
+            "eventType": "Official Source Snapshot",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
             "evidenceId": "evidence-company-retro-biosciences-official-bbfe48370cac",
-            "sourceUrl": "https://www.retro.bio/"
+            "sourceUrl": "https://retro.bio/"
           },
           {
             "id": "event-evidence-company-retro-biosciences-pipeline-c3611e884f05",
@@ -65250,12 +65250,12 @@
           "id": "event-evidence-company-retro-biosciences-official-bbfe48370cac",
           "date": "2026-12-09",
           "title": "Retro Biosciences",
-          "eventType": "Official Source Update",
+          "eventType": "Official Source Snapshot",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
           "evidenceId": "evidence-company-retro-biosciences-official-bbfe48370cac",
-          "sourceUrl": "https://www.retro.bio/"
+          "sourceUrl": "https://retro.bio/"
         },
         {
           "id": "event-evidence-company-retro-biosciences-pipeline-c3611e884f05",
