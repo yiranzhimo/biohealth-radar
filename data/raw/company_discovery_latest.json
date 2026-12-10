@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_discovery",
-  "capturedAt": "2026-12-10T18:17:43+00:00",
+  "capturedAt": "2026-12-10T22:58:14.134011+00:00",
   "summary": {
-    "mentionCount": 667,
-    "candidateCount": 598,
+    "mentionCount": 662,
+    "candidateCount": 593,
     "corroboratedCount": 3,
     "identifiedCount": 588,
-    "needsReviewCount": 7,
+    "needsReviewCount": 2,
     "knownCompanyMentionCount": 15,
     "mentionsBySource": {
       "CSI": 100,
-      "ClinicalTrials": 7,
+      "ClinicalTrials": 2,
       "HKEX": 77,
       "HSI": 30,
       "NIH": 60,
@@ -20,196 +20,58 @@
   },
   "mentions": [
     {
-      "id": "mention-clinicaltrials-0b049c6d6784134e",
-      "observedName": "First Ascent Biomedical Inc.",
-      "normalizedName": "first ascent biomedical",
+      "id": "mention-clinicaltrials-134cb5ab262245e8",
+      "observedName": "Seaside Therapeutics, Inc.",
+      "normalizedName": "seaside therapeutics",
       "sourceType": "ClinicalTrials",
       "sourceName": "ClinicalTrials.gov",
       "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT07167381",
-      "sourceDate": "2026-05-19",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07167381",
-      "knownCompanyIds": [],
-      "identifiers": {},
-      "biotechHints": [
-        "Clinical Trials",
-        "Healthcare AI",
-        "Medical AI",
-        "Oncology",
-        "Precision Oncology",
-        "Recruiting",
-        "临床决策支持",
-        "临床试验",
-        "医疗 AI",
-        "肿瘤"
-      ],
-      "activitySignals": [
-        "active_trial",
-        "trial_intervention"
-      ],
-      "contextTitle": "xDRIVE for Florida-based Cancer Patients"
-    },
-    {
-      "id": "mention-clinicaltrials-1a0af0989d9ff073",
-      "observedName": "Future Fertility Inc.",
-      "normalizedName": "future fertility",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT07464275",
-      "sourceDate": "2026-05-28",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07464275",
-      "knownCompanyIds": [],
-      "identifiers": {},
-      "biotechHints": [
-        "Clinical Trials",
-        "Healthcare AI",
-        "Medical AI",
-        "临床决策支持",
-        "临床试验",
-        "医疗 AI"
-      ],
-      "activitySignals": [
-        "trial_intervention"
-      ],
-      "contextTitle": "Performance Assessment of the MAGENTA Blast Algorithm for Embryo Prediction"
-    },
-    {
-      "id": "mention-clinicaltrials-86e24b66131df140",
-      "observedName": "Human Biome S.A.",
-      "normalizedName": "human biome s a",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT07912164",
-      "sourceDate": "2026-11-03",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07912164",
+      "sourceRecordId": "NCT00823368",
+      "sourceDate": "2013-07-31",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT00823368",
       "knownCompanyIds": [],
       "identifiers": {},
       "biotechHints": [
         "Biomarkers",
         "Clinical Trials",
         "Longevity",
-        "Recruiting",
         "biomarker",
         "临床试验",
         "衰老"
       ],
       "activitySignals": [
-        "active_trial",
         "trial_intervention"
       ],
-      "contextTitle": "Fecal Microbiota Transplantation (FMT) to Slow Biological Aging"
+      "contextTitle": "Biomarker Testing and DNA Collection in Subjects Participating in Protocol 22001"
     },
     {
-      "id": "mention-clinicaltrials-b0826e0902b9865a",
-      "observedName": "Radialis Inc.",
-      "normalizedName": "radialis",
+      "id": "mention-clinicaltrials-4fc93569a7a811c5",
+      "observedName": "Janssen Diagnostics, LLC",
+      "normalizedName": "janssen diagnostics",
       "sourceType": "ClinicalTrials",
       "sourceName": "ClinicalTrials.gov",
       "sourceRole": "collaborator",
-      "sourceRecordId": "NCT06268405",
-      "sourceDate": "2026-04-29",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06268405",
+      "sourceRecordId": "NCT00493350",
+      "sourceDate": "2012-07-31",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT00493350",
       "knownCompanyIds": [],
       "identifiers": {},
       "biotechHints": [
         "Biomarkers",
         "Clinical Trials",
-        "Diagnostics",
         "Longevity",
         "Oncology",
-        "Precision Medicine",
         "Precision Oncology",
-        "Recruiting",
         "biomarker",
         "临床试验",
         "乳腺癌",
-        "精准医疗",
         "肿瘤",
-        "衰老",
-        "诊断"
-      ],
-      "activitySignals": [
-        "active_trial",
-        "trial_intervention"
-      ],
-      "contextTitle": "Positron Emission Mammography and Liquid Biopsy in Women With High-risk Breast Screenings"
-    },
-    {
-      "id": "mention-clinicaltrials-c3f89644a3673086",
-      "observedName": "Sunstar, Inc.",
-      "normalizedName": "sunstar",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "collaborator",
-      "sourceRecordId": "NCT04105569",
-      "sourceDate": "2020-08-12",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04105569",
-      "knownCompanyIds": [],
-      "identifiers": {},
-      "biotechHints": [
-        "Clinical Trials",
-        "临床试验"
-      ],
-      "activitySignals": [
-        "trial_intervention"
-      ],
-      "contextTitle": "Atlas of Experimental Gingivitis in Humans"
-    },
-    {
-      "id": "mention-clinicaltrials-c9416dac61de1478",
-      "observedName": "Kingbio Medical (Beijing) Co., Ltd.",
-      "normalizedName": "kingbio medical beijing",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "collaborator",
-      "sourceRecordId": "NCT06438055",
-      "sourceDate": "2024-05-31",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06438055",
-      "knownCompanyIds": [],
-      "identifiers": {},
-      "biotechHints": [
-        "Advanced Disease Models",
-        "Clinical Trials",
-        "Oncology",
-        "Organoids",
-        "Precision Oncology",
-        "临床试验",
-        "乳腺癌",
-        "疾病模型",
-        "类器官",
-        "肿瘤"
-      ],
-      "activitySignals": [
-        "trial_intervention"
-      ],
-      "contextTitle": "Clinical Treatment of Refractory Breast Cancer Based on Organoid Drug Sensitivity Results"
-    },
-    {
-      "id": "mention-clinicaltrials-f2a6cf981b1a59b7",
-      "observedName": "Truway Health, Inc.",
-      "normalizedName": "truway health",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT07805044",
-      "sourceDate": "2026-09-04",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07805044",
-      "knownCompanyIds": [],
-      "identifiers": {},
-      "biotechHints": [
-        "Biomarkers",
-        "Clinical Trials",
-        "Longevity",
-        "biomarker",
-        "临床试验",
         "衰老"
       ],
       "activitySignals": [
         "trial_intervention"
       ],
-      "contextTitle": "Truway Whole-Body Digital Twin and Physiologic Resilience Study (TRU-OMNIBODY)"
+      "contextTitle": "Prospective Validation Trial of Circulating Tumor Cells (CTCs) in Women With Metastatic Breast Cancer"
     },
     {
       "id": "mention-csi-08169a02bbcfe599",
@@ -44122,196 +43984,18 @@
       ]
     },
     {
-      "id": "candidate-first-ascent-biomedical",
-      "name": "First Ascent Biomedical Inc.",
+      "id": "candidate-seaside-therapeutics",
+      "name": "Seaside Therapeutics, Inc.",
       "aliases": [
-        "First Ascent Biomedical Inc."
+        "Seaside Therapeutics, Inc."
       ],
-      "normalizedName": "first ascent biomedical",
+      "normalizedName": "seaside therapeutics",
       "status": "needs_review",
       "candidateType": "Biotech Company",
       "discoveryScore": 0.86,
       "autoPromotionEligible": false,
-      "firstSeenAt": "2026-05-19",
-      "lastSeenAt": "2026-05-19",
-      "identifiers": {},
-      "classificationHints": {
-        "directions": [
-          "Clinical Trials",
-          "Healthcare AI",
-          "Medical AI",
-          "Oncology",
-          "Precision Oncology",
-          "Recruiting",
-          "临床决策支持",
-          "临床试验",
-          "医疗 AI",
-          "肿瘤"
-        ],
-        "themes": [
-          "Clinical Trials",
-          "Healthcare AI",
-          "Medical AI",
-          "Oncology",
-          "Precision Oncology",
-          "Recruiting",
-          "临床决策支持",
-          "临床试验",
-          "医疗 AI",
-          "肿瘤"
-        ],
-        "tags": []
-      },
-      "discoveryReasons": [
-        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
-      ],
-      "sourceTypes": [
-        "ClinicalTrials"
-      ],
-      "sourceCount": 1,
-      "mentionCount": 1,
-      "mentionIds": [
-        "mention-clinicaltrials-0b049c6d6784134e"
-      ],
-      "sources": [
-        {
-          "sourceType": "ClinicalTrials",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceRole": "lead_sponsor",
-          "sourceDate": "2026-05-19",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT07167381",
-          "externalId": "NCT07167381",
-          "contextTitle": "xDRIVE for Florida-based Cancer Patients"
-        }
-      ]
-    },
-    {
-      "id": "candidate-future-fertility",
-      "name": "Future Fertility Inc.",
-      "aliases": [
-        "Future Fertility Inc."
-      ],
-      "normalizedName": "future fertility",
-      "status": "needs_review",
-      "candidateType": "Biotech Company",
-      "discoveryScore": 0.86,
-      "autoPromotionEligible": false,
-      "firstSeenAt": "2026-05-28",
-      "lastSeenAt": "2026-05-28",
-      "identifiers": {},
-      "classificationHints": {
-        "directions": [
-          "Clinical Trials",
-          "Healthcare AI",
-          "Medical AI",
-          "临床决策支持",
-          "临床试验",
-          "医疗 AI"
-        ],
-        "themes": [
-          "Clinical Trials",
-          "Healthcare AI",
-          "Medical AI",
-          "临床决策支持",
-          "临床试验",
-          "医疗 AI"
-        ],
-        "tags": []
-      },
-      "discoveryReasons": [
-        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
-      ],
-      "sourceTypes": [
-        "ClinicalTrials"
-      ],
-      "sourceCount": 1,
-      "mentionCount": 1,
-      "mentionIds": [
-        "mention-clinicaltrials-1a0af0989d9ff073"
-      ],
-      "sources": [
-        {
-          "sourceType": "ClinicalTrials",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceRole": "lead_sponsor",
-          "sourceDate": "2026-05-28",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT07464275",
-          "externalId": "NCT07464275",
-          "contextTitle": "Performance Assessment of the MAGENTA Blast Algorithm for Embryo Prediction"
-        }
-      ]
-    },
-    {
-      "id": "candidate-human-biome-s-a",
-      "name": "Human Biome S.A.",
-      "aliases": [
-        "Human Biome S.A."
-      ],
-      "normalizedName": "human biome s a",
-      "status": "needs_review",
-      "candidateType": "Biotech Company",
-      "discoveryScore": 0.86,
-      "autoPromotionEligible": false,
-      "firstSeenAt": "2026-11-03",
-      "lastSeenAt": "2026-11-03",
-      "identifiers": {},
-      "classificationHints": {
-        "directions": [
-          "Biomarkers",
-          "Clinical Trials",
-          "Longevity",
-          "Recruiting",
-          "biomarker",
-          "临床试验",
-          "衰老"
-        ],
-        "themes": [
-          "Biomarkers",
-          "Clinical Trials",
-          "Longevity",
-          "Recruiting",
-          "biomarker",
-          "临床试验",
-          "衰老"
-        ],
-        "tags": []
-      },
-      "discoveryReasons": [
-        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
-      ],
-      "sourceTypes": [
-        "ClinicalTrials"
-      ],
-      "sourceCount": 1,
-      "mentionCount": 1,
-      "mentionIds": [
-        "mention-clinicaltrials-86e24b66131df140"
-      ],
-      "sources": [
-        {
-          "sourceType": "ClinicalTrials",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceRole": "lead_sponsor",
-          "sourceDate": "2026-11-03",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT07912164",
-          "externalId": "NCT07912164",
-          "contextTitle": "Fecal Microbiota Transplantation (FMT) to Slow Biological Aging"
-        }
-      ]
-    },
-    {
-      "id": "candidate-truway-health",
-      "name": "Truway Health, Inc.",
-      "aliases": [
-        "Truway Health, Inc."
-      ],
-      "normalizedName": "truway health",
-      "status": "needs_review",
-      "candidateType": "Biotech Company",
-      "discoveryScore": 0.86,
-      "autoPromotionEligible": false,
-      "firstSeenAt": "2026-09-04",
-      "lastSeenAt": "2026-09-04",
+      "firstSeenAt": "2013-07-31",
+      "lastSeenAt": "2013-07-31",
       "identifiers": {},
       "classificationHints": {
         "directions": [
@@ -44341,17 +44025,17 @@
       "sourceCount": 1,
       "mentionCount": 1,
       "mentionIds": [
-        "mention-clinicaltrials-f2a6cf981b1a59b7"
+        "mention-clinicaltrials-134cb5ab262245e8"
       ],
       "sources": [
         {
           "sourceType": "ClinicalTrials",
           "sourceName": "ClinicalTrials.gov",
           "sourceRole": "lead_sponsor",
-          "sourceDate": "2026-09-04",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT07805044",
-          "externalId": "NCT07805044",
-          "contextTitle": "Truway Whole-Body Digital Twin and Physiologic Resilience Study (TRU-OMNIBODY)"
+          "sourceDate": "2013-07-31",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT00823368",
+          "externalId": "NCT00823368",
+          "contextTitle": "Biomarker Testing and DNA Collection in Subjects Participating in Protocol 22001"
         }
       ]
     },
@@ -47672,117 +47356,43 @@
       ]
     },
     {
-      "id": "candidate-kingbio-medical-beijing",
-      "name": "Kingbio Medical (Beijing) Co., Ltd.",
+      "id": "candidate-janssen-diagnostics",
+      "name": "Janssen Diagnostics, LLC",
       "aliases": [
-        "Kingbio Medical (Beijing) Co., Ltd."
+        "Janssen Diagnostics, LLC"
       ],
-      "normalizedName": "kingbio medical beijing",
+      "normalizedName": "janssen diagnostics",
       "status": "needs_review",
       "candidateType": "Biotech Company",
       "discoveryScore": 0.66,
       "autoPromotionEligible": false,
-      "firstSeenAt": "2024-05-31",
-      "lastSeenAt": "2024-05-31",
-      "identifiers": {},
-      "classificationHints": {
-        "directions": [
-          "Advanced Disease Models",
-          "Clinical Trials",
-          "Oncology",
-          "Organoids",
-          "Precision Oncology",
-          "临床试验",
-          "乳腺癌",
-          "疾病模型",
-          "类器官",
-          "肿瘤"
-        ],
-        "themes": [
-          "Advanced Disease Models",
-          "Clinical Trials",
-          "Oncology",
-          "Organoids",
-          "Precision Oncology",
-          "临床试验",
-          "乳腺癌",
-          "疾病模型",
-          "类器官",
-          "肿瘤"
-        ],
-        "tags": []
-      },
-      "discoveryReasons": [
-        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
-      ],
-      "sourceTypes": [
-        "ClinicalTrials"
-      ],
-      "sourceCount": 1,
-      "mentionCount": 1,
-      "mentionIds": [
-        "mention-clinicaltrials-c9416dac61de1478"
-      ],
-      "sources": [
-        {
-          "sourceType": "ClinicalTrials",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceRole": "collaborator",
-          "sourceDate": "2024-05-31",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT06438055",
-          "externalId": "NCT06438055",
-          "contextTitle": "Clinical Treatment of Refractory Breast Cancer Based on Organoid Drug Sensitivity Results"
-        }
-      ]
-    },
-    {
-      "id": "candidate-radialis",
-      "name": "Radialis Inc.",
-      "aliases": [
-        "Radialis Inc."
-      ],
-      "normalizedName": "radialis",
-      "status": "needs_review",
-      "candidateType": "Biotech Company",
-      "discoveryScore": 0.66,
-      "autoPromotionEligible": false,
-      "firstSeenAt": "2026-04-29",
-      "lastSeenAt": "2026-04-29",
+      "firstSeenAt": "2012-07-31",
+      "lastSeenAt": "2012-07-31",
       "identifiers": {},
       "classificationHints": {
         "directions": [
           "Biomarkers",
           "Clinical Trials",
-          "Diagnostics",
           "Longevity",
           "Oncology",
-          "Precision Medicine",
           "Precision Oncology",
-          "Recruiting",
           "biomarker",
           "临床试验",
           "乳腺癌",
-          "精准医疗",
           "肿瘤",
-          "衰老",
-          "诊断"
+          "衰老"
         ],
         "themes": [
           "Biomarkers",
           "Clinical Trials",
-          "Diagnostics",
           "Longevity",
           "Oncology",
-          "Precision Medicine",
           "Precision Oncology",
-          "Recruiting",
           "biomarker",
           "临床试验",
           "乳腺癌",
-          "精准医疗",
           "肿瘤",
-          "衰老",
-          "诊断"
+          "衰老"
         ],
         "tags": []
       },
@@ -47795,65 +47405,17 @@
       "sourceCount": 1,
       "mentionCount": 1,
       "mentionIds": [
-        "mention-clinicaltrials-b0826e0902b9865a"
+        "mention-clinicaltrials-4fc93569a7a811c5"
       ],
       "sources": [
         {
           "sourceType": "ClinicalTrials",
           "sourceName": "ClinicalTrials.gov",
           "sourceRole": "collaborator",
-          "sourceDate": "2026-04-29",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT06268405",
-          "externalId": "NCT06268405",
-          "contextTitle": "Positron Emission Mammography and Liquid Biopsy in Women With High-risk Breast Screenings"
-        }
-      ]
-    },
-    {
-      "id": "candidate-sunstar",
-      "name": "Sunstar, Inc.",
-      "aliases": [
-        "Sunstar, Inc."
-      ],
-      "normalizedName": "sunstar",
-      "status": "needs_review",
-      "candidateType": "Biotech Company",
-      "discoveryScore": 0.66,
-      "autoPromotionEligible": false,
-      "firstSeenAt": "2020-08-12",
-      "lastSeenAt": "2020-08-12",
-      "identifiers": {},
-      "classificationHints": {
-        "directions": [
-          "Clinical Trials",
-          "临床试验"
-        ],
-        "themes": [
-          "Clinical Trials",
-          "临床试验"
-        ],
-        "tags": []
-      },
-      "discoveryReasons": [
-        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
-      ],
-      "sourceTypes": [
-        "ClinicalTrials"
-      ],
-      "sourceCount": 1,
-      "mentionCount": 1,
-      "mentionIds": [
-        "mention-clinicaltrials-c3f89644a3673086"
-      ],
-      "sources": [
-        {
-          "sourceType": "ClinicalTrials",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceRole": "collaborator",
-          "sourceDate": "2020-08-12",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT04105569",
-          "externalId": "NCT04105569",
-          "contextTitle": "Atlas of Experimental Gingivitis in Humans"
+          "sourceDate": "2012-07-31",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT00493350",
+          "externalId": "NCT00493350",
+          "contextTitle": "Prospective Validation Trial of Circulating Tumor Cells (CTCs) in Women With Metastatic Breast Cancer"
         }
       ]
     }

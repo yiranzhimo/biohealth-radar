@@ -48921,14 +48921,6 @@
             "title": "Intellia Therapeutics filed Form 10-Q",
             "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/ntla-20260930.htm",
             "source": "SEC EDGAR"
-          },
-          {
-            "form": "10-Q",
-            "label": "季报",
-            "date": "2026-08-06",
-            "title": "Intellia Therapeutics filed Form 10-Q",
-            "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526337952/ntla-20260630.htm",
-            "source": "SEC EDGAR"
           }
         ],
         "reportPortals": []
@@ -49012,8 +49004,7 @@
           "evidence-sec-0001652130-000119312526449862",
           "evidence-sec-0001652130-000119312526448673",
           "evidence-sec-0001652130-000119312526385194",
-          "evidence-sec-0001652130-000119312526383645",
-          "evidence-sec-0001652130-000119312526337952"
+          "evidence-sec-0001652130-000119312526383645"
         ]
       },
       "futureDirection": {
@@ -49083,10 +49074,10 @@
         ]
       },
       "coverage": {
-        "evidenceCount": 10,
+        "evidenceCount": 9,
         "evidenceBySourceType": {
           "Company": 3,
-          "Filing": 7
+          "Filing": 6
         },
         "lastEvidenceDate": "2026-11-19",
         "programCandidateCount": 0,
@@ -49539,6 +49530,7 @@
         ],
         "programCandidateIds": [],
         "evidenceIds": [
+          "evidence-sec-0000874015-000114036126047707",
           "evidence-company-ionis-official-9e80a1cf8c23",
           "evidence-company-ionis-investor_relations-896766f1a123",
           "evidence-company-ionis-pipeline-fbb44deefd9f",
@@ -49554,6 +49546,17 @@
       "futureDirection": {
         "reportedPlans": [],
         "observedMoves": [
+          {
+            "id": "event-sec-0000874015-000114036126047707",
+            "date": "2026-12-10",
+            "title": "Ionis Pharmaceuticals filed Form 8-K",
+            "eventType": "Corporate Update",
+            "sourceType": "Filing",
+            "evidenceLevel": "Medium",
+            "needsReview": false,
+            "evidenceId": "evidence-sec-0000874015-000114036126047707",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/874015/000114036126047707/ef20087508_8k.htm"
+          },
           {
             "id": "event-evidence-company-ionis-official-9e80a1cf8c23",
             "date": "2026-12-09",
@@ -49597,17 +49600,6 @@
             "needsReview": false,
             "evidenceId": "evidence-sec-0000874015-000114036126042598",
             "sourceUrl": "https://www.sec.gov/Archives/edgar/data/874015/000114036126042598/ef20085128_8k.htm"
-          },
-          {
-            "id": "event-sec-0000874015-000087401526000271",
-            "date": "2026-11-09",
-            "title": "Ionis Pharmaceuticals filed Form 10-Q",
-            "eventType": "Periodic Report",
-            "sourceType": "Filing",
-            "evidenceLevel": "Medium",
-            "needsReview": false,
-            "evidenceId": "evidence-sec-0000874015-000087401526000271",
-            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/form10q.htm"
           }
         ],
         "inferences": [],
@@ -49618,12 +49610,12 @@
         ]
       },
       "coverage": {
-        "evidenceCount": 10,
+        "evidenceCount": 11,
         "evidenceBySourceType": {
           "Company": 3,
-          "Filing": 7
+          "Filing": 8
         },
-        "lastEvidenceDate": "2026-12-09",
+        "lastEvidenceDate": "2026-12-10",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -49632,6 +49624,17 @@
         ]
       },
       "recentEvents": [
+        {
+          "id": "event-sec-0000874015-000114036126047707",
+          "date": "2026-12-10",
+          "title": "Ionis Pharmaceuticals filed Form 8-K",
+          "eventType": "Corporate Update",
+          "sourceType": "Filing",
+          "evidenceLevel": "Medium",
+          "needsReview": false,
+          "evidenceId": "evidence-sec-0000874015-000114036126047707",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/874015/000114036126047707/ef20087508_8k.htm"
+        },
         {
           "id": "event-evidence-company-ionis-official-9e80a1cf8c23",
           "date": "2026-12-09",
@@ -49708,17 +49711,6 @@
           "needsReview": false,
           "evidenceId": "evidence-sec-0000874015-000114036126040388",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/874015/000114036126040388/ef20084189_8k.htm"
-        },
-        {
-          "id": "event-sec-0000874015-000114036126037371",
-          "date": "2026-09-23",
-          "title": "Ionis Pharmaceuticals filed Form 8-K",
-          "eventType": "Corporate Update",
-          "sourceType": "Filing",
-          "evidenceLevel": "Medium",
-          "needsReview": false,
-          "evidenceId": "evidence-sec-0000874015-000114036126037371",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/874015/000114036126037371/ef20082626_8k.htm"
         }
       ]
     },
