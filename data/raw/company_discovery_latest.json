@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_discovery",
-  "capturedAt": "2026-12-09T16:49:04+00:00",
+  "capturedAt": "2026-12-10T03:14:22.581371+00:00",
   "summary": {
-    "mentionCount": 664,
-    "candidateCount": 595,
+    "mentionCount": 667,
+    "candidateCount": 598,
     "corroboratedCount": 3,
     "identifiedCount": 588,
-    "needsReviewCount": 4,
+    "needsReviewCount": 7,
     "knownCompanyMentionCount": 15,
     "mentionsBySource": {
       "CSI": 100,
-      "ClinicalTrials": 4,
+      "ClinicalTrials": 7,
       "HKEX": 77,
       "HSI": 30,
       "NIH": 60,
@@ -20,15 +20,182 @@
   },
   "mentions": [
     {
-      "id": "mention-clinicaltrials-367d1d6264e4452e",
-      "observedName": "Interleukin Genetics, Inc.",
-      "normalizedName": "interleukin genetics",
+      "id": "mention-clinicaltrials-0b049c6d6784134e",
+      "observedName": "First Ascent Biomedical Inc.",
+      "normalizedName": "first ascent biomedical",
       "sourceType": "ClinicalTrials",
       "sourceName": "ClinicalTrials.gov",
       "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT00884936",
-      "sourceDate": "2015-03-31",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT00884936",
+      "sourceRecordId": "NCT07167381",
+      "sourceDate": "2026-05-19",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07167381",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "Healthcare AI",
+        "Medical AI",
+        "Oncology",
+        "Precision Oncology",
+        "Recruiting",
+        "临床决策支持",
+        "临床试验",
+        "医疗 AI",
+        "肿瘤"
+      ],
+      "activitySignals": [
+        "active_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "xDRIVE for Florida-based Cancer Patients"
+    },
+    {
+      "id": "mention-clinicaltrials-1a0af0989d9ff073",
+      "observedName": "Future Fertility Inc.",
+      "normalizedName": "future fertility",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT07464275",
+      "sourceDate": "2026-05-28",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07464275",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "Healthcare AI",
+        "Medical AI",
+        "临床决策支持",
+        "临床试验",
+        "医疗 AI"
+      ],
+      "activitySignals": [
+        "trial_intervention"
+      ],
+      "contextTitle": "Performance Assessment of the MAGENTA Blast Algorithm for Embryo Prediction"
+    },
+    {
+      "id": "mention-clinicaltrials-86e24b66131df140",
+      "observedName": "Human Biome S.A.",
+      "normalizedName": "human biome s a",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT07912164",
+      "sourceDate": "2026-11-03",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07912164",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Biomarkers",
+        "Clinical Trials",
+        "Longevity",
+        "Recruiting",
+        "biomarker",
+        "临床试验",
+        "衰老"
+      ],
+      "activitySignals": [
+        "active_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "Fecal Microbiota Transplantation (FMT) to Slow Biological Aging"
+    },
+    {
+      "id": "mention-clinicaltrials-b0826e0902b9865a",
+      "observedName": "Radialis Inc.",
+      "normalizedName": "radialis",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "collaborator",
+      "sourceRecordId": "NCT06268405",
+      "sourceDate": "2026-04-29",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06268405",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Biomarkers",
+        "Clinical Trials",
+        "Diagnostics",
+        "Longevity",
+        "Oncology",
+        "Precision Medicine",
+        "Precision Oncology",
+        "Recruiting",
+        "biomarker",
+        "临床试验",
+        "乳腺癌",
+        "精准医疗",
+        "肿瘤",
+        "衰老",
+        "诊断"
+      ],
+      "activitySignals": [
+        "active_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "Positron Emission Mammography and Liquid Biopsy in Women With High-risk Breast Screenings"
+    },
+    {
+      "id": "mention-clinicaltrials-c3f89644a3673086",
+      "observedName": "Sunstar, Inc.",
+      "normalizedName": "sunstar",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "collaborator",
+      "sourceRecordId": "NCT04105569",
+      "sourceDate": "2020-08-12",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04105569",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "临床试验"
+      ],
+      "activitySignals": [
+        "trial_intervention"
+      ],
+      "contextTitle": "Atlas of Experimental Gingivitis in Humans"
+    },
+    {
+      "id": "mention-clinicaltrials-c9416dac61de1478",
+      "observedName": "Kingbio Medical (Beijing) Co., Ltd.",
+      "normalizedName": "kingbio medical beijing",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "collaborator",
+      "sourceRecordId": "NCT06438055",
+      "sourceDate": "2024-05-31",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06438055",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Advanced Disease Models",
+        "Clinical Trials",
+        "Oncology",
+        "Organoids",
+        "Precision Oncology",
+        "临床试验",
+        "乳腺癌",
+        "疾病模型",
+        "类器官",
+        "肿瘤"
+      ],
+      "activitySignals": [
+        "trial_intervention"
+      ],
+      "contextTitle": "Clinical Treatment of Refractory Breast Cancer Based on Organoid Drug Sensitivity Results"
+    },
+    {
+      "id": "mention-clinicaltrials-f2a6cf981b1a59b7",
+      "observedName": "Truway Health, Inc.",
+      "normalizedName": "truway health",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT07805044",
+      "sourceDate": "2026-09-04",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07805044",
       "knownCompanyIds": [],
       "identifiers": {},
       "biotechHints": [
@@ -39,86 +206,10 @@
         "临床试验",
         "衰老"
       ],
-      "activitySignals": [],
-      "contextTitle": "Identification of Gene Biomarkers in Aging Skin"
-    },
-    {
-      "id": "mention-clinicaltrials-994af98ca4b8554f",
-      "observedName": "Shandong New Time Pharmaceutical Co., LTD",
-      "normalizedName": "shandong new time pharmaceutical",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT05178836",
-      "sourceDate": "2022-01-05",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05178836",
-      "knownCompanyIds": [],
-      "identifiers": {},
-      "biotechHints": [
-        "Clinical Trials",
-        "Oncology",
-        "Precision Oncology",
-        "临床试验",
-        "肿瘤"
-      ],
       "activitySignals": [
-        "phased_trial",
         "trial_intervention"
       ],
-      "contextTitle": "A Phase II Study to Evaluate the Efficacy and Safety of F520 Combined With F007 in Patients With RR DLBCL"
-    },
-    {
-      "id": "mention-clinicaltrials-a9ea22d13ae53366",
-      "observedName": "Rexahn Pharmaceuticals, Inc.",
-      "normalizedName": "rexahn pharmaceuticals",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT02089334",
-      "sourceDate": "2020-06-30",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02089334",
-      "knownCompanyIds": [],
-      "identifiers": {},
-      "biotechHints": [
-        "Clinical Trials",
-        "Oncology",
-        "Precision Oncology",
-        "临床试验",
-        "肿瘤"
-      ],
-      "activitySignals": [
-        "phased_trial",
-        "trial_intervention"
-      ],
-      "contextTitle": "Dose-Finding, Safety and Efficacy Study of RX-0201 Plus Everolimus in Metastatic Renal Cell Cancer"
-    },
-    {
-      "id": "mention-clinicaltrials-b3d1213345424941",
-      "observedName": "Innopeutics Corporation",
-      "normalizedName": "innopeutics",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT07371338",
-      "sourceDate": "2026-11-05",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07371338",
-      "knownCompanyIds": [],
-      "identifiers": {},
-      "biotechHints": [
-        "Clinical Trials",
-        "Gene Therapy",
-        "Genetic Medicine",
-        "Recruiting",
-        "临床试验",
-        "基因治疗",
-        "基因编辑"
-      ],
-      "activitySignals": [
-        "active_trial",
-        "phased_trial",
-        "trial_intervention"
-      ],
-      "contextTitle": "Phase 1 Clinical Trial to Evaluate the Safety, Efficacy, and Pharmacokinetics of IPS101A in Parkinson's Disease Patients"
+      "contextTitle": "Truway Whole-Body Digital Twin and Physiologic Resilience Study (TRU-OMNIBODY)"
     },
     {
       "id": "mention-csi-08169a02bbcfe599",
@@ -44033,37 +44124,43 @@
       ]
     },
     {
-      "id": "candidate-innopeutics",
-      "name": "Innopeutics Corporation",
+      "id": "candidate-first-ascent-biomedical",
+      "name": "First Ascent Biomedical Inc.",
       "aliases": [
-        "Innopeutics Corporation"
+        "First Ascent Biomedical Inc."
       ],
-      "normalizedName": "innopeutics",
+      "normalizedName": "first ascent biomedical",
       "status": "needs_review",
       "candidateType": "Biotech Company",
       "discoveryScore": 0.86,
       "autoPromotionEligible": false,
-      "firstSeenAt": "2026-11-05",
-      "lastSeenAt": "2026-11-05",
+      "firstSeenAt": "2026-05-19",
+      "lastSeenAt": "2026-05-19",
       "identifiers": {},
       "classificationHints": {
         "directions": [
           "Clinical Trials",
-          "Gene Therapy",
-          "Genetic Medicine",
+          "Healthcare AI",
+          "Medical AI",
+          "Oncology",
+          "Precision Oncology",
           "Recruiting",
+          "临床决策支持",
           "临床试验",
-          "基因治疗",
-          "基因编辑"
+          "医疗 AI",
+          "肿瘤"
         ],
         "themes": [
           "Clinical Trials",
-          "Gene Therapy",
-          "Genetic Medicine",
+          "Healthcare AI",
+          "Medical AI",
+          "Oncology",
+          "Precision Oncology",
           "Recruiting",
+          "临床决策支持",
           "临床试验",
-          "基因治疗",
-          "基因编辑"
+          "医疗 AI",
+          "肿瘤"
         ],
         "tags": []
       },
@@ -44076,48 +44173,50 @@
       "sourceCount": 1,
       "mentionCount": 1,
       "mentionIds": [
-        "mention-clinicaltrials-b3d1213345424941"
+        "mention-clinicaltrials-0b049c6d6784134e"
       ],
       "sources": [
         {
           "sourceType": "ClinicalTrials",
           "sourceName": "ClinicalTrials.gov",
           "sourceRole": "lead_sponsor",
-          "sourceDate": "2026-11-05",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT07371338",
-          "externalId": "NCT07371338",
-          "contextTitle": "Phase 1 Clinical Trial to Evaluate the Safety, Efficacy, and Pharmacokinetics of IPS101A in Parkinson's Disease Patients"
+          "sourceDate": "2026-05-19",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07167381",
+          "externalId": "NCT07167381",
+          "contextTitle": "xDRIVE for Florida-based Cancer Patients"
         }
       ]
     },
     {
-      "id": "candidate-rexahn-pharmaceuticals",
-      "name": "Rexahn Pharmaceuticals, Inc.",
+      "id": "candidate-future-fertility",
+      "name": "Future Fertility Inc.",
       "aliases": [
-        "Rexahn Pharmaceuticals, Inc."
+        "Future Fertility Inc."
       ],
-      "normalizedName": "rexahn pharmaceuticals",
+      "normalizedName": "future fertility",
       "status": "needs_review",
       "candidateType": "Biotech Company",
       "discoveryScore": 0.86,
       "autoPromotionEligible": false,
-      "firstSeenAt": "2020-06-30",
-      "lastSeenAt": "2020-06-30",
+      "firstSeenAt": "2026-05-28",
+      "lastSeenAt": "2026-05-28",
       "identifiers": {},
       "classificationHints": {
         "directions": [
           "Clinical Trials",
-          "Oncology",
-          "Precision Oncology",
+          "Healthcare AI",
+          "Medical AI",
+          "临床决策支持",
           "临床试验",
-          "肿瘤"
+          "医疗 AI"
         ],
         "themes": [
           "Clinical Trials",
-          "Oncology",
-          "Precision Oncology",
+          "Healthcare AI",
+          "Medical AI",
+          "临床决策支持",
           "临床试验",
-          "肿瘤"
+          "医疗 AI"
         ],
         "tags": []
       },
@@ -44130,48 +44229,52 @@
       "sourceCount": 1,
       "mentionCount": 1,
       "mentionIds": [
-        "mention-clinicaltrials-a9ea22d13ae53366"
+        "mention-clinicaltrials-1a0af0989d9ff073"
       ],
       "sources": [
         {
           "sourceType": "ClinicalTrials",
           "sourceName": "ClinicalTrials.gov",
           "sourceRole": "lead_sponsor",
-          "sourceDate": "2020-06-30",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT02089334",
-          "externalId": "NCT02089334",
-          "contextTitle": "Dose-Finding, Safety and Efficacy Study of RX-0201 Plus Everolimus in Metastatic Renal Cell Cancer"
+          "sourceDate": "2026-05-28",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07464275",
+          "externalId": "NCT07464275",
+          "contextTitle": "Performance Assessment of the MAGENTA Blast Algorithm for Embryo Prediction"
         }
       ]
     },
     {
-      "id": "candidate-shandong-new-time-pharmaceutical",
-      "name": "Shandong New Time Pharmaceutical Co., LTD",
+      "id": "candidate-human-biome-s-a",
+      "name": "Human Biome S.A.",
       "aliases": [
-        "Shandong New Time Pharmaceutical Co., LTD"
+        "Human Biome S.A."
       ],
-      "normalizedName": "shandong new time pharmaceutical",
+      "normalizedName": "human biome s a",
       "status": "needs_review",
       "candidateType": "Biotech Company",
       "discoveryScore": 0.86,
       "autoPromotionEligible": false,
-      "firstSeenAt": "2022-01-05",
-      "lastSeenAt": "2022-01-05",
+      "firstSeenAt": "2026-11-03",
+      "lastSeenAt": "2026-11-03",
       "identifiers": {},
       "classificationHints": {
         "directions": [
+          "Biomarkers",
           "Clinical Trials",
-          "Oncology",
-          "Precision Oncology",
+          "Longevity",
+          "Recruiting",
+          "biomarker",
           "临床试验",
-          "肿瘤"
+          "衰老"
         ],
         "themes": [
+          "Biomarkers",
           "Clinical Trials",
-          "Oncology",
-          "Precision Oncology",
+          "Longevity",
+          "Recruiting",
+          "biomarker",
           "临床试验",
-          "肿瘤"
+          "衰老"
         ],
         "tags": []
       },
@@ -44184,17 +44287,73 @@
       "sourceCount": 1,
       "mentionCount": 1,
       "mentionIds": [
-        "mention-clinicaltrials-994af98ca4b8554f"
+        "mention-clinicaltrials-86e24b66131df140"
       ],
       "sources": [
         {
           "sourceType": "ClinicalTrials",
           "sourceName": "ClinicalTrials.gov",
           "sourceRole": "lead_sponsor",
-          "sourceDate": "2022-01-05",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT05178836",
-          "externalId": "NCT05178836",
-          "contextTitle": "A Phase II Study to Evaluate the Efficacy and Safety of F520 Combined With F007 in Patients With RR DLBCL"
+          "sourceDate": "2026-11-03",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07912164",
+          "externalId": "NCT07912164",
+          "contextTitle": "Fecal Microbiota Transplantation (FMT) to Slow Biological Aging"
+        }
+      ]
+    },
+    {
+      "id": "candidate-truway-health",
+      "name": "Truway Health, Inc.",
+      "aliases": [
+        "Truway Health, Inc."
+      ],
+      "normalizedName": "truway health",
+      "status": "needs_review",
+      "candidateType": "Biotech Company",
+      "discoveryScore": 0.86,
+      "autoPromotionEligible": false,
+      "firstSeenAt": "2026-09-04",
+      "lastSeenAt": "2026-09-04",
+      "identifiers": {},
+      "classificationHints": {
+        "directions": [
+          "Biomarkers",
+          "Clinical Trials",
+          "Longevity",
+          "biomarker",
+          "临床试验",
+          "衰老"
+        ],
+        "themes": [
+          "Biomarkers",
+          "Clinical Trials",
+          "Longevity",
+          "biomarker",
+          "临床试验",
+          "衰老"
+        ],
+        "tags": []
+      },
+      "discoveryReasons": [
+        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
+      ],
+      "sourceTypes": [
+        "ClinicalTrials"
+      ],
+      "sourceCount": 1,
+      "mentionCount": 1,
+      "mentionIds": [
+        "mention-clinicaltrials-f2a6cf981b1a59b7"
+      ],
+      "sources": [
+        {
+          "sourceType": "ClinicalTrials",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceRole": "lead_sponsor",
+          "sourceDate": "2026-09-04",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07805044",
+          "externalId": "NCT07805044",
+          "contextTitle": "Truway Whole-Body Digital Twin and Physiologic Resilience Study (TRU-OMNIBODY)"
         }
       ]
     },
@@ -47519,35 +47678,43 @@
       ]
     },
     {
-      "id": "candidate-interleukin-genetics",
-      "name": "Interleukin Genetics, Inc.",
+      "id": "candidate-kingbio-medical-beijing",
+      "name": "Kingbio Medical (Beijing) Co., Ltd.",
       "aliases": [
-        "Interleukin Genetics, Inc."
+        "Kingbio Medical (Beijing) Co., Ltd."
       ],
-      "normalizedName": "interleukin genetics",
+      "normalizedName": "kingbio medical beijing",
       "status": "needs_review",
       "candidateType": "Biotech Company",
-      "discoveryScore": 0.78,
+      "discoveryScore": 0.66,
       "autoPromotionEligible": false,
-      "firstSeenAt": "2015-03-31",
-      "lastSeenAt": "2015-03-31",
+      "firstSeenAt": "2024-05-31",
+      "lastSeenAt": "2024-05-31",
       "identifiers": {},
       "classificationHints": {
         "directions": [
-          "Biomarkers",
+          "Advanced Disease Models",
           "Clinical Trials",
-          "Longevity",
-          "biomarker",
+          "Oncology",
+          "Organoids",
+          "Precision Oncology",
           "临床试验",
-          "衰老"
+          "乳腺癌",
+          "疾病模型",
+          "类器官",
+          "肿瘤"
         ],
         "themes": [
-          "Biomarkers",
+          "Advanced Disease Models",
           "Clinical Trials",
-          "Longevity",
-          "biomarker",
+          "Oncology",
+          "Organoids",
+          "Precision Oncology",
           "临床试验",
-          "衰老"
+          "乳腺癌",
+          "疾病模型",
+          "类器官",
+          "肿瘤"
         ],
         "tags": []
       },
@@ -47560,17 +47727,139 @@
       "sourceCount": 1,
       "mentionCount": 1,
       "mentionIds": [
-        "mention-clinicaltrials-367d1d6264e4452e"
+        "mention-clinicaltrials-c9416dac61de1478"
       ],
       "sources": [
         {
           "sourceType": "ClinicalTrials",
           "sourceName": "ClinicalTrials.gov",
-          "sourceRole": "lead_sponsor",
-          "sourceDate": "2015-03-31",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT00884936",
-          "externalId": "NCT00884936",
-          "contextTitle": "Identification of Gene Biomarkers in Aging Skin"
+          "sourceRole": "collaborator",
+          "sourceDate": "2024-05-31",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT06438055",
+          "externalId": "NCT06438055",
+          "contextTitle": "Clinical Treatment of Refractory Breast Cancer Based on Organoid Drug Sensitivity Results"
+        }
+      ]
+    },
+    {
+      "id": "candidate-radialis",
+      "name": "Radialis Inc.",
+      "aliases": [
+        "Radialis Inc."
+      ],
+      "normalizedName": "radialis",
+      "status": "needs_review",
+      "candidateType": "Biotech Company",
+      "discoveryScore": 0.66,
+      "autoPromotionEligible": false,
+      "firstSeenAt": "2026-04-29",
+      "lastSeenAt": "2026-04-29",
+      "identifiers": {},
+      "classificationHints": {
+        "directions": [
+          "Biomarkers",
+          "Clinical Trials",
+          "Diagnostics",
+          "Longevity",
+          "Oncology",
+          "Precision Medicine",
+          "Precision Oncology",
+          "Recruiting",
+          "biomarker",
+          "临床试验",
+          "乳腺癌",
+          "精准医疗",
+          "肿瘤",
+          "衰老",
+          "诊断"
+        ],
+        "themes": [
+          "Biomarkers",
+          "Clinical Trials",
+          "Diagnostics",
+          "Longevity",
+          "Oncology",
+          "Precision Medicine",
+          "Precision Oncology",
+          "Recruiting",
+          "biomarker",
+          "临床试验",
+          "乳腺癌",
+          "精准医疗",
+          "肿瘤",
+          "衰老",
+          "诊断"
+        ],
+        "tags": []
+      },
+      "discoveryReasons": [
+        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
+      ],
+      "sourceTypes": [
+        "ClinicalTrials"
+      ],
+      "sourceCount": 1,
+      "mentionCount": 1,
+      "mentionIds": [
+        "mention-clinicaltrials-b0826e0902b9865a"
+      ],
+      "sources": [
+        {
+          "sourceType": "ClinicalTrials",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceRole": "collaborator",
+          "sourceDate": "2026-04-29",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT06268405",
+          "externalId": "NCT06268405",
+          "contextTitle": "Positron Emission Mammography and Liquid Biopsy in Women With High-risk Breast Screenings"
+        }
+      ]
+    },
+    {
+      "id": "candidate-sunstar",
+      "name": "Sunstar, Inc.",
+      "aliases": [
+        "Sunstar, Inc."
+      ],
+      "normalizedName": "sunstar",
+      "status": "needs_review",
+      "candidateType": "Biotech Company",
+      "discoveryScore": 0.66,
+      "autoPromotionEligible": false,
+      "firstSeenAt": "2020-08-12",
+      "lastSeenAt": "2020-08-12",
+      "identifiers": {},
+      "classificationHints": {
+        "directions": [
+          "Clinical Trials",
+          "临床试验"
+        ],
+        "themes": [
+          "Clinical Trials",
+          "临床试验"
+        ],
+        "tags": []
+      },
+      "discoveryReasons": [
+        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
+      ],
+      "sourceTypes": [
+        "ClinicalTrials"
+      ],
+      "sourceCount": 1,
+      "mentionCount": 1,
+      "mentionIds": [
+        "mention-clinicaltrials-c3f89644a3673086"
+      ],
+      "sources": [
+        {
+          "sourceType": "ClinicalTrials",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceRole": "collaborator",
+          "sourceDate": "2020-08-12",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT04105569",
+          "externalId": "NCT04105569",
+          "contextTitle": "Atlas of Experimental Gingivitis in Humans"
         }
       ]
     }
