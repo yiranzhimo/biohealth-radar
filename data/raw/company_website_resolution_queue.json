@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_website_resolution_queue",
-  "capturedAt": "2026-12-09T16:51:29+00:00",
+  "capturedAt": "2026-12-10T18:19:22+00:00",
   "count": 591,
   "items": [
     {
@@ -3203,6 +3203,23 @@
       },
       "sourceTypes": [
         "Medicinal Chemicals and Botanical Products"
+      ],
+      "status": "needs_official_domain"
+    },
+    {
+      "companyId": "candidate-bonestrong-therapeutics",
+      "name": "Bonestrong Therapeutics Inc.",
+      "marketPageUrl": "https://reporter.nih.gov/project-details/11314326",
+      "identifiers": {
+        "nihIpf": [
+          "10091062"
+        ],
+        "uei": [
+          "XUNHXKKMFJ63"
+        ]
+      },
+      "sourceTypes": [
+        "cell therapy"
       ],
       "status": "needs_official_domain"
     },
@@ -7574,25 +7591,6 @@
       },
       "sourceTypes": [
         "Biological Products, Except Diagnostic Substances"
-      ],
-      "status": "needs_official_domain"
-    },
-    {
-      "companyId": "candidate-popcheck-technologies",
-      "name": "Popcheck Technologies Inc",
-      "marketPageUrl": "https://reporter.nih.gov/project-details/11316725",
-      "identifiers": {
-        "nihIpf": [
-          "10081399"
-        ],
-        "uei": [
-          "HLJJEHKB9WM8"
-        ]
-      },
-      "sourceTypes": [
-        "AI Drug Discovery",
-        "Precision Diagnostics",
-        "cell therapy"
       ],
       "status": "needs_official_domain"
     },
