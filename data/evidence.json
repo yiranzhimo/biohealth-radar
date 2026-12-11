@@ -5470,7 +5470,7 @@
       "publishedAt": "2026-12-04",
       "snapshotDate": "2026-12-04",
       "title": "Information and Resources for Investors | Alnylam",
-      "eventType": "Official Source Update",
+      "eventType": "Official Source Snapshot",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Alnylam Pharmaceuticals — Investor Relations Page",
@@ -5500,7 +5500,7 @@
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "4ca210878a76b94e3e779122d2cad5cc64230399549176af7d61e6d1df3479a9",
-      "changeType": "updated",
+      "changeType": "unchanged",
       "lastCheckStatus": "success",
       "excerpts": [
         "The Investor Relations website contains information about Alnylam Pharmaceuticals, Inc.'s business for stockholders, potential investors, and financial analysts.",
@@ -6232,7 +6232,7 @@
       "publishedAt": "2026-12-04",
       "snapshotDate": "2026-12-04",
       "title": "Pipeline | Beam Therapeutics",
-      "eventType": "Official Source Update",
+      "eventType": "Official Source Snapshot",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Beam Therapeutics — Pipeline Page",
@@ -6262,7 +6262,7 @@
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "098a2d93fe9d5194608ed2a45260329e20bc49ecad564f5e3d7a6d94af2b101b",
-      "changeType": "updated",
+      "changeType": "unchanged",
       "lastCheckStatus": "success",
       "excerpts": [
         "Beam is exploring the potential for in vivo base editing programs for the treatment of sickle cell disease and beta-thalassemia.",
@@ -6363,7 +6363,7 @@
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "38e46674e6f3eb86bef716a428bbd8e812b4f65416a83683f5ad6e3c400b4a52",
       "changeType": "unchanged",
-      "lastCheckStatus": "success",
+      "lastCheckStatus": "failed",
       "excerpts": [
         "As a global oncology company, BeOne is advancing a broad and deep pipeline, accelerating development through rigorous science to deliver transformative medicines to more people around the world.",
         "BeOne Medicines is a global oncology company advancing cancer care through innovative treatments and transformative therapies, improving outcomes for patients worldwide.",
@@ -6422,7 +6422,7 @@
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "e7519c912ace0698a51e13b2719a6499a92b132c2927f16829c95e1bd7337f66",
       "changeType": "unchanged",
-      "lastCheckStatus": "success",
+      "lastCheckStatus": "failed",
       "excerpts": [
         "Explore BeOne Medicines’ clinical pipeline advancing innovative therapies across development stages to address unmet medical needs.",
         "Tislelizumab is a uniquely designed humanized immunoglobulin G4 (IgG4) anti-programmed cell death protein 1 (PD-1) monoclonal antibody with high affinity and binding specificity against PD-1.",
@@ -38775,7 +38775,7 @@
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "c644ef5800889c16ce5a108d1d3410762d0b2b5e9b236f74a57b56b8bab3ff56",
-      "changeType": "new",
+      "changeType": "unchanged",
       "lastCheckStatus": "success",
       "excerpts": [
         "This company's Exchange Act registration has been revoked",
@@ -50658,15 +50658,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-insilico-medicine-official-f0fa1352de10",
+      "id": "evidence-company-insilico-medicine-official-4076d5f148df",
       "signalId": null,
       "companyIds": [
         "insilico-medicine"
       ],
-      "publishedAt": "2026-12-04",
-      "snapshotDate": "2026-12-04",
+      "publishedAt": "2026-12-11",
+      "snapshotDate": "2026-12-11",
       "title": "Main | Insilico Medicine",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Insilico Medicine — Official Website",
@@ -50682,7 +50682,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash f0fa1352de102c5ebf8aa8b76b0c257cb21f15b9bbd4fb5bce9b957fc5473b51.",
+      "fact": "The official page was captured with normalized-content hash 4076d5f148dfe73b2cb218352bb1d9b80d59a7f259d22714f9e6816c13426e49.",
       "report": "公司官方页面表述：生成性人工智能和自动化用于健康和可持续性。",
       "reportOriginal": "Generative AI and Automation for Longevity and Sustainability",
       "reportCn": "生成性人工智能和自动化用于健康和可持续性。",
@@ -50695,8 +50695,8 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "f0fa1352de102c5ebf8aa8b76b0c257cb21f15b9bbd4fb5bce9b957fc5473b51",
-      "changeType": "unchanged",
+      "contentHash": "4076d5f148dfe73b2cb218352bb1d9b80d59a7f259d22714f9e6816c13426e49",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Levitt, Insilico Medicine is using AI to create an entirely new AI-driven drug discovery pipeline from A to Z.",
@@ -51168,15 +51168,15 @@
       ]
     },
     {
-      "id": "evidence-company-legend-biotech-official-8c39aec409fa",
+      "id": "evidence-company-legend-biotech-official-275bda9cc8e6",
       "signalId": null,
       "companyIds": [
         "legend-biotech"
       ],
-      "publishedAt": "2026-12-04",
-      "snapshotDate": "2026-12-04",
+      "publishedAt": "2026-12-11",
+      "snapshotDate": "2026-12-11",
       "title": "HOME - Legend Biotech",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Legend Biotech — Official Website",
@@ -51192,7 +51192,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 8c39aec409fa20fef8bc008347bcfc259162a90b91dce95e7f65f2014cf3ba2a.",
+      "fact": "The official page was captured with normalized-content hash 275bda9cc8e6ab38ab88f63ad493f3cfc1c1eb31d1fd536cc5d019c29dfeb088.",
       "report": "公司官方页面表述：Legend Biotech 是一家处于商业化阶段的全球生物技术公司，开发和生产创新疗法。公司探索并应用创新技术，为全球患者提供前沿治疗选择。",
       "reportOriginal": "Legend Biotech is a global, commercial-stage biotechnology company developing and manufacturing novel therapies. We explore and apply innovative technologies to deliver cutting-edge options for patients around the world.",
       "reportCn": "Legend Biotech 是一家处于商业化阶段的全球生物技术公司，开发和生产创新疗法。公司探索并应用创新技术，为全球患者提供前沿治疗选择。",
@@ -51205,8 +51205,8 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "8c39aec409fa20fef8bc008347bcfc259162a90b91dce95e7f65f2014cf3ba2a",
-      "changeType": "unchanged",
+      "contentHash": "275bda9cc8e6ab38ab88f63ad493f3cfc1c1eb31d1fd536cc5d019c29dfeb088",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Legend Biotech is a global, commercial-stage biotechnology company developing and manufacturing novel therapies.",
@@ -51506,15 +51506,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-moderna-pipeline-a55d2060f5cb",
+      "id": "evidence-company-moderna-pipeline-ac8800097baf",
       "signalId": null,
       "companyIds": [
         "moderna"
       ],
-      "publishedAt": "2026-11-12",
-      "snapshotDate": "2026-11-12",
+      "publishedAt": "2026-12-11",
+      "snapshotDate": "2026-12-11",
       "title": "mRNA medicines we are currently developing",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Moderna — Pipeline Page",
@@ -51530,7 +51530,7 @@
         "Official Source",
         "Pipeline Page"
       ],
-      "fact": "The official page was captured with normalized-content hash a55d2060f5cba6a99cc40c0b3653e28fb6106e61713d1d23d65ce8bf5e57c90e.",
+      "fact": "The official page was captured with normalized-content hash ac8800097bafe0b4ec26566cc62c2e394ad14910cf8fbb319847a5bc42444dbc.",
       "report": "公司官方页面表述：追踪 Moderna 的 mRNA 药物从临床前开发到商业化阶段的进展。",
       "reportOriginal": "Track the development of Moderna’s mRNA medicines. From preclinical development to commercial phase.",
       "reportCn": "追踪 Moderna 的 mRNA 药物从临床前开发到商业化阶段的进展。",
@@ -51543,18 +51543,20 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "a55d2060f5cba6a99cc40c0b3653e28fb6106e61713d1d23d65ce8bf5e57c90e",
-      "changeType": "unchanged",
+      "contentHash": "ac8800097bafe0b4ec26566cc62c2e394ad14910cf8fbb319847a5bc42444dbc",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Our mRNA pipeline shows the progress we’re making on clinical programs currently in development to create mRNA medicines for a wide range of diseases and conditions.",
+        "/content/moderna-corp-aem/en-us/research/product-pipeline",
         "Track the development of Moderna’s mRNA medicines.",
-        "From preclinical development to commercial phase.",
-        "Filter : All Categories Respiratory Vaccines Latent & Other Vaccines Precision Immunotherapies Rare Disease Therapeutics"
+        "/content/moderna-corp-aem/en-us/research/therapeutic-areas"
       ],
       "businessExcerpts": [],
       "productExcerpts": [
-        "Our mRNA pipeline shows the progress we’re making on clinical programs currently in development to create mRNA medicines for a wide range of diseases and conditions."
+        "Our mRNA pipeline shows the progress we’re making on clinical programs currently in development to create mRNA medicines for a wide range of diseases and conditions.",
+        "/content/moderna-corp-aem/en-us/research/product-pipeline",
+        "/content/moderna-corp-aem/en-us/research/therapeutic-areas"
       ],
       "planExcerpts": []
     },
@@ -51707,7 +51709,7 @@
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "d6265767b3d9bd63fa001a155ee0aa5a58d43c6079a2f345b48f8a021b9a6ffa",
       "changeType": "unchanged",
-      "lastCheckStatus": "success",
+      "lastCheckStatus": "failed",
       "excerpts": [
         "Watch now to learn more about Natera’s oncology suite of products.",
         "Signatera™ Genome: the only genome-designed MRD assay with Medicare Coverage",
@@ -51781,15 +51783,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-nurix-official-8d6bf5f2d226",
+      "id": "evidence-company-nurix-official-a1b1e89ce6fe",
       "signalId": null,
       "companyIds": [
         "nurix"
       ],
-      "publishedAt": "2026-12-09",
-      "snapshotDate": "2026-12-09",
+      "publishedAt": "2026-12-11",
+      "snapshotDate": "2026-12-11",
       "title": "Nurix | Medicines to Outmatch Disease",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Nurix Therapeutics — Official Website",
@@ -51805,7 +51807,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 8d6bf5f2d2269215095fafa3ebda4ac4a192f804505233737b8e88b61a6e81fa.",
+      "fact": "The official page was captured with normalized-content hash a1b1e89ce6fe5dcd3a626d30a6485986764be622c5b31704c4d57eea7cb9a251.",
       "report": "公司官方页面表述：探索 Nurix Therapeutic 的靶向蛋白降解平台，结合降解剂和 DACs 来改变癌症和自身免疫病的治疗。",
       "reportOriginal": "Discover Nurix Therapeutic's targeted protein degradation platform, combining degraders and DACs to transform cancer and autoimmune disease treatment.",
       "reportCn": "探索 Nurix Therapeutic 的靶向蛋白降解平台，结合降解剂和 DACs 来改变癌症和自身免疫病的治疗。",
@@ -51818,8 +51820,8 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "8d6bf5f2d2269215095fafa3ebda4ac4a192f804505233737b8e88b61a6e81fa",
-      "changeType": "unchanged",
+      "contentHash": "a1b1e89ce6fe5dcd3a626d30a6485986764be622c5b31704c4d57eea7cb9a251",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Discover Nurix Therapeutic's targeted protein degradation platform, combining degraders and DACs to transform cancer and autoimmune disease treatment.",
@@ -51990,7 +51992,7 @@
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "02ca374cb4a3930c804c052acdc8dc88a4a79adc3849cf5dbf596074f7c8d582",
       "changeType": "updated",
-      "lastCheckStatus": "success",
+      "lastCheckStatus": "failed",
       "excerpts": [
         "Nykode Therapeutics to Showcase APC-Targeted DNA Vaccine Platform at ...",
         "The Nykode Therapeutics platform is built around the Vaccibody molecule: An immunotherapy platform for the future of medicine.",
@@ -52129,7 +52131,7 @@
       "publishedAt": "2026-12-04",
       "snapshotDate": "2026-12-04",
       "title": "Oxford Nanopore Technologies Platform Solution",
-      "eventType": "Official Source Update",
+      "eventType": "Official Source Snapshot",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Oxford Nanopore Technologies — Pipeline Page",
@@ -52159,7 +52161,7 @@
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "011b8a63f9b113a8f547799e92d517647c53a331054db3e97b8b7a42626e116c",
-      "changeType": "updated",
+      "changeType": "unchanged",
       "lastCheckStatus": "success",
       "excerpts": [
         "Oxford Nanopore Technologies products are RUO.",
@@ -52367,7 +52369,7 @@
       "sourceType": "Company",
       "sourceName": "Retro Biosciences — Official Website",
       "sourceRole": "official",
-      "sourceUrl": "https://retro.bio/",
+      "sourceUrl": "https://www.retro.bio/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": true,
@@ -52410,15 +52412,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-retro-biosciences-pipeline-c3611e884f05",
+      "id": "evidence-company-retro-biosciences-pipeline-bbfe48370cac",
       "signalId": null,
       "companyIds": [
         "retro-biosciences"
       ],
-      "publishedAt": "2026-11-19",
-      "snapshotDate": "2026-11-19",
+      "publishedAt": "2026-12-11",
+      "snapshotDate": "2026-12-11",
       "title": "Retro Biosciences",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Retro Biosciences — Pipeline Page",
@@ -52434,7 +52436,7 @@
         "Official Source",
         "Pipeline Page"
       ],
-      "fact": "The official page was captured with normalized-content hash c3611e884f05d927738718a8c606d33a0bec8987ad73414d99ce9043598f98c0.",
+      "fact": "The official page was captured with normalized-content hash bbfe48370cac45be708cf82fb6ef6848caa2ca968ec5f4d50904e7f8c06ab2e4.",
       "report": "公司官方页面表述：Retro Biosciences开发针对衰老生物学的疗法，旨在延长健康的人类寿命10年。",
       "reportOriginal": "Retro Biosciences develops therapies that target aging biology to extend healthy human lifespan by 10 years.",
       "reportCn": "Retro Biosciences开发针对衰老生物学的疗法，旨在延长健康的人类寿命10年。",
@@ -52447,8 +52449,8 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "c3611e884f05d927738718a8c606d33a0bec8987ad73414d99ce9043598f98c0",
-      "changeType": "unchanged",
+      "contentHash": "bbfe48370cac45be708cf82fb6ef6848caa2ca968ec5f4d50904e7f8c06ab2e4",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Retro Biosciences develops therapies that target aging biology to extend healthy human lifespan by 10 years.",
@@ -52466,15 +52468,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-sumitomo-pharma-investor_relations-976c00c97d5c",
+      "id": "evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
       "signalId": null,
       "companyIds": [
         "sumitomo-pharma"
       ],
-      "publishedAt": "2026-11-12",
-      "snapshotDate": "2026-11-12",
+      "publishedAt": "2026-12-11",
+      "snapshotDate": "2026-12-11",
       "title": "Investor Relations (Security Code :4506 TSE Prime) | Sumitomo Pharma",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Sumitomo Pharma — Investor Relations Page",
@@ -52490,7 +52492,7 @@
         "Official Source",
         "Investor Relations Page"
       ],
-      "fact": "The official page was captured with normalized-content hash 976c00c97d5c45fdf8b0178b875602e2283c833b0a4e101a35bd6d53daf26981.",
+      "fact": "The official page was captured with normalized-content hash 802d9012bce601334a19596749f34ada24ab6e4d8cc25df10d7029062f4f2aed.",
       "report": "公司官方页面表述：为住友制药的股东和投资者提供信息，如董事长致辞、投资者关系资料库，以及关于股份和股东的信息。",
       "reportOriginal": "Information for Sumitomo Pharma's shareholders and investors, such as the Message from the President, IR Library, and information regarding shares and shareholders.",
       "reportCn": "为住友制药的股东和投资者提供信息，如董事长致辞、投资者关系资料库，以及关于股份和股东的信息。",
@@ -52503,8 +52505,8 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "976c00c97d5c45fdf8b0178b875602e2283c833b0a4e101a35bd6d53daf26981",
-      "changeType": "unchanged",
+      "contentHash": "802d9012bce601334a19596749f34ada24ab6e4d8cc25df10d7029062f4f2aed",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Sumitomo Pharma defines the practice of its Mission, “To broadly contribute to society through value creation based on innovative research and development activities for the betterment of healthcare and fuller lives of people worldwide,” as Sustainability Management.",

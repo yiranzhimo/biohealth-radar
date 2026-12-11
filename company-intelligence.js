@@ -41,7 +41,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
     "withEvidenceCount": 623,
     "withProductClaimsCount": 516,
     "withFuturePlansCount": 3,
-    "failedSourceCount": 54,
+    "failedSourceCount": 58,
     "identityLinkCount": 0
   },
   "profiles": [
@@ -8299,7 +8299,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
             "id": "event-evidence-company-alnylam-investor_relations-4ca210878a76",
             "date": "2026-12-04",
             "title": "Information and Resources for Investors | Alnylam",
-            "eventType": "Official Source Update",
+            "eventType": "Official Source Snapshot",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
@@ -8375,7 +8375,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "id": "event-evidence-company-alnylam-investor_relations-4ca210878a76",
           "date": "2026-12-04",
           "title": "Information and Resources for Investors | Alnylam",
-          "eventType": "Official Source Update",
+          "eventType": "Official Source Snapshot",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
@@ -19735,7 +19735,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
             "id": "event-evidence-company-beam-therapeutics-pipeline-098a2d93fe9d",
             "date": "2026-12-04",
             "title": "Pipeline | Beam Therapeutics",
-            "eventType": "Official Source Update",
+            "eventType": "Official Source Snapshot",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
@@ -19813,7 +19813,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "id": "event-evidence-company-beam-therapeutics-pipeline-098a2d93fe9d",
           "date": "2026-12-04",
           "title": "Pipeline | Beam Therapeutics",
-          "eventType": "Official Source Update",
+          "eventType": "Official Source Snapshot",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
@@ -20291,6 +20291,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "inferences": [],
         "unknowns": [
           "尚未建立经过验证的结构化产品或管线记录。",
+          "2 个官方页面最近一次采集失败，当前快照可能已陈旧。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
@@ -20304,6 +20305,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
+          "2 个官方页面最近一次采集失败，当前快照可能已陈旧。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
@@ -48707,7 +48709,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Levitt, Insilico Medicine is using AI to create an entirely new AI-driven drug discovery pipeline from A to Z.",
             "text": "Levitt, Insilico Medicine is using AI to create an entirely new AI-driven drug discovery pipeline from A to Z.",
-            "evidenceId": "evidence-company-insilico-medicine-official-f0fa1352de10",
+            "evidenceId": "evidence-company-insilico-medicine-official-4076d5f148df",
             "sourceUrl": "https://insilico.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -48715,7 +48717,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Generative AI Software for Drug Discovery, Scientific Research & Sustainability",
             "text": "Generative AI Software for Drug Discovery, Scientific Research & Sustainability",
-            "evidenceId": "evidence-company-insilico-medicine-official-f0fa1352de10",
+            "evidenceId": "evidence-company-insilico-medicine-official-4076d5f148df",
             "sourceUrl": "https://insilico.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -48723,7 +48725,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "THERAPEUTIC PIPELINE High-Quality Therapeutic Programs Discovered Using Generative AI and Automation",
             "text": "THERAPEUTIC PIPELINE High-Quality Therapeutic Programs Discovered Using Generative AI and Automation",
-            "evidenceId": "evidence-company-insilico-medicine-official-f0fa1352de10",
+            "evidenceId": "evidence-company-insilico-medicine-official-4076d5f148df",
             "sourceUrl": "https://insilico.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -48731,7 +48733,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "by transforming drug discovery and development with generative artificial intelligence, significantly reducing the time and cost to bring life-saving medications to patients.",
             "text": "by transforming drug discovery and development with generative artificial intelligence, significantly reducing the time and cost to bring life-saving medications to patients.",
-            "evidenceId": "evidence-company-insilico-medicine-official-f0fa1352de10",
+            "evidenceId": "evidence-company-insilico-medicine-official-4076d5f148df",
             "sourceUrl": "https://insilico.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -48739,7 +48741,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-insilico-medicine-official-f0fa1352de10",
+          "evidence-company-insilico-medicine-official-4076d5f148df",
           "evidence-company-insilico-medicine-pipeline-34f5fa9bfaa1"
         ]
       },
@@ -48747,14 +48749,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "reportedPlans": [],
         "observedMoves": [
           {
-            "id": "event-evidence-company-insilico-medicine-official-f0fa1352de10",
-            "date": "2026-12-04",
+            "id": "event-evidence-company-insilico-medicine-official-4076d5f148df",
+            "date": "2026-12-11",
             "title": "Main | Insilico Medicine",
-            "eventType": "Official Source Snapshot",
+            "eventType": "Official Source Update",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
-            "evidenceId": "evidence-company-insilico-medicine-official-f0fa1352de10",
+            "evidenceId": "evidence-company-insilico-medicine-official-4076d5f148df",
             "sourceUrl": "https://insilico.com/"
           },
           {
@@ -48780,7 +48782,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "evidenceBySourceType": {
           "Company": 2
         },
-        "lastEvidenceDate": "2026-12-04",
+        "lastEvidenceDate": "2026-12-11",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -48789,14 +48791,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
       },
       "recentEvents": [
         {
-          "id": "event-evidence-company-insilico-medicine-official-f0fa1352de10",
-          "date": "2026-12-04",
+          "id": "event-evidence-company-insilico-medicine-official-4076d5f148df",
+          "date": "2026-12-11",
           "title": "Main | Insilico Medicine",
-          "eventType": "Official Source Snapshot",
+          "eventType": "Official Source Update",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-company-insilico-medicine-official-f0fa1352de10",
+          "evidenceId": "evidence-company-insilico-medicine-official-4076d5f148df",
           "sourceUrl": "https://insilico.com/"
         },
         {
@@ -52743,7 +52745,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "I want to learn more about Legend's progress, from pipeline milestones to the latest company news.",
             "text": "I want to learn more about Legend's progress, from pipeline milestones to the latest company news.",
-            "evidenceId": "evidence-company-legend-biotech-official-8c39aec409fa",
+            "evidenceId": "evidence-company-legend-biotech-official-275bda9cc8e6",
             "sourceUrl": "https://legendbiotech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -52751,7 +52753,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Their needs drive us to pursue better outcomes in cell therapy, with a focus on cancers others call incurable so patients and their families can look ahead with renewed hope.",
             "text": "Their needs drive us to pursue better outcomes in cell therapy, with a focus on cancers others call incurable so patients and their families can look ahead with renewed hope.",
-            "evidenceId": "evidence-company-legend-biotech-official-8c39aec409fa",
+            "evidenceId": "evidence-company-legend-biotech-official-275bda9cc8e6",
             "sourceUrl": "https://legendbiotech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -52759,7 +52761,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "From blood cancers to solid tumors, our investigational cell therapy platforms are helping shape new possibilities for patients who need more options.",
             "text": "From blood cancers to solid tumors, our investigational cell therapy platforms are helping shape new possibilities for patients who need more options.",
-            "evidenceId": "evidence-company-legend-biotech-official-8c39aec409fa",
+            "evidenceId": "evidence-company-legend-biotech-official-275bda9cc8e6",
             "sourceUrl": "https://legendbiotech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -52767,7 +52769,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Pipeline Information & Company News Pipeline Information & Company News",
             "text": "Pipeline Information & Company News Pipeline Information & Company News",
-            "evidenceId": "evidence-company-legend-biotech-official-8c39aec409fa",
+            "evidenceId": "evidence-company-legend-biotech-official-275bda9cc8e6",
             "sourceUrl": "https://legendbiotech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -52775,7 +52777,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Legend Biotech is a global, commercial-stage biotechnology company developing and manufacturing novel therapies.",
             "text": "Legend Biotech is a global, commercial-stage biotechnology company developing and manufacturing novel therapies.",
-            "evidenceId": "evidence-company-legend-biotech-official-8c39aec409fa",
+            "evidenceId": "evidence-company-legend-biotech-official-275bda9cc8e6",
             "sourceUrl": "https://legendbiotech.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -52791,7 +52793,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-legend-biotech-official-8c39aec409fa",
+          "evidence-company-legend-biotech-official-275bda9cc8e6",
           "evidence-company-legend-biotech-investor_relations-717e7166e219",
           "evidence-sec-0001801198-000180119826000026",
           "evidence-sec-0001801198-000117184326007100",
@@ -52827,14 +52829,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "observedMoves": [
           {
-            "id": "event-evidence-company-legend-biotech-official-8c39aec409fa",
-            "date": "2026-12-04",
+            "id": "event-evidence-company-legend-biotech-official-275bda9cc8e6",
+            "date": "2026-12-11",
             "title": "HOME - Legend Biotech",
-            "eventType": "Official Source Snapshot",
+            "eventType": "Official Source Update",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
-            "evidenceId": "evidence-company-legend-biotech-official-8c39aec409fa",
+            "evidenceId": "evidence-company-legend-biotech-official-275bda9cc8e6",
             "sourceUrl": "https://legendbiotech.com/"
           },
           {
@@ -52895,7 +52897,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "Company": 3,
           "Filing": 10
         },
-        "lastEvidenceDate": "2026-12-04",
+        "lastEvidenceDate": "2026-12-11",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -52905,14 +52907,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
       },
       "recentEvents": [
         {
-          "id": "event-evidence-company-legend-biotech-official-8c39aec409fa",
-          "date": "2026-12-04",
+          "id": "event-evidence-company-legend-biotech-official-275bda9cc8e6",
+          "date": "2026-12-11",
           "title": "HOME - Legend Biotech",
-          "eventType": "Official Source Snapshot",
+          "eventType": "Official Source Update",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-company-legend-biotech-official-8c39aec409fa",
+          "evidenceId": "evidence-company-legend-biotech-official-275bda9cc8e6",
           "sourceUrl": "https://legendbiotech.com/"
         },
         {
@@ -56793,11 +56795,43 @@ window.BHR_COMPANY_INTELLIGENCE = {
       "currentBusiness": {
         "status": "company_reported",
         "summaryType": "Report",
-        "summary": "公司官方页面表述：了解 Moderna 如何改变医学世界。查看职业机会、产品管线和媒体资料，并进一步认识 Moderna。；公司官方页面表述：追踪 Moderna 的 mRNA 药物从临床前开发到商业化阶段的进展。",
-        "summaryOriginal": "Learn how we’re changing the world of medicine. Discover career opportunities, our product pipeline, and browse media resources. Meet Moderna. Track the development of Moderna’s mRNA medicines. From preclinical development to commercial phase.",
+        "summary": "公司官方页面表述：追踪 Moderna 的 mRNA 药物从临床前开发到商业化阶段的进展。；公司官方页面表述：了解 Moderna 如何改变医学世界。查看职业机会、产品管线和媒体资料，并进一步认识 Moderna。",
+        "summaryOriginal": "Track the development of Moderna’s mRNA medicines. From preclinical development to commercial phase. Learn how we’re changing the world of medicine. Discover career opportunities, our product pipeline, and browse media resources. Meet Moderna.",
         "translationStatus": "translated",
         "businessModel": [],
         "commercialProducts": [
+          {
+            "textOriginal": "Our mRNA pipeline shows the progress we’re making on clinical programs currently in development to create mRNA medicines for a wide range of diseases and conditions.",
+            "text": "Our mRNA pipeline shows the progress we’re making on clinical programs currently in development to create mRNA medicines for a wide range of diseases and conditions.",
+            "evidenceId": "evidence-company-moderna-pipeline-ac8800097baf",
+            "sourceUrl": "https://www.modernatx.com/research/product-pipeline",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "/content/moderna-corp-aem/en-us/research/product-pipeline",
+            "text": "/content/moderna-corp-aem/en-us/research/product-pipeline",
+            "evidenceId": "evidence-company-moderna-pipeline-ac8800097baf",
+            "sourceUrl": "https://www.modernatx.com/research/product-pipeline",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "/content/moderna-corp-aem/en-us/research/therapeutic-areas",
+            "text": "/content/moderna-corp-aem/en-us/research/therapeutic-areas",
+            "evidenceId": "evidence-company-moderna-pipeline-ac8800097baf",
+            "sourceUrl": "https://www.modernatx.com/research/product-pipeline",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "Track the development of Moderna’s mRNA medicines.",
+            "text": "Track the development of Moderna’s mRNA medicines.",
+            "evidenceId": "evidence-company-moderna-pipeline-ac8800097baf",
+            "sourceUrl": "https://www.modernatx.com/research/product-pipeline",
+            "needsReview": true,
+            "claimType": "Report"
+          },
           {
             "textOriginal": "Our platform enables rapid design, research and testing of multiple mRNAs, within days.",
             "text": "Our platform enables rapid design, research and testing of multiple mRNAs, within days.",
@@ -56813,46 +56847,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
             "sourceUrl": "https://www.modernatx.com/",
             "needsReview": true,
             "claimType": "Report"
-          },
-          {
-            "textOriginal": "Discover career opportunities, our product pipeline, and browse media resources.",
-            "text": "Discover career opportunities, our product pipeline, and browse media resources.",
-            "evidenceId": "evidence-company-moderna-official-d5ad406cc0d8",
-            "sourceUrl": "https://www.modernatx.com/",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
-            "textOriginal": "Technical Program Manager, Cybersecurity Remediation",
-            "text": "Technical Program Manager, Cybersecurity Remediation",
-            "evidenceId": "evidence-company-moderna-official-d5ad406cc0d8",
-            "sourceUrl": "https://www.modernatx.com/",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
-            "textOriginal": "Moderna's mission is to deliver the greatest possible impact to people through mRNA medicines.",
-            "text": "Moderna's mission is to deliver the greatest possible impact to people through mRNA medicines.",
-            "evidenceId": "evidence-company-moderna-official-d5ad406cc0d8",
-            "sourceUrl": "https://www.modernatx.com/",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
-            "textOriginal": "Building Moderna's Next Decade of Growth: Executing on Our Commercial Opportunities Today While Inventing New Modalities for Tomorrow",
-            "text": "Building Moderna's Next Decade of Growth: Executing on Our Commercial Opportunities Today While Inventing New Modalities for Tomorrow",
-            "evidenceId": "evidence-company-moderna-official-d5ad406cc0d8",
-            "sourceUrl": "https://www.modernatx.com/",
-            "needsReview": true,
-            "claimType": "Report"
           }
         ],
         "programCandidateIds": [],
         "evidenceIds": [
+          "evidence-company-moderna-pipeline-ac8800097baf",
           "evidence-company-moderna-official-d5ad406cc0d8",
           "evidence-sec-0001682852-000168285226000208",
           "evidence-sec-0001682852-000168285226000205",
-          "evidence-company-moderna-pipeline-a55d2060f5cb",
           "evidence-sec-0001682852-000168285226000197",
           "evidence-sec-0001682852-000168285226000194",
           "evidence-sec-0001682852-000119312526408289",
@@ -56863,6 +56865,17 @@ window.BHR_COMPANY_INTELLIGENCE = {
       "futureDirection": {
         "reportedPlans": [],
         "observedMoves": [
+          {
+            "id": "event-evidence-company-moderna-pipeline-ac8800097baf",
+            "date": "2026-12-11",
+            "title": "mRNA medicines we are currently developing",
+            "eventType": "Official Source Update",
+            "sourceType": "Company",
+            "evidenceLevel": "Medium",
+            "needsReview": true,
+            "evidenceId": "evidence-company-moderna-pipeline-ac8800097baf",
+            "sourceUrl": "https://www.modernatx.com/research/product-pipeline"
+          },
           {
             "id": "event-evidence-company-moderna-official-d5ad406cc0d8",
             "date": "2026-12-09",
@@ -56897,17 +56910,6 @@ window.BHR_COMPANY_INTELLIGENCE = {
             "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000205/mrna-20261113.htm"
           },
           {
-            "id": "event-evidence-company-moderna-pipeline-a55d2060f5cb",
-            "date": "2026-11-12",
-            "title": "mRNA medicines we are currently developing",
-            "eventType": "Official Source Snapshot",
-            "sourceType": "Company",
-            "evidenceLevel": "Medium",
-            "needsReview": true,
-            "evidenceId": "evidence-company-moderna-pipeline-a55d2060f5cb",
-            "sourceUrl": "https://www.modernatx.com/research/product-pipeline"
-          },
-          {
             "id": "event-sec-0001682852-000168285226000197",
             "date": "2026-11-06",
             "title": "Moderna filed Form 10-Q",
@@ -56931,7 +56933,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "Company": 3,
           "Filing": 6
         },
-        "lastEvidenceDate": "2026-12-09",
+        "lastEvidenceDate": "2026-12-11",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -56939,6 +56941,17 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ]
       },
       "recentEvents": [
+        {
+          "id": "event-evidence-company-moderna-pipeline-ac8800097baf",
+          "date": "2026-12-11",
+          "title": "mRNA medicines we are currently developing",
+          "eventType": "Official Source Update",
+          "sourceType": "Company",
+          "evidenceLevel": "Medium",
+          "needsReview": true,
+          "evidenceId": "evidence-company-moderna-pipeline-ac8800097baf",
+          "sourceUrl": "https://www.modernatx.com/research/product-pipeline"
+        },
         {
           "id": "event-evidence-company-moderna-official-d5ad406cc0d8",
           "date": "2026-12-09",
@@ -56971,17 +56984,6 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "needsReview": false,
           "evidenceId": "evidence-sec-0001682852-000168285226000205",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000205/mrna-20261113.htm"
-        },
-        {
-          "id": "event-evidence-company-moderna-pipeline-a55d2060f5cb",
-          "date": "2026-11-12",
-          "title": "mRNA medicines we are currently developing",
-          "eventType": "Official Source Snapshot",
-          "sourceType": "Company",
-          "evidenceLevel": "Medium",
-          "needsReview": true,
-          "evidenceId": "evidence-company-moderna-pipeline-a55d2060f5cb",
-          "sourceUrl": "https://www.modernatx.com/research/product-pipeline"
         },
         {
           "id": "event-sec-0001682852-000168285226000197",
@@ -58153,7 +58155,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "inferences": [],
         "unknowns": [
           "尚未建立经过验证的结构化产品或管线记录。",
-          "1 个官方页面最近一次采集失败，当前快照可能已陈旧。",
+          "2 个官方页面最近一次采集失败，当前快照可能已陈旧。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
@@ -58167,7 +58169,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
-          "1 个官方页面最近一次采集失败，当前快照可能已陈旧。",
+          "2 个官方页面最近一次采集失败，当前快照可能已陈旧。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
@@ -59501,7 +59503,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Discover Nurix Therapeutic's targeted protein degradation platform, combining degraders and DACs to transform cancer and autoimmune disease treatment.",
             "text": "探索 Nurix Therapeutic 的靶向蛋白降解平台，结合降解剂和 DACs 来改变癌症和自身免疫病的治疗。",
-            "evidenceId": "evidence-company-nurix-official-8d6bf5f2d226",
+            "evidenceId": "evidence-company-nurix-official-a1b1e89ce6fe",
             "sourceUrl": "https://www.nurixtx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59509,7 +59511,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Nurix Therapeutics to Regain Global Rights to STAT6 Program and STAT6 Target from Sanofi",
             "text": "Nurix Therapeutics to Regain Global Rights to STAT6 Program and STAT6 Target from Sanofi",
-            "evidenceId": "evidence-company-nurix-official-8d6bf5f2d226",
+            "evidenceId": "evidence-company-nurix-official-a1b1e89ce6fe",
             "sourceUrl": "https://www.nurixtx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59517,7 +59519,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "We are translating the science of degradation into clinical progress, advancing a multi-modal pipeline that targets a broad range of diseases in oncology, immunology, and neurology.",
             "text": "We are translating the science of degradation into clinical progress, advancing a multi-modal pipeline that targets a broad range of diseases in oncology, immunology, and neurology.",
-            "evidenceId": "evidence-company-nurix-official-8d6bf5f2d226",
+            "evidenceId": "evidence-company-nurix-official-a1b1e89ce6fe",
             "sourceUrl": "https://www.nurixtx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59525,7 +59527,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Degraders Degrader-Antibody Conjugates (DACs) The DEL-AI Advantage Our Pipeline Degraders",
             "text": "Degraders Degrader-Antibody Conjugates (DACs) The DEL-AI Advantage Our Pipeline Degraders",
-            "evidenceId": "evidence-company-nurix-official-8d6bf5f2d226",
+            "evidenceId": "evidence-company-nurix-official-a1b1e89ce6fe",
             "sourceUrl": "https://www.nurixtx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59533,7 +59535,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Nurix is writing medicine’s next chapter using targeted protein degradation as a new script to outmatch disease.",
             "text": "Nurix is writing medicine’s next chapter using targeted protein degradation as a new script to outmatch disease.",
-            "evidenceId": "evidence-company-nurix-official-8d6bf5f2d226",
+            "evidenceId": "evidence-company-nurix-official-a1b1e89ce6fe",
             "sourceUrl": "https://www.nurixtx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59541,7 +59543,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Our degraders are designed to eliminate disease-causing proteins by harnessing the cell’s natural protein degradation machinery.",
             "text": "Our degraders are designed to eliminate disease-causing proteins by harnessing the cell’s natural protein degradation machinery.",
-            "evidenceId": "evidence-company-nurix-official-8d6bf5f2d226",
+            "evidenceId": "evidence-company-nurix-official-a1b1e89ce6fe",
             "sourceUrl": "https://www.nurixtx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59549,7 +59551,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-nurix-official-8d6bf5f2d226",
+          "evidence-company-nurix-official-a1b1e89ce6fe",
           "evidence-sec-0001549595-000154959526000058",
           "evidence-company-nurix-investor_relations-af1a81f7796c",
           "evidence-company-nurix-pipeline-cd1af4e70b83",
@@ -59562,14 +59564,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "reportedPlans": [],
         "observedMoves": [
           {
-            "id": "event-evidence-company-nurix-official-8d6bf5f2d226",
-            "date": "2026-12-09",
+            "id": "event-evidence-company-nurix-official-a1b1e89ce6fe",
+            "date": "2026-12-11",
             "title": "Nurix | Medicines to Outmatch Disease",
-            "eventType": "Official Source Snapshot",
+            "eventType": "Official Source Update",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
-            "evidenceId": "evidence-company-nurix-official-8d6bf5f2d226",
+            "evidenceId": "evidence-company-nurix-official-a1b1e89ce6fe",
             "sourceUrl": "https://www.nurixtx.com/"
           },
           {
@@ -59630,7 +59632,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "Company": 3,
           "Filing": 4
         },
-        "lastEvidenceDate": "2026-12-09",
+        "lastEvidenceDate": "2026-12-11",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -59640,14 +59642,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
       },
       "recentEvents": [
         {
-          "id": "event-evidence-company-nurix-official-8d6bf5f2d226",
-          "date": "2026-12-09",
+          "id": "event-evidence-company-nurix-official-a1b1e89ce6fe",
+          "date": "2026-12-11",
           "title": "Nurix | Medicines to Outmatch Disease",
-          "eventType": "Official Source Snapshot",
+          "eventType": "Official Source Update",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-company-nurix-official-8d6bf5f2d226",
+          "evidenceId": "evidence-company-nurix-official-a1b1e89ce6fe",
           "sourceUrl": "https://www.nurixtx.com/"
         },
         {
@@ -59979,6 +59981,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "inferences": [],
         "unknowns": [
           "尚未建立经过验证的结构化产品或管线记录。",
+          "1 个官方页面最近一次采集失败，当前快照可能已陈旧。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
@@ -59991,6 +59994,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
+          "1 个官方页面最近一次采集失败，当前快照可能已陈旧。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
@@ -61339,7 +61343,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
             "id": "event-evidence-company-oxford-nanopore-pipeline-011b8a63f9b1",
             "date": "2026-12-04",
             "title": "Oxford Nanopore Technologies Platform Solution",
-            "eventType": "Official Source Update",
+            "eventType": "Official Source Snapshot",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
@@ -61381,7 +61385,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "id": "event-evidence-company-oxford-nanopore-pipeline-011b8a63f9b1",
           "date": "2026-12-04",
           "title": "Oxford Nanopore Technologies Platform Solution",
-          "eventType": "Official Source Update",
+          "eventType": "Official Source Snapshot",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
@@ -65191,53 +65195,64 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Our furthest along, a drug designed to improve autophagy (cellular recycling), is in a Phase 1 trial .",
             "text": "Our furthest along, a drug designed to improve autophagy (cellular recycling), is in a Phase 1 trial .",
-            "evidenceId": "evidence-company-retro-biosciences-official-bbfe48370cac",
-            "sourceUrl": "https://retro.bio/",
+            "evidenceId": "evidence-company-retro-biosciences-pipeline-bbfe48370cac",
+            "sourceUrl": "https://www.retro.bio/",
             "needsReview": true,
             "claimType": "Report"
           },
           {
             "textOriginal": "Most cells can’t be swapped, so we treat them where they are, with small molecules, gene therapy, and AI-designed proteins aimed at the hallmarks of cellular aging.",
             "text": "Most cells can’t be swapped, so we treat them where they are, with small molecules, gene therapy, and AI-designed proteins aimed at the hallmarks of cellular aging.",
-            "evidenceId": "evidence-company-retro-biosciences-official-bbfe48370cac",
-            "sourceUrl": "https://retro.bio/",
+            "evidenceId": "evidence-company-retro-biosciences-pipeline-bbfe48370cac",
+            "sourceUrl": "https://www.retro.bio/",
             "needsReview": true,
             "claimType": "Report"
           },
           {
             "textOriginal": "Retro Biosciences develops therapies that target aging biology to extend healthy human lifespan by 10 years.",
             "text": "Retro Biosciences开发针对衰老生物学的疗法，旨在延长健康的人类寿命10年。",
-            "evidenceId": "evidence-company-retro-biosciences-official-bbfe48370cac",
-            "sourceUrl": "https://retro.bio/",
+            "evidenceId": "evidence-company-retro-biosciences-pipeline-bbfe48370cac",
+            "sourceUrl": "https://www.retro.bio/",
             "needsReview": true,
             "claimType": "Report"
           },
           {
             "textOriginal": "In cells, the new versions gave over 50x higher expression of stem cell reprogramming markers than the originals.",
             "text": "In cells, the new versions gave over 50x higher expression of stem cell reprogramming markers than the originals.",
-            "evidenceId": "evidence-company-retro-biosciences-official-bbfe48370cac",
-            "sourceUrl": "https://retro.bio/",
+            "evidenceId": "evidence-company-retro-biosciences-pipeline-bbfe48370cac",
+            "sourceUrl": "https://www.retro.bio/",
             "needsReview": true,
             "claimType": "Report"
           },
           {
             "textOriginal": "Curing every cancer would add about three years to US life expectancy, because the other curves keep climbing.",
             "text": "Curing every cancer would add about three years to US life expectancy, because the other curves keep climbing.",
-            "evidenceId": "evidence-company-retro-biosciences-official-bbfe48370cac",
-            "sourceUrl": "https://retro.bio/",
+            "evidenceId": "evidence-company-retro-biosciences-pipeline-bbfe48370cac",
+            "sourceUrl": "https://www.retro.bio/",
             "needsReview": true,
             "claimType": "Report"
           }
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-retro-biosciences-official-bbfe48370cac",
-          "evidence-company-retro-biosciences-pipeline-c3611e884f05"
+          "evidence-company-retro-biosciences-pipeline-bbfe48370cac",
+          "evidence-company-retro-biosciences-official-bbfe48370cac"
         ]
       },
       "futureDirection": {
         "reportedPlans": [],
         "observedMoves": [
+          {
+            "id": "event-evidence-company-retro-biosciences-pipeline-bbfe48370cac",
+            "date": "2026-12-11",
+            "title": "Retro Biosciences",
+            "eventType": "Official Source Update",
+            "sourceType": "Company",
+            "evidenceLevel": "Medium",
+            "needsReview": true,
+            "evidenceId": "evidence-company-retro-biosciences-pipeline-bbfe48370cac",
+            "sourceUrl": "https://www.retro.bio/"
+          },
           {
             "id": "event-evidence-company-retro-biosciences-official-bbfe48370cac",
             "date": "2026-12-09",
@@ -65247,17 +65262,6 @@ window.BHR_COMPANY_INTELLIGENCE = {
             "evidenceLevel": "Medium",
             "needsReview": true,
             "evidenceId": "evidence-company-retro-biosciences-official-bbfe48370cac",
-            "sourceUrl": "https://retro.bio/"
-          },
-          {
-            "id": "event-evidence-company-retro-biosciences-pipeline-c3611e884f05",
-            "date": "2026-11-19",
-            "title": "Retro Biosciences",
-            "eventType": "Official Source Snapshot",
-            "sourceType": "Company",
-            "evidenceLevel": "Medium",
-            "needsReview": true,
-            "evidenceId": "evidence-company-retro-biosciences-pipeline-c3611e884f05",
             "sourceUrl": "https://www.retro.bio/"
           }
         ],
@@ -65272,7 +65276,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "evidenceBySourceType": {
           "Company": 2
         },
-        "lastEvidenceDate": "2026-12-09",
+        "lastEvidenceDate": "2026-12-11",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -65280,6 +65284,17 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ]
       },
       "recentEvents": [
+        {
+          "id": "event-evidence-company-retro-biosciences-pipeline-bbfe48370cac",
+          "date": "2026-12-11",
+          "title": "Retro Biosciences",
+          "eventType": "Official Source Update",
+          "sourceType": "Company",
+          "evidenceLevel": "Medium",
+          "needsReview": true,
+          "evidenceId": "evidence-company-retro-biosciences-pipeline-bbfe48370cac",
+          "sourceUrl": "https://www.retro.bio/"
+        },
         {
           "id": "event-evidence-company-retro-biosciences-official-bbfe48370cac",
           "date": "2026-12-09",
@@ -65289,17 +65304,6 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "evidenceLevel": "Medium",
           "needsReview": true,
           "evidenceId": "evidence-company-retro-biosciences-official-bbfe48370cac",
-          "sourceUrl": "https://retro.bio/"
-        },
-        {
-          "id": "event-evidence-company-retro-biosciences-pipeline-c3611e884f05",
-          "date": "2026-11-19",
-          "title": "Retro Biosciences",
-          "eventType": "Official Source Snapshot",
-          "sourceType": "Company",
-          "evidenceLevel": "Medium",
-          "needsReview": true,
-          "evidenceId": "evidence-company-retro-biosciences-pipeline-c3611e884f05",
           "sourceUrl": "https://www.retro.bio/"
         }
       ]
@@ -68990,7 +68994,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "External Evaluation of Our Sustainability Program",
             "text": "External Evaluation of Our Sustainability Program",
-            "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-976c00c97d5c",
+            "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
             "sourceUrl": "https://www.sumitomo-pharma.com/ir/",
             "needsReview": true,
             "claimType": "Report"
@@ -68998,7 +69002,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Sumitomo Pharma defines the practice of its Mission, “To broadly contribute to society through value creation based on innovative research and development activities for the betterment of healthcare and fuller lives of people worldwide,” as Sustainability Management.",
             "text": "Sumitomo Pharma defines the practice of its Mission, “To broadly contribute to society through value creation based on innovative research and development activities for the betterment of healthcare and fuller lives of people worldwide,” as Sustainability Management.",
-            "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-976c00c97d5c",
+            "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
             "sourceUrl": "https://www.sumitomo-pharma.com/ir/",
             "needsReview": true,
             "claimType": "Report"
@@ -69006,7 +69010,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "To this end , Sumitomo Pharma is pursuing Sustainability Management through a variety of initiatives, including the development of innovative products and healthcare solutions, and contribution to the development of science.",
             "text": "To this end , Sumitomo Pharma is pursuing Sustainability Management through a variety of initiatives, including the development of innovative products and healthcare solutions, and contribution to the development of science.",
-            "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-976c00c97d5c",
+            "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
             "sourceUrl": "https://www.sumitomo-pharma.com/ir/",
             "needsReview": true,
             "claimType": "Report"
@@ -69014,7 +69018,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Information for Sumitomo Pharma's shareholders and investors, such as the Message from the President, IR Library, and information regarding shares and shareholders.",
             "text": "为住友制药的股东和投资者提供信息，如董事长致辞、投资者关系资料库，以及关于股份和股东的信息。",
-            "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-976c00c97d5c",
+            "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
             "sourceUrl": "https://www.sumitomo-pharma.com/ir/",
             "needsReview": true,
             "claimType": "Report"
@@ -69022,7 +69026,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Sumitomo Pharma America to Present New Clinical Data on Enzomenib and Nuvisertib at the 2026 American Society of Hematology Annual Meeting（PDF/169KB）",
             "text": "Sumitomo Pharma America to Present New Clinical Data on Enzomenib and Nuvisertib at the 2026 American Society of Hematology Annual Meeting（PDF/169KB）",
-            "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-976c00c97d5c",
+            "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
             "sourceUrl": "https://www.sumitomo-pharma.com/ir/",
             "needsReview": true,
             "claimType": "Report"
@@ -69038,7 +69042,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-sumitomo-pharma-investor_relations-976c00c97d5c",
+          "evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
           "evidence-company-sumitomo-pharma-official-543c50bb0780"
         ]
       },
@@ -69046,14 +69050,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "reportedPlans": [],
         "observedMoves": [
           {
-            "id": "event-evidence-company-sumitomo-pharma-investor_relations-976c00c97d5c",
-            "date": "2026-11-12",
+            "id": "event-evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
+            "date": "2026-12-11",
             "title": "Investor Relations (Security Code :4506 TSE Prime) | Sumitomo Pharma",
-            "eventType": "Official Source Snapshot",
+            "eventType": "Official Source Update",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
-            "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-976c00c97d5c",
+            "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
             "sourceUrl": "https://www.sumitomo-pharma.com/ir/"
           },
           {
@@ -69079,7 +69083,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "evidenceBySourceType": {
           "Company": 2
         },
-        "lastEvidenceDate": "2026-11-12",
+        "lastEvidenceDate": "2026-12-11",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -69088,14 +69092,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
       },
       "recentEvents": [
         {
-          "id": "event-evidence-company-sumitomo-pharma-investor_relations-976c00c97d5c",
-          "date": "2026-11-12",
+          "id": "event-evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
+          "date": "2026-12-11",
           "title": "Investor Relations (Security Code :4506 TSE Prime) | Sumitomo Pharma",
-          "eventType": "Official Source Snapshot",
+          "eventType": "Official Source Update",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-976c00c97d5c",
+          "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
           "sourceUrl": "https://www.sumitomo-pharma.com/ir/"
         },
         {
