@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_discovery",
-  "capturedAt": "2026-12-10T22:58:14.134011+00:00",
+  "capturedAt": "2026-12-11T15:17:28.746986+00:00",
   "summary": {
-    "mentionCount": 662,
-    "candidateCount": 593,
+    "mentionCount": 666,
+    "candidateCount": 597,
     "corroboratedCount": 3,
     "identifiedCount": 588,
-    "needsReviewCount": 2,
+    "needsReviewCount": 6,
     "knownCompanyMentionCount": 15,
     "mentionsBySource": {
       "CSI": 100,
-      "ClinicalTrials": 2,
+      "ClinicalTrials": 6,
       "HKEX": 77,
       "HSI": 30,
       "NIH": 60,
@@ -20,58 +20,168 @@
   },
   "mentions": [
     {
-      "id": "mention-clinicaltrials-134cb5ab262245e8",
-      "observedName": "Seaside Therapeutics, Inc.",
-      "normalizedName": "seaside therapeutics",
-      "sourceType": "ClinicalTrials",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "lead_sponsor",
-      "sourceRecordId": "NCT00823368",
-      "sourceDate": "2013-07-31",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT00823368",
-      "knownCompanyIds": [],
-      "identifiers": {},
-      "biotechHints": [
-        "Biomarkers",
-        "Clinical Trials",
-        "Longevity",
-        "biomarker",
-        "临床试验",
-        "衰老"
-      ],
-      "activitySignals": [
-        "trial_intervention"
-      ],
-      "contextTitle": "Biomarker Testing and DNA Collection in Subjects Participating in Protocol 22001"
-    },
-    {
-      "id": "mention-clinicaltrials-4fc93569a7a811c5",
-      "observedName": "Janssen Diagnostics, LLC",
-      "normalizedName": "janssen diagnostics",
+      "id": "mention-clinicaltrials-29cfe46440e861ff",
+      "observedName": "Roche Pharma AG",
+      "normalizedName": "roche pharma",
       "sourceType": "ClinicalTrials",
       "sourceName": "ClinicalTrials.gov",
       "sourceRole": "collaborator",
-      "sourceRecordId": "NCT00493350",
-      "sourceDate": "2012-07-31",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT00493350",
+      "sourceRecordId": "NCT04641676",
+      "sourceDate": "2021-05-28",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04641676",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "Oncology",
+        "Precision Oncology",
+        "临床试验",
+        "肿瘤"
+      ],
+      "activitySignals": [
+        "trial_intervention"
+      ],
+      "contextTitle": "A Study to Examine the Value of Broad Agnostic Next Generation Sequencing (NGS) Panel Testing Versus Reimbursed Organ-directed NGS: a Belgian Precision Study of the BSMO in Collaboration With the Cancer Center"
+    },
+    {
+      "id": "mention-clinicaltrials-31607ffa46856e8f",
+      "observedName": "Shanghai Vitalgen BioPharma Co., Ltd.",
+      "normalizedName": "shanghai vitalgen biopharma",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "collaborator",
+      "sourceRecordId": "NCT06272149",
+      "sourceDate": "2024-02-22",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06272149",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "Recruiting",
+        "中国",
+        "临床试验"
+      ],
+      "activitySignals": [
+        "active_trial",
+        "phased_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "An Exploratory Clinical Trial of VGN-R08b in Patients With Type II Gaucher Disease"
+    },
+    {
+      "id": "mention-clinicaltrials-8a509bd7f733db43",
+      "observedName": "Attralus, Inc.",
+      "normalizedName": "attralus",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT05951049",
+      "sourceDate": "2026-05-06",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05951049",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "Oncology",
+        "Precision Oncology",
+        "Recruiting",
+        "临床试验",
+        "肿瘤"
+      ],
+      "activitySignals": [
+        "active_trial",
+        "phased_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "A Study of AT-02 in Subjects With Systemic Amyloidosis."
+    },
+    {
+      "id": "mention-clinicaltrials-c9416dac61de1478",
+      "observedName": "Kingbio Medical (Beijing) Co., Ltd.",
+      "normalizedName": "kingbio medical beijing",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "collaborator",
+      "sourceRecordId": "NCT06438055",
+      "sourceDate": "2024-05-31",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06438055",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Advanced Disease Models",
+        "Clinical Trials",
+        "Oncology",
+        "Organoids",
+        "Precision Oncology",
+        "临床试验",
+        "乳腺癌",
+        "疾病模型",
+        "类器官",
+        "肿瘤"
+      ],
+      "activitySignals": [
+        "trial_intervention"
+      ],
+      "contextTitle": "Clinical Treatment of Refractory Breast Cancer Based on Organoid Drug Sensitivity Results"
+    },
+    {
+      "id": "mention-clinicaltrials-d3829c9d808bf93f",
+      "observedName": "Novotech (Australia) Pty Limited",
+      "normalizedName": "novotech australia pty",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "collaborator",
+      "sourceRecordId": "NCT05951049",
+      "sourceDate": "2026-05-06",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05951049",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "Oncology",
+        "Precision Oncology",
+        "Recruiting",
+        "临床试验",
+        "肿瘤"
+      ],
+      "activitySignals": [
+        "active_trial",
+        "phased_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "A Study of AT-02 in Subjects With Systemic Amyloidosis."
+    },
+    {
+      "id": "mention-clinicaltrials-ff2c01d3f0db047d",
+      "observedName": "Boston Intelligent Medical Research Center, Shenzhen United Scheme Technology Co., Ltd.",
+      "normalizedName": "boston intelligent medical research center shenzhen united scheme technology",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT07855848",
+      "sourceDate": "2026-10-02",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07855848",
       "knownCompanyIds": [],
       "identifiers": {},
       "biotechHints": [
         "Biomarkers",
         "Clinical Trials",
+        "Healthcare AI",
         "Longevity",
-        "Oncology",
-        "Precision Oncology",
+        "Medical AI",
+        "Recruiting",
         "biomarker",
+        "中国",
+        "临床决策支持",
         "临床试验",
-        "乳腺癌",
-        "肿瘤",
+        "医疗 AI",
         "衰老"
       ],
       "activitySignals": [
+        "active_trial",
         "trial_intervention"
       ],
-      "contextTitle": "Prospective Validation Trial of Circulating Tumor Cells (CTCs) in Women With Metastatic Breast Cancer"
+      "contextTitle": "AI-Assisted Precision Hyperbaric Oxygen Therapy Based on Dynamic BIS-EEG Feedback for Patients With Disorders of Consciousness"
     },
     {
       "id": "mention-csi-08169a02bbcfe599",
@@ -43984,34 +44094,102 @@
       ]
     },
     {
-      "id": "candidate-seaside-therapeutics",
-      "name": "Seaside Therapeutics, Inc.",
+      "id": "candidate-attralus",
+      "name": "Attralus, Inc.",
       "aliases": [
-        "Seaside Therapeutics, Inc."
+        "Attralus, Inc."
       ],
-      "normalizedName": "seaside therapeutics",
+      "normalizedName": "attralus",
       "status": "needs_review",
       "candidateType": "Biotech Company",
       "discoveryScore": 0.86,
       "autoPromotionEligible": false,
-      "firstSeenAt": "2013-07-31",
-      "lastSeenAt": "2013-07-31",
+      "firstSeenAt": "2026-05-06",
+      "lastSeenAt": "2026-05-06",
+      "identifiers": {},
+      "classificationHints": {
+        "directions": [
+          "Clinical Trials",
+          "Oncology",
+          "Precision Oncology",
+          "Recruiting",
+          "临床试验",
+          "肿瘤"
+        ],
+        "themes": [
+          "Clinical Trials",
+          "Oncology",
+          "Precision Oncology",
+          "Recruiting",
+          "临床试验",
+          "肿瘤"
+        ],
+        "tags": []
+      },
+      "discoveryReasons": [
+        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
+      ],
+      "sourceTypes": [
+        "ClinicalTrials"
+      ],
+      "sourceCount": 1,
+      "mentionCount": 1,
+      "mentionIds": [
+        "mention-clinicaltrials-8a509bd7f733db43"
+      ],
+      "sources": [
+        {
+          "sourceType": "ClinicalTrials",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceRole": "lead_sponsor",
+          "sourceDate": "2026-05-06",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT05951049",
+          "externalId": "NCT05951049",
+          "contextTitle": "A Study of AT-02 in Subjects With Systemic Amyloidosis."
+        }
+      ]
+    },
+    {
+      "id": "candidate-boston-intelligent-medical-research-center-shenzhen-united-scheme-technology",
+      "name": "Boston Intelligent Medical Research Center, Shenzhen United Scheme Technology Co., Ltd.",
+      "aliases": [
+        "Boston Intelligent Medical Research Center, Shenzhen United Scheme Technology Co., Ltd."
+      ],
+      "normalizedName": "boston intelligent medical research center shenzhen united scheme technology",
+      "status": "needs_review",
+      "candidateType": "Biotech Company",
+      "discoveryScore": 0.86,
+      "autoPromotionEligible": false,
+      "firstSeenAt": "2026-10-02",
+      "lastSeenAt": "2026-10-02",
       "identifiers": {},
       "classificationHints": {
         "directions": [
           "Biomarkers",
           "Clinical Trials",
+          "Healthcare AI",
           "Longevity",
+          "Medical AI",
+          "Recruiting",
           "biomarker",
+          "中国",
+          "临床决策支持",
           "临床试验",
+          "医疗 AI",
           "衰老"
         ],
         "themes": [
           "Biomarkers",
           "Clinical Trials",
+          "Healthcare AI",
           "Longevity",
+          "Medical AI",
+          "Recruiting",
           "biomarker",
+          "中国",
+          "临床决策支持",
           "临床试验",
+          "医疗 AI",
           "衰老"
         ],
         "tags": []
@@ -44025,17 +44203,17 @@
       "sourceCount": 1,
       "mentionCount": 1,
       "mentionIds": [
-        "mention-clinicaltrials-134cb5ab262245e8"
+        "mention-clinicaltrials-ff2c01d3f0db047d"
       ],
       "sources": [
         {
           "sourceType": "ClinicalTrials",
           "sourceName": "ClinicalTrials.gov",
           "sourceRole": "lead_sponsor",
-          "sourceDate": "2013-07-31",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT00823368",
-          "externalId": "NCT00823368",
-          "contextTitle": "Biomarker Testing and DNA Collection in Subjects Participating in Protocol 22001"
+          "sourceDate": "2026-10-02",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07855848",
+          "externalId": "NCT07855848",
+          "contextTitle": "AI-Assisted Precision Hyperbaric Oxygen Therapy Based on Dynamic BIS-EEG Feedback for Patients With Disorders of Consciousness"
         }
       ]
     },
@@ -47356,43 +47534,43 @@
       ]
     },
     {
-      "id": "candidate-janssen-diagnostics",
-      "name": "Janssen Diagnostics, LLC",
+      "id": "candidate-kingbio-medical-beijing",
+      "name": "Kingbio Medical (Beijing) Co., Ltd.",
       "aliases": [
-        "Janssen Diagnostics, LLC"
+        "Kingbio Medical (Beijing) Co., Ltd."
       ],
-      "normalizedName": "janssen diagnostics",
+      "normalizedName": "kingbio medical beijing",
       "status": "needs_review",
       "candidateType": "Biotech Company",
       "discoveryScore": 0.66,
       "autoPromotionEligible": false,
-      "firstSeenAt": "2012-07-31",
-      "lastSeenAt": "2012-07-31",
+      "firstSeenAt": "2024-05-31",
+      "lastSeenAt": "2024-05-31",
       "identifiers": {},
       "classificationHints": {
         "directions": [
-          "Biomarkers",
+          "Advanced Disease Models",
           "Clinical Trials",
-          "Longevity",
           "Oncology",
+          "Organoids",
           "Precision Oncology",
-          "biomarker",
           "临床试验",
           "乳腺癌",
-          "肿瘤",
-          "衰老"
+          "疾病模型",
+          "类器官",
+          "肿瘤"
         ],
         "themes": [
-          "Biomarkers",
+          "Advanced Disease Models",
           "Clinical Trials",
-          "Longevity",
           "Oncology",
+          "Organoids",
           "Precision Oncology",
-          "biomarker",
           "临床试验",
           "乳腺癌",
-          "肿瘤",
-          "衰老"
+          "疾病模型",
+          "类器官",
+          "肿瘤"
         ],
         "tags": []
       },
@@ -47405,17 +47583,179 @@
       "sourceCount": 1,
       "mentionCount": 1,
       "mentionIds": [
-        "mention-clinicaltrials-4fc93569a7a811c5"
+        "mention-clinicaltrials-c9416dac61de1478"
       ],
       "sources": [
         {
           "sourceType": "ClinicalTrials",
           "sourceName": "ClinicalTrials.gov",
           "sourceRole": "collaborator",
-          "sourceDate": "2012-07-31",
-          "sourceUrl": "https://clinicaltrials.gov/study/NCT00493350",
-          "externalId": "NCT00493350",
-          "contextTitle": "Prospective Validation Trial of Circulating Tumor Cells (CTCs) in Women With Metastatic Breast Cancer"
+          "sourceDate": "2024-05-31",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT06438055",
+          "externalId": "NCT06438055",
+          "contextTitle": "Clinical Treatment of Refractory Breast Cancer Based on Organoid Drug Sensitivity Results"
+        }
+      ]
+    },
+    {
+      "id": "candidate-novotech-australia-pty",
+      "name": "Novotech (Australia) Pty Limited",
+      "aliases": [
+        "Novotech (Australia) Pty Limited"
+      ],
+      "normalizedName": "novotech australia pty",
+      "status": "needs_review",
+      "candidateType": "Biotech Company",
+      "discoveryScore": 0.66,
+      "autoPromotionEligible": false,
+      "firstSeenAt": "2026-05-06",
+      "lastSeenAt": "2026-05-06",
+      "identifiers": {},
+      "classificationHints": {
+        "directions": [
+          "Clinical Trials",
+          "Oncology",
+          "Precision Oncology",
+          "Recruiting",
+          "临床试验",
+          "肿瘤"
+        ],
+        "themes": [
+          "Clinical Trials",
+          "Oncology",
+          "Precision Oncology",
+          "Recruiting",
+          "临床试验",
+          "肿瘤"
+        ],
+        "tags": []
+      },
+      "discoveryReasons": [
+        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
+      ],
+      "sourceTypes": [
+        "ClinicalTrials"
+      ],
+      "sourceCount": 1,
+      "mentionCount": 1,
+      "mentionIds": [
+        "mention-clinicaltrials-d3829c9d808bf93f"
+      ],
+      "sources": [
+        {
+          "sourceType": "ClinicalTrials",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceRole": "collaborator",
+          "sourceDate": "2026-05-06",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT05951049",
+          "externalId": "NCT05951049",
+          "contextTitle": "A Study of AT-02 in Subjects With Systemic Amyloidosis."
+        }
+      ]
+    },
+    {
+      "id": "candidate-roche-pharma",
+      "name": "Roche Pharma AG",
+      "aliases": [
+        "Roche Pharma AG"
+      ],
+      "normalizedName": "roche pharma",
+      "status": "needs_review",
+      "candidateType": "Biotech Company",
+      "discoveryScore": 0.66,
+      "autoPromotionEligible": false,
+      "firstSeenAt": "2021-05-28",
+      "lastSeenAt": "2021-05-28",
+      "identifiers": {},
+      "classificationHints": {
+        "directions": [
+          "Clinical Trials",
+          "Oncology",
+          "Precision Oncology",
+          "临床试验",
+          "肿瘤"
+        ],
+        "themes": [
+          "Clinical Trials",
+          "Oncology",
+          "Precision Oncology",
+          "临床试验",
+          "肿瘤"
+        ],
+        "tags": []
+      },
+      "discoveryReasons": [
+        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
+      ],
+      "sourceTypes": [
+        "ClinicalTrials"
+      ],
+      "sourceCount": 1,
+      "mentionCount": 1,
+      "mentionIds": [
+        "mention-clinicaltrials-29cfe46440e861ff"
+      ],
+      "sources": [
+        {
+          "sourceType": "ClinicalTrials",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceRole": "collaborator",
+          "sourceDate": "2021-05-28",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT04641676",
+          "externalId": "NCT04641676",
+          "contextTitle": "A Study to Examine the Value of Broad Agnostic Next Generation Sequencing (NGS) Panel Testing Versus Reimbursed Organ-directed NGS: a Belgian Precision Study of the BSMO in Collaboration With the Cancer Center"
+        }
+      ]
+    },
+    {
+      "id": "candidate-shanghai-vitalgen-biopharma",
+      "name": "Shanghai Vitalgen BioPharma Co., Ltd.",
+      "aliases": [
+        "Shanghai Vitalgen BioPharma Co., Ltd."
+      ],
+      "normalizedName": "shanghai vitalgen biopharma",
+      "status": "needs_review",
+      "candidateType": "Biotech Company",
+      "discoveryScore": 0.66,
+      "autoPromotionEligible": false,
+      "firstSeenAt": "2024-02-22",
+      "lastSeenAt": "2024-02-22",
+      "identifiers": {},
+      "classificationHints": {
+        "directions": [
+          "Clinical Trials",
+          "Recruiting",
+          "中国",
+          "临床试验"
+        ],
+        "themes": [
+          "Clinical Trials",
+          "Recruiting",
+          "中国",
+          "临床试验"
+        ],
+        "tags": []
+      },
+      "discoveryReasons": [
+        "ClinicalTrials.gov 将该实体列为试验申办方或合作方。"
+      ],
+      "sourceTypes": [
+        "ClinicalTrials"
+      ],
+      "sourceCount": 1,
+      "mentionCount": 1,
+      "mentionIds": [
+        "mention-clinicaltrials-31607ffa46856e8f"
+      ],
+      "sources": [
+        {
+          "sourceType": "ClinicalTrials",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceRole": "collaborator",
+          "sourceDate": "2024-02-22",
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT06272149",
+          "externalId": "NCT06272149",
+          "contextTitle": "An Exploratory Clinical Trial of VGN-R08b in Patients With Type II Gaucher Disease"
         }
       ]
     }
