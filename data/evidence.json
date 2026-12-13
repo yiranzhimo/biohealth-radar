@@ -50643,7 +50643,7 @@
       "publishedAt": "2026-12-11",
       "snapshotDate": "2026-12-11",
       "title": "Main | Insilico Medicine",
-      "eventType": "Official Source Update",
+      "eventType": "Official Source Snapshot",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Insilico Medicine — Official Website",
@@ -50673,7 +50673,7 @@
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "4076d5f148dfe73b2cb218352bb1d9b80d59a7f259d22714f9e6816c13426e49",
-      "changeType": "updated",
+      "changeType": "unchanged",
       "lastCheckStatus": "success",
       "excerpts": [
         "Levitt, Insilico Medicine is using AI to create an entirely new AI-driven drug discovery pipeline from A to Z.",
@@ -51153,7 +51153,7 @@
       "publishedAt": "2026-12-11",
       "snapshotDate": "2026-12-11",
       "title": "HOME - Legend Biotech",
-      "eventType": "Official Source Update",
+      "eventType": "Official Source Snapshot",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Legend Biotech — Official Website",
@@ -51183,7 +51183,7 @@
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "275bda9cc8e6ab38ab88f63ad493f3cfc1c1eb31d1fd536cc5d019c29dfeb088",
-      "changeType": "updated",
+      "changeType": "unchanged",
       "lastCheckStatus": "success",
       "excerpts": [
         "Legend Biotech is a global, commercial-stage biotechnology company developing and manufacturing novel therapies.",
@@ -51760,13 +51760,13 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-nurix-official-a1b1e89ce6fe",
+      "id": "evidence-company-nurix-official-19bf2d4fd13a",
       "signalId": null,
       "companyIds": [
         "nurix"
       ],
-      "publishedAt": "2026-12-11",
-      "snapshotDate": "2026-12-11",
+      "publishedAt": "2026-12-13",
+      "snapshotDate": "2026-12-13",
       "title": "Nurix | Medicines to Outmatch Disease",
       "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
@@ -51784,7 +51784,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash a1b1e89ce6fe5dcd3a626d30a6485986764be622c5b31704c4d57eea7cb9a251.",
+      "fact": "The official page was captured with normalized-content hash 19bf2d4fd13a5cd67e581f18c85d3b5c893b5f53014b6d3e2f881c052dcee0da.",
       "report": "公司官方页面表述：探索 Nurix Therapeutic 的靶向蛋白降解平台，结合降解剂和 DACs 来改变癌症和自身免疫病的治疗。",
       "reportOriginal": "Discover Nurix Therapeutic's targeted protein degradation platform, combining degraders and DACs to transform cancer and autoimmune disease treatment.",
       "reportCn": "探索 Nurix Therapeutic 的靶向蛋白降解平台，结合降解剂和 DACs 来改变癌症和自身免疫病的治疗。",
@@ -51797,7 +51797,7 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "a1b1e89ce6fe5dcd3a626d30a6485986764be622c5b31704c4d57eea7cb9a251",
+      "contentHash": "19bf2d4fd13a5cd67e581f18c85d3b5c893b5f53014b6d3e2f881c052dcee0da",
       "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [

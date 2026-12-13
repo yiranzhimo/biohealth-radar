@@ -48752,7 +48752,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
             "id": "event-evidence-company-insilico-medicine-official-4076d5f148df",
             "date": "2026-12-11",
             "title": "Main | Insilico Medicine",
-            "eventType": "Official Source Update",
+            "eventType": "Official Source Snapshot",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
@@ -48794,7 +48794,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "id": "event-evidence-company-insilico-medicine-official-4076d5f148df",
           "date": "2026-12-11",
           "title": "Main | Insilico Medicine",
-          "eventType": "Official Source Update",
+          "eventType": "Official Source Snapshot",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
@@ -52832,7 +52832,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
             "id": "event-evidence-company-legend-biotech-official-275bda9cc8e6",
             "date": "2026-12-11",
             "title": "HOME - Legend Biotech",
-            "eventType": "Official Source Update",
+            "eventType": "Official Source Snapshot",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
@@ -52910,7 +52910,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "id": "event-evidence-company-legend-biotech-official-275bda9cc8e6",
           "date": "2026-12-11",
           "title": "HOME - Legend Biotech",
-          "eventType": "Official Source Update",
+          "eventType": "Official Source Snapshot",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
@@ -59503,7 +59503,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Discover Nurix Therapeutic's targeted protein degradation platform, combining degraders and DACs to transform cancer and autoimmune disease treatment.",
             "text": "探索 Nurix Therapeutic 的靶向蛋白降解平台，结合降解剂和 DACs 来改变癌症和自身免疫病的治疗。",
-            "evidenceId": "evidence-company-nurix-official-a1b1e89ce6fe",
+            "evidenceId": "evidence-company-nurix-official-19bf2d4fd13a",
             "sourceUrl": "https://www.nurixtx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59511,7 +59511,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Nurix Therapeutics to Regain Global Rights to STAT6 Program and STAT6 Target from Sanofi",
             "text": "Nurix Therapeutics to Regain Global Rights to STAT6 Program and STAT6 Target from Sanofi",
-            "evidenceId": "evidence-company-nurix-official-a1b1e89ce6fe",
+            "evidenceId": "evidence-company-nurix-official-19bf2d4fd13a",
             "sourceUrl": "https://www.nurixtx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59519,7 +59519,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "We are translating the science of degradation into clinical progress, advancing a multi-modal pipeline that targets a broad range of diseases in oncology, immunology, and neurology.",
             "text": "We are translating the science of degradation into clinical progress, advancing a multi-modal pipeline that targets a broad range of diseases in oncology, immunology, and neurology.",
-            "evidenceId": "evidence-company-nurix-official-a1b1e89ce6fe",
+            "evidenceId": "evidence-company-nurix-official-19bf2d4fd13a",
             "sourceUrl": "https://www.nurixtx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59527,7 +59527,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Degraders Degrader-Antibody Conjugates (DACs) The DEL-AI Advantage Our Pipeline Degraders",
             "text": "Degraders Degrader-Antibody Conjugates (DACs) The DEL-AI Advantage Our Pipeline Degraders",
-            "evidenceId": "evidence-company-nurix-official-a1b1e89ce6fe",
+            "evidenceId": "evidence-company-nurix-official-19bf2d4fd13a",
             "sourceUrl": "https://www.nurixtx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59535,7 +59535,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Nurix is writing medicine’s next chapter using targeted protein degradation as a new script to outmatch disease.",
             "text": "Nurix is writing medicine’s next chapter using targeted protein degradation as a new script to outmatch disease.",
-            "evidenceId": "evidence-company-nurix-official-a1b1e89ce6fe",
+            "evidenceId": "evidence-company-nurix-official-19bf2d4fd13a",
             "sourceUrl": "https://www.nurixtx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59543,7 +59543,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           {
             "textOriginal": "Our degraders are designed to eliminate disease-causing proteins by harnessing the cell’s natural protein degradation machinery.",
             "text": "Our degraders are designed to eliminate disease-causing proteins by harnessing the cell’s natural protein degradation machinery.",
-            "evidenceId": "evidence-company-nurix-official-a1b1e89ce6fe",
+            "evidenceId": "evidence-company-nurix-official-19bf2d4fd13a",
             "sourceUrl": "https://www.nurixtx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -59551,7 +59551,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-nurix-official-a1b1e89ce6fe",
+          "evidence-company-nurix-official-19bf2d4fd13a",
           "evidence-sec-0001549595-000154959526000058",
           "evidence-company-nurix-investor_relations-af1a81f7796c",
           "evidence-company-nurix-pipeline-cd1af4e70b83",
@@ -59564,14 +59564,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
         "reportedPlans": [],
         "observedMoves": [
           {
-            "id": "event-evidence-company-nurix-official-a1b1e89ce6fe",
-            "date": "2026-12-11",
+            "id": "event-evidence-company-nurix-official-19bf2d4fd13a",
+            "date": "2026-12-13",
             "title": "Nurix | Medicines to Outmatch Disease",
             "eventType": "Official Source Update",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
-            "evidenceId": "evidence-company-nurix-official-a1b1e89ce6fe",
+            "evidenceId": "evidence-company-nurix-official-19bf2d4fd13a",
             "sourceUrl": "https://www.nurixtx.com/"
           },
           {
@@ -59632,7 +59632,7 @@ window.BHR_COMPANY_INTELLIGENCE = {
           "Company": 3,
           "Filing": 4
         },
-        "lastEvidenceDate": "2026-12-11",
+        "lastEvidenceDate": "2026-12-13",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -59642,14 +59642,14 @@ window.BHR_COMPANY_INTELLIGENCE = {
       },
       "recentEvents": [
         {
-          "id": "event-evidence-company-nurix-official-a1b1e89ce6fe",
-          "date": "2026-12-11",
+          "id": "event-evidence-company-nurix-official-19bf2d4fd13a",
+          "date": "2026-12-13",
           "title": "Nurix | Medicines to Outmatch Disease",
           "eventType": "Official Source Update",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-company-nurix-official-a1b1e89ce6fe",
+          "evidenceId": "evidence-company-nurix-official-19bf2d4fd13a",
           "sourceUrl": "https://www.nurixtx.com/"
         },
         {
