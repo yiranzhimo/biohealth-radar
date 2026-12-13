@@ -1,5 +1,5 @@
 window.BHR_DATA = {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "sources": [
     {
       "name": "ClinicalTrials.gov",
@@ -821,348 +821,129 @@ window.BHR_DATA = {
   ],
   "signals": [
     {
-      "id": "pubmed-43172354",
-      "date": "2026-12-11",
-      "title": "Growth and Differentiation Factor 15 Promotes Retinal Ganglion Cell Neurite Outgrowth in Human Retinal Organoids.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
+      "id": "pubmed-43177809",
+      "date": "2026-12-12",
+      "title": "Synovial fibroblast subset-associated serum extracellular vesicle miRNAs as liquid biopsy biomarkers for difficult-to-treat rheumatoid arthritis in a Japanese cohort.",
+      "entity": "Diagnostics Research",
+      "primaryCategory": "Diagnostics & Precision Medicine",
+      "subCategory": "Diagnostics & Precision Medicine",
       "eventType": "Research",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43172354/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43177809/",
       "reliability": "High",
       "evidenceLevel": "Medium",
       "needsReview": false,
       "themes": [
-        "Organoids",
-        "Advanced Disease Models",
-        "Multi-omics"
+        "Diagnostics",
+        "Precision Medicine"
       ],
       "tags": [
-        "类器官",
-        "疾病模型",
-        "多组学"
+        "诊断",
+        "精准医疗"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Experimental eye research，PMID 为 43172354。",
-      "report": "Retinal ganglion cells (RGCs) extend axons through the optic nerve to transmit visual information from the retina to the brain, but mammalian RGCs have a limited capacity for axon regeneration after injury. Identifying factors that promote neurite growth in hu...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "fact": "PubMed 记录显示该文献收录于 Rheumatology (Oxford, England)，PMID 为 43177809。",
+      "report": "Difficult-to-treat rheumatoid arthritis (D2T RA) remains a clinical challenge despite advances in biologic and targeted synthetic disease-modifying antirheumatic drugs. Recent studies have highlighted the role of rheumatoid arthritis synovial fibroblast (RASF)...",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
       "aiReview": {
         "provider": "openai",
         "model": "gpt-4o-mini",
         "policyVersion": "publication-quality-v2",
-        "responseId": "resp_0e4247babaa002ef006b1d16f9201887d2b52f304231e76ba2",
-        "reviewedAt": "2026-12-12T09:42:16.163301+00:00",
-        "inputHash": "030241eb29cc53ad2b27092f5104c0a16b0ef63dcc5112bc416a795458c7fe55",
-        "status": "pass",
-        "confidence": 0.95,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "该信号记录符合发布标准，无需人工审查。",
-        "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": "类别和信息级别适合提供的元数据。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": true,
-          "notesCn": "事实、报告、推断和未知信息之间的分隔清晰。"
-        },
-        "riskFlags": [
-          "weak_classification"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Biotech 技术平台",
-          "subCategory": "Organoids & Advanced Disease Models",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Organoids",
-            "Advanced Disease Models",
-            "Multi-omics"
-          ],
-          "tags": [
-            "类器官",
-            "疾病模型",
-            "多组学"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Experimental eye research，PMID 为 43172354。",
-          "report": "Retinal ganglion cells (RGCs) extend axons through the optic nerve to transmit visual information from the retina to the brain, but mammalian RGCs have a limited capacity for axon regeneration after injury. Identifying factors that promote neurite growth in hu...",
-          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "id": "pubmed-43172339",
-      "date": "2026-12-11",
-      "title": "Deciphering Alzheimer's Disease Pathogenesis: An Integrated Assessment of Preclinical Modelling Strategies.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43172339/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": false,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models",
-        "Drug Screening"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型",
-        "药筛"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Ageing research reviews，PMID 为 43172339。",
-      "report": "Alzheimer's disease (AD) is a growing global health problem, characterised by progressive cognitive decline and widespread neurodegeneration. The role of in-vivo, in-vitro and alternative invertebrate pre-clinical models and stem cell models in understanding A...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
-      "aiReview": {
-        "provider": "openai",
-        "model": "gpt-4o-mini",
-        "policyVersion": "publication-quality-v2",
-        "responseId": "resp_09f3044170dc143a006b1d16fdf29c87d2b347f86f1f564558",
-        "reviewedAt": "2026-12-12T09:42:16.163301+00:00",
-        "inputHash": "f1ae9501863bd0796cebb37ebead054ab5c877e5225710516f48ef360499a059",
-        "status": "pass",
-        "confidence": 0.95,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "该文献记录符合出版标准，信息分离清晰且未作不当临床结论。",
-        "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": "分类合理且与文献主题一致。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": true,
-          "notesCn": "实证支持的层次合理，事实、报告及推断清晰分开。"
-        },
-        "riskFlags": [
-          "weak_classification"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Biotech 技术平台",
-          "subCategory": "Organoids & Advanced Disease Models",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Organoids",
-            "Advanced Disease Models",
-            "Drug Screening"
-          ],
-          "tags": [
-            "类器官",
-            "疾病模型",
-            "药筛"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Ageing research reviews，PMID 为 43172339。",
-          "report": "Alzheimer's disease (AD) is a growing global health problem, characterised by progressive cognitive decline and widespread neurodegeneration. The role of in-vivo, in-vitro and alternative invertebrate pre-clinical models and stem cell models in understanding A...",
-          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "id": "pubmed-43171868",
-      "date": "2026-12-11",
-      "title": "Tracing lung cancer heterogeneity through the lens of lung tissue stem cells.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171868/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": false,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models",
-        "Precision Oncology"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型",
-        "肿瘤"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Respiratory investigation，PMID 为 43171868。",
-      "report": "Genomic profiling has transformed our understanding of lung cancer heterogeneity and facilitated the development of molecularly targeted therapies. Nevertheless, genomic alterations alone cannot fully explain the substantial phenotypic diversity of lung cancer...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
-      "aiReview": {
-        "provider": "openai",
-        "model": "gpt-4o-mini",
-        "policyVersion": "publication-quality-v2",
-        "responseId": "resp_0b0fc7f2680aa11a006b1d17026c6087d2a5ae7cfce9f26f10",
-        "reviewedAt": "2026-12-12T09:42:16.163301+00:00",
-        "inputHash": "c57dfbb45a44a4ed23feadfe377154a59c4a77b4b13943f978d84c790597b6ff",
-        "status": "pass",
-        "confidence": 0.85,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "内容符合发布标准，信息分类清晰，未包含疗效或安全性结论。",
-        "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": "分类合理，符合文献内容。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": true,
-          "notesCn": "文献依据可靠，证据水平合适。"
-        },
-        "riskFlags": [
-          "weak_classification",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Biotech 技术平台",
-          "subCategory": "Organoids & Advanced Disease Models",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Organoids",
-            "Advanced Disease Models",
-            "Precision Oncology"
-          ],
-          "tags": [
-            "类器官",
-            "疾病模型",
-            "肿瘤"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Respiratory investigation，PMID 为 43171868。",
-          "report": "Genomic profiling has transformed our understanding of lung cancer heterogeneity and facilitated the development of molecularly targeted therapies. Nevertheless, genomic alterations alone cannot fully explain the substantial phenotypic diversity of lung cancer...",
-          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "id": "pubmed-43171501",
-      "date": "2026-12-11",
-      "title": "Physical context shapes morphogen patterning in human neuroepithelial organoids.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171501/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": false,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models",
-        "Multi-omics"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型",
-        "多组学"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Science advances，PMID 为 43171501。",
-      "report": "During neuroepithelial development, morphogen gradients pattern tissues within defined spatial domains, yet how tissue-scale physical properties influence developmental patterning beyond molecular fate specification remains unclear. Using human induced pluripo...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
-      "aiReview": {
-        "provider": "openai",
-        "model": "gpt-4o-mini",
-        "policyVersion": "publication-quality-v2",
-        "responseId": "resp_069da5878a912e11006b1d1707a6dc87d2ae9facc5c177a76e",
-        "reviewedAt": "2026-12-12T09:42:16.163301+00:00",
-        "inputHash": "4616bb9e9a5cee075b61c7b7ebb4d2b98a879662d907489923c4ec8d5e94d1ea",
-        "status": "pass",
-        "confidence": 0.95,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "文献符合发布标准，无临床建议或未支持的结论。",
-        "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": "分类合理，反映研究主题。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": true,
-          "notesCn": "事实、报告和推论清晰分离，证据水平适中，符合出处。"
-        },
-        "riskFlags": [],
-        "suggestedEdits": {
-          "primaryCategory": "Biotech 技术平台",
-          "subCategory": "Organoids & Advanced Disease Models",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Organoids",
-            "Advanced Disease Models",
-            "Multi-omics"
-          ],
-          "tags": [
-            "类器官",
-            "疾病模型",
-            "多组学"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Science advances，PMID 为 43171501。",
-          "report": "During neuroepithelial development, morphogen gradients pattern tissues within defined spatial domains, yet how tissue-scale physical properties influence developmental patterning beyond molecular fate specification remains unclear. Using human induced pluripo...",
-          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "id": "pubmed-43171295",
-      "date": "2026-12-11",
-      "title": "Hydrogel with a Micro-Nano Fibrous Architecture for the Cultivation of Sarcoma Organoids.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171295/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": false,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models",
-        "Precision Oncology",
-        "Drug Screening"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型",
-        "肿瘤",
-        "药筛"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 ACS biomaterials science & engineering，PMID 为 43171295。",
-      "report": "Patient-derived sarcoma organoids (PDSOs) are useful for modeling tumor biology and evaluating drug responses, but their ability to mimic native tumors depends in part on the properties of the supporting matrix. Here, we developed a hierarchical micro-nano fib...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
-      "aiReview": {
-        "provider": "openai",
-        "model": "gpt-4o-mini",
-        "policyVersion": "publication-quality-v2",
-        "responseId": "resp_0b15977fb30a802a006b1d170b569c87d2888ef288f5588a9b",
-        "reviewedAt": "2026-12-12T09:42:16.163301+00:00",
-        "inputHash": "fce6398fbb8952c17ec1186cb1a25c7d6b2e10a84ae7696682f28674b4d3d308",
+        "responseId": "resp_0344f76e4fc6494d006b1e209e98c887d28fc0144eccb5c288",
+        "reviewedAt": "2026-12-13T04:35:41.849545+00:00",
+        "inputHash": "a57c11667f293b7bd694117a85a5ccdbf624a56574b6579042227b6059662a98",
         "status": "pass",
         "confidence": 0.9,
         "humanReviewRequired": false,
-        "reviewSummaryCn": "该文献记录清晰，所有声明都基于来源，没有额外的临床结论。",
+        "reviewSummaryCn": "该信号在分类、事实、报告和推论方面清晰分明，符合发布标准。",
         "classificationAssessment": {
           "isSupported": true,
-          "notesCn": "分类合理，符合来源信息。"
+          "notesCn": "分类支持，符合文献主题。"
         },
         "sourceEvidenceAssessment": {
           "factReportInferenceSeparated": true,
           "evidenceLevelReasonable": true,
-          "notesCn": "文献的结构和信息清晰，支持的级别合理。"
+          "notesCn": "证据水平合理，事实、报告和推论分离清晰。"
         },
-        "riskFlags": [],
+        "riskFlags": [
+          "insufficient_source"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "Diagnostics & Precision Medicine",
+          "subCategory": "Diagnostics & Precision Medicine",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Diagnostics",
+            "Precision Medicine"
+          ],
+          "tags": [
+            "诊断",
+            "精准医疗"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 Rheumatology (Oxford, England)，PMID 为 43177809。",
+          "report": "Difficult-to-treat rheumatoid arthritis (D2T RA) remains a clinical challenge despite advances in biologic and targeted synthetic disease-modifying antirheumatic drugs. Recent studies have highlighted the role of rheumatoid arthritis synovial fibroblast (RASF)...",
+          "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+        }
+      }
+    },
+    {
+      "id": "pubmed-43177728",
+      "date": "2026-12-11",
+      "title": "Ultraviolet radiation as a potentially important environmental factor for sustainable human habitation beyond Earth.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43177728/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models",
+        "Clinical Evidence",
+        "Regulatory Watch"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型",
+        "临床",
+        "监管"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Photochemistry and photobiology，PMID 为 43177728。",
+      "report": "Humans evolved under continuous exposure to solar ultraviolet radiation (UVR), which drives cutaneous photochemical processes and contributes to the biological functions across terrestrial life. In contrast, spacecraft and extraterrestrial habitats are designe...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
+      "aiReview": {
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "policyVersion": "publication-quality-v2",
+        "responseId": "resp_0d67be9493842f0a006b1e20a3702c87d2ac369dfc30eb1138",
+        "reviewedAt": "2026-12-13T04:35:41.849545+00:00",
+        "inputHash": "49213f126a4cd34fc41e615a306cba200d2c0c7552441a3e4938fdbf78fa49d4",
+        "status": "pass",
+        "confidence": 0.9,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "该消息来源于PubMed，内容合理，并且没有临床建议或不支持的结论。",
+        "classificationAssessment": {
+          "isSupported": true,
+          "notesCn": "分类适当，与信息匹配。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": "事实、报告和推论之间分开清晰，证据水平合理。"
+        },
+        "riskFlags": [
+          "clinical_claim",
+          "regulatory_claim"
+        ],
         "suggestedEdits": {
           "primaryCategory": "Biotech 技术平台",
           "subCategory": "Organoids & Advanced Disease Models",
@@ -1170,18 +951,18 @@ window.BHR_DATA = {
           "themes": [
             "Organoids",
             "Advanced Disease Models",
-            "Precision Oncology",
-            "Drug Screening"
+            "Clinical Evidence",
+            "Regulatory Watch"
           ],
           "tags": [
             "类器官",
             "疾病模型",
-            "肿瘤",
-            "药筛"
+            "临床",
+            "监管"
           ],
-          "fact": "PubMed 记录显示该文献收录于 ACS biomaterials science & engineering，PMID 为 43171295。",
-          "report": "Patient-derived sarcoma organoids (PDSOs) are useful for modeling tumor biology and evaluating drug responses, but their ability to mimic native tumors depends in part on the properties of the supporting matrix. Here, we developed a hierarchical micro-nano fib...",
-          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "fact": "PubMed 记录显示该文献收录于 Photochemistry and photobiology，PMID 为 43177728。",
+          "report": "Humans evolved under continuous exposure to solar ultraviolet radiation (UVR), which drives cutaneous photochemical processes and contributes to the biological functions across terrestrial life. In contrast, spacecraft and extraterrestrial habitats are designe...",
+          "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
           "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
@@ -1256,80 +1037,6 @@ window.BHR_DATA = {
           "fact": "PubMed 记录显示该文献收录于 Cell genomics，PMID 为 43172223。",
           "report": "Foundation models for single-cell RNA sequencing (scRNA-seq) are increasingly being used, yet their performance depends on how cells are tokenized. Single-cell data lack a canonical tokenization scheme, leaving choices in single-cell foundation models (scFMs)...",
           "inference": "自动分类命中规则：Virtual Cell / Cell Foundation Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "id": "pubmed-43172081",
-      "date": "2026-12-11",
-      "title": "Digital Pathology Artificial Intelligence for Precision Oncology.",
-      "entity": "Diagnostics Research",
-      "primaryCategory": "Diagnostics & Precision Medicine",
-      "subCategory": "Diagnostics & Precision Medicine",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43172081/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": false,
-      "themes": [
-        "Diagnostics",
-        "Precision Medicine",
-        "Precision Oncology"
-      ],
-      "tags": [
-        "诊断",
-        "精准医疗",
-        "肿瘤"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Seminars in radiation oncology，PMID 为 43172081。",
-      "report": "As cancer care becomes increasingly biomarker driven, oncologists must integrate complex prognostic and predictive information into routine treatment decisions. Artificial intelligence (AI)-enhanced digital pathology is emerging within this precision oncology...",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
-      "aiReview": {
-        "provider": "openai",
-        "model": "gpt-4o-mini",
-        "policyVersion": "publication-quality-v2",
-        "responseId": "resp_0881de7ac356c136006b1d1714d6a487d2a19cfcb4fa8d3dd0",
-        "reviewedAt": "2026-12-12T09:42:16.163301+00:00",
-        "inputHash": "dc7e8a97d177d83bbbae7464a21ff818f6aa836ed92805d4c805145ab1eeddfa",
-        "status": "pass",
-        "confidence": 0.9,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "该文献记录符合发表标准，事实、报告和推论明确分离，没有不当的临床结论或治疗建议。",
-        "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": ""
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": true,
-          "notesCn": ""
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "commercial_claim"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Diagnostics & Precision Medicine",
-          "subCategory": "Diagnostics & Precision Medicine",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Diagnostics",
-            "Precision Medicine",
-            "Precision Oncology"
-          ],
-          "tags": [
-            "诊断",
-            "精准医疗",
-            "肿瘤"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Seminars in radiation oncology，PMID 为 43172081。",
-          "report": "As cancer care becomes increasingly biomarker driven, oncologists must integrate complex prognostic and predictive information into routine treatment decisions. Artificial intelligence (AI)-enhanced digital pathology is emerging within this precision oncology...",
-          "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
           "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
@@ -1700,162 +1407,6 @@ window.BHR_DATA = {
       }
     },
     {
-      "id": "pubmed-43158252",
-      "date": "2026-12-09",
-      "title": "Pretraining-Free Molecular Generation with AdaptValSMILES Enables the Discovery of High-Conductivity Ionic Liquids.",
-      "entity": "AI Drug Discovery Research",
-      "primaryCategory": "AI Drug Discovery",
-      "subCategory": "AI-enabled Discovery",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43158252/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": false,
-      "themes": [
-        "AI for Biology",
-        "Drug Discovery",
-        "Drug Screening"
-      ],
-      "tags": [
-        "AI 制药",
-        "蛋白设计",
-        "分子生成",
-        "药筛"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Journal of chemical information and modeling，PMID 为 43158252。",
-      "report": "The accelerated discovery of high-conductivity ionic liquids (ILs) is pivotal for the development of advanced energy storage systems, yet exploring the vast chemical space remains a great challenge. In this work, we propose a novel data-driven molecular design...",
-      "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
-      "aiReview": {
-        "provider": "openai",
-        "model": "gpt-4o-mini",
-        "policyVersion": "publication-quality-v2",
-        "responseId": "resp_0ab7ee3404e0fdef006b1a193cf86c87d1b2ae52effeeeae37",
-        "reviewedAt": "2026-12-10T03:14:28.284685+00:00",
-        "inputHash": "d606bdfd03ee4b5f4f644052001c7e164bc5e0ce281bc1eecce98acde8ed522a",
-        "status": "pass",
-        "confidence": 0.85,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "文献记录清晰，内容符合发布标准，无临床建议或不当推论。",
-        "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": "分类合理且与研究主题相关。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": true,
-          "notesCn": "来源信息完整，报告与事实和推论分开，证据水平合理。"
-        },
-        "riskFlags": [
-          "weak_classification"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "AI Drug Discovery",
-          "subCategory": "AI-enabled Discovery",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "AI for Biology",
-            "Drug Discovery",
-            "Drug Screening"
-          ],
-          "tags": [
-            "AI 制药",
-            "蛋白设计",
-            "分子生成",
-            "药筛"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Journal of chemical information and modeling，PMID 为 43158252。",
-          "report": "The accelerated discovery of high-conductivity ionic liquids (ILs) is pivotal for the development of advanced energy storage systems, yet exploring the vast chemical space remains a great challenge. In this work, we propose a novel data-driven molecular design...",
-          "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "id": "pubmed-43154406",
-      "date": "2026-12-08",
-      "title": "From genome mining to generative design in reverse vaccinology.",
-      "entity": "AI Drug Discovery Research",
-      "primaryCategory": "AI Drug Discovery",
-      "subCategory": "AI-enabled Discovery",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43154406/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": false,
-      "themes": [
-        "AI for Biology",
-        "Drug Discovery",
-        "Clinical Evidence",
-        "Regulatory Watch",
-        "Drug Screening"
-      ],
-      "tags": [
-        "AI 制药",
-        "蛋白设计",
-        "分子生成",
-        "临床",
-        "监管",
-        "药筛"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Microbial pathogenesis，PMID 为 43154406。",
-      "report": "Reverse vaccinology shifted vaccine discovery from empirical pathogen screening to genome-informed identification of candidate antigens, exemplified by serogroup B meningococcal vaccines. Structural biology, human immunology, immunoinformatics and artificial i...",
-      "inference": "自动分类命中规则：AI-enabled Discovery, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
-      "aiReview": {
-        "provider": "openai",
-        "model": "gpt-4o-mini",
-        "policyVersion": "publication-quality-v2",
-        "responseId": "resp_00f01d2feac60092006b1d1719029487d2830c9653a2256e3f",
-        "reviewedAt": "2026-12-12T09:42:16.163301+00:00",
-        "inputHash": "22ed43f23e1f2f8a85cd11430b145abe72112bff4c8cf31d65881ca79e642a52",
-        "status": "pass",
-        "confidence": 0.9,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "该文献的分类和支持水平合理，事实、报告、推论和未知信息分开明确，没有治疗建议或不支持的临床结论。",
-        "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": "文献主题合理，并适当分类。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": true,
-          "notesCn": "来源可靠，信息合理。"
-        },
-        "riskFlags": [],
-        "suggestedEdits": {
-          "primaryCategory": "AI Drug Discovery",
-          "subCategory": "AI-enabled Discovery",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "AI for Biology",
-            "Drug Discovery",
-            "Clinical Evidence",
-            "Regulatory Watch",
-            "Drug Screening"
-          ],
-          "tags": [
-            "AI 制药",
-            "蛋白设计",
-            "分子生成",
-            "临床",
-            "监管",
-            "药筛"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Microbial pathogenesis，PMID 为 43154406。",
-          "report": "Reverse vaccinology shifted vaccine discovery from empirical pathogen screening to genome-informed identification of candidate antigens, exemplified by serogroup B meningococcal vaccines.",
-          "inference": "自动分类命中规则：AI-enabled Discovery, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
       "id": "sec-0001549595-000154959526000058",
       "date": "2026-12-08",
       "title": "Nurix Therapeutics filed Form 8-K",
@@ -2006,87 +1557,292 @@ window.BHR_DATA = {
       }
     },
     {
-      "id": "pubmed-43169598",
-      "date": "2026-12-05",
-      "title": "EBNA1 SeroStrip-HT: A Serology Test Strip for EBNA1 Antibody Detection and Nasopharyngeal Carcinoma Risk Stratification.",
+      "id": "pubmed-43176513",
+      "date": "2026-12-06",
+      "title": "Glioblastoma in the Molecular Era: Biomarkers, Emerging Therapies, and Health-Related Quality of Life.",
       "entity": "Diagnostics Research",
       "primaryCategory": "Diagnostics & Precision Medicine",
       "subCategory": "Diagnostics & Precision Medicine",
-      "eventType": "Research",
+      "eventType": "Clinical Study",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43169598/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43176513/",
       "reliability": "High",
-      "evidenceLevel": "Medium",
+      "evidenceLevel": "High",
       "needsReview": false,
       "themes": [
         "Diagnostics",
         "Precision Medicine",
-        "Clinical Evidence",
-        "Regulatory Watch",
         "Precision Oncology",
         "Drug Screening"
       ],
       "tags": [
         "诊断",
         "精准医疗",
-        "临床",
-        "监管",
         "肿瘤",
         "药筛"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Bio-protocol，PMID 为 43169598。",
-      "report": "Early detection of nasopharyngeal carcinoma (NPC) relies on liquid biopsy approaches to identify molecular markers of Epstein-Barr virus (EBV), a herpesvirus found in >97% of NPC tumors. Detection of circulating EBV DNA or anti-EBV antibodies has consistently...",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "fact": "PubMed 记录显示该文献收录于 International journal of molecular sciences，PMID 为 43176513。",
+      "report": "Glioblastoma (GBM), defined in the World Health Organization's Central Nervous System classification 5 (WHO CNS5) as an Isocitrate Dehydrogenase (IDH)-wildtype diffuse astrocytic glioma, remains a highly aggressive primary adult brain tumor despite advances in...",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
       "aiReview": {
         "provider": "openai",
         "model": "gpt-4o-mini",
         "policyVersion": "publication-quality-v2",
-        "responseId": "resp_0dbfe8014cf01e3b006b1d171d5f9887d286049d140508b3b7",
-        "reviewedAt": "2026-12-12T09:42:16.163301+00:00",
-        "inputHash": "ac571c710b0b371bb129e630e6bb1ad8ad977788ec9bd7ece2dd58b100fa9c71",
+        "responseId": "resp_0e5bbaaf331ed765006b1e20a7ccb887d2be6a920287276601",
+        "reviewedAt": "2026-12-13T04:35:41.849545+00:00",
+        "inputHash": "eaa8544bb3b41d6bdfeb712ba028e4a1d9bb7cf425f5a5386bd3a115dd44182d",
         "status": "pass",
-        "confidence": 0.85,
+        "confidence": 0.95,
         "humanReviewRequired": false,
-        "reviewSummaryCn": "该文献记录符合发布标准，不存在未经支持的临床结论。",
+        "reviewSummaryCn": "该文献的分类和证据水平合理，信息清晰，没有临床结论或建议，符合发布标准。",
         "classificationAssessment": {
           "isSupported": true,
-          "notesCn": "分类合理，符合提供的元数据。"
+          "notesCn": "分类合理，符合研究主题。"
         },
         "sourceEvidenceAssessment": {
           "factReportInferenceSeparated": true,
           "evidenceLevelReasonable": true,
-          "notesCn": "事实、报告和推论明确分离，证据水平合理。"
+          "notesCn": "信息来源清晰且有效。"
         },
         "riskFlags": [
-          "clinical_claim",
-          "regulatory_claim"
+          "commercial_claim"
         ],
         "suggestedEdits": {
           "primaryCategory": "Diagnostics & Precision Medicine",
           "subCategory": "Diagnostics & Precision Medicine",
-          "evidenceLevel": "Medium",
+          "evidenceLevel": "High",
           "themes": [
             "Diagnostics",
             "Precision Medicine",
-            "Clinical Evidence",
-            "Regulatory Watch",
             "Precision Oncology",
             "Drug Screening"
           ],
           "tags": [
             "诊断",
             "精准医疗",
-            "临床",
-            "监管",
             "肿瘤",
             "药筛"
           ],
-          "fact": "PubMed 记录显示该文献收录于 Bio-protocol，PMID 为 43169598。",
-          "report": "Early detection of nasopharyngeal carcinoma (NPC) relies on liquid biopsy approaches to identify molecular markers of Epstein-Barr virus (EBV), a herpesvirus found in >97% of NPC tumors. Detection of circulating EBV DNA or anti-EBV antibodies has consistently...",
-          "inference": "自动分类命中规则：Diagnostics & Precision Medicine, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "fact": "PubMed 记录显示该文献收录于 International journal of molecular sciences，PMID 为 43176513。",
+          "report": "Glioblastoma (GBM), defined in the World Health Organization's Central Nervous System classification 5 (WHO CNS5) as an Isocitrate Dehydrogenase (IDH)-wildtype diffuse astrocytic glioma, remains a highly aggressive primary adult brain tumor despite advances in...",
+          "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+        }
+      }
+    },
+    {
+      "id": "pubmed-43177460",
+      "date": "2026-12-05",
+      "title": "Held-Out Evaluation of a Fixed 50-Gene Transcriptional Response Score for MDM2 Inhibition in A549 Cells.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43177460/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Biology，PMID 为 43177460。",
+      "report": "We asked whether a fixed 50-gene linear transcriptional response score could track the Nutlin dose in held-out A549 wells. Genes and signed weights were derived exclusively from 21 discovery wells and applied without reselection or refitting. In 21 held-out we...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
+      "aiReview": {
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "policyVersion": "publication-quality-v2",
+        "responseId": "resp_00df799d5923c25f006b1e20ae3d2c87d29c73ced748c448f5",
+        "reviewedAt": "2026-12-13T04:35:41.849545+00:00",
+        "inputHash": "205a18aa68b5ef97bb2544f67e5a07c6ef0f7a9a59f33f5edf48994cdaebc2af",
+        "status": "pass",
+        "confidence": 0.85,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "该卡片信息明确，分离良好，无需人工审核。",
+        "classificationAssessment": {
+          "isSupported": true,
+          "notesCn": "分类合理，符合文献主题。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": "证据水平中等，与文献相符。"
+        },
+        "riskFlags": [],
+        "suggestedEdits": {
+          "primaryCategory": "Biotech 技术平台",
+          "subCategory": "Organoids & Advanced Disease Models",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Organoids",
+            "Advanced Disease Models"
+          ],
+          "tags": [
+            "类器官",
+            "疾病模型"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 Biology，PMID 为 43177460。",
+          "report": "We asked whether a fixed 50-gene linear transcriptional response score could track the Nutlin dose in held-out A549 wells. Genes and signed weights were derived exclusively from 21 discovery wells and applied without reselection or refitting. In 21 held-out we...",
+          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+        }
+      }
+    },
+    {
+      "id": "pubmed-43176651",
+      "date": "2026-12-05",
+      "title": "Stress and Gut-Liver-Brain Axis in Alcohol-Associated Liver Disease.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43176651/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models",
+        "Multi-omics"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型",
+        "多组学"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Cells，PMID 为 43176651。",
+      "report": "Alcohol-associated liver disease (ALD) is increasingly recognized as a systemic disorder arising from disrupted communication between the intestine, liver, immune system and brain. Chronic alcohol intake degrades the intestinal barrier integrity, reshapes the...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
+      "aiReview": {
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "policyVersion": "publication-quality-v2",
+        "responseId": "resp_02a28ade11b7d739006b1e20b2832487d287c5877dd3cd5e60",
+        "reviewedAt": "2026-12-13T04:35:41.849545+00:00",
+        "inputHash": "67b2fe8e67ed26ab7718791d883e197d63cc404d14294a04a29bd90af803a8c4",
+        "status": "needs_human",
+        "confidence": 0.85,
+        "humanReviewRequired": true,
+        "reviewSummaryCn": "报告中提到的研究质量和临床结论未得到充分支持。",
+        "classificationAssessment": {
+          "isSupported": false,
+          "notesCn": "分类与报告内容的支持程度不均衡。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": false,
+          "notesCn": "证据水平被评为中等，但缺乏有效支持。"
+        },
+        "riskFlags": [
+          "clinical_claim",
+          "insufficient_source"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "Biotech 技术平台",
+          "subCategory": "Organoids & Advanced Disease Models",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Organoids",
+            "Advanced Disease Models",
+            "Multi-omics"
+          ],
+          "tags": [
+            "类器官",
+            "疾病模型",
+            "多组学"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 Cells，PMID 为 43176651。",
+          "report": "Alcohol-associated liver disease (ALD) is increasingly recognized as a systemic disorder arising from disrupted communication between the intestine, liver, immune system and brain. Chronic alcohol intake degrades the intestinal barrier integrity, reshapes the...",
+          "inference": "该分类信息由平台自动生成，需谨慎引用。",
+          "unknown": "未对研究质量、样本量等关键因素进行评估。"
+        }
+      }
+    },
+    {
+      "id": "pubmed-43177452",
+      "date": "2026-12-04",
+      "title": "One Health Perspectives on Breast and Gynecological Cancers: A Comprehensive Review of Comparative Oncology, Environmental Factors, the Microbiome, the Tumor Microenvironment, and Preclinical Tools.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43177452/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型",
+        "肿瘤"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Biology，PMID 为 43177452。",
+      "report": "Background: Gynecological cancers are major global health challenges, and various factors play a role in their development. The One Health approach, by examining human, animal, and environmental health, provides an opportunity to investigate shared vulnerabili...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
+      "aiReview": {
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "policyVersion": "publication-quality-v2",
+        "responseId": "resp_008342fd80ac0618006b1e20b6cca087d2bc373a135fd60019",
+        "reviewedAt": "2026-12-13T04:35:41.849545+00:00",
+        "inputHash": "44f271f76bf058f0a3027d99530b79e0a59cd7881f379ddb09635055d2cd9ef1",
+        "status": "pass",
+        "confidence": 0.9,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "该记录关于一项综述文章的出版信息，内容不涉及未经验证的临床结论或治疗建议，一致性良好。",
+        "classificationAssessment": {
+          "isSupported": true,
+          "notesCn": "分类合理，符合内容主题。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": "文献来源可靠，证据等级中等，支持分类。"
+        },
+        "riskFlags": [
+          "weak_classification"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "Biotech 技术平台",
+          "subCategory": "Organoids & Advanced Disease Models",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Organoids",
+            "Advanced Disease Models",
+            "Precision Oncology"
+          ],
+          "tags": [
+            "类器官",
+            "疾病模型",
+            "肿瘤"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 Biology，PMID 为 43177452。",
+          "report": "Background: Gynecological cancers are major global health challenges, and various factors play a role in their development. The One Health approach, by examining human, animal, and environmental health, provides an opportunity to investigate shared vulnerabilities.",
+          "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
           "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
@@ -2159,6 +1915,75 @@ window.BHR_DATA = {
           "report": "SEC metadata describes the primary document as: 6-K.",
           "inference": "The event was automatically routed as Corporate Update from the SEC form type only. No conclusion was drawn from the filing content.",
           "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
+        }
+      }
+    },
+    {
+      "id": "pubmed-43176378",
+      "date": "2026-12-03",
+      "title": "Exosomes for Precision Glioblastoma Therapy.",
+      "entity": "Biotech Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "General Biotech Research",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43176378/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "Biotech",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "biotech",
+        "肿瘤"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 International journal of molecular sciences，PMID 为 43176378。",
+      "report": "Glioblastoma (GBM) is the most common and aggressive primary malignant brain tumor of the central nervous system (CNS) and remains associated with a poor prognosis, with a median overall survival of approximately 15 months after diagnosis. This limited clinica...",
+      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
+      "aiReview": {
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "policyVersion": "publication-quality-v2",
+        "responseId": "resp_00bb59d8cedfd483006b1e20c2368887d28ab224915be6738d",
+        "reviewedAt": "2026-12-13T04:35:41.849545+00:00",
+        "inputHash": "67e41f76152f5ad295fed72577e6dab4afbdb88100b07398bafee086632c4df3",
+        "status": "pass",
+        "confidence": 0.85,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "该文摘内容符合出版标准，无需人工审核。",
+        "classificationAssessment": {
+          "isSupported": true,
+          "notesCn": ""
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": ""
+        },
+        "riskFlags": [
+          "weak_classification"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "Biotech 技术平台",
+          "subCategory": "General Biotech Research",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Biotech",
+            "Precision Oncology"
+          ],
+          "tags": [
+            "biotech",
+            "肿瘤"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 International journal of molecular sciences，PMID 为 43176378。",
+          "report": "Glioblastoma (GBM) is the most common and aggressive primary malignant brain tumor of the central nervous system (CNS) and remains associated with a poor prognosis, with a median overall survival of approximately 15 months after diagnosis. This limited clinica...",
+          "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
     },
@@ -2305,6 +2130,159 @@ window.BHR_DATA = {
           "report": "SEC metadata describes the primary document as: 6-K.",
           "inference": "The event was automatically routed as Corporate Update from the SEC form type only. No conclusion was drawn from the filing content.",
           "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
+        }
+      }
+    },
+    {
+      "id": "pubmed-43176628",
+      "date": "2026-12-02",
+      "title": "From Remote Inflammation to Cardiomyocyte Senescence: Experimental Evidence, Circulating Signals, and Strategies for Causal Validation.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43176628/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models",
+        "Longevity",
+        "Biomarkers"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型",
+        "衰老",
+        "biomarker",
+        "longevity"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Cells，PMID 为 43176628。",
+      "report": "Circulating signals from aging, inflamed, or dysfunctional distant organs influence cardiac aging, but whether they directly induce cardiomyocyte senescence remains unestablished. Existing reviews catalog mediators and organ axes, and a few caution that circul...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Aging Biology。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
+      "aiReview": {
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "policyVersion": "publication-quality-v2",
+        "responseId": "resp_001e0d017ebe8189006b1e20c7ee2c87d29fb8243a6befebee",
+        "reviewedAt": "2026-12-13T04:35:41.849545+00:00",
+        "inputHash": "c96570197a02ba51089f02f0f07679078483eb9e8b3ae68a390e9f36204240c6",
+        "status": "needs_human",
+        "confidence": 0.75,
+        "humanReviewRequired": true,
+        "reviewSummaryCn": "需要人工审核，因文献报告中的结论尚未确定，且信息可能被误解。",
+        "classificationAssessment": {
+          "isSupported": false,
+          "notesCn": "分类的中等证据水平与报告之间存在不一致，可能误导读者。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": false,
+          "notesCn": "尽管事实与报告有所分离，但报告的有效性尚未建立，证据水平需进一步检讨。"
+        },
+        "riskFlags": [
+          "clinical_claim",
+          "weak_classification"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "Biotech 技术平台",
+          "subCategory": "Organoids & Advanced Disease Models",
+          "evidenceLevel": "Low",
+          "themes": [
+            "Organoids",
+            "Advanced Disease Models",
+            "Longevity",
+            "Biomarkers"
+          ],
+          "tags": [
+            "类器官",
+            "疾病模型",
+            "衰老",
+            "biomarker",
+            "longevity"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 Cells，PMID 为 43176628。",
+          "report": "Circulating signals from aging, inflamed, or dysfunctional distant organs influence cardiac aging, but whether they directly induce cardiomyocyte senescence remains unestablished.",
+          "inference": "该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+        }
+      }
+    },
+    {
+      "id": "pubmed-43176341",
+      "date": "2026-12-02",
+      "title": "Independent Clonal Evolution with Convergent KRAS Codon 12 Activation in Synchronous Colorectal Neoplasms: Implications for Liquid Biopsy Genotyping and Disease Surveillance.",
+      "entity": "Diagnostics Research",
+      "primaryCategory": "Diagnostics & Precision Medicine",
+      "subCategory": "Diagnostics & Precision Medicine",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43176341/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "Diagnostics",
+        "Precision Medicine",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "诊断",
+        "精准医疗",
+        "肿瘤"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 International journal of molecular sciences，PMID 为 43176341。",
+      "report": "Synchronous colorectal neoplasms can exhibit heterogeneity that complicates tissue profiling and circulating tumor DNA surveillance. We report a 61-year-old man with a hepatic-flexure adenocarcinoma and an upper-rectal dysplastic adenoma, characterized using t...",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
+      "aiReview": {
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "policyVersion": "publication-quality-v2",
+        "responseId": "resp_0100ba6bd4e60c04006b1e20cd3b7887d2bc5416d96feceabe",
+        "reviewedAt": "2026-12-13T04:35:41.849545+00:00",
+        "inputHash": "f11a1762dd09d2e0820cb7c6d0879331c6a09a23ca1b7c22b2c9c6d9794d1f12",
+        "status": "pass",
+        "confidence": 0.9,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "该文献的记录显示准确，分类合理，没有不当的临床结论。适合发布。",
+        "classificationAssessment": {
+          "isSupported": true,
+          "notesCn": "分类符合研究主题，且适当。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": "事实、报告和推断均已分开，证据水平合理。"
+        },
+        "riskFlags": [
+          "diagnostics_claim"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "Diagnostics & Precision Medicine",
+          "subCategory": "Diagnostics & Precision Medicine",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Diagnostics",
+            "Precision Medicine",
+            "Precision Oncology"
+          ],
+          "tags": [
+            "诊断",
+            "精准医疗",
+            "肿瘤"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 International journal of molecular sciences，PMID 为 43176341。",
+          "report": "Synchronous colorectal neoplasms can exhibit heterogeneity that complicates tissue profiling and circulating tumor DNA surveillance. We report a 61-year-old man with a hepatic-flexure adenocarcinoma and an upper-rectal dysplastic adenoma, characterized using t...",
+          "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
     },
@@ -2615,88 +2593,6 @@ window.BHR_DATA = {
       }
     },
     {
-      "id": "pubmed-43136895",
-      "date": "2026-12-01",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "entity": "Virtual Cell Model",
-      "primaryCategory": "AI Drug Discovery",
-      "subCategory": "Virtual Cell / Cell Foundation Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43136895/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Virtual Cell",
-        "AI for Biology",
-        "Multi-omics",
-        "Drug Discovery"
-      ],
-      "tags": [
-        "虚拟细胞",
-        "细胞基础模型",
-        "多组学",
-        "AI 制药",
-        "蛋白设计",
-        "分子生成"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Alzheimer's & dementia : the journal of the Alzheimer's Association，PMID 为 43136895。",
-      "report": "Progress in identifying pathogenic drivers and therapeutic targets in neurodegenerative disease has been constrained by experimental bottlenecks. Animal models frequently fail to translate to human biology, while cellular systems-although promising-are costly,...",
-      "inference": "自动分类命中规则：Virtual Cell / Cell Foundation Models, AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
-      "aiReview": {
-        "provider": "openai",
-        "model": "gpt-4o-mini",
-        "policyVersion": "publication-quality-v2",
-        "responseId": "resp_049578923c4b0dd6006b132957f75087d2be924da349d5b3b5",
-        "reviewedAt": "2026-12-04T20:56:48.102682+00:00",
-        "inputHash": "ceee7962c0b5a963e39da3404775acc7b3ab90062331b295c4f87ddd00457511",
-        "status": "needs_human",
-        "confidence": 0.85,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "文献中存在临床结论的暗示，需要人工审核以确保内容的准确性和中立性。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类未能完全反映文献内容的质量需求。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": false,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据等级和报告内容之间存在不匹配，未能有效分离。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "weak_classification"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "AI Drug Discovery",
-          "subCategory": "Virtual Cell / Cell Foundation Models",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Virtual Cell",
-            "AI for Biology",
-            "Multi-omics",
-            "Drug Discovery"
-          ],
-          "tags": [
-            "虚拟细胞",
-            "细胞基础模型",
-            "多组学",
-            "AI 制药",
-            "蛋白设计",
-            "分子生成"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Alzheimer's & dementia : the journal of the Alzheimer's Association，PMID 为 43136895。",
-          "report": "Progress in identifying pathogenic drivers and therapeutic targets in neurodegenerative disease has been constrained by experimental bottlenecks. Animal models frequently fail to translate to human biology, while cellular systems-although promising-are costly,...",
-          "inference": "自动分类命中规则：Virtual Cell / Cell Foundation Models, AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
       "id": "pubmed-43164146",
       "date": "2026-12-01",
       "title": "Emerging Therapeutic Strategies Against Antimicrobial Resistance: Insights and Future Directions.",
@@ -2767,79 +2663,71 @@ window.BHR_DATA = {
       }
     },
     {
-      "id": "pubmed-43169196",
+      "id": "pubmed-43176318",
       "date": "2026-12-01",
-      "title": "Liquid biopsy for occult cancer screening after acute ischemic stroke of undetermined cause: A decision-analytic health-economic model using Germany as the base-case setting.",
-      "entity": "Diagnostics Research",
-      "primaryCategory": "Diagnostics & Precision Medicine",
-      "subCategory": "Diagnostics & Precision Medicine",
+      "title": "Proteomic Profiling of Epithelial Ovarian Cancer Based on Multi-Project Data: Machine Learning, Cross-Project Validation, and Candidate Biomarkers Concordant in Tissue and Extracellular Vesicles.",
+      "entity": "Biotech Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "General Biotech Research",
       "eventType": "Research",
       "sourceType": "Paper",
       "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43169196/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43176318/",
       "reliability": "High",
       "evidenceLevel": "Medium",
-      "needsReview": false,
+      "needsReview": true,
       "themes": [
-        "Diagnostics",
-        "Precision Medicine",
-        "Precision Oncology",
-        "Drug Screening"
+        "Biotech",
+        "Precision Oncology"
       ],
       "tags": [
-        "诊断",
-        "精准医疗",
-        "肿瘤",
-        "药筛"
+        "biotech",
+        "肿瘤"
       ],
       "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Therapeutic advances in neurological disorders，PMID 为 43169196。",
-      "report": "Occult cancer may contribute to ischemic stroke of undetermined cause, but no standardized screening strategy exists. FDG-PET/CT is resource-intensive, and methylation-based multi-cancer early detection (MCED) assays have not been validated in stroke populatio...",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "fact": "PubMed 记录显示该文献收录于 International journal of molecular sciences，PMID 为 43176318。",
+      "report": "Late-stage diagnosis and the limited specificity of CA-125 and HE4 necessitate new molecular biomarkers for epithelial ovarian cancer (EOC). We asked whether machine learning can extract reproducible candidate protein biomarkers from heterogeneous public prote...",
+      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
       "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
       "aiReview": {
         "provider": "openai",
         "model": "gpt-4o-mini",
         "policyVersion": "publication-quality-v2",
-        "responseId": "resp_0b147775d919efc7006b1d172242cc87d2b4355dfeb31e01e6",
-        "reviewedAt": "2026-12-12T09:42:16.163301+00:00",
-        "inputHash": "cccd882c0a129d7b178052a59190a57cce96dbb76c950904ffbc7968d9a658b0",
-        "status": "pass",
-        "confidence": 0.95,
-        "humanReviewRequired": false,
-        "reviewSummaryCn": "这条信号与高可靠性的文献有关，信息清晰且无误导性结论。",
+        "responseId": "resp_0464531722e1c073006b1e20d4359087d29533bcf377c5b133",
+        "reviewedAt": "2026-12-13T04:35:41.849545+00:00",
+        "inputHash": "3e9db7610cf783aa7d5da372a6220f27b5e383b85084cb36c747e4aaabfa9aed",
+        "status": "needs_human",
+        "confidence": 0.75,
+        "humanReviewRequired": true,
+        "reviewSummaryCn": "该文献涉及生物标志物的研究，但存在对临床结论的推断风险，需要人工审核。",
         "classificationAssessment": {
-          "isSupported": true,
-          "notesCn": "所选分类和证据级别适宜。"
+          "isSupported": false,
+          "notesCn": "主分类和副分类的合理性尚待确认。"
         },
         "sourceEvidenceAssessment": {
           "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": true,
-          "notesCn": "事实、报告和推论分开清晰，支持信息的证据水平合理。"
+          "evidenceLevelReasonable": false,
+          "notesCn": "证据水平被评估为中等，但未达到高水平期望。"
         },
         "riskFlags": [
           "clinical_claim",
-          "insufficient_source"
+          "weak_classification"
         ],
         "suggestedEdits": {
-          "primaryCategory": "Diagnostics & Precision Medicine",
-          "subCategory": "Diagnostics & Precision Medicine",
+          "primaryCategory": "Biotech 技术平台",
+          "subCategory": "General Biotech Research",
           "evidenceLevel": "Medium",
           "themes": [
-            "Diagnostics",
-            "Precision Medicine",
-            "Precision Oncology",
-            "Drug Screening"
+            "Biotech",
+            "Precision Oncology"
           ],
           "tags": [
-            "诊断",
-            "精准医疗",
-            "肿瘤",
-            "药筛"
+            "biotech",
+            "肿瘤"
           ],
-          "fact": "PubMed 记录显示该文献收录于 Therapeutic advances in neurological disorders，PMID 为 43169196。",
-          "report": "Occult cancer may contribute to ischemic stroke of undetermined cause, but no standardized screening strategy exists. FDG-PET/CT is resource-intensive, and methylation-based multi-cancer early detection (MCED) assays have not been validated in stroke populations.",
-          "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "fact": "PubMed 记录显示该文献收录于 International journal of molecular sciences，PMID 为 43176318。",
+          "report": "Late-stage diagnosis and the limited specificity of CA-125 and HE4 necessitate new molecular biomarkers for epithelial ovarian cancer (EOC). We asked whether machine learning can extract reproducible candidate protein biomarkers from heterogeneous public prote...",
+          "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
           "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
@@ -2994,6 +2882,234 @@ window.BHR_DATA = {
       }
     },
     {
+      "id": "pubmed-43176614",
+      "date": "2026-11-30",
+      "title": "Engineering Patient-Centered Models for Inflammatory Bowel Disease.",
+      "entity": "Organoid Research",
+      "primaryCategory": "Biotech 技术平台",
+      "subCategory": "Organoids & Advanced Disease Models",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43176614/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "Organoids",
+        "Advanced Disease Models",
+        "Diagnostics",
+        "Precision Medicine",
+        "Clinical Evidence",
+        "Regulatory Watch",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "类器官",
+        "疾病模型",
+        "诊断",
+        "精准医疗",
+        "临床",
+        "监管",
+        "肿瘤"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Cells，PMID 为 43176614。",
+      "report": "Chronic intestinal diseases such as inflammatory bowel disease (IBD) remain a major clinical challenge: many patients fail to achieve durable remission, and long-standing disease raises colorectal cancer risk. Drug development is limited by the lack of human m...",
+      "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Diagnostics & Precision Medicine, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
+      "aiReview": {
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "policyVersion": "publication-quality-v2",
+        "responseId": "resp_047e6f1412b536da006b1e20da40d887d28d0d1703e82427f6",
+        "reviewedAt": "2026-12-13T04:35:41.849545+00:00",
+        "inputHash": "3d1ad9dab0e0636777078ff5c014f3a5055b66e03a44529e046aa6cd75442465",
+        "status": "pass",
+        "confidence": 0.9,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "此信号符合中立发布标准.",
+        "classificationAssessment": {
+          "isSupported": true,
+          "notesCn": ""
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": ""
+        },
+        "riskFlags": [],
+        "suggestedEdits": {
+          "primaryCategory": "Biotech 技术平台",
+          "subCategory": "Organoids & Advanced Disease Models",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Organoids",
+            "Advanced Disease Models",
+            "Diagnostics",
+            "Precision Medicine",
+            "Clinical Evidence",
+            "Regulatory Watch",
+            "Precision Oncology"
+          ],
+          "tags": [
+            "类器官",
+            "疾病模型",
+            "诊断",
+            "精准医疗",
+            "临床",
+            "监管",
+            "肿瘤"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 Cells，PMID 为 43176614。",
+          "report": "Chronic intestinal diseases such as inflammatory bowel disease (IBD) remain a major clinical challenge: many patients fail to achieve durable remission, and long-standing disease raises colorectal cancer risk. Drug development is limited by the lack of human m...",
+          "inference": "自动分类命中规则：Organoids & Advanced Disease Models, Diagnostics & Precision Medicine, Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+        }
+      }
+    },
+    {
+      "id": "pubmed-43176815",
+      "date": "2026-11-30",
+      "title": "Goblet: An Open-Source Graph-Based Molecular Optimization Framework Guided by Boltz-2-Predicted Binding Affinity.",
+      "entity": "AI Drug Discovery Research",
+      "primaryCategory": "AI Drug Discovery",
+      "subCategory": "AI-enabled Discovery",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43176815/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "AI for Biology",
+        "Drug Discovery"
+      ],
+      "tags": [
+        "AI 制药",
+        "蛋白设计",
+        "分子生成"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Molecules (Basel, Switzerland)，PMID 为 43176815。",
+      "report": "The efficient generation of candidate molecules with high target affinity remains an important challenge in computational drug discovery. Here, we present Goblet, an open-source graph-based molecular optimization framework that uses Boltz-2-predicted binding a...",
+      "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
+      "aiReview": {
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "policyVersion": "publication-quality-v2",
+        "responseId": "resp_0f6b9eed38763e24006b1e20e066ac87d2b1e9933760e61d04",
+        "reviewedAt": "2026-12-13T04:35:41.849545+00:00",
+        "inputHash": "9ad38a9b463b9e3f02e85a7f75ae3b524688f4f25fae59113b253645a70bda03",
+        "status": "pass",
+        "confidence": 0.9,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "该信号的元数据和分类合理，信息清晰且分离，未包含不支持的临床结论。",
+        "classificationAssessment": {
+          "isSupported": true,
+          "notesCn": ""
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": ""
+        },
+        "riskFlags": [
+          "weak_classification"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "AI Drug Discovery",
+          "subCategory": "AI-enabled Discovery",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "AI for Biology",
+            "Drug Discovery"
+          ],
+          "tags": [
+            "AI 制药",
+            "蛋白设计",
+            "分子生成"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 Molecules (Basel, Switzerland)，PMID 为 43176815。",
+          "report": "The efficient generation of candidate molecules with high target affinity remains an important challenge in computational drug discovery. Here, we present Goblet, an open-source graph-based molecular optimization framework that uses Boltz-2-predicted binding affinity.",
+          "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+        }
+      }
+    },
+    {
+      "id": "pubmed-43175355",
+      "date": "2026-11-30",
+      "title": "Contemporary Integration of Artificial Intelligence in Coronary Computed Tomography Angiography.",
+      "entity": "Healthcare AI Research",
+      "primaryCategory": "Healthcare AI",
+      "subCategory": "Medical AI",
+      "eventType": "Review",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43175355/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "Healthcare AI",
+        "Medical LLM"
+      ],
+      "tags": [
+        "医疗 AI",
+        "临床决策支持"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Journal of clinical medicine，PMID 为 43175355。",
+      "report": "Coronary computed tomography angiography (CCTA) has evolved from a primarily anatomical imaging modality into a comprehensive tool for the assessment of coronary atherosclerosis and cardiovascular risk. Artificial intelligence (AI) is accelerating this transfo...",
+      "inference": "自动分类命中规则：Medical AI。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
+      "aiReview": {
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "policyVersion": "publication-quality-v2",
+        "responseId": "resp_0b3e6bec7bd83495006b1e20e4ce0887d2984d5eaafcaa4f1b",
+        "reviewedAt": "2026-12-13T04:35:41.849545+00:00",
+        "inputHash": "abc0074538a5f9543c2250116664bae6ae26a44023e9794557e5e5d54c8a5a21",
+        "status": "pass",
+        "confidence": 0.95,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "该信号符合出版标准，信息分类清晰。",
+        "classificationAssessment": {
+          "isSupported": true,
+          "notesCn": "分类合理。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": "信息清晰，无临床结论。"
+        },
+        "riskFlags": [
+          "clinical_claim",
+          "medical_advice_risk"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "Healthcare AI",
+          "subCategory": "Medical AI",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Healthcare AI",
+            "Medical LLM"
+          ],
+          "tags": [
+            "医疗 AI",
+            "临床决策支持"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 Journal of clinical medicine，PMID 为 43175355。",
+          "report": "Coronary computed tomography angiography (CCTA) has evolved from a primarily anatomical imaging modality into a comprehensive tool for the assessment of coronary atherosclerosis and cardiovascular risk. Artificial intelligence (AI) is accelerating this transformation.",
+          "inference": "自动分类命中规则：Medical AI。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+        }
+      }
+    },
+    {
       "id": "sec-0001434265-000143426526000164",
       "date": "2026-11-30",
       "title": "Genmab filed Form 6-K",
@@ -3067,240 +3183,6 @@ window.BHR_DATA = {
       }
     },
     {
-      "id": "pubmed-43169762",
-      "date": "2026-11-26",
-      "title": "Dynamic multi-omics biomarkers at the tumor-immune-cardiovascular interface for predicting and managing immune checkpoint inhibitor-associated cardiovascular toxicity: a translational review with implications for oncology and critical care nursing.",
-      "entity": "Clinical Evidence",
-      "primaryCategory": "Clinical & Regulatory",
-      "subCategory": "Clinical Evidence",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43169762/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Clinical Evidence",
-        "Regulatory Watch",
-        "Precision Oncology",
-        "Multi-omics"
-      ],
-      "tags": [
-        "临床",
-        "监管",
-        "肿瘤",
-        "多组学"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Frontiers in cardiovascular medicine，PMID 为 43169762。",
-      "report": "Immune checkpoint inhibitors (ICIs) have transformed cancer treatment by restoring antitumor T-cell activity, but the same loss of immune tolerance can injure the cardiovascular system. ICI-associated cardiovascular toxicity encompasses myocarditis, pericardia...",
-      "inference": "自动分类命中规则：Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
-      "aiReview": {
-        "provider": "openai",
-        "model": "gpt-4o-mini",
-        "policyVersion": "publication-quality-v2",
-        "responseId": "resp_0043ea375b91818d006b1d172619b087d2859ddc7ec9356aa5",
-        "reviewedAt": "2026-12-12T09:42:16.163301+00:00",
-        "inputHash": "e129cf78879dbebcadb10cb8abd953ebe4feb23b208f4ff8a138bb5317b8c06e",
-        "status": "needs_human",
-        "confidence": 0.7,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "该信号需要人工审查，因临床结论和证据水平不足。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类为中等级别的证据，但缺乏足够的信息支持其可靠性。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "报告中的结论关于ICIs的心血管毒性暗示有效性，但证据不足以支持该结论。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Clinical & Regulatory",
-          "subCategory": "Clinical Evidence",
-          "evidenceLevel": "Low",
-          "themes": [
-            "Clinical Evidence",
-            "Regulatory Watch",
-            "Precision Oncology",
-            "Multi-omics"
-          ],
-          "tags": [
-            "临床",
-            "监管",
-            "肿瘤",
-            "多组学"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Frontiers in cardiovascular medicine，PMID 为 43169762。",
-          "report": "Immune checkpoint inhibitors (ICIs) have transformed cancer treatment by restoring antitumor T-cell activity, but the same loss of immune tolerance can injure the cardiovascular system. ICI-associated cardiovascular toxicity encompasses myocarditis, pericardia...",
-          "inference": "自动分类命中规则：Clinical Evidence。该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "id": "pubmed-43169032",
-      "date": "2026-11-26",
-      "title": "A paradigm shift and emerging challenges in precision oncology for liver cancer: a narrative review.",
-      "entity": "Diagnostics Research",
-      "primaryCategory": "Diagnostics & Precision Medicine",
-      "subCategory": "Diagnostics & Precision Medicine",
-      "eventType": "Review",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43169032/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Diagnostics",
-        "Precision Medicine",
-        "Healthcare AI",
-        "Medical LLM",
-        "Precision Oncology",
-        "Multi-omics"
-      ],
-      "tags": [
-        "诊断",
-        "精准医疗",
-        "医疗 AI",
-        "临床决策支持",
-        "肿瘤",
-        "多组学"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Frontiers in medicine，PMID 为 43169032。",
-      "report": "Hepatocellular carcinoma (HCC) represents a significant global health challenge, characterized by high genomic, epigenomic, and metabolic heterogeneity. Conventional systemic therapies, including tyrosine kinase inhibitors (TKIs) and immune checkpoint inhibito...",
-      "inference": "自动分类命中规则：Diagnostics & Precision Medicine, Medical AI。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
-      "aiReview": {
-        "provider": "openai",
-        "model": "gpt-4o-mini",
-        "policyVersion": "publication-quality-v2",
-        "responseId": "resp_02ce026941a18ead006b1d1729c04887d2857142d8e8ae58f1",
-        "reviewedAt": "2026-12-12T09:42:16.163301+00:00",
-        "inputHash": "58562c5e73bb9a6d5a87ebbeff17d78dd07ebb036373d2a9a8e66331c02b2376",
-        "status": "needs_human",
-        "confidence": 0.8,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "该文献讨论了肝癌精准医疗的挑战和新进展，但报告中涉及的疗法和临床结论需要明确来源支持且不能推断效果。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类与研究内容存在一定的不匹配，需进一步审查。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "中等的证据级别不适合该类别，需要考虑研究质量等因素。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "weak_classification"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Diagnostics & Precision Medicine",
-          "subCategory": "Diagnostics & Precision Medicine",
-          "evidenceLevel": "Low",
-          "themes": [
-            "Diagnostics",
-            "Precision Medicine",
-            "Healthcare AI",
-            "Medical LLM",
-            "Precision Oncology",
-            "Multi-omics"
-          ],
-          "tags": [
-            "诊断",
-            "精准医疗",
-            "医疗 AI",
-            "临床决策支持",
-            "肿瘤",
-            "多组学"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Frontiers in medicine，PMID 为 43169032。",
-          "report": "Hepatocellular carcinoma (HCC) represents a significant global health challenge, characterized by high genomic, epigenomic, and metabolic heterogeneity. Conventional systemic therapies, including tyrosine kinase inhibitors (TKIs) and immune checkpoint inhibitors.",
-          "inference": "该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
-      "id": "pubmed-43168655",
-      "date": "2026-11-26",
-      "title": "Pretreatment plasma RAS mutant allele frequency and progression-free survival after anti-EGFR monoclonal antibody rechallenge in tissue RAS/BRAF wild-type metastatic colorectal cancer: a retrospective exploratory analysis.",
-      "entity": "Biotech Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "General Biotech Research",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43168655/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Biotech",
-        "Precision Oncology"
-      ],
-      "tags": [
-        "biotech",
-        "肿瘤"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Frontiers in oncology，PMID 为 43168655。",
-      "report": "Rechallenge with anti-epidermal growth factor receptor (EGFR) monoclonal antibodies (mAbs) has shown clinical activity as third-line or later therapy in patients with metastatic colorectal cancer (mCRC) harboring tissue RAS/BRAF wild-type (WT) status, particul...",
-      "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
-      "aiReview": {
-        "provider": "openai",
-        "model": "gpt-4o-mini",
-        "policyVersion": "publication-quality-v2",
-        "responseId": "resp_0809cf1a1dec4038006b1c1459af8087d1974e42d9431ade2b",
-        "reviewedAt": "2026-12-11T15:17:34.428662+00:00",
-        "inputHash": "da9dd92012384b90f1375dbecbd3920b8a7d20f15bdaa236c47895ffb2a04d69",
-        "status": "needs_human",
-        "confidence": 0.75,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "该记录存在潜在的解读风险，需人工审核以确认研究质量和临床结论。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "分类不够准确，可能会导致误解研究成果。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": true,
-          "evidenceLevelReasonable": false,
-          "notesCn": "证据级别未能反映文献的潜在局限性。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "weak_classification"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Biotech 技术平台",
-          "subCategory": "General Biotech Research",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Biotech",
-            "Precision Oncology"
-          ],
-          "tags": [
-            "biotech",
-            "肿瘤"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Frontiers in oncology，PMID 为 43168655。",
-          "report": "Rechallenge with anti-epidermal growth factor receptor (EGFR) monoclonal antibodies (mAbs) has shown clinical activity as third-line or later therapy in patients with metastatic colorectal cancer (mCRC) harboring tissue RAS/BRAF wild-type (WT) status, particul...",
-          "inference": "该分类仅用于情报分流，不代表研究质量或临床结论。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
-        }
-      }
-    },
-    {
       "id": "pubmed-43163385",
       "date": "2026-11-25",
       "title": "AI and multiomics in stem cell-based repair after ischemic stroke: current evidence and validation priorities.",
@@ -3366,6 +3248,82 @@ window.BHR_DATA = {
           "fact": "PubMed 记录显示该文献收录于 Frontiers in neuroscience，PMID 为 43163385。",
           "report": "AI and multiomics can describe therapeutic cell and extracellular-vesicle (EV) products and the postischemic environment, but a molecular signature matters only if it changes a defined development or treatment decision. Existing reviews address stroke single-c...",
           "inference": "自动分类命中规则：fallback。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
+        }
+      }
+    },
+    {
+      "id": "pubmed-43176733",
+      "date": "2026-11-25",
+      "title": "Dual-Channel Heterogeneous Graph Transformer Variational Autoencoder for Generative Molecular Design.",
+      "entity": "AI Drug Discovery Research",
+      "primaryCategory": "AI Drug Discovery",
+      "subCategory": "AI-enabled Discovery",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43176733/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "AI for Biology",
+        "Drug Discovery",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "AI 制药",
+        "蛋白设计",
+        "分子生成",
+        "肿瘤"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Molecules (Basel, Switzerland)，PMID 为 43176733。",
+      "report": "Molecular generation models have made outstanding contributions to chemical space exploration and innovative drug discovery. Nevertheless, current models exhibit limited adaptability in small-data scenarios such as anticancer drug research, mainly due to their...",
+      "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
+      "aiReview": {
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "policyVersion": "publication-quality-v2",
+        "responseId": "resp_0f882956946b3502006b1e20ea7b3487d293809c1a1cff9af5",
+        "reviewedAt": "2026-12-13T04:35:41.849545+00:00",
+        "inputHash": "2b6de6de9ee9bbb64d3c24989eb55bbf68b3eccbfb16dac8683c8f26d7803f69",
+        "status": "needs_human",
+        "confidence": 0.85,
+        "humanReviewRequired": true,
+        "reviewSummaryCn": "文献支持的证据水平不够，可能需要进一步验证研究质量。结论应更为谨慎。",
+        "classificationAssessment": {
+          "isSupported": false,
+          "notesCn": "主要类别和子类别在当前分类背景下使用不当。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": false,
+          "notesCn": "文献展示的贡献未得到合理证据水平支持。"
+        },
+        "riskFlags": [
+          "clinical_claim",
+          "weak_classification"
+        ],
+        "suggestedEdits": {
+          "primaryCategory": "AI Drug Discovery",
+          "subCategory": "AI-enabled Discovery",
+          "evidenceLevel": "Low",
+          "themes": [
+            "AI for Biology",
+            "Drug Discovery",
+            "Precision Oncology"
+          ],
+          "tags": [
+            "AI 制药",
+            "蛋白设计",
+            "分子生成",
+            "肿瘤"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 Molecules (Basel, Switzerland)，PMID 为 43176733。",
+          "report": "Molecular generation models have made outstanding contributions to chemical space exploration and innovative drug discovery. Nevertheless, current models exhibit limited adaptability in small-data scenarios such as anticancer drug research, mainly due to their...",
+          "inference": "自动分类命中规则：AI-enabled Discovery。该分类仅用于情报分流，不代表研究质量或临床结论。",
           "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
@@ -3442,6 +3400,77 @@ window.BHR_DATA = {
           "report": "SEC metadata describes the primary document as: 8-K.",
           "inference": "The event was automatically routed as Corporate Update from the SEC form type only. No conclusion was drawn from the filing content.",
           "unknown": "The collector has not yet extracted filing sections, exhibits, transaction terms, pipeline changes, clinical claims, or financial impact."
+        }
+      }
+    },
+    {
+      "id": "pubmed-43177000",
+      "date": "2026-11-24",
+      "title": "LNA-Modified Magnetic Bead Platform with Surface HCR for Streamlined Capture and Amplification of Serum miR-182 in Lung Cancer Diagnosis.",
+      "entity": "Diagnostics Research",
+      "primaryCategory": "Diagnostics & Precision Medicine",
+      "subCategory": "Diagnostics & Precision Medicine",
+      "eventType": "Research",
+      "sourceType": "Paper",
+      "sourceName": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43177000/",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": false,
+      "themes": [
+        "Diagnostics",
+        "Precision Medicine",
+        "Precision Oncology"
+      ],
+      "tags": [
+        "诊断",
+        "精准医疗",
+        "肿瘤"
+      ],
+      "companyIds": [],
+      "fact": "PubMed 记录显示该文献收录于 Sensors (Basel, Switzerland)，PMID 为 43177000。",
+      "report": "Accurate differentiation between malignant and benign pulmonary nodules remains a significant clinical challenge. MicroRNAs (miRNAs) are stably present in serum and exhibit early tumorigenic changes, making them ideal biomarkers for liquid biopsy-based cancer...",
+      "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
+      "aiReview": {
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "policyVersion": "publication-quality-v2",
+        "responseId": "resp_0a574dd12e1cb509006b1e20eec08087d299aca2476d64ef31",
+        "reviewedAt": "2026-12-13T04:35:41.849545+00:00",
+        "inputHash": "7984e95e8c6ced67b26a0e75bfed7dc21a1ce7107c8757687a4a3fe2983ef491",
+        "status": "pass",
+        "confidence": 0.95,
+        "humanReviewRequired": false,
+        "reviewSummaryCn": "本记录的信息来源清晰，文献引用合理，未包含临床建议或未支持的效能结论。",
+        "classificationAssessment": {
+          "isSupported": true,
+          "notesCn": "分类合理，符合提供的元数据。"
+        },
+        "sourceEvidenceAssessment": {
+          "factReportInferenceSeparated": true,
+          "evidenceLevelReasonable": true,
+          "notesCn": "事实、报告和推论已明确分开，证据水平合理。"
+        },
+        "riskFlags": [],
+        "suggestedEdits": {
+          "primaryCategory": "Diagnostics & Precision Medicine",
+          "subCategory": "Diagnostics & Precision Medicine",
+          "evidenceLevel": "Medium",
+          "themes": [
+            "Diagnostics",
+            "Precision Medicine",
+            "Precision Oncology"
+          ],
+          "tags": [
+            "诊断",
+            "精准医疗",
+            "肿瘤"
+          ],
+          "fact": "PubMed 记录显示该文献收录于 Sensors (Basel, Switzerland)，PMID 为 43177000。",
+          "report": "Accurate differentiation between malignant and benign pulmonary nodules remains a significant clinical challenge. MicroRNAs (miRNAs) are stably present in serum and exhibit early tumorigenic changes, making them ideal biomarkers for liquid biopsy-based cancer...",
+          "inference": "自动分类命中规则：Diagnostics & Precision Medicine。该分类仅用于情报分流，不代表研究质量或临床结论。",
+          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
     },
@@ -7918,85 +7947,6 @@ window.BHR_DATA = {
           "report": "The investigators of this study are developing a simple breath test to help detect gastrointestinal (gut) cancers earlier, including cancers of the oesophagus (food pipe), stomach, pancreas, liver and bowel. These cancers often cause non-specific symptoms that...",
           "inference": "自动分流为 Clinical & Regulatory / Clinical Trials，主题命中：Longevity, Biomarkers。登记状态和设计字段不能直接证明疗效或安全性。",
           "unknown": "当前登记记录未覆盖方案变化核验、结果质量判断、样本量充分性、终点质量或监管影响。"
-        }
-      }
-    },
-    {
-      "id": "pubmed-43172951",
-      "date": "2026-10-21",
-      "title": "A Single Injection of Nanogram-level MALP-2 Is Sufficient to Save 50 Percent of Lethally Irradiated Mice.",
-      "entity": "Organoid Research",
-      "primaryCategory": "Biotech 技术平台",
-      "subCategory": "Organoids & Advanced Disease Models",
-      "eventType": "Research",
-      "sourceType": "Paper",
-      "sourceName": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43172951/",
-      "reliability": "High",
-      "evidenceLevel": "Medium",
-      "needsReview": true,
-      "themes": [
-        "Organoids",
-        "Advanced Disease Models",
-        "Precision Oncology",
-        "Multi-omics"
-      ],
-      "tags": [
-        "类器官",
-        "疾病模型",
-        "肿瘤",
-        "多组学"
-      ],
-      "companyIds": [],
-      "fact": "PubMed 记录显示该文献收录于 Radiation research，PMID 为 43172951。",
-      "report": "Accidental exposure to radiation causes acute damage to the hematopoietic system and gastrointestinal tract. Using an ionizing radiation-induced injury model, we found that macrophage-activating lipopeptide-2 (MALP-2) exhibited significant radioprotective effe...",
-      "inference": "自动分类命中规则：Organoids & Advanced Disease Models。该分类仅用于情报分流，不代表研究质量或临床结论。",
-      "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。",
-      "aiReview": {
-        "provider": "openai",
-        "model": "gpt-4o-mini",
-        "policyVersion": "publication-quality-v2",
-        "responseId": "resp_0eacf5c9883ffab2006b1d172d8fe487d2bbd06803829b2a96",
-        "reviewedAt": "2026-12-12T09:42:16.163301+00:00",
-        "inputHash": "c9ccc889da8e7546c3f94db58749e6c4b607d77294eebdee314544b239a96b51",
-        "status": "needs_human",
-        "confidence": 0.85,
-        "humanReviewRequired": true,
-        "reviewSummaryCn": "该卡片存在潜在的临床结论推断，需人工审核。",
-        "classificationAssessment": {
-          "isSupported": false,
-          "notesCn": "研究的类别归类为类器官与先进疾病模型，但该研究结果的质量未充分支持该分类。"
-        },
-        "sourceEvidenceAssessment": {
-          "factReportInferenceSeparated": false,
-          "evidenceLevelReasonable": false,
-          "notesCn": "报告的结果暗示了临床效用，但未提供足够的证据支持该结论。"
-        },
-        "riskFlags": [
-          "clinical_claim",
-          "weak_classification",
-          "insufficient_source"
-        ],
-        "suggestedEdits": {
-          "primaryCategory": "Biotech 技术平台",
-          "subCategory": "Organoids & Advanced Disease Models",
-          "evidenceLevel": "Medium",
-          "themes": [
-            "Organoids",
-            "Advanced Disease Models",
-            "Precision Oncology",
-            "Multi-omics"
-          ],
-          "tags": [
-            "类器官",
-            "疾病模型",
-            "肿瘤",
-            "多组学"
-          ],
-          "fact": "PubMed 记录显示该文献收录于 Radiation Research，PMID 为 43172951。",
-          "report": "Accidental exposure to radiation causes acute damage to the hematopoietic system and gastrointestinal tract. Using an ionizing radiation-induced injury model, we found that macrophage-activating lipopeptide-2 (MALP-2) exhibited significant radioprotective effects.",
-          "inference": "分类反映了文献主题，但未确认研究的临床适用性。",
-          "unknown": "采集脚本未判断研究质量、样本量、利益冲突、临床阶段或商业化状态。"
         }
       }
     },
