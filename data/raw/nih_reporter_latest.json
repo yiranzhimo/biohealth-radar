@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "capturedAt": "2026-12-13T17:48:57+00:00",
+  "capturedAt": "2026-12-14T19:21:29+00:00",
   "source": {
     "name": "NIH RePORTER",
     "type": "Government Funding",
@@ -842,7 +842,6 @@
         "type": "Domestic For-Profits"
       },
       "matchedTerms": [
-        "gene therapy",
         "molecular diagnostics"
       ],
       "topicHints": [
@@ -1455,41 +1454,15 @@
         "type": "Domestic For-Profits"
       },
       "matchedTerms": [
-        "drug discovery",
-        "gene therapy"
+        "drug discovery"
       ],
       "topicHints": [
-        "AI Drug Discovery",
+        "RNA Therapeutics",
         "Precision Diagnostics",
-        "RNA Therapeutics"
+        "AI Drug Discovery"
       ],
       "projectSummaryExcerpt": "Abstract Alzheimer’s Disease (AD) is the most common form of late-onset dementia, affecting 7 million Americans, with prevalence expected to double by 2050. AD is associated with accumulation of misfolded protein aggregates including β-amyloid and tau, with apolipoprotein E and…",
       "sourceUrl": "https://reporter.nih.gov/project-details/11315143"
-    },
-    {
-      "applId": 11314326,
-      "projectNum": "1R42CA310337-01",
-      "projectTitle": "Dual Acting Bone Defenders for Inhibiting Cancer Mediated Bone Destruction",
-      "fiscalYear": 2026,
-      "awardAmount": 400000,
-      "awardNoticeDate": "2026-09-17",
-      "projectStartDate": "2026-09-18",
-      "projectEndDate": "2027-08-31",
-      "organization": {
-        "name": "BONESTRONG THERAPEUTICS INC.",
-        "city": "PORTLAND",
-        "state": "OR",
-        "country": "UNITED STATES",
-        "uei": "XUNHXKKMFJ63",
-        "ipf": "10091062",
-        "type": "Domestic For-Profits"
-      },
-      "matchedTerms": [
-        "cell therapy"
-      ],
-      "topicHints": [],
-      "projectSummaryExcerpt": "BoneStrong Therapeutics Inc. seeks to develop a first-in-class therapeutic that inhibits bone destruction caused by cancer. Cancer-mediated bone destruction is a common, longstanding, unmet need costing the US economy $5.3B/year. Current therapy has limited efficacy and…",
-      "sourceUrl": "https://reporter.nih.gov/project-details/11314326"
     },
     {
       "applId": 11314303,
@@ -1622,7 +1595,8 @@
         "type": "Domestic For-Profits"
       },
       "matchedTerms": [
-        "biotechnology"
+        "biotechnology",
+        "gene therapy"
       ],
       "topicHints": [],
       "projectSummaryExcerpt": "Abstract T-cell acute lymphoblastic leukemia (T-ALL) accounts for ~15% of newly diagnosed acute lymphoblastic leukemia (ALL) cases and have been associated with poor prognosis. Patients with T-ALL are typically treated with risk-based multiagent chemotherapy regimens with or…",
@@ -1681,6 +1655,31 @@
       ],
       "projectSummaryExcerpt": "Abstract Evidence is accumulating for higher efficacy of small molecule drugs that have off-rates slower than the pharmacokinetic clearance rate. Despite the importance of kinetics, the standard approach is low throughput Biacore testing in de novo drug discovery/screening. But…",
       "sourceUrl": "https://reporter.nih.gov/project-details/11254697"
+    },
+    {
+      "applId": 11252698,
+      "projectNum": "2R44NS155776-04",
+      "projectTitle": "Vibration-integrated Lancing System to Reduce Stress, Pain Response, Heel Damage and Developmental Harm from Recurring Heel Sticks in Neonates",
+      "fiscalYear": 2026,
+      "awardAmount": 1040504,
+      "awardNoticeDate": "2026-09-17",
+      "projectStartDate": "2016-05-18",
+      "projectEndDate": "2029-08-31",
+      "organization": {
+        "name": "ACTUATED MEDICAL, INC.",
+        "city": "BELLEFONTE",
+        "state": "PA",
+        "country": "UNITED STATES",
+        "uei": "VG84D4KN5LR5",
+        "ipf": "10013439",
+        "type": "Domestic For-Profits"
+      },
+      "matchedTerms": [
+        "cell therapy"
+      ],
+      "topicHints": [],
+      "projectSummaryExcerpt": "This Phase IIB SBIR further develops and clinically tests the BabyGentleStick Heel Stick Helper (BGS), a device that reduces the pain and stress associated with heel sticks through vibration-induced analgesia. BGS delivers vibration through a commercial heel stick lancet to the…",
+      "sourceUrl": "https://reporter.nih.gov/project-details/11252698"
     }
   ]
 }

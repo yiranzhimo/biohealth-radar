@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_website_resolution_queue",
-  "capturedAt": "2026-12-13T17:50:42+00:00",
-  "count": 591,
+  "capturedAt": "2026-12-14T19:23:49+00:00",
+  "count": 590,
   "items": [
     {
       "companyId": "candidate-3sbio",
@@ -411,6 +411,23 @@
       },
       "sourceTypes": [
         "Pharmaceutical Preparations"
+      ],
+      "status": "needs_official_domain"
+    },
+    {
+      "companyId": "candidate-actuated-medical",
+      "name": "Actuated Medical, Inc.",
+      "marketPageUrl": "https://reporter.nih.gov/project-details/11252698",
+      "identifiers": {
+        "nihIpf": [
+          "10013439"
+        ],
+        "uei": [
+          "VG84D4KN5LR5"
+        ]
+      },
+      "sourceTypes": [
+        "cell therapy"
       ],
       "status": "needs_official_domain"
     },
@@ -2583,23 +2600,6 @@
       "status": "needs_official_domain"
     },
     {
-      "companyId": "candidate-bio-techne",
-      "name": "BIO-TECHNE Corp",
-      "marketPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0000842023",
-      "identifiers": {
-        "cik": [
-          "0000842023"
-        ],
-        "ticker": [
-          "TECH"
-        ]
-      },
-      "sourceTypes": [
-        "Biological Products, Except Diagnostic Substances"
-      ],
-      "status": "needs_official_domain"
-    },
-    {
       "companyId": "candidate-bioadaptives",
       "name": "Bioadaptives, Inc.",
       "marketPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001575142",
@@ -3049,23 +3049,6 @@
       "status": "needs_official_domain"
     },
     {
-      "companyId": "candidate-bioxcel-therapeutics",
-      "name": "BioXcel Therapeutics, Inc.",
-      "marketPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001720893",
-      "identifiers": {
-        "cik": [
-          "0001720893"
-        ],
-        "ticker": [
-          "BTAIQ"
-        ]
-      },
-      "sourceTypes": [
-        "Pharmaceutical Preparations"
-      ],
-      "status": "needs_official_domain"
-    },
-    {
       "companyId": "candidate-bioxytran",
       "name": "Bioxytran, Inc",
       "marketPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001445815",
@@ -3203,23 +3186,6 @@
       },
       "sourceTypes": [
         "Medicinal Chemicals and Botanical Products"
-      ],
-      "status": "needs_official_domain"
-    },
-    {
-      "companyId": "candidate-bonestrong-therapeutics",
-      "name": "Bonestrong Therapeutics Inc.",
-      "marketPageUrl": "https://reporter.nih.gov/project-details/11314326",
-      "identifiers": {
-        "nihIpf": [
-          "10091062"
-        ],
-        "uei": [
-          "XUNHXKKMFJ63"
-        ]
-      },
-      "sourceTypes": [
-        "cell therapy"
       ],
       "status": "needs_official_domain"
     },
@@ -3420,6 +3386,23 @@
         ],
         "ticker": [
           "BFRG"
+        ]
+      },
+      "sourceTypes": [
+        "Pharmaceutical Preparations"
+      ],
+      "status": "needs_official_domain"
+    },
+    {
+      "companyId": "candidate-bx-liquidation",
+      "name": "BX Liquidation, Inc.",
+      "marketPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001720893",
+      "identifiers": {
+        "cik": [
+          "0001720893"
+        ],
+        "ticker": [
+          "BTAIQ"
         ]
       },
       "sourceTypes": [
@@ -5201,8 +5184,7 @@
         "AI Drug Discovery",
         "Precision Diagnostics",
         "RNA Therapeutics",
-        "drug discovery",
-        "gene therapy"
+        "drug discovery"
       ],
       "status": "needs_official_domain"
     },
@@ -7259,7 +7241,6 @@
       },
       "sourceTypes": [
         "Precision Diagnostics",
-        "gene therapy",
         "molecular diagnostics"
       ],
       "status": "needs_official_domain"
@@ -7967,7 +7948,8 @@
         ]
       },
       "sourceTypes": [
-        "biotechnology"
+        "biotechnology",
+        "gene therapy"
       ],
       "status": "needs_official_domain"
     },
@@ -9375,12 +9357,12 @@
       "status": "needs_official_domain"
     },
     {
-      "companyId": "candidate-114a81e1c0af",
-      "name": "健信超导",
-      "marketPageUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688805",
+      "companyId": "candidate-0ffd0dae7240",
+      "name": "北芯生命",
+      "marketPageUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688712",
       "identifiers": {
         "cnSecurityCode": [
-          "688805"
+          "688712"
         ]
       },
       "sourceTypes": [
@@ -9493,20 +9475,6 @@
       "identifiers": {
         "cnSecurityCode": [
           "688301"
-        ]
-      },
-      "sourceTypes": [
-        "科创生物"
-      ],
-      "status": "needs_official_domain"
-    },
-    {
-      "companyId": "candidate-5dd7a8e31714",
-      "name": "威高骨科",
-      "marketPageUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688161",
-      "identifiers": {
-        "cnSecurityCode": [
-          "688161"
         ]
       },
       "sourceTypes": [
@@ -9753,20 +9721,6 @@
       "status": "needs_official_domain"
     },
     {
-      "companyId": "candidate-c868ae2672ff",
-      "name": "百克生物",
-      "marketPageUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688276",
-      "identifiers": {
-        "cnSecurityCode": [
-          "688276"
-        ]
-      },
-      "sourceTypes": [
-        "科创生物"
-      ],
-      "status": "needs_official_domain"
-    },
-    {
       "companyId": "candidate-37878f99d02b",
       "name": "百利天恒",
       "marketPageUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688506",
@@ -9829,6 +9783,20 @@
       "identifiers": {
         "cnSecurityCode": [
           "688382"
+        ]
+      },
+      "sourceTypes": [
+        "科创生物"
+      ],
+      "status": "needs_official_domain"
+    },
+    {
+      "companyId": "candidate-9759a3e21b9d",
+      "name": "益诺思",
+      "marketPageUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688710",
+      "identifiers": {
+        "cnSecurityCode": [
+          "688710"
         ]
       },
       "sourceTypes": [
@@ -9941,6 +9909,20 @@
       "identifiers": {
         "cnSecurityCode": [
           "688331"
+        ]
+      },
+      "sourceTypes": [
+        "科创生物"
+      ],
+      "status": "needs_official_domain"
+    },
+    {
+      "companyId": "candidate-9e096b2fead1",
+      "name": "药康生物",
+      "marketPageUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688046",
+      "identifiers": {
+        "cnSecurityCode": [
+          "688046"
         ]
       },
       "sourceTypes": [
