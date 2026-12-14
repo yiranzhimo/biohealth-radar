@@ -96,9 +96,9 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-08-10T13:46:20+00:00",
       "capturedAt": "2026-08-10T13:46:20+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "10x-genomics",
@@ -149,9 +149,9 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-08-10T13:46:20+00:00",
       "capturedAt": "2026-08-10T13:46:20+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "akeso",
@@ -173,7 +173,7 @@
       "resolvedUrl": "https://www.akesobio.com/en/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Akeso, Inc | Home",
       "description": "",
       "headings": [],
@@ -198,7 +198,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-11-17T13:46:30+00:00",
       "capturedAt": "2026-11-17T13:46:30+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "akeso",
@@ -270,7 +270,7 @@
       "resolvedUrl": "https://www.alnylam.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "The Leading RNAi Therapeutics Company | Alnylam",
       "description": "Alnylam has pioneered RNAi therapeutics, an innovative approach to gene silencing. We are driven by science and committed to developing transformational medicines for patients.",
       "headings": [
@@ -312,7 +312,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-11-19T13:49:16+00:00",
       "capturedAt": "2026-11-19T13:49:16+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "alnylam",
@@ -373,7 +373,7 @@
       "resolvedUrl": "https://www.altoslabs.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Altos Labs",
       "description": "Altos Labs is a biotechnology company focused on restoring cell health and resilience through cell rejuvenation to reverse disease, injury, and the disabilities that occur throughout life. Learn more about Altos.",
       "headings": [
@@ -406,7 +406,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-08-10T13:46:20+00:00",
       "capturedAt": "2026-08-10T13:46:20+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "altos-labs",
@@ -516,9 +516,9 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-08-10T13:46:20+00:00",
       "capturedAt": "2026-08-10T13:46:20+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "URLError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "arcellx",
@@ -573,9 +573,9 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-08-10T13:46:20+00:00",
       "capturedAt": "2026-08-10T13:46:20+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "URLError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "arvinas",
@@ -626,9 +626,9 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-11-19T13:49:16+00:00",
       "capturedAt": "2026-11-19T13:49:16+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "arvinas",
@@ -639,15 +639,15 @@
       "resolvedUrl": "https://www.arvinas.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Targeted Protein Degradation Therapeutics | Arvinas",
       "description": "Arvinas is a clinical-stage biotechnology company leading the way in targeted protein degradation therapeutics.",
       "headings": [
         "PROPELLING THE FUTURE",
         "Latest News",
+        "Arvinas Announces Initial Data from Phase 1 Trial of ARV-393 (zaloblideg) Showing 53% ORR and 33% CR Rate in Patients with Nodal T-follicular Helper Cell Lymphoma of Angioimmunoblastic Type (nTFHL-AI)",
         "Arvinas Receives FDA Fast Track Designation for ARV-393 (zaloblideg) in Relapsed/Refractory Nodal T-follicular Helper Cell Lymphoma of Angioimmunoblastic Type (nTFHL-AI)",
         "Arvinas Appoints Alfred Sandrock, M.D., Ph.D., to its Board of Directors",
-        "Arvinas to Present at Piper Sandler 38th Annual Healthcare Conference",
         "If you’re inspired, please take a look at the current list of opportunities to join our team.",
         "Our Hope is to Revolutionize Drug Discovery",
         "Leading the Way with Innovation",
@@ -672,16 +672,16 @@
         "Partnerships are a Pivotal Part of Our Process We partner with leading drug companies, academic experts, and innovative partners to further broaden and accelerate our clinical programs."
       ],
       "planExcerpts": [],
-      "contentHash": "2b0699b60ebb3f079fedfd1eb46ab614ae365f5d752d76ffb167c4449d81da41",
-      "visibleTextHash": "64cc91e4d4b0654a2f17ae74bdbce3bacae166fd1ad17af54e0d6079f160a2ca",
-      "visibleTextChars": 5460,
-      "lastModified": "Fri, 04 Dec 2026 05:30:29 GMT",
-      "changeType": "unchanged",
+      "contentHash": "686e5fb52405a7f5b779ce04bd1d00145a06f03e905340e608cda65ecd049980",
+      "visibleTextHash": "d4871300624bbf8408eaa63f851f64e760b4aadfbeaa95dc4a19443d8fe26d92",
+      "visibleTextChars": 5591,
+      "lastModified": "Mon, 14 Dec 2026 21:25:33 GMT",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
-      "lastChangedAt": "2026-12-04T05:30:05+00:00",
-      "capturedAt": "2026-12-04T05:30:05+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastChangedAt": "2026-12-14T21:28:56+00:00",
+      "capturedAt": "2026-12-14T21:28:56+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "arvinas",
@@ -796,9 +796,9 @@
       "firstObservedAt": "2026-08-15T04:59:27+00:00",
       "lastChangedAt": "2026-09-23T09:29:32+00:00",
       "capturedAt": "2026-09-23T09:29:32+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "autolus",
@@ -859,9 +859,9 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-11-19T13:49:16+00:00",
       "capturedAt": "2026-11-19T13:49:16+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "beam-therapeutics",
@@ -872,7 +872,7 @@
       "resolvedUrl": "https://beamtx.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Breaking new ground to advance science with the potential to change lives | Beam Therapeutics",
       "description": "",
       "headings": [
@@ -900,7 +900,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-12-04T05:30:05+00:00",
       "capturedAt": "2026-12-04T05:30:05+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "beam-therapeutics",
@@ -1030,9 +1030,9 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-11-30T16:03:32+00:00",
       "capturedAt": "2026-11-30T16:03:32+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "beone-medicines",
@@ -1085,9 +1085,9 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-11-12T13:10:08+00:00",
       "capturedAt": "2026-11-12T13:10:08+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "c4-therapeutics",
@@ -1134,9 +1134,9 @@
       "firstObservedAt": "2026-11-19T13:49:16+00:00",
       "lastChangedAt": "2026-11-19T13:49:16+00:00",
       "capturedAt": "2026-11-19T13:49:16+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "c4-therapeutics",
@@ -1147,7 +1147,7 @@
       "resolvedUrl": "https://c4therapeutics.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Home - C4 Therapeutics",
       "description": "",
       "headings": [
@@ -1173,7 +1173,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-11-05T12:41:32+00:00",
       "capturedAt": "2026-11-05T12:41:32+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "c4-therapeutics",
@@ -1195,7 +1195,7 @@
       "resolvedUrl": "https://www.calicolabs.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Home - Calico",
       "description": "",
       "headings": [
@@ -1229,7 +1229,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-10-28T10:46:12+00:00",
       "capturedAt": "2026-10-28T10:46:12+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "calico",
@@ -1355,6 +1355,46 @@
       "lastChangedAt": "2026-08-10T13:46:20+00:00",
       "capturedAt": "2026-08-10T13:46:20+00:00",
       "lastCheckedAt": "2026-12-12T20:00:05+00:00"
+    },
+    {
+      "companyId": "candidate-0ffd0dae7240",
+      "companyName": "北芯生命",
+      "sourceRole": "official",
+      "sourceType": "Company",
+      "requestedUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688712",
+      "resolvedUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688712",
+      "contentType": "text/html",
+      "refreshIntervalDays": 7,
+      "nextCheckAt": "2026-12-21T21:28:56+00:00",
+      "title": "公司概况 | 上海证券交易所",
+      "description": "",
+      "headings": [
+        "上交所APP\"通办\"栏目",
+        "行情指标",
+        "行情走势",
+        "成交统计",
+        "融资融券统计",
+        "大宗交易统计",
+        "交易信息公开",
+        "公司公告",
+        "监管",
+        "监管措施",
+        "监管问询",
+        "监管动态"
+      ],
+      "excerpts": [],
+      "businessExcerpts": [],
+      "productExcerpts": [],
+      "planExcerpts": [],
+      "contentHash": "efd52ecb6183501dc8a74fe0aa945592c194a9a2403485bf195797a585b30626",
+      "visibleTextHash": "f367b87bfde38e9518cff2695ce9cf7c6d5fd39c496120a06c1cdb4fcecd6d2a",
+      "visibleTextChars": 1470,
+      "changeType": "new",
+      "lastCheckStatus": "success",
+      "firstObservedAt": "2026-12-14T21:28:56+00:00",
+      "lastChangedAt": "2026-12-14T21:28:56+00:00",
+      "capturedAt": "2026-12-14T21:28:56+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "candidate-114a81e1c0af",
@@ -2758,6 +2798,46 @@
       "lastCheckedAt": "2026-12-12T20:00:05+00:00"
     },
     {
+      "companyId": "candidate-9759a3e21b9d",
+      "companyName": "益诺思",
+      "sourceRole": "official",
+      "sourceType": "Company",
+      "requestedUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688710",
+      "resolvedUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688710",
+      "contentType": "text/html",
+      "refreshIntervalDays": 7,
+      "nextCheckAt": "2026-12-21T21:28:56+00:00",
+      "title": "公司概况 | 上海证券交易所",
+      "description": "",
+      "headings": [
+        "上交所APP\"通办\"栏目",
+        "行情指标",
+        "行情走势",
+        "成交统计",
+        "融资融券统计",
+        "大宗交易统计",
+        "交易信息公开",
+        "公司公告",
+        "监管",
+        "监管措施",
+        "监管问询",
+        "监管动态"
+      ],
+      "excerpts": [],
+      "businessExcerpts": [],
+      "productExcerpts": [],
+      "planExcerpts": [],
+      "contentHash": "efd52ecb6183501dc8a74fe0aa945592c194a9a2403485bf195797a585b30626",
+      "visibleTextHash": "f367b87bfde38e9518cff2695ce9cf7c6d5fd39c496120a06c1cdb4fcecd6d2a",
+      "visibleTextChars": 1470,
+      "changeType": "new",
+      "lastCheckStatus": "success",
+      "firstObservedAt": "2026-12-14T21:28:56+00:00",
+      "lastChangedAt": "2026-12-14T21:28:56+00:00",
+      "capturedAt": "2026-12-14T21:28:56+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
+    },
+    {
       "companyId": "candidate-97d3efdd3446",
       "companyName": "必贝特",
       "sourceRole": "official",
@@ -2876,6 +2956,46 @@
       "lastChangedAt": "2026-08-10T13:46:20+00:00",
       "capturedAt": "2026-08-10T13:46:20+00:00",
       "lastCheckedAt": "2026-12-12T20:00:05+00:00"
+    },
+    {
+      "companyId": "candidate-9e096b2fead1",
+      "companyName": "药康生物",
+      "sourceRole": "official",
+      "sourceType": "Company",
+      "requestedUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688046",
+      "resolvedUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688046",
+      "contentType": "text/html",
+      "refreshIntervalDays": 7,
+      "nextCheckAt": "2026-12-21T21:28:56+00:00",
+      "title": "公司概况 | 上海证券交易所",
+      "description": "",
+      "headings": [
+        "上交所APP\"通办\"栏目",
+        "行情指标",
+        "行情走势",
+        "成交统计",
+        "融资融券统计",
+        "大宗交易统计",
+        "交易信息公开",
+        "公司公告",
+        "监管",
+        "监管措施",
+        "监管问询",
+        "监管动态"
+      ],
+      "excerpts": [],
+      "businessExcerpts": [],
+      "productExcerpts": [],
+      "planExcerpts": [],
+      "contentHash": "efd52ecb6183501dc8a74fe0aa945592c194a9a2403485bf195797a585b30626",
+      "visibleTextHash": "f367b87bfde38e9518cff2695ce9cf7c6d5fd39c496120a06c1cdb4fcecd6d2a",
+      "visibleTextChars": 1470,
+      "changeType": "new",
+      "lastCheckStatus": "success",
+      "firstObservedAt": "2026-12-14T21:28:56+00:00",
+      "lastChangedAt": "2026-12-14T21:28:56+00:00",
+      "capturedAt": "2026-12-14T21:28:56+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "candidate-9f07e257c157",
@@ -3875,7 +3995,7 @@
       "resolvedUrl": "https://reporter.nih.gov/project-details/11252698",
       "contentType": "text/html",
       "refreshIntervalDays": 7,
-      "nextCheckAt": "2026-09-28T10:10:30+00:00",
+      "nextCheckAt": "2026-12-21T21:28:56+00:00",
       "title": "RePORT ⟩ RePORTER",
       "description": "",
       "headings": [],
@@ -3888,12 +4008,12 @@
       "visibleTextChars": 0,
       "etag": "\"1dd395dcde4020b\"",
       "lastModified": "Mon, 31 Aug 2026 15:31:34 GMT",
-      "changeType": "new",
+      "changeType": "unchanged",
       "lastCheckStatus": "success",
       "firstObservedAt": "2026-09-21T10:10:30+00:00",
       "lastChangedAt": "2026-09-21T10:10:30+00:00",
       "capturedAt": "2026-09-21T10:10:30+00:00",
-      "lastCheckedAt": "2026-09-21T10:10:30+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "candidate-acumen-pharmaceuticals",
@@ -12267,6 +12387,45 @@
       "lastChangedAt": "2026-08-18T05:04:41+00:00",
       "capturedAt": "2026-08-18T05:04:41+00:00",
       "lastCheckedAt": "2026-09-23T09:29:32+00:00"
+    },
+    {
+      "companyId": "candidate-bx-liquidation",
+      "companyName": "BX Liquidation, Inc.",
+      "sourceRole": "official",
+      "sourceType": "Company",
+      "requestedUrl": "https://www.sec.gov/edgar/browse/?CIK=0001720893",
+      "resolvedUrl": "https://www.sec.gov/edgar/browse/?CIK=0001720893",
+      "contentType": "text/html",
+      "refreshIntervalDays": 7,
+      "nextCheckAt": "2026-12-21T21:28:56+00:00",
+      "title": "EDGAR Entity Landing Page",
+      "description": "",
+      "headings": [
+        "EDGAR | Company Search Results"
+      ],
+      "excerpts": [
+        "This company's Exchange Act registration has been revoked",
+        "This company's Exchange Act registration as a Municipal Advisor has been revoked",
+        "This company's Exchange Act registration as a Municipal Advisor has been cancelled",
+        "No 8-K filing data for this company in last days"
+      ],
+      "businessExcerpts": [
+        "This company's Exchange Act registration has been revoked",
+        "This company's Exchange Act registration as a Municipal Advisor has been revoked",
+        "This company's Exchange Act registration as a Municipal Advisor has been cancelled",
+        "No 8-K filing data for this company in last days"
+      ],
+      "productExcerpts": [],
+      "planExcerpts": [],
+      "contentHash": "c644ef5800889c16ce5a108d1d3410762d0b2b5e9b236f74a57b56b8bab3ff56",
+      "visibleTextHash": "685548ba54497f9c6f4147f08dddd06bf695431c02ccb85613def2650a3e427d",
+      "visibleTextChars": 2482,
+      "changeType": "new",
+      "lastCheckStatus": "success",
+      "firstObservedAt": "2026-12-14T21:28:56+00:00",
+      "lastChangedAt": "2026-12-14T21:28:56+00:00",
+      "capturedAt": "2026-12-14T21:28:56+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "candidate-c21-investments",
@@ -31603,9 +31762,9 @@
       "firstObservedAt": "2026-08-10T11:02:12+00:00",
       "lastChangedAt": "2026-11-19T13:49:16+00:00",
       "capturedAt": "2026-11-19T13:49:16+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "crispr-therapeutics",
@@ -31616,7 +31775,7 @@
       "resolvedUrl": "https://crisprtx.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Home | CRISPR Therapeutics",
       "description": "",
       "headings": [
@@ -31658,7 +31817,7 @@
       "firstObservedAt": "2026-08-10T11:02:12+00:00",
       "lastChangedAt": "2026-12-09T18:19:45+00:00",
       "capturedAt": "2026-12-09T18:19:45+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "crispr-therapeutics",
@@ -31708,7 +31867,7 @@
       "resolvedUrl": "https://emulatebio.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Emulate | Organ-Chips for Research & Development",
       "description": "Next-generation Organ-on-a-Chip technology allows researchers to emulate biology and predict human response. Get started today.",
       "headings": [
@@ -31746,7 +31905,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-11-25T14:52:13+00:00",
       "capturedAt": "2026-11-25T14:52:13+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "emulate",
@@ -31842,9 +32001,9 @@
       "firstObservedAt": "2026-11-19T13:49:16+00:00",
       "lastChangedAt": "2026-11-19T13:49:16+00:00",
       "capturedAt": "2026-11-19T13:49:16+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "genmab",
@@ -31855,7 +32014,7 @@
       "resolvedUrl": "https://www.genmab.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Welcome to Genmab",
       "description": "",
       "headings": [],
@@ -31871,7 +32030,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-08-10T13:46:20+00:00",
       "capturedAt": "2026-08-10T13:46:20+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "genmab",
@@ -31936,7 +32095,7 @@
       "resolvedUrl": "https://guardanthealth.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Guardant Health | Conquering Cancer With Data",
       "description": "Guardant Health is a leading precision medicine company focused on transforming patient care and conquering cancer with data.",
       "headings": [
@@ -31968,7 +32127,7 @@
       "firstObservedAt": "2026-08-10T11:02:12+00:00",
       "lastChangedAt": "2026-11-21T12:56:57+00:00",
       "capturedAt": "2026-11-21T12:56:57+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "guardant-health",
@@ -32014,7 +32173,7 @@
       "resolvedUrl": "https://www.huborganoids.nl/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Patient-derived organoids CRO | Drug discovery | Organoid development services - HUB Organoids",
       "description": "A PATIENT IN THE LAB® HUB Organoids predict patient response to treatment. Our patented technology allows the development of patient-derived “mini-organs in a dish” from both healthy and diseased tissues to close the gap between the lab and the clinic.",
       "headings": [
@@ -32056,7 +32215,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-09-02T08:58:56+00:00",
       "capturedAt": "2026-09-02T08:58:56+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "hub-organoids",
@@ -32117,9 +32276,9 @@
       "firstObservedAt": "2026-11-19T13:49:16+00:00",
       "lastChangedAt": "2026-11-19T13:49:16+00:00",
       "capturedAt": "2026-11-19T13:49:16+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "illumina",
@@ -32130,7 +32289,7 @@
       "resolvedUrl": "https://www.illumina.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Illumina | Sequencing and array solutions to fuel genomic discoveries",
       "description": "Illumina sequencing and array technologies drive advances in life science research, translational and consumer genomics, and molecular diagnostics.",
       "headings": [
@@ -32174,7 +32333,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-11-12T13:10:08+00:00",
       "capturedAt": "2026-11-12T13:10:08+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "illumina",
@@ -32240,7 +32399,7 @@
       "resolvedUrl": "https://insilico.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Main | Insilico Medicine",
       "description": "Generative AI and Automation for Longevity and Sustainability",
       "headings": [
@@ -32275,7 +32434,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-12-11T21:18:59+00:00",
       "capturedAt": "2026-12-11T21:18:59+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "insilico-medicine",
@@ -32354,9 +32513,9 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-11-19T13:49:16+00:00",
       "capturedAt": "2026-11-19T13:49:16+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "intellia",
@@ -32367,7 +32526,7 @@
       "resolvedUrl": "https://www.intelliatx.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Intellia Therapeutics - Revolutionize the course of medicine",
       "description": "Intellia Therapeutics, a leading clinical-stage genome editing company, is developing novel, potentially curative therapeutics leveraging CRISPR-based technologies.",
       "headings": [
@@ -32406,7 +32565,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-11-11T12:05:12+00:00",
       "capturedAt": "2026-11-11T12:05:12+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "intellia",
@@ -32502,9 +32661,9 @@
       "firstObservedAt": "2026-11-19T13:49:16+00:00",
       "lastChangedAt": "2026-11-19T13:49:16+00:00",
       "capturedAt": "2026-11-19T13:49:16+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "ionis",
@@ -32515,7 +32674,7 @@
       "resolvedUrl": "https://ionis.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Innovating to Change the Course of Human Health | IONIS",
       "description": "Discover how we are enabling better futures for people living with serious disease through groundbreaking innovations. Learn about our mission here.",
       "headings": [
@@ -32556,7 +32715,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-12-09T18:19:45+00:00",
       "capturedAt": "2026-12-09T18:19:45+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "ionis",
@@ -32666,9 +32825,9 @@
       "firstObservedAt": "2026-08-10T11:02:12+00:00",
       "lastChangedAt": "2026-11-19T13:49:16+00:00",
       "capturedAt": "2026-11-19T13:49:16+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "legend-biotech",
@@ -32679,7 +32838,7 @@
       "resolvedUrl": "https://legendbiotech.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "HOME - Legend Biotech",
       "description": "Legend Biotech is a global, commercial-stage biotechnology company developing and manufacturing novel therapies. We explore and apply innovative technologies to deliver cutting-edge options for patients around the world.",
       "headings": [
@@ -32723,7 +32882,7 @@
       "firstObservedAt": "2026-08-10T11:02:12+00:00",
       "lastChangedAt": "2026-12-11T21:18:59+00:00",
       "capturedAt": "2026-12-11T21:18:59+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "legend-biotech",
@@ -32765,7 +32924,7 @@
       "resolvedUrl": "https://www.mimetas.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Human Tissue Models for Advanced Drug Discovery",
       "description": "Explore MIMETAS' Organ-on-a-Chip platform for innovative human tissue models that enhance drug discovery while reducing risks and ethical concerns.",
       "headings": [
@@ -32808,7 +32967,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-11-27T14:14:35+00:00",
       "capturedAt": "2026-11-27T14:14:35+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "mimetas",
@@ -32906,10 +33065,11 @@
       "resolvedUrl": "https://www.modernatx.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Pioneering mRNA technology - Moderna",
       "description": "Learn how we’re changing the world of medicine. Discover career opportunities, our product pipeline, and browse media resources. Meet Moderna.",
       "headings": [
+        "The Promise of Multiplexed T-Cell Engagers: A New Investigational Approach to Cancer Treatment",
         "mNEXSPIKE and Moderna's Culture of Innovation",
         "IR Insights: Moderna’s 2026 Analyst Day",
         "IR Insights: Recapping our Third Quarter 2026 Earnings Report",
@@ -32920,8 +33080,7 @@
         "IR Insights: Recapping our Second Quarter 2026 Earnings Report",
         "IR Insights: Recapping Moderna’s Science Day",
         "Building Moderna's Next Decade of Growth: Executing on Our Commercial Opportunities Today While Inventing New Modalities for Tomorrow",
-        "Building the Future of Oncology: From Treatment to Prevention",
-        "Lynch Syndrome: Exploring the Potential of mRNA in Cancer Prevention"
+        "Building the Future of Oncology: From Treatment to Prevention"
       ],
       "excerpts": [
         "Moderna's mission is to deliver the greatest possible impact to people through mRNA medicines.",
@@ -32941,16 +33100,16 @@
         "Technical Program Manager, Cybersecurity Remediation"
       ],
       "planExcerpts": [],
-      "contentHash": "d5ad406cc0d8ca6b276e439003e27f3f7bb34a9337e3c621103188deb6de909e",
-      "visibleTextHash": "2f6c9718adc0747ed3d07281f80468b1a3e2f9dea2596e1766bc1dbd76d7d65d",
-      "visibleTextChars": 6108,
-      "lastModified": "Mon, 07 Dec 2026 17:43:52 GMT",
-      "changeType": "unchanged",
+      "contentHash": "642d5d264c6fab0fead1a4437b0e5059f01d383e2bb8a88c9bd2864f48568d8f",
+      "visibleTextHash": "b6ed3dd7780673323d53e960ce92735689472ae498680f69baff2c518884da45",
+      "visibleTextChars": 6339,
+      "lastModified": "Mon, 14 Dec 2026 12:38:23 GMT",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "firstObservedAt": "2026-08-10T11:02:12+00:00",
-      "lastChangedAt": "2026-12-09T18:19:45+00:00",
-      "capturedAt": "2026-12-09T18:19:45+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastChangedAt": "2026-12-14T21:28:56+00:00",
+      "capturedAt": "2026-12-14T21:28:56+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "moderna",
@@ -33084,9 +33243,9 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-11-30T16:03:32+00:00",
       "capturedAt": "2026-11-30T16:03:32+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "natera",
@@ -33134,9 +33293,9 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-08-10T13:46:20+00:00",
       "capturedAt": "2026-08-10T13:46:20+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "nurix",
@@ -33190,9 +33349,9 @@
       "firstObservedAt": "2026-11-19T13:49:16+00:00",
       "lastChangedAt": "2026-11-19T13:49:16+00:00",
       "capturedAt": "2026-11-19T13:49:16+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "nurix",
@@ -33203,7 +33362,7 @@
       "resolvedUrl": "https://www.nurixtx.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Nurix | Medicines to Outmatch Disease",
       "description": "Discover Nurix Therapeutic's targeted protein degradation platform, combining degraders and DACs to transform cancer and autoimmune disease treatment.",
       "headings": [
@@ -33238,12 +33397,12 @@
       "contentHash": "19bf2d4fd13a5cd67e581f18c85d3b5c893b5f53014b6d3e2f881c052dcee0da",
       "visibleTextHash": "c61973de177d9af3d6493f3a8faa2f2345b4ff7c6a8d6b0b84118dc10fbeaab8",
       "visibleTextChars": 3524,
-      "changeType": "updated",
+      "changeType": "unchanged",
       "lastCheckStatus": "success",
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-12-13T19:26:44+00:00",
       "capturedAt": "2026-12-13T19:26:44+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "nurix",
@@ -33349,7 +33508,7 @@
       "resolvedUrl": "https://nykode.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-13T20:00:05+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Home - Nykode",
       "description": "The Nykode Therapeutics platform is built around the Vaccibody molecule: An immunotherapy platform for the future of medicine.",
       "headings": [
@@ -33388,7 +33547,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-12-10T20:04:36+00:00",
       "capturedAt": "2026-12-10T20:04:36+00:00",
-      "lastCheckedAt": "2026-12-12T20:00:05+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "nykode-therapeutics",
@@ -33460,7 +33619,7 @@
       "resolvedUrl": "https://nanoporetech.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Welcome to Oxford Nanopore Technologies",
       "description": "Discover a new generation of molecular sensing technology which offers short to ultra-long native DNA and RNA reads.",
       "headings": [
@@ -33495,7 +33654,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-12-06T13:52:53+00:00",
       "capturedAt": "2026-12-06T13:52:53+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "oxford-nanopore",
@@ -33598,9 +33757,9 @@
       "firstObservedAt": "2026-08-10T11:02:12+00:00",
       "lastChangedAt": "2026-11-19T13:49:16+00:00",
       "capturedAt": "2026-11-19T13:49:16+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00"
+      "lastFailureAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "recursion",
@@ -33611,7 +33770,7 @@
       "resolvedUrl": "https://recursion.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Pioneering AI Drug Discovery | Recursion",
       "description": "Dive into Recursion's innovative approach to decoding biology. Join our mission & explore what AI drug discovery companies can do. Contact us today!",
       "headings": [
@@ -33653,7 +33812,7 @@
       "firstObservedAt": "2026-08-10T11:02:12+00:00",
       "lastChangedAt": "2026-11-19T13:49:16+00:00",
       "capturedAt": "2026-11-19T13:49:16+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "recursion",
@@ -33712,7 +33871,7 @@
       "resolvedUrl": "https://www.retro.bio/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Retro Biosciences",
       "description": "Retro Biosciences develops therapies that target aging biology to extend healthy human lifespan by 10 years.",
       "headings": [
@@ -33747,7 +33906,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-12-09T18:19:45+00:00",
       "capturedAt": "2026-12-09T18:19:45+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "retro-biosciences",
@@ -33856,7 +34015,7 @@
       "resolvedUrl": "https://www.sumitomo-pharma.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "Sumitomo Pharma Co., Ltd.",
       "description": "For the betterment of healthcare and fuller lives of people worldwide, we will continue to take on challenges to develop innovative pharmaceuticals and healthcare solutions. This is the website of Sumitomo Pharma Co., Ltd.",
       "headings": [
@@ -33886,17 +34045,17 @@
         "iPS Cell-Derived Product Transportation Project"
       ],
       "planExcerpts": [],
-      "contentHash": "543c50bb0780891e2efe99dce414556a4ac07632bea7a5522eb63f8755631c0e",
-      "visibleTextHash": "a84ecebc4011a1971b70b078fea17aca2287c32fe39e9c3c11cfd99c39dc3e19",
-      "visibleTextChars": 5769,
-      "etag": "\"6ad5b810504a592fb5dfa3933ce07344\"",
-      "lastModified": "Wed, 11 Nov 2026 02:01:02 GMT",
-      "changeType": "unchanged",
+      "contentHash": "c43c1a09c9a068affbb20a4f87b627ea1f7306f16ca5c8e60f0dc15819803502",
+      "visibleTextHash": "f227643f09410edbd74302e325cded42e0e3d0744d5ef063937b61256b6fa8fe",
+      "visibleTextChars": 5946,
+      "etag": "\"642d5f83d1dbbc683e1c1e0de283e43c\"",
+      "lastModified": "Sun, 13 Dec 2026 23:48:32 GMT",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
-      "lastChangedAt": "2026-11-11T12:05:12+00:00",
-      "capturedAt": "2026-11-11T12:05:12+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastChangedAt": "2026-12-14T21:28:56+00:00",
+      "capturedAt": "2026-12-14T21:28:56+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "sumitomo-pharma",
@@ -33969,8 +34128,8 @@
       "sourceType": "Company",
       "requestedUrl": "https://www.tempus.com/",
       "lastCheckStatus": "failed",
-      "lastFailureAt": "2026-12-13T19:26:44+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00",
+      "lastFailureAt": "2026-12-14T21:28:56+00:00",
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00",
       "lastCheckError": "HTTPError"
     },
     {
@@ -34029,7 +34188,7 @@
       "resolvedUrl": "https://www.xtalpi.com/",
       "contentType": "text/html",
       "refreshIntervalDays": 1,
-      "nextCheckAt": "2026-12-14T19:26:44+00:00",
+      "nextCheckAt": "2026-12-15T21:28:56+00:00",
       "title": "晶泰科技 | 人工智能 × 机器人技术平台赋能行业创新",
       "description": "以人工智能和机器人技术为驱动力，晶泰致力于用量子物理、AI、云计算、机器人实验等前沿技术领域打造了面向未来产业的创新型研发平台。该平台凭借共性技术集成优势，满足微观分子世界探索的需求。广泛赋能生物医药行业、新材料、石油化工、新能源等领域，为未来产业发展注入澎湃新动力。",
       "headings": [
@@ -34066,7 +34225,7 @@
       "firstObservedAt": "2026-08-10T13:46:20+00:00",
       "lastChangedAt": "2026-10-12T12:22:30+00:00",
       "capturedAt": "2026-10-12T12:22:30+00:00",
-      "lastCheckedAt": "2026-12-13T19:26:44+00:00"
+      "lastCheckedAt": "2026-12-14T21:28:56+00:00"
     },
     {
       "companyId": "xtalpi",

@@ -5926,15 +5926,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-arvinas-official-2b0699b60ebb",
+      "id": "evidence-company-arvinas-official-686e5fb52405",
       "signalId": null,
       "companyIds": [
         "arvinas"
       ],
-      "publishedAt": "2026-12-04",
-      "snapshotDate": "2026-12-04",
+      "publishedAt": "2026-12-14",
+      "snapshotDate": "2026-12-14",
       "title": "Targeted Protein Degradation Therapeutics | Arvinas",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Arvinas — Official Website",
@@ -5950,7 +5950,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 2b0699b60ebb3f079fedfd1eb46ab614ae365f5d752d76ffb167c4449d81da41.",
+      "fact": "The official page was captured with normalized-content hash 686e5fb52405a7f5b779ce04bd1d00145a06f03e905340e608cda65ecd049980.",
       "report": "公司官方页面表述：Arvinas 是一家临床阶段的生物技术公司，在靶向蛋白降解治疗领域处于领先地位。",
       "reportOriginal": "Arvinas is a clinical-stage biotechnology company leading the way in targeted protein degradation therapeutics.",
       "reportCn": "Arvinas 是一家临床阶段的生物技术公司，在靶向蛋白降解治疗领域处于领先地位。",
@@ -5963,8 +5963,8 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "2b0699b60ebb3f079fedfd1eb46ab614ae365f5d752d76ffb167c4449d81da41",
-      "changeType": "unchanged",
+      "contentHash": "686e5fb52405a7f5b779ce04bd1d00145a06f03e905340e608cda65ecd049980",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Arvinas is a clinical-stage biotechnology company leading the way in targeted protein degradation therapeutics.",
@@ -6740,6 +6740,48 @@
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "efd52ecb6183501dc8a74fe0aa945592c194a9a2403485bf195797a585b30626",
       "changeType": "unchanged",
+      "lastCheckStatus": "success",
+      "excerpts": [],
+      "businessExcerpts": [],
+      "productExcerpts": [],
+      "planExcerpts": []
+    },
+    {
+      "id": "evidence-company-candidate-0ffd0dae7240-official-efd52ecb6183",
+      "signalId": null,
+      "companyIds": [
+        "candidate-0ffd0dae7240"
+      ],
+      "publishedAt": "2026-12-14",
+      "snapshotDate": "2026-12-14",
+      "title": "公司概况 | 上海证券交易所",
+      "eventType": "Official Source Snapshot",
+      "evidenceKind": "Official Company Source",
+      "sourceType": "Company",
+      "sourceName": "北芯生命 — Official Website",
+      "sourceRole": "official",
+      "sourceUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688712",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Company Intelligence"
+      ],
+      "tags": [
+        "Official Source",
+        "Official Website"
+      ],
+      "fact": "The official page was captured with normalized-content hash efd52ecb6183501dc8a74fe0aa945592c194a9a2403485bf195797a585b30626.",
+      "report": "公司官方页面表述：公司概况 | 上海证券交易所",
+      "reportOriginal": "公司概况 | 上海证券交易所",
+      "reportCn": "公司概况 | 上海证券交易所",
+      "translation": {
+        "status": "not_needed"
+      },
+      "inference": "",
+      "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
+      "contentHash": "efd52ecb6183501dc8a74fe0aa945592c194a9a2403485bf195797a585b30626",
+      "changeType": "new",
       "lastCheckStatus": "success",
       "excerpts": [],
       "businessExcerpts": [],
@@ -8263,6 +8305,48 @@
       "planExcerpts": []
     },
     {
+      "id": "evidence-company-candidate-9759a3e21b9d-official-efd52ecb6183",
+      "signalId": null,
+      "companyIds": [
+        "candidate-9759a3e21b9d"
+      ],
+      "publishedAt": "2026-12-14",
+      "snapshotDate": "2026-12-14",
+      "title": "公司概况 | 上海证券交易所",
+      "eventType": "Official Source Snapshot",
+      "evidenceKind": "Official Company Source",
+      "sourceType": "Company",
+      "sourceName": "益诺思 — Official Website",
+      "sourceRole": "official",
+      "sourceUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688710",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Company Intelligence"
+      ],
+      "tags": [
+        "Official Source",
+        "Official Website"
+      ],
+      "fact": "The official page was captured with normalized-content hash efd52ecb6183501dc8a74fe0aa945592c194a9a2403485bf195797a585b30626.",
+      "report": "公司官方页面表述：公司概况 | 上海证券交易所",
+      "reportOriginal": "公司概况 | 上海证券交易所",
+      "reportCn": "公司概况 | 上海证券交易所",
+      "translation": {
+        "status": "not_needed"
+      },
+      "inference": "",
+      "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
+      "contentHash": "efd52ecb6183501dc8a74fe0aa945592c194a9a2403485bf195797a585b30626",
+      "changeType": "new",
+      "lastCheckStatus": "success",
+      "excerpts": [],
+      "businessExcerpts": [],
+      "productExcerpts": [],
+      "planExcerpts": []
+    },
+    {
       "id": "evidence-company-candidate-97d3efdd3446-official-efd52ecb6183",
       "signalId": null,
       "companyIds": [
@@ -8382,6 +8466,48 @@
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "efd52ecb6183501dc8a74fe0aa945592c194a9a2403485bf195797a585b30626",
       "changeType": "unchanged",
+      "lastCheckStatus": "success",
+      "excerpts": [],
+      "businessExcerpts": [],
+      "productExcerpts": [],
+      "planExcerpts": []
+    },
+    {
+      "id": "evidence-company-candidate-9e096b2fead1-official-efd52ecb6183",
+      "signalId": null,
+      "companyIds": [
+        "candidate-9e096b2fead1"
+      ],
+      "publishedAt": "2026-12-14",
+      "snapshotDate": "2026-12-14",
+      "title": "公司概况 | 上海证券交易所",
+      "eventType": "Official Source Snapshot",
+      "evidenceKind": "Official Company Source",
+      "sourceType": "Company",
+      "sourceName": "药康生物 — Official Website",
+      "sourceRole": "official",
+      "sourceUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688046",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Company Intelligence"
+      ],
+      "tags": [
+        "Official Source",
+        "Official Website"
+      ],
+      "fact": "The official page was captured with normalized-content hash efd52ecb6183501dc8a74fe0aa945592c194a9a2403485bf195797a585b30626.",
+      "report": "公司官方页面表述：公司概况 | 上海证券交易所",
+      "reportOriginal": "公司概况 | 上海证券交易所",
+      "reportCn": "公司概况 | 上海证券交易所",
+      "translation": {
+        "status": "not_needed"
+      },
+      "inference": "",
+      "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
+      "contentHash": "efd52ecb6183501dc8a74fe0aa945592c194a9a2403485bf195797a585b30626",
+      "changeType": "new",
       "lastCheckStatus": "success",
       "excerpts": [],
       "businessExcerpts": [],
@@ -9813,7 +9939,7 @@
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "6701336049be81a05aaf8214813e3337b3d203ef4d679cb6f0c0cc2f9e20e25c",
-      "changeType": "new",
+      "changeType": "unchanged",
       "lastCheckStatus": "success",
       "excerpts": [],
       "businessExcerpts": [],
@@ -21874,6 +22000,62 @@
         "This company's Exchange Act registration has been revoked",
         "This company's Exchange Act registration as a Municipal Advisor has been revoked",
         "This company's Exchange Act registration as a Municipal Advisor has been cancelled"
+      ],
+      "productExcerpts": [],
+      "planExcerpts": []
+    },
+    {
+      "id": "evidence-company-candidate-bx-liquidation-official-c644ef580088",
+      "signalId": null,
+      "companyIds": [
+        "candidate-bx-liquidation"
+      ],
+      "publishedAt": "2026-12-14",
+      "snapshotDate": "2026-12-14",
+      "title": "EDGAR Entity Landing Page",
+      "eventType": "Official Source Snapshot",
+      "evidenceKind": "Official Company Source",
+      "sourceType": "Company",
+      "sourceName": "BX Liquidation, Inc. — Official Website",
+      "sourceRole": "official",
+      "sourceUrl": "https://www.sec.gov/edgar/browse/?CIK=0001720893",
+      "reliability": "High",
+      "evidenceLevel": "Medium",
+      "needsReview": true,
+      "themes": [
+        "Company Intelligence"
+      ],
+      "tags": [
+        "Official Source",
+        "Official Website"
+      ],
+      "fact": "The official page was captured with normalized-content hash c644ef5800889c16ce5a108d1d3410762d0b2b5e9b236f74a57b56b8bab3ff56.",
+      "report": "公司官方页面表述：该公司的交易法注册已被撤销",
+      "reportOriginal": "This company's Exchange Act registration has been revoked",
+      "reportCn": "该公司的交易法注册已被撤销",
+      "translation": {
+        "status": "translated",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "translatedAt": "2026-08-16T05:03:27+00:00",
+        "sourceTextHash": "92c3fd51c55f3fedbdda36081e002f7fe4734d8fd0cbdd03142df7450929811c"
+      },
+      "inference": "",
+      "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
+      "contentHash": "c644ef5800889c16ce5a108d1d3410762d0b2b5e9b236f74a57b56b8bab3ff56",
+      "changeType": "new",
+      "lastCheckStatus": "success",
+      "excerpts": [
+        "This company's Exchange Act registration has been revoked",
+        "This company's Exchange Act registration as a Municipal Advisor has been revoked",
+        "This company's Exchange Act registration as a Municipal Advisor has been cancelled",
+        "No 8-K filing data for this company in last days"
+      ],
+      "businessExcerpts": [
+        "This company's Exchange Act registration has been revoked",
+        "This company's Exchange Act registration as a Municipal Advisor has been revoked",
+        "This company's Exchange Act registration as a Municipal Advisor has been cancelled",
+        "No 8-K filing data for this company in last days"
       ],
       "productExcerpts": [],
       "planExcerpts": []
@@ -51438,15 +51620,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-moderna-official-d5ad406cc0d8",
+      "id": "evidence-company-moderna-official-642d5d264c6f",
       "signalId": null,
       "companyIds": [
         "moderna"
       ],
-      "publishedAt": "2026-12-09",
-      "snapshotDate": "2026-12-09",
+      "publishedAt": "2026-12-14",
+      "snapshotDate": "2026-12-14",
       "title": "Pioneering mRNA technology - Moderna",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Moderna — Official Website",
@@ -51462,7 +51644,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash d5ad406cc0d8ca6b276e439003e27f3f7bb34a9337e3c621103188deb6de909e.",
+      "fact": "The official page was captured with normalized-content hash 642d5d264c6fab0fead1a4437b0e5059f01d383e2bb8a88c9bd2864f48568d8f.",
       "report": "公司官方页面表述：了解 Moderna 如何改变医学世界。查看职业机会、产品管线和媒体资料，并进一步认识 Moderna。",
       "reportOriginal": "Learn how we’re changing the world of medicine. Discover career opportunities, our product pipeline, and browse media resources. Meet Moderna.",
       "reportCn": "了解 Moderna 如何改变医学世界。查看职业机会、产品管线和媒体资料，并进一步认识 Moderna。",
@@ -51475,8 +51657,8 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "d5ad406cc0d8ca6b276e439003e27f3f7bb34a9337e3c621103188deb6de909e",
-      "changeType": "unchanged",
+      "contentHash": "642d5d264c6fab0fead1a4437b0e5059f01d383e2bb8a88c9bd2864f48568d8f",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Moderna's mission is to deliver the greatest possible impact to people through mRNA medicines.",
@@ -51783,7 +51965,7 @@
       "publishedAt": "2026-12-13",
       "snapshotDate": "2026-12-13",
       "title": "Nurix | Medicines to Outmatch Disease",
-      "eventType": "Official Source Update",
+      "eventType": "Official Source Snapshot",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Nurix Therapeutics — Official Website",
@@ -51813,7 +51995,7 @@
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
       "contentHash": "19bf2d4fd13a5cd67e581f18c85d3b5c893b5f53014b6d3e2f881c052dcee0da",
-      "changeType": "updated",
+      "changeType": "unchanged",
       "lastCheckStatus": "success",
       "excerpts": [
         "Discover Nurix Therapeutic's targeted protein degradation platform, combining degraders and DACs to transform cancer and autoimmune disease treatment.",
@@ -52516,15 +52698,15 @@
       "planExcerpts": []
     },
     {
-      "id": "evidence-company-sumitomo-pharma-official-543c50bb0780",
+      "id": "evidence-company-sumitomo-pharma-official-c43c1a09c9a0",
       "signalId": null,
       "companyIds": [
         "sumitomo-pharma"
       ],
-      "publishedAt": "2026-11-11",
-      "snapshotDate": "2026-11-11",
+      "publishedAt": "2026-12-14",
+      "snapshotDate": "2026-12-14",
       "title": "Sumitomo Pharma Co., Ltd.",
-      "eventType": "Official Source Snapshot",
+      "eventType": "Official Source Update",
       "evidenceKind": "Official Company Source",
       "sourceType": "Company",
       "sourceName": "Sumitomo Pharma — Official Website",
@@ -52540,7 +52722,7 @@
         "Official Source",
         "Official Website"
       ],
-      "fact": "The official page was captured with normalized-content hash 543c50bb0780891e2efe99dce414556a4ac07632bea7a5522eb63f8755631c0e.",
+      "fact": "The official page was captured with normalized-content hash c43c1a09c9a068affbb20a4f87b627ea1f7306f16ca5c8e60f0dc15819803502.",
       "report": "公司官方页面表述：为了改善全球医疗保健和人们更充实的生活，我们将继续迎接挑战，开发创新的药物和医疗解决方案。这是住友制药株式会社的网站。",
       "reportOriginal": "For the betterment of healthcare and fuller lives of people worldwide, we will continue to take on challenges to develop innovative pharmaceuticals and healthcare solutions. This is the website of Sumitomo Pharma Co., Ltd.",
       "reportCn": "为了改善全球医疗保健和人们更充实的生活，我们将继续迎接挑战，开发创新的药物和医疗解决方案。这是住友制药株式会社的网站。",
@@ -52553,8 +52735,8 @@
       },
       "inference": "",
       "unknown": "该表述尚未经过独立来源核验，也不等同于未来结果或管理层指引。",
-      "contentHash": "543c50bb0780891e2efe99dce414556a4ac07632bea7a5522eb63f8755631c0e",
-      "changeType": "unchanged",
+      "contentHash": "c43c1a09c9a068affbb20a4f87b627ea1f7306f16ca5c8e60f0dc15819803502",
+      "changeType": "updated",
       "lastCheckStatus": "success",
       "excerpts": [
         "Focus on Japan, which has the pharmaceutical business platform including drug discovery research, and the US, the largest market.",

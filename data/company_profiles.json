@@ -14427,7 +14427,7 @@
           {
             "textOriginal": "We are a biotechnology company that developed the first FDA-approved PROTAC, a type of heterobifunctional protein degrader therapy, and are advancing targeted protein degradation therapeutics in neurology and oncology.",
             "text": "We are a biotechnology company that developed the first FDA-approved PROTAC, a type of heterobifunctional protein degrader therapy, and are advancing targeted protein degradation therapeutics in neurology and oncology.",
-            "evidenceId": "evidence-company-arvinas-official-2b0699b60ebb",
+            "evidenceId": "evidence-company-arvinas-official-686e5fb52405",
             "sourceUrl": "https://www.arvinas.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -14435,7 +14435,7 @@
           {
             "textOriginal": "With multiple products in development, we are exploring how PROTAC protein degraders bridge our preclinical platform into the clinic.",
             "text": "With multiple products in development, we are exploring how PROTAC protein degraders bridge our preclinical platform into the clinic.",
-            "evidenceId": "evidence-company-arvinas-official-2b0699b60ebb",
+            "evidenceId": "evidence-company-arvinas-official-686e5fb52405",
             "sourceUrl": "https://www.arvinas.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -14443,7 +14443,7 @@
           {
             "textOriginal": "Our Mission is to improve the lives of patients with serious diseases by pioneering therapies created with our revolutionary PROTAC protein degradation platform.",
             "text": "Our Mission is to improve the lives of patients with serious diseases by pioneering therapies created with our revolutionary PROTAC protein degradation platform.",
-            "evidenceId": "evidence-company-arvinas-official-2b0699b60ebb",
+            "evidenceId": "evidence-company-arvinas-official-686e5fb52405",
             "sourceUrl": "https://www.arvinas.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -14451,7 +14451,7 @@
           {
             "textOriginal": "Partnerships are a Pivotal Part of Our Process We partner with leading drug companies, academic experts, and innovative partners to further broaden and accelerate our clinical programs.",
             "text": "Partnerships are a Pivotal Part of Our Process We partner with leading drug companies, academic experts, and innovative partners to further broaden and accelerate our clinical programs.",
-            "evidenceId": "evidence-company-arvinas-official-2b0699b60ebb",
+            "evidenceId": "evidence-company-arvinas-official-686e5fb52405",
             "sourceUrl": "https://www.arvinas.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -14459,7 +14459,7 @@
           {
             "textOriginal": "Arvinas is a clinical-stage biotechnology company leading the way in targeted protein degradation therapeutics.",
             "text": "Arvinas 是一家临床阶段的生物技术公司，在靶向蛋白降解治疗领域处于领先地位。",
-            "evidenceId": "evidence-company-arvinas-official-2b0699b60ebb",
+            "evidenceId": "evidence-company-arvinas-official-686e5fb52405",
             "sourceUrl": "https://www.arvinas.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -14475,7 +14475,7 @@
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-arvinas-official-2b0699b60ebb",
+          "evidence-company-arvinas-official-686e5fb52405",
           "evidence-sec-0001655759-000162828026076824",
           "evidence-company-arvinas-investor_relations-d3181f2759ac",
           "evidence-company-arvinas-pipeline-f3abb305f229",
@@ -14499,14 +14499,14 @@
         ],
         "observedMoves": [
           {
-            "id": "event-evidence-company-arvinas-official-2b0699b60ebb",
-            "date": "2026-12-04",
+            "id": "event-evidence-company-arvinas-official-686e5fb52405",
+            "date": "2026-12-14",
             "title": "Targeted Protein Degradation Therapeutics | Arvinas",
-            "eventType": "Official Source Snapshot",
+            "eventType": "Official Source Update",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
-            "evidenceId": "evidence-company-arvinas-official-2b0699b60ebb",
+            "evidenceId": "evidence-company-arvinas-official-686e5fb52405",
             "sourceUrl": "https://www.arvinas.com/"
           },
           {
@@ -14567,7 +14567,7 @@
           "Company": 3,
           "Filing": 3
         },
-        "lastEvidenceDate": "2026-12-04",
+        "lastEvidenceDate": "2026-12-14",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -14577,14 +14577,14 @@
       },
       "recentEvents": [
         {
-          "id": "event-evidence-company-arvinas-official-2b0699b60ebb",
-          "date": "2026-12-04",
+          "id": "event-evidence-company-arvinas-official-686e5fb52405",
+          "date": "2026-12-14",
           "title": "Targeted Protein Degradation Therapeutics | Arvinas",
-          "eventType": "Official Source Snapshot",
+          "eventType": "Official Source Update",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
-          "evidenceId": "evidence-company-arvinas-official-2b0699b60ebb",
+          "evidenceId": "evidence-company-arvinas-official-686e5fb52405",
           "sourceUrl": "https://www.arvinas.com/"
         },
         {
@@ -27179,7 +27179,7 @@
       "companyId": "candidate-bx-liquidation",
       "name": "BX Liquidation, Inc.",
       "asOfDate": "2026-12-14",
-      "profileStatus": "seed_only",
+      "profileStatus": "partial",
       "identity": {
         "ownership": "Public",
         "ticker": "BTAIQ",
@@ -27210,40 +27210,97 @@
         "watchTier": "Discovery"
       },
       "currentBusiness": {
-        "status": "provisional",
-        "summaryType": "Unknown",
-        "summary": "SEC EDGAR 的 biotech 相关 SIC 注册主体，Pharmaceutical Preparations；当前记录的技术或产品模态包括 Unknown。这只能说明进入雷达的来源依据，不能替代主营业务核验。",
-        "summaryOriginal": null,
-        "translationStatus": "not_applicable",
+        "status": "company_reported",
+        "summaryType": "Report",
+        "summary": "公司官方页面表述：该公司的交易法注册已被撤销",
+        "summaryOriginal": "This company's Exchange Act registration has been revoked",
+        "translationStatus": "translated",
         "businessModel": [],
-        "commercialProducts": [],
+        "commercialProducts": [
+          {
+            "textOriginal": "This company's Exchange Act registration has been revoked",
+            "text": "该公司的交易法注册已被撤销",
+            "evidenceId": "evidence-company-candidate-bx-liquidation-official-c644ef580088",
+            "sourceUrl": "https://www.sec.gov/edgar/browse/?CIK=0001720893",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "This company's Exchange Act registration as a Municipal Advisor has been revoked",
+            "text": "This company's Exchange Act registration as a Municipal Advisor has been revoked",
+            "evidenceId": "evidence-company-candidate-bx-liquidation-official-c644ef580088",
+            "sourceUrl": "https://www.sec.gov/edgar/browse/?CIK=0001720893",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "This company's Exchange Act registration as a Municipal Advisor has been cancelled",
+            "text": "该公司的《交易法》作为市政顾问的注册已被取消",
+            "evidenceId": "evidence-company-candidate-bx-liquidation-official-c644ef580088",
+            "sourceUrl": "https://www.sec.gov/edgar/browse/?CIK=0001720893",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "No 8-K filing data for this company in last days",
+            "text": "No 8-K filing data for this company in last days",
+            "evidenceId": "evidence-company-candidate-bx-liquidation-official-c644ef580088",
+            "sourceUrl": "https://www.sec.gov/edgar/browse/?CIK=0001720893",
+            "needsReview": true,
+            "claimType": "Report"
+          }
+        ],
         "programCandidateIds": [],
-        "evidenceIds": []
+        "evidenceIds": [
+          "evidence-company-candidate-bx-liquidation-official-c644ef580088"
+        ]
       },
       "futureDirection": {
         "reportedPlans": [],
-        "observedMoves": [],
+        "observedMoves": [
+          {
+            "id": "event-evidence-company-candidate-bx-liquidation-official-c644ef580088",
+            "date": "2026-12-14",
+            "title": "EDGAR Entity Landing Page",
+            "eventType": "Official Source Snapshot",
+            "sourceType": "Company",
+            "evidenceLevel": "Medium",
+            "needsReview": true,
+            "evidenceId": "evidence-company-candidate-bx-liquidation-official-c644ef580088",
+            "sourceUrl": "https://www.sec.gov/edgar/browse/?CIK=0001720893"
+          }
+        ],
         "inferences": [],
         "unknowns": [
-          "已记录SEC EDGAR 的 biotech 相关 SIC 注册主体链接，但尚未抓取官网、年报或公司披露正文。",
           "尚未建立经过验证的结构化产品或管线记录。",
-          "尚未从官网形成有出处的公司自述型主营业务摘要。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
       "coverage": {
-        "evidenceCount": 0,
-        "evidenceBySourceType": {},
-        "lastEvidenceDate": null,
+        "evidenceCount": 1,
+        "evidenceBySourceType": {
+          "Company": 1
+        },
+        "lastEvidenceDate": "2026-12-14",
         "programCandidateCount": 0,
         "gaps": [
-          "已记录SEC EDGAR 的 biotech 相关 SIC 注册主体链接，但尚未抓取官网、年报或公司披露正文。",
           "尚未建立经过验证的结构化产品或管线记录。",
-          "尚未从官网形成有出处的公司自述型主营业务摘要。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
-      "recentEvents": []
+      "recentEvents": [
+        {
+          "id": "event-evidence-company-candidate-bx-liquidation-official-c644ef580088",
+          "date": "2026-12-14",
+          "title": "EDGAR Entity Landing Page",
+          "eventType": "Official Source Snapshot",
+          "sourceType": "Company",
+          "evidenceLevel": "Medium",
+          "needsReview": true,
+          "evidenceId": "evidence-company-candidate-bx-liquidation-official-c644ef580088",
+          "sourceUrl": "https://www.sec.gov/edgar/browse/?CIK=0001720893"
+        }
+      ]
     },
     {
       "companyId": "candidate-c21-investments",
@@ -56550,47 +56607,15 @@
       "currentBusiness": {
         "status": "company_reported",
         "summaryType": "Report",
-        "summary": "公司官方页面表述：追踪 Moderna 的 mRNA 药物从临床前开发到商业化阶段的进展。；公司官方页面表述：了解 Moderna 如何改变医学世界。查看职业机会、产品管线和媒体资料，并进一步认识 Moderna。",
-        "summaryOriginal": "Track the development of Moderna’s mRNA medicines. From preclinical development to commercial phase. Learn how we’re changing the world of medicine. Discover career opportunities, our product pipeline, and browse media resources. Meet Moderna.",
+        "summary": "公司官方页面表述：了解 Moderna 如何改变医学世界。查看职业机会、产品管线和媒体资料，并进一步认识 Moderna。；公司官方页面表述：追踪 Moderna 的 mRNA 药物从临床前开发到商业化阶段的进展。",
+        "summaryOriginal": "Learn how we’re changing the world of medicine. Discover career opportunities, our product pipeline, and browse media resources. Meet Moderna. Track the development of Moderna’s mRNA medicines. From preclinical development to commercial phase.",
         "translationStatus": "translated",
         "businessModel": [],
         "commercialProducts": [
           {
-            "textOriginal": "Our mRNA pipeline shows the progress we’re making on clinical programs currently in development to create mRNA medicines for a wide range of diseases and conditions.",
-            "text": "Our mRNA pipeline shows the progress we’re making on clinical programs currently in development to create mRNA medicines for a wide range of diseases and conditions.",
-            "evidenceId": "evidence-company-moderna-pipeline-ac8800097baf",
-            "sourceUrl": "https://www.modernatx.com/research/product-pipeline",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
-            "textOriginal": "/content/moderna-corp-aem/en-us/research/product-pipeline",
-            "text": "/content/moderna-corp-aem/en-us/research/product-pipeline",
-            "evidenceId": "evidence-company-moderna-pipeline-ac8800097baf",
-            "sourceUrl": "https://www.modernatx.com/research/product-pipeline",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
-            "textOriginal": "/content/moderna-corp-aem/en-us/research/therapeutic-areas",
-            "text": "/content/moderna-corp-aem/en-us/research/therapeutic-areas",
-            "evidenceId": "evidence-company-moderna-pipeline-ac8800097baf",
-            "sourceUrl": "https://www.modernatx.com/research/product-pipeline",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
-            "textOriginal": "Track the development of Moderna’s mRNA medicines.",
-            "text": "Track the development of Moderna’s mRNA medicines.",
-            "evidenceId": "evidence-company-moderna-pipeline-ac8800097baf",
-            "sourceUrl": "https://www.modernatx.com/research/product-pipeline",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
             "textOriginal": "Our platform enables rapid design, research and testing of multiple mRNAs, within days.",
             "text": "Our platform enables rapid design, research and testing of multiple mRNAs, within days.",
-            "evidenceId": "evidence-company-moderna-official-d5ad406cc0d8",
+            "evidenceId": "evidence-company-moderna-official-642d5d264c6f",
             "sourceUrl": "https://www.modernatx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -56598,7 +56623,39 @@
           {
             "textOriginal": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Sr-Technical-Program-Manager--Cybersecurity-Remediation_R19428",
             "text": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Sr-Technical-Program-Manager--Cybersecurity-Remediation_R19428",
-            "evidenceId": "evidence-company-moderna-official-d5ad406cc0d8",
+            "evidenceId": "evidence-company-moderna-official-642d5d264c6f",
+            "sourceUrl": "https://www.modernatx.com/",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "Discover career opportunities, our product pipeline, and browse media resources.",
+            "text": "Discover career opportunities, our product pipeline, and browse media resources.",
+            "evidenceId": "evidence-company-moderna-official-642d5d264c6f",
+            "sourceUrl": "https://www.modernatx.com/",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "Technical Program Manager, Cybersecurity Remediation",
+            "text": "Technical Program Manager, Cybersecurity Remediation",
+            "evidenceId": "evidence-company-moderna-official-642d5d264c6f",
+            "sourceUrl": "https://www.modernatx.com/",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "Moderna's mission is to deliver the greatest possible impact to people through mRNA medicines.",
+            "text": "Moderna's mission is to deliver the greatest possible impact to people through mRNA medicines.",
+            "evidenceId": "evidence-company-moderna-official-642d5d264c6f",
+            "sourceUrl": "https://www.modernatx.com/",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "Building Moderna's Next Decade of Growth: Executing on Our Commercial Opportunities Today While Inventing New Modalities for Tomorrow",
+            "text": "Building Moderna's Next Decade of Growth: Executing on Our Commercial Opportunities Today While Inventing New Modalities for Tomorrow",
+            "evidenceId": "evidence-company-moderna-official-642d5d264c6f",
             "sourceUrl": "https://www.modernatx.com/",
             "needsReview": true,
             "claimType": "Report"
@@ -56606,8 +56663,8 @@
         ],
         "programCandidateIds": [],
         "evidenceIds": [
+          "evidence-company-moderna-official-642d5d264c6f",
           "evidence-company-moderna-pipeline-ac8800097baf",
-          "evidence-company-moderna-official-d5ad406cc0d8",
           "evidence-sec-0001682852-000168285226000208",
           "evidence-sec-0001682852-000168285226000205",
           "evidence-sec-0001682852-000168285226000197",
@@ -56621,6 +56678,17 @@
         "reportedPlans": [],
         "observedMoves": [
           {
+            "id": "event-evidence-company-moderna-official-642d5d264c6f",
+            "date": "2026-12-14",
+            "title": "Pioneering mRNA technology - Moderna",
+            "eventType": "Official Source Update",
+            "sourceType": "Company",
+            "evidenceLevel": "Medium",
+            "needsReview": true,
+            "evidenceId": "evidence-company-moderna-official-642d5d264c6f",
+            "sourceUrl": "https://www.modernatx.com/"
+          },
+          {
             "id": "event-evidence-company-moderna-pipeline-ac8800097baf",
             "date": "2026-12-11",
             "title": "mRNA medicines we are currently developing",
@@ -56630,17 +56698,6 @@
             "needsReview": true,
             "evidenceId": "evidence-company-moderna-pipeline-ac8800097baf",
             "sourceUrl": "https://www.modernatx.com/research/product-pipeline"
-          },
-          {
-            "id": "event-evidence-company-moderna-official-d5ad406cc0d8",
-            "date": "2026-12-09",
-            "title": "Pioneering mRNA technology - Moderna",
-            "eventType": "Official Source Snapshot",
-            "sourceType": "Company",
-            "evidenceLevel": "Medium",
-            "needsReview": true,
-            "evidenceId": "evidence-company-moderna-official-d5ad406cc0d8",
-            "sourceUrl": "https://www.modernatx.com/"
           },
           {
             "id": "event-sec-0001682852-000168285226000208",
@@ -56688,7 +56745,7 @@
           "Company": 3,
           "Filing": 6
         },
-        "lastEvidenceDate": "2026-12-11",
+        "lastEvidenceDate": "2026-12-14",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -56696,6 +56753,17 @@
         ]
       },
       "recentEvents": [
+        {
+          "id": "event-evidence-company-moderna-official-642d5d264c6f",
+          "date": "2026-12-14",
+          "title": "Pioneering mRNA technology - Moderna",
+          "eventType": "Official Source Update",
+          "sourceType": "Company",
+          "evidenceLevel": "Medium",
+          "needsReview": true,
+          "evidenceId": "evidence-company-moderna-official-642d5d264c6f",
+          "sourceUrl": "https://www.modernatx.com/"
+        },
         {
           "id": "event-evidence-company-moderna-pipeline-ac8800097baf",
           "date": "2026-12-11",
@@ -56706,17 +56774,6 @@
           "needsReview": true,
           "evidenceId": "evidence-company-moderna-pipeline-ac8800097baf",
           "sourceUrl": "https://www.modernatx.com/research/product-pipeline"
-        },
-        {
-          "id": "event-evidence-company-moderna-official-d5ad406cc0d8",
-          "date": "2026-12-09",
-          "title": "Pioneering mRNA technology - Moderna",
-          "eventType": "Official Source Snapshot",
-          "sourceType": "Company",
-          "evidenceLevel": "Medium",
-          "needsReview": true,
-          "evidenceId": "evidence-company-moderna-official-d5ad406cc0d8",
-          "sourceUrl": "https://www.modernatx.com/"
         },
         {
           "id": "event-sec-0001682852-000168285226000208",
@@ -59301,7 +59358,7 @@
             "id": "event-evidence-company-nurix-official-19bf2d4fd13a",
             "date": "2026-12-13",
             "title": "Nurix | Medicines to Outmatch Disease",
-            "eventType": "Official Source Update",
+            "eventType": "Official Source Snapshot",
             "sourceType": "Company",
             "evidenceLevel": "Medium",
             "needsReview": true,
@@ -59379,7 +59436,7 @@
           "id": "event-evidence-company-nurix-official-19bf2d4fd13a",
           "date": "2026-12-13",
           "title": "Nurix | Medicines to Outmatch Disease",
-          "eventType": "Official Source Update",
+          "eventType": "Official Source Snapshot",
           "sourceType": "Company",
           "evidenceLevel": "Medium",
           "needsReview": true,
@@ -68719,11 +68776,51 @@
       "currentBusiness": {
         "status": "company_reported",
         "summaryType": "Report",
-        "summary": "公司官方页面表述：为住友制药的股东和投资者提供信息，如董事长致辞、投资者关系资料库，以及关于股份和股东的信息。；公司官方页面表述：为了改善全球医疗保健和人们更充实的生活，我们将继续迎接挑战，开发创新的药物和医疗解决方案。这是住友制药株式会社的网站。",
-        "summaryOriginal": "Information for Sumitomo Pharma's shareholders and investors, such as the Message from the President, IR Library, and information regarding shares and shareholders. For the betterment of healthcare and fuller lives of people worldwide, we will continue to take on challenges to develop innovative pharmaceuticals and healthcare solutions. This is the website of Sumitomo Pharma Co., Ltd.",
+        "summary": "公司官方页面表述：为了改善全球医疗保健和人们更充实的生活，我们将继续迎接挑战，开发创新的药物和医疗解决方案。这是住友制药株式会社的网站。；公司官方页面表述：为住友制药的股东和投资者提供信息，如董事长致辞、投资者关系资料库，以及关于股份和股东的信息。",
+        "summaryOriginal": "For the betterment of healthcare and fuller lives of people worldwide, we will continue to take on challenges to develop innovative pharmaceuticals and healthcare solutions. This is the website of Sumitomo Pharma Co., Ltd. Information for Sumitomo Pharma's shareholders and investors, such as the Message from the President, IR Library, and information regarding shares and shareholders.",
         "translationStatus": "translated",
         "businessModel": [],
         "commercialProducts": [
+          {
+            "textOriginal": "Focus on Japan, which has the pharmaceutical business platform including drug discovery research, and the US, the largest market.",
+            "text": "Focus on Japan, which has the pharmaceutical business platform including drug discovery research, and the US, the largest market.",
+            "evidenceId": "evidence-company-sumitomo-pharma-official-c43c1a09c9a0",
+            "sourceUrl": "https://www.sumitomo-pharma.com/",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "iPS Cell-Derived Product Transportation Project",
+            "text": "iPS Cell-Derived Product Transportation Project",
+            "evidenceId": "evidence-company-sumitomo-pharma-official-c43c1a09c9a0",
+            "sourceUrl": "https://www.sumitomo-pharma.com/",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "Sumitomo Pharma defines the practice of its Mission, “To broadly contribute to society through value creation based on innovative research and development activities for the betterment of healthcare and fuller lives of people worldwide,” as Sustainability Management.",
+            "text": "Sumitomo Pharma defines the practice of its Mission, “To broadly contribute to society through value creation based on innovative research and development activities for the betterment of healthcare and fuller lives of people worldwide,” as Sustainability Management.",
+            "evidenceId": "evidence-company-sumitomo-pharma-official-c43c1a09c9a0",
+            "sourceUrl": "https://www.sumitomo-pharma.com/",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "To this end , Sumitomo Pharma is pursuing Sustainability Management through a variety of initiatives, including the development of innovative products and healthcare solutions, and contribution to the development of science.",
+            "text": "To this end , Sumitomo Pharma is pursuing Sustainability Management through a variety of initiatives, including the development of innovative products and healthcare solutions, and contribution to the development of science.",
+            "evidenceId": "evidence-company-sumitomo-pharma-official-c43c1a09c9a0",
+            "sourceUrl": "https://www.sumitomo-pharma.com/",
+            "needsReview": true,
+            "claimType": "Report"
+          },
+          {
+            "textOriginal": "Here you can search for the strengths of Sumitomo Pharma’s business, Sumitomo Pharma’s initiatives, and other information that interests you by selecting tags.",
+            "text": "Here you can search for the strengths of Sumitomo Pharma’s business, Sumitomo Pharma’s initiatives, and other information that interests you by selecting tags.",
+            "evidenceId": "evidence-company-sumitomo-pharma-official-c43c1a09c9a0",
+            "sourceUrl": "https://www.sumitomo-pharma.com/",
+            "needsReview": true,
+            "claimType": "Report"
+          },
           {
             "textOriginal": "External Evaluation of Our Sustainability Program",
             "text": "External Evaluation of Our Sustainability Program",
@@ -68731,57 +68828,28 @@
             "sourceUrl": "https://www.sumitomo-pharma.com/ir/",
             "needsReview": true,
             "claimType": "Report"
-          },
-          {
-            "textOriginal": "Sumitomo Pharma defines the practice of its Mission, “To broadly contribute to society through value creation based on innovative research and development activities for the betterment of healthcare and fuller lives of people worldwide,” as Sustainability Management.",
-            "text": "Sumitomo Pharma defines the practice of its Mission, “To broadly contribute to society through value creation based on innovative research and development activities for the betterment of healthcare and fuller lives of people worldwide,” as Sustainability Management.",
-            "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
-            "sourceUrl": "https://www.sumitomo-pharma.com/ir/",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
-            "textOriginal": "To this end , Sumitomo Pharma is pursuing Sustainability Management through a variety of initiatives, including the development of innovative products and healthcare solutions, and contribution to the development of science.",
-            "text": "To this end , Sumitomo Pharma is pursuing Sustainability Management through a variety of initiatives, including the development of innovative products and healthcare solutions, and contribution to the development of science.",
-            "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
-            "sourceUrl": "https://www.sumitomo-pharma.com/ir/",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
-            "textOriginal": "Information for Sumitomo Pharma's shareholders and investors, such as the Message from the President, IR Library, and information regarding shares and shareholders.",
-            "text": "为住友制药的股东和投资者提供信息，如董事长致辞、投资者关系资料库，以及关于股份和股东的信息。",
-            "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
-            "sourceUrl": "https://www.sumitomo-pharma.com/ir/",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
-            "textOriginal": "Sumitomo Pharma America to Present New Clinical Data on Enzomenib and Nuvisertib at the 2026 American Society of Hematology Annual Meeting（PDF/169KB）",
-            "text": "Sumitomo Pharma America to Present New Clinical Data on Enzomenib and Nuvisertib at the 2026 American Society of Hematology Annual Meeting（PDF/169KB）",
-            "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
-            "sourceUrl": "https://www.sumitomo-pharma.com/ir/",
-            "needsReview": true,
-            "claimType": "Report"
-          },
-          {
-            "textOriginal": "Focus on Japan, which has the pharmaceutical business platform including drug discovery research, and the US, the largest market.",
-            "text": "Focus on Japan, which has the pharmaceutical business platform including drug discovery research, and the US, the largest market.",
-            "evidenceId": "evidence-company-sumitomo-pharma-official-543c50bb0780",
-            "sourceUrl": "https://www.sumitomo-pharma.com/",
-            "needsReview": true,
-            "claimType": "Report"
           }
         ],
         "programCandidateIds": [],
         "evidenceIds": [
-          "evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
-          "evidence-company-sumitomo-pharma-official-543c50bb0780"
+          "evidence-company-sumitomo-pharma-official-c43c1a09c9a0",
+          "evidence-company-sumitomo-pharma-investor_relations-802d9012bce6"
         ]
       },
       "futureDirection": {
         "reportedPlans": [],
         "observedMoves": [
+          {
+            "id": "event-evidence-company-sumitomo-pharma-official-c43c1a09c9a0",
+            "date": "2026-12-14",
+            "title": "Sumitomo Pharma Co., Ltd.",
+            "eventType": "Official Source Update",
+            "sourceType": "Company",
+            "evidenceLevel": "Medium",
+            "needsReview": true,
+            "evidenceId": "evidence-company-sumitomo-pharma-official-c43c1a09c9a0",
+            "sourceUrl": "https://www.sumitomo-pharma.com/"
+          },
           {
             "id": "event-evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
             "date": "2026-12-11",
@@ -68792,17 +68860,6 @@
             "needsReview": true,
             "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
             "sourceUrl": "https://www.sumitomo-pharma.com/ir/"
-          },
-          {
-            "id": "event-evidence-company-sumitomo-pharma-official-543c50bb0780",
-            "date": "2026-11-11",
-            "title": "Sumitomo Pharma Co., Ltd.",
-            "eventType": "Official Source Snapshot",
-            "sourceType": "Company",
-            "evidenceLevel": "Medium",
-            "needsReview": true,
-            "evidenceId": "evidence-company-sumitomo-pharma-official-543c50bb0780",
-            "sourceUrl": "https://www.sumitomo-pharma.com/"
           }
         ],
         "inferences": [],
@@ -68816,7 +68873,7 @@
         "evidenceBySourceType": {
           "Company": 2
         },
-        "lastEvidenceDate": "2026-12-11",
+        "lastEvidenceDate": "2026-12-14",
         "programCandidateCount": 0,
         "gaps": [
           "尚未建立经过验证的结构化产品或管线记录。",
@@ -68824,6 +68881,17 @@
         ]
       },
       "recentEvents": [
+        {
+          "id": "event-evidence-company-sumitomo-pharma-official-c43c1a09c9a0",
+          "date": "2026-12-14",
+          "title": "Sumitomo Pharma Co., Ltd.",
+          "eventType": "Official Source Update",
+          "sourceType": "Company",
+          "evidenceLevel": "Medium",
+          "needsReview": true,
+          "evidenceId": "evidence-company-sumitomo-pharma-official-c43c1a09c9a0",
+          "sourceUrl": "https://www.sumitomo-pharma.com/"
+        },
         {
           "id": "event-evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
           "date": "2026-12-11",
@@ -68834,17 +68902,6 @@
           "needsReview": true,
           "evidenceId": "evidence-company-sumitomo-pharma-investor_relations-802d9012bce6",
           "sourceUrl": "https://www.sumitomo-pharma.com/ir/"
-        },
-        {
-          "id": "event-evidence-company-sumitomo-pharma-official-543c50bb0780",
-          "date": "2026-11-11",
-          "title": "Sumitomo Pharma Co., Ltd.",
-          "eventType": "Official Source Snapshot",
-          "sourceType": "Company",
-          "evidenceLevel": "Medium",
-          "needsReview": true,
-          "evidenceId": "evidence-company-sumitomo-pharma-official-543c50bb0780",
-          "sourceUrl": "https://www.sumitomo-pharma.com/"
         }
       ]
     },
@@ -76669,7 +76726,7 @@
       "companyId": "candidate-0ffd0dae7240",
       "name": "北芯生命",
       "asOfDate": "2026-12-14",
-      "profileStatus": "seed_only",
+      "profileStatus": "partial",
       "identity": {
         "ownership": "Public",
         "ticker": "688712",
@@ -76708,40 +76765,64 @@
         "watchTier": "Discovery"
       },
       "currentBusiness": {
-        "status": "provisional",
-        "summaryType": "Unknown",
-        "summary": "中证科创生物指数成分股，科创生物；当前记录的技术或产品模态包括 Unknown。这只能说明进入雷达的来源依据，不能替代主营业务核验。",
-        "summaryOriginal": null,
-        "translationStatus": "not_applicable",
+        "status": "company_reported",
+        "summaryType": "Report",
+        "summary": "公司官方页面表述：公司概况 | 上海证券交易所",
+        "summaryOriginal": "公司概况 | 上海证券交易所",
+        "translationStatus": "translated",
         "businessModel": [],
         "commercialProducts": [],
         "programCandidateIds": [],
-        "evidenceIds": []
+        "evidenceIds": [
+          "evidence-company-candidate-0ffd0dae7240-official-efd52ecb6183"
+        ]
       },
       "futureDirection": {
         "reportedPlans": [],
-        "observedMoves": [],
+        "observedMoves": [
+          {
+            "id": "event-evidence-company-candidate-0ffd0dae7240-official-efd52ecb6183",
+            "date": "2026-12-14",
+            "title": "公司概况 | 上海证券交易所",
+            "eventType": "Official Source Snapshot",
+            "sourceType": "Company",
+            "evidenceLevel": "Medium",
+            "needsReview": true,
+            "evidenceId": "evidence-company-candidate-0ffd0dae7240-official-efd52ecb6183",
+            "sourceUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688712"
+          }
+        ],
         "inferences": [],
         "unknowns": [
-          "已记录中证科创生物指数成分股链接，但尚未抓取官网、年报或公司披露正文。",
           "尚未建立经过验证的结构化产品或管线记录。",
-          "尚未从官网形成有出处的公司自述型主营业务摘要。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
       "coverage": {
-        "evidenceCount": 0,
-        "evidenceBySourceType": {},
-        "lastEvidenceDate": null,
+        "evidenceCount": 1,
+        "evidenceBySourceType": {
+          "Company": 1
+        },
+        "lastEvidenceDate": "2026-12-14",
         "programCandidateCount": 0,
         "gaps": [
-          "已记录中证科创生物指数成分股链接，但尚未抓取官网、年报或公司披露正文。",
           "尚未建立经过验证的结构化产品或管线记录。",
-          "尚未从官网形成有出处的公司自述型主营业务摘要。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
-      "recentEvents": []
+      "recentEvents": [
+        {
+          "id": "event-evidence-company-candidate-0ffd0dae7240-official-efd52ecb6183",
+          "date": "2026-12-14",
+          "title": "公司概况 | 上海证券交易所",
+          "eventType": "Official Source Snapshot",
+          "sourceType": "Company",
+          "evidenceLevel": "Medium",
+          "needsReview": true,
+          "evidenceId": "evidence-company-candidate-0ffd0dae7240-official-efd52ecb6183",
+          "sourceUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688712"
+        }
+      ]
     },
     {
       "companyId": "candidate-d9ba58a62bfd",
@@ -79807,7 +79888,7 @@
       "companyId": "candidate-9759a3e21b9d",
       "name": "益诺思",
       "asOfDate": "2026-12-14",
-      "profileStatus": "seed_only",
+      "profileStatus": "partial",
       "identity": {
         "ownership": "Public",
         "ticker": "688710",
@@ -79846,40 +79927,64 @@
         "watchTier": "Discovery"
       },
       "currentBusiness": {
-        "status": "provisional",
-        "summaryType": "Unknown",
-        "summary": "中证科创生物指数成分股，科创生物；当前记录的技术或产品模态包括 Unknown。这只能说明进入雷达的来源依据，不能替代主营业务核验。",
-        "summaryOriginal": null,
-        "translationStatus": "not_applicable",
+        "status": "company_reported",
+        "summaryType": "Report",
+        "summary": "公司官方页面表述：公司概况 | 上海证券交易所",
+        "summaryOriginal": "公司概况 | 上海证券交易所",
+        "translationStatus": "translated",
         "businessModel": [],
         "commercialProducts": [],
         "programCandidateIds": [],
-        "evidenceIds": []
+        "evidenceIds": [
+          "evidence-company-candidate-9759a3e21b9d-official-efd52ecb6183"
+        ]
       },
       "futureDirection": {
         "reportedPlans": [],
-        "observedMoves": [],
+        "observedMoves": [
+          {
+            "id": "event-evidence-company-candidate-9759a3e21b9d-official-efd52ecb6183",
+            "date": "2026-12-14",
+            "title": "公司概况 | 上海证券交易所",
+            "eventType": "Official Source Snapshot",
+            "sourceType": "Company",
+            "evidenceLevel": "Medium",
+            "needsReview": true,
+            "evidenceId": "evidence-company-candidate-9759a3e21b9d-official-efd52ecb6183",
+            "sourceUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688710"
+          }
+        ],
         "inferences": [],
         "unknowns": [
-          "已记录中证科创生物指数成分股链接，但尚未抓取官网、年报或公司披露正文。",
           "尚未建立经过验证的结构化产品或管线记录。",
-          "尚未从官网形成有出处的公司自述型主营业务摘要。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
       "coverage": {
-        "evidenceCount": 0,
-        "evidenceBySourceType": {},
-        "lastEvidenceDate": null,
+        "evidenceCount": 1,
+        "evidenceBySourceType": {
+          "Company": 1
+        },
+        "lastEvidenceDate": "2026-12-14",
         "programCandidateCount": 0,
         "gaps": [
-          "已记录中证科创生物指数成分股链接，但尚未抓取官网、年报或公司披露正文。",
           "尚未建立经过验证的结构化产品或管线记录。",
-          "尚未从官网形成有出处的公司自述型主营业务摘要。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
-      "recentEvents": []
+      "recentEvents": [
+        {
+          "id": "event-evidence-company-candidate-9759a3e21b9d-official-efd52ecb6183",
+          "date": "2026-12-14",
+          "title": "公司概况 | 上海证券交易所",
+          "eventType": "Official Source Snapshot",
+          "sourceType": "Company",
+          "evidenceLevel": "Medium",
+          "needsReview": true,
+          "evidenceId": "evidence-company-candidate-9759a3e21b9d-official-efd52ecb6183",
+          "sourceUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688710"
+        }
+      ]
     },
     {
       "companyId": "candidate-fec21b7f896b",
@@ -80701,7 +80806,7 @@
       "companyId": "candidate-9e096b2fead1",
       "name": "药康生物",
       "asOfDate": "2026-12-14",
-      "profileStatus": "seed_only",
+      "profileStatus": "partial",
       "identity": {
         "ownership": "Public",
         "ticker": "688046",
@@ -80740,40 +80845,64 @@
         "watchTier": "Discovery"
       },
       "currentBusiness": {
-        "status": "provisional",
-        "summaryType": "Unknown",
-        "summary": "中证科创生物指数成分股，科创生物；当前记录的技术或产品模态包括 Unknown。这只能说明进入雷达的来源依据，不能替代主营业务核验。",
-        "summaryOriginal": null,
-        "translationStatus": "not_applicable",
+        "status": "company_reported",
+        "summaryType": "Report",
+        "summary": "公司官方页面表述：公司概况 | 上海证券交易所",
+        "summaryOriginal": "公司概况 | 上海证券交易所",
+        "translationStatus": "translated",
         "businessModel": [],
         "commercialProducts": [],
         "programCandidateIds": [],
-        "evidenceIds": []
+        "evidenceIds": [
+          "evidence-company-candidate-9e096b2fead1-official-efd52ecb6183"
+        ]
       },
       "futureDirection": {
         "reportedPlans": [],
-        "observedMoves": [],
+        "observedMoves": [
+          {
+            "id": "event-evidence-company-candidate-9e096b2fead1-official-efd52ecb6183",
+            "date": "2026-12-14",
+            "title": "公司概况 | 上海证券交易所",
+            "eventType": "Official Source Snapshot",
+            "sourceType": "Company",
+            "evidenceLevel": "Medium",
+            "needsReview": true,
+            "evidenceId": "evidence-company-candidate-9e096b2fead1-official-efd52ecb6183",
+            "sourceUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688046"
+          }
+        ],
         "inferences": [],
         "unknowns": [
-          "已记录中证科创生物指数成分股链接，但尚未抓取官网、年报或公司披露正文。",
           "尚未建立经过验证的结构化产品或管线记录。",
-          "尚未从官网形成有出处的公司自述型主营业务摘要。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
       "coverage": {
-        "evidenceCount": 0,
-        "evidenceBySourceType": {},
-        "lastEvidenceDate": null,
+        "evidenceCount": 1,
+        "evidenceBySourceType": {
+          "Company": 1
+        },
+        "lastEvidenceDate": "2026-12-14",
         "programCandidateCount": 0,
         "gaps": [
-          "已记录中证科创生物指数成分股链接，但尚未抓取官网、年报或公司披露正文。",
           "尚未建立经过验证的结构化产品或管线记录。",
-          "尚未从官网形成有出处的公司自述型主营业务摘要。",
           "尚未从年报和管理层指引形成经过核验的未来计划摘要。"
         ]
       },
-      "recentEvents": []
+      "recentEvents": [
+        {
+          "id": "event-evidence-company-candidate-9e096b2fead1-official-efd52ecb6183",
+          "date": "2026-12-14",
+          "title": "公司概况 | 上海证券交易所",
+          "eventType": "Official Source Snapshot",
+          "sourceType": "Company",
+          "evidenceLevel": "Medium",
+          "needsReview": true,
+          "evidenceId": "evidence-company-candidate-9e096b2fead1-official-efd52ecb6183",
+          "sourceUrl": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688046"
+        }
+      ]
     },
     {
       "companyId": "candidate-e0840e21be78",
