@@ -1,6 +1,53 @@
 {
   "schemaVersion": "1.0",
   "kind": "program_candidates",
-  "asOfDate": "2026-12-14",
-  "programs": []
+  "asOfDate": "2026-12-15",
+  "programs": [
+    {
+      "id": "program-candidate-beone-medicines-pamiparib",
+      "companyId": "beone-medicines",
+      "name": "Pamiparib",
+      "verificationStatus": "candidate",
+      "relationship": "trial_intervention",
+      "ownershipVerified": false,
+      "trialIds": [
+        "NCT02660034"
+      ],
+      "indications": [
+        "Solid Tumors"
+      ],
+      "phases": [
+        "PHASE1"
+      ],
+      "trialStatuses": [
+        "COMPLETED"
+      ],
+      "evidenceUrls": [
+        "https://clinicaltrials.gov/study/NCT02660034"
+      ]
+    },
+    {
+      "id": "program-candidate-beone-medicines-tislelizumab",
+      "companyId": "beone-medicines",
+      "name": "Tislelizumab",
+      "verificationStatus": "candidate",
+      "relationship": "trial_intervention",
+      "ownershipVerified": false,
+      "trialIds": [
+        "NCT02660034"
+      ],
+      "indications": [
+        "Solid Tumors"
+      ],
+      "phases": [
+        "PHASE1"
+      ],
+      "trialStatuses": [
+        "COMPLETED"
+      ],
+      "evidenceUrls": [
+        "https://clinicaltrials.gov/study/NCT02660034"
+      ]
+    }
+  ]
 }

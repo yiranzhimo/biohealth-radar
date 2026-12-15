@@ -1,36 +1,197 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_mentions",
-  "asOfDate": "2026-12-14",
+  "asOfDate": "2026-12-15",
   "mentions": [
     {
-      "id": "mention-clinicaltrials-30defb4d547dac06",
-      "observedName": "Chongqing Kingbiotech Co.,Ltd",
-      "normalizedName": "chongqing kingbiotech",
+      "id": "mention-clinicaltrials-07b98564b3e761ab",
+      "observedName": "Agyany Pharma LTD",
+      "normalizedName": "agyany pharma",
       "sourceType": "ClinicalTrials",
       "sourceName": "ClinicalTrials.gov",
-      "sourceRole": "collaborator",
-      "sourceRecordId": "NCT06246630",
-      "sourceDate": "2024-05-16",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06246630",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT06193421",
+      "sourceDate": "2026-11-09",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06193421",
       "knownCompanyIds": [],
       "identifiers": {},
       "biotechHints": [
-        "Advanced Disease Models",
+        "Clinical Trials",
+        "临床试验"
+      ],
+      "activitySignals": [
+        "phased_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "High-Dose Ambroxol in GBA1-Related Parkinson"
+    },
+    {
+      "id": "mention-clinicaltrials-0f09ab54bc0dc413",
+      "observedName": "BeiGene",
+      "normalizedName": "beigene",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT02660034",
+      "sourceDate": "2021-12-06",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02660034",
+      "knownCompanyIds": [
+        "beone-medicines"
+      ],
+      "identifiers": {},
+      "biotechHints": [
         "Clinical Trials",
         "Oncology",
-        "Organoids",
         "Precision Oncology",
-        "中国",
         "临床试验",
-        "疾病模型",
-        "类器官",
         "肿瘤"
       ],
       "activitySignals": [
+        "phased_trial",
         "trial_intervention"
       ],
-      "contextTitle": "In Vitro Organoid Drug Sensitivity-Guided Treatment for Advanced Pancreatic Neuroendocrine Tumor"
+      "contextTitle": "The Safety, Pharmacokinetics and Antitumor Activity of BGB-A317 in Combination With BGB-290 in Participants With Advanced Solid Tumors"
+    },
+    {
+      "id": "mention-clinicaltrials-464f46c503f8c25f",
+      "observedName": "Myriad Genetic Laboratories, Inc.",
+      "normalizedName": "myriad genetic laboratories",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "collaborator",
+      "sourceRecordId": "NCT02660034",
+      "sourceDate": "2021-12-06",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02660034",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "Oncology",
+        "Precision Oncology",
+        "临床试验",
+        "肿瘤"
+      ],
+      "activitySignals": [
+        "phased_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "The Safety, Pharmacokinetics and Antitumor Activity of BGB-A317 in Combination With BGB-290 in Participants With Advanced Solid Tumors"
+    },
+    {
+      "id": "mention-clinicaltrials-7994d1a35c03836b",
+      "observedName": "Baili-Bio (Chengdu) Pharmaceutical Co., Ltd.",
+      "normalizedName": "baili bio chengdu pharmaceutical",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "collaborator",
+      "sourceRecordId": "NCT06437509",
+      "sourceDate": "2026-07-23",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06437509",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "Oncology",
+        "Precision Oncology",
+        "Recruiting",
+        "中国",
+        "临床试验",
+        "肿瘤"
+      ],
+      "activitySignals": [
+        "active_trial",
+        "phased_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "A Study of BL-B01D1+PD-1 Monoclonal Antibody in Patients With Extensive-stage Small Cell Lung Cancer"
+    },
+    {
+      "id": "mention-clinicaltrials-bc10ee4e42506c24",
+      "observedName": "Sichuan Baili Pharmaceutical Co., Ltd.",
+      "normalizedName": "sichuan baili pharmaceutical",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "lead_sponsor",
+      "sourceRecordId": "NCT06437509",
+      "sourceDate": "2026-07-23",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06437509",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Clinical Trials",
+        "Oncology",
+        "Precision Oncology",
+        "Recruiting",
+        "中国",
+        "临床试验",
+        "肿瘤"
+      ],
+      "activitySignals": [
+        "active_trial",
+        "phased_trial",
+        "trial_intervention"
+      ],
+      "contextTitle": "A Study of BL-B01D1+PD-1 Monoclonal Antibody in Patients With Extensive-stage Small Cell Lung Cancer"
+    },
+    {
+      "id": "mention-clinicaltrials-c4438ae743ef2c51",
+      "observedName": "Affymetrix, Inc.",
+      "normalizedName": "affymetrix",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "collaborator",
+      "sourceRecordId": "NCT00808587",
+      "sourceDate": "2025-01-16",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT00808587",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Biomarkers",
+        "Clinical Trials",
+        "Diagnostics",
+        "Longevity",
+        "Precision Medicine",
+        "Recruiting",
+        "biomarker",
+        "临床试验",
+        "精准医疗",
+        "衰老",
+        "诊断"
+      ],
+      "activitySignals": [
+        "active_trial"
+      ],
+      "contextTitle": "Scripps Genomics Health Initiative"
+    },
+    {
+      "id": "mention-clinicaltrials-f05029fee6bbf862",
+      "observedName": "Navigenics, Inc.",
+      "normalizedName": "navigenics",
+      "sourceType": "ClinicalTrials",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceRole": "collaborator",
+      "sourceRecordId": "NCT00808587",
+      "sourceDate": "2025-01-16",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT00808587",
+      "knownCompanyIds": [],
+      "identifiers": {},
+      "biotechHints": [
+        "Biomarkers",
+        "Clinical Trials",
+        "Diagnostics",
+        "Longevity",
+        "Precision Medicine",
+        "Recruiting",
+        "biomarker",
+        "临床试验",
+        "精准医疗",
+        "衰老",
+        "诊断"
+      ],
+      "activitySignals": [
+        "active_trial"
+      ],
+      "contextTitle": "Scripps Genomics Health Initiative"
     },
     {
       "id": "mention-csi-057157b444a29171",
