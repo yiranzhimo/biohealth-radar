@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "kind": "company_website_resolution_queue",
-  "capturedAt": "2026-12-14T19:23:49+00:00",
-  "count": 590,
+  "capturedAt": "2026-12-15T23:12:50+00:00",
+  "count": 591,
   "items": [
     {
       "companyId": "candidate-3sbio",
@@ -7173,6 +7173,23 @@
       },
       "sourceTypes": [
         "Medicinal Chemicals and Botanical Products"
+      ],
+      "status": "needs_official_domain"
+    },
+    {
+      "companyId": "candidate-nextcure",
+      "name": "NextCure, Inc.",
+      "marketPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001661059",
+      "identifiers": {
+        "cik": [
+          "0001661059"
+        ],
+        "ticker": [
+          "AVRX"
+        ]
+      },
+      "sourceTypes": [
+        "Pharmaceutical Preparations"
       ],
       "status": "needs_official_domain"
     },
